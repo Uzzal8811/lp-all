@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fmk-works.happytry.org/sitemap.xml

@@ -1,0 +1,3123 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosense Japan | 神楽坂で旅するようなときめきを</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJQQQJJ1EJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-NJQQQJJ1EJ');
+    </script>
+
+    <meta name="description"
+        content="神楽坂にある薔薇雑貨と輸入雑貨のセレクトショップです。華やかで可愛らしいバラのステーショナリーやハンカチ、ポーチ、アーティフィシャルフラワーなどの薔薇雑貨を取り揃えています。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.jpg">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <!-- OGP -->
+    <meta property="og:title" content="Rosense Japan | 神楽坂で旅するようなときめきを">
+    <meta property="og:description"
+        content="神楽坂にある薔薇雑貨と輸入雑貨のセレクトショップです。華やかで可愛らしいバラのステーショナリーやハンカチ、ポーチ、アーティフィシャルフラワーなどの薔薇雑貨を取り揃えています。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rosense-japan.happytry.fun/">
+    <meta property="og:image" content="https://rosense-japan.happytry.fun/img/eyecatch.jpg">
+    <meta property="og:site_name" content="Rosense Japan">
+    <meta property="og:locale" content="ja_JP">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rosense Japan | 神楽坂で旅するようなときめきを">
+    <meta name="twitter:description" content="神楽坂にある薔薇雑貨とトルコ最高級ダマスクローズコスメのセレクトショップ。">
+    <meta name="twitter:image" content="https://rosense-japan.happytry.fun/img/fv01.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500&family=Allura&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { DEFAULT: '#FFFFFF' },
+                        coral: { DEFAULT: '#FF5C5C', strong: '#F94F55' },
+                        navy: { DEFAULT: '#25253D' },
+                        softblue: { DEFAULT: '#F0F2FA' },
+                        softpink: { DEFAULT: '#FFF1F1' },
+                        accentyellow: { DEFAULT: '#FFC928' },
+                        gray: { secondary: '#777777', border: '#E9E9E9' }
+                    },
+                    fontFamily: {
+                        serif: ['"Shippori Mincho"', 'serif'],
+                        sans: ['"Zen Kaku Gothic New"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(37, 37, 61, 0.05)',
+                        'elevated': '0 10px 30px -5px rgba(37, 37, 61, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-primary: #FFFFFF;
+            --color-coral: #FF5C5C;
+            --color-coral-strong: #F94F55;
+            --color-navy: #25253D;
+            --bg-softblue: #F0F2FA;
+            --bg-softpink: #FFF1F1;
+            --color-yellow: #FFC928;
+            --color-gray-sec: #777777;
+            --color-gray-border: #E9E9E9;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        section {
+            scroll-margin-top: 90px;
+        }
+
+        /* ベーススタイル - クラフトペーパー風テクスチャ */
+        body {
+            font-family: 'Zen Kaku Gothic New', sans-serif;
+            color: #25253D;
+            background-color: #FFFFFF;
+
+            background-size: 16px 16px;
+            letter-spacing: 0.06em;
+            line-height: 1.85;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+
+            font-size: 14px;
+            word-break: keep-all;
+            overflow-wrap: break-word;
+        }
+
+        @media (min-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+        }
+
+        /* 縦書きセクション英語ラベル (コナとスパイス風演出) */
+        .vertical-side-label {
+            font-family: 'Shippori Mincho', serif;
+            font-size: 4.25rem;
+            font-weight: 700;
+            letter-spacing: 0.35em;
+            color: transparent;
+            -webkit-text-stroke: 1.5px #25253D;
+            opacity: 0.85;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            user-select: none;
+        }
+
+        .vertical-side-label span {
+            opacity: 0;
+            display: inline-block;
+            filter: blur(4px);
+            transform: translateY(-15px);
+            transition: opacity 0.8s ease, filter 0.8s ease, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .vertical-side-label.is-visible span {
+            opacity: 1;
+            filter: blur(0);
+            transform: translateY(0);
+        }
+
+        @media (max-width: 1023px) {
+            .vertical-side-label {
+                writing-mode: horizontal-tb !important;
+                font-size: 1.5rem !important;
+                letter-spacing: 0.3em !important;
+                text-align: center !important;
+                display: block !important;
+                width: 100% !important;
+                margin-bottom: 0.5rem !important;
+            }
+        }
+
+        @keyframes float-stamp {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(-12deg);
+            }
+
+            50% {
+                transform: translateY(-8px) rotate(-8deg);
+            }
+        }
+
+        .animate-float-stamp {
+            animation: float-stamp 3.5s ease-in-out infinite;
+        }
+
+        @keyframes swing-bell {
+
+            0%,
+            100% {
+                transform: rotate(-3deg) translateX(-15px);
+            }
+
+            50% {
+                transform: rotate(3deg) translateX(15px);
+            }
+        }
+
+        .animate-swing-bell {
+            animation: swing-bell 6s ease-in-out infinite;
+            transform-origin: top center;
+        }
+
+        /* 本文のfont size指定 */
+        p {
+            font-size: 14px !important;
+        }
+
+        @media (min-width: 768px) {
+            p {
+                font-size: 16px !important;
+            }
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .font-serif {
+            font-family: 'Shippori Mincho', serif;
+        }
+
+        /* スクロールアニメーション用クラス (ハイエンド演出) */
+        .fade-up,
+        .fade-down,
+        .fade-left,
+        .fade-right,
+        .zoom-in,
+        .rotate-in-left,
+        .rotate-in-right,
+        .flip-up {
+            opacity: 0;
+            will-change: opacity, transform;
+            transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .fade-up {
+            transform: translateY(45px);
+        }
+
+        .fade-down {
+            transform: translateY(-45px);
+        }
+
+        .fade-left {
+            transform: translateX(50px);
+        }
+
+        .fade-right {
+            transform: translateX(-50px);
+        }
+
+        .zoom-in {
+            transform: scale(0.88);
+        }
+
+        .rotate-in-left {
+            transform: translateX(-45px) rotate(-4deg);
+        }
+
+        .rotate-in-right {
+            transform: translateX(45px) rotate(4deg);
+        }
+
+        .flip-up {
+            transform: perspective(800px) rotateX(20deg) translateY(35px);
+        }
+
+        .fade-up.is-visible,
+        .fade-down.is-visible,
+        .fade-left.is-visible,
+        .fade-right.is-visible,
+        .zoom-in.is-visible,
+        .rotate-in-left.is-visible,
+        .rotate-in-right.is-visible,
+        .flip-up.is-visible {
+            opacity: 1;
+            transform: translate(0) scale(1) rotate(0deg) perspective(800px) rotateX(0deg);
+        }
+
+        /* 段階的遅延 (Staggered Delays) */
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-150 {
+            transition-delay: 150ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-250 {
+            transition-delay: 250ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+
+        .delay-350 {
+            transition-delay: 350ms;
+        }
+
+        .delay-400 {
+            transition-delay: 400ms;
+        }
+
+        .delay-500 {
+            transition-delay: 500ms;
+        }
+
+        /* 画像プレースホルダーの装飾 */
+        .img-placeholder {
+            background-color: #E8DED0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B847E;
+            font-size: 0.875rem;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        /* セクション見出しの装飾 */
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 3rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 2px;
+            background-color: #7A5135;
+        }
+
+        .font-allura {
+            font-family: 'Allura', cursive;
+        }
+
+        /* FV Slideshow Animations */
+        @keyframes fvFade {
+            0% {
+                opacity: 0;
+            }
+
+            5% {
+                opacity: 1;
+            }
+
+            33% {
+                opacity: 1;
+            }
+
+            38% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        .animate-fv-slide-1 {
+            animation: fvFade 12s infinite;
+        }
+
+        .animate-fv-slide-2 {
+            animation: fvFade 12s infinite;
+            animation-delay: 4s;
+        }
+
+        .animate-fv-slide-3 {
+            animation: fvFade 12s infinite;
+            animation-delay: 8s;
+        }
+
+        /* FV Amoeba Shape Styling */
+        .fv-amoeba-wrapper {
+            filter: drop-shadow(0 20px 45px rgba(255, 92, 92, 0.22)) drop-shadow(0 6px 18px rgba(37, 37, 61, 0.08));
+            transition: filter 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .fv-amoeba-wrapper:hover {
+            filter: drop-shadow(0 28px 55px rgba(255, 92, 92, 0.30)) drop-shadow(0 8px 25px rgba(37, 37, 61, 0.12));
+        }
+
+        .fv-amoeba-clip {
+            clip-path: url(#fv-amoeba-clip);
+            -webkit-clip-path: url(#fv-amoeba-clip);
+        }
+
+        /* Border Animation for Amoeba Shape */
+        @keyframes borderDance {
+            0% {
+                stroke-dashoffset: 2000;
+            }
+
+            100% {
+                stroke-dashoffset: 0;
+            }
+        }
+
+        .amoeba-border-path {
+            stroke-linecap: round;
+            /* animation: borderDance 30s linear infinite; */
+        }
+
+        /* Hero Corner Items Outward Burst Animation */
+        @keyframes flyToTopLeft {
+            0% {
+                opacity: 0;
+                transform: translate(calc(50vw - 120px), calc(40vh - 120px)) scale(0.1) rotate(-35deg);
+            }
+
+            70% {
+                opacity: 1;
+                transform: translate(-12px, -12px) scale(1.05) rotate(4deg);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1) rotate(0deg);
+            }
+        }
+
+        @keyframes flyToTopRight {
+            0% {
+                opacity: 0;
+                transform: translate(calc(-50vw + 120px), calc(40vh - 120px)) scale(0.1) rotate(35deg);
+            }
+
+            70% {
+                opacity: 1;
+                transform: translate(12px, -12px) scale(1.05) rotate(-4deg);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1) rotate(0deg);
+            }
+        }
+
+        @keyframes flyToBottomLeft {
+            0% {
+                opacity: 0;
+                transform: translate(calc(50vw - 120px), calc(-40vh + 120px)) scale(0.1) rotate(-35deg);
+            }
+
+            70% {
+                opacity: 1;
+                transform: translate(-12px, 12px) scale(1.05) rotate(4deg);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1) rotate(0deg);
+            }
+        }
+
+        @keyframes flyToBottomRight {
+            0% {
+                opacity: 0;
+                transform: translate(calc(-50vw + 120px), calc(-40vh + 120px)) scale(0.1) rotate(35deg);
+            }
+
+            70% {
+                opacity: 1;
+                transform: translate(12px, 12px) scale(1.05) rotate(-4deg);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1) rotate(0deg);
+            }
+        }
+
+        @keyframes floatTopLeft {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            33% {
+                transform: translate(8vw, 12vh) rotate(15deg);
+            }
+
+            66% {
+                transform: translate(-3vw, 5vh) rotate(-5deg);
+            }
+
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+        }
+
+        @keyframes floatTopRight {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            25% {
+                transform: translate(4vw, 10vh) rotate(-10deg);
+            }
+
+            50% {
+                transform: translate(-12vw, 5vh) rotate(-25deg);
+            }
+
+            75% {
+                transform: translate(-5vw, -3vh) rotate(5deg);
+            }
+
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+        }
+
+        @keyframes floatBottomLeft {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            25% {
+                transform: translate(10vw, -8vh) rotate(20deg);
+            }
+
+            50% {
+                transform: translate(-4vw, 5vh) rotate(-10deg);
+            }
+
+            75% {
+                transform: translate(12vw, -15vh) rotate(10deg);
+            }
+
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+        }
+
+        @keyframes floatBottomRight {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            33% {
+                transform: translate(-8vw, -12vh) rotate(-20deg);
+            }
+
+            66% {
+                transform: translate(5vw, -4vh) rotate(15deg);
+            }
+
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+        }
+
+        .animate-corner-top-left {
+            animation: flyToTopLeft 3.5s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both, floatTopLeft 25s ease-in-out 3.7s infinite;
+        }
+
+        .animate-corner-top-right {
+            animation: flyToTopRight 3.5s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both, floatTopRight 28s ease-in-out 3.85s infinite;
+        }
+
+        .animate-corner-bottom-left {
+            animation: flyToBottomLeft 3.5s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both, floatBottomLeft 26s ease-in-out 4.0s infinite;
+        }
+
+        .animate-corner-bottom-right {
+            animation: flyToBottomRight 3.5s cubic-bezier(0.16, 1, 0.3, 1) 0.65s both, floatBottomRight 30s ease-in-out 4.15s infinite;
+        }
+
+        /* Gallery Marquee Animation */
+        @keyframes marquee {
+            0% {
+                transform: translate3d(0, 0, 0);
+            }
+
+            100% {
+                transform: translate3d(-100%, 0, 0);
+            }
+        }
+
+        .animate-marquee {
+            animation: marquee 25s linear infinite;
+            will-change: transform;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            -webkit-perspective: 1000;
+            perspective: 1000;
+        }
+
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        #gallery img {
+            cursor: pointer;
+        }
+
+        /* SP (Mobile) Overrides */
+        @media (max-width: 767px) {
+
+            .p-10,
+            .p-8,
+            .p-6,
+            .px-4,
+            .px-6 {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            .p-5 {
+                padding: 1rem !important;
+            }
+
+            [class~="max-w-[280px]"] {
+                max-width: 320px !important;
+            }
+        }
+
+        /* 100% iOS Safari Compatible Sticky Fixed Background Parallax Engine */
+        .clip-bg {
+            clip-path: inset(0 0 0 0);
+            -webkit-clip-path: inset(0 0 0 0);
+            position: relative;
+            margin-top: -1px;
+            margin-bottom: -1px;
+        }
+
+        .sticky-bg-img {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            pointer-events: none;
+            z-index: 0;
+            will-change: transform;
+            transform: translateZ(0);
+            -webkit-transform: translateZ(0);
+        }
+
+        @keyframes dashedMoveLeft {
+            from {
+                background-position: 0 0;
+            }
+
+            to {
+                background-position: -20px 0;
+            }
+        }
+
+        @keyframes dashedMoveRight {
+            from {
+                background-position: 0 0;
+            }
+
+            to {
+                background-position: 20px 0;
+            }
+        }
+
+        .moving-dashed-border-y {
+            position: relative;
+            border-top: none !important;
+            border-bottom: none !important;
+        }
+
+        .moving-dashed-border-y::before,
+        .moving-dashed-border-y::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: repeating-linear-gradient(to right, rgba(36, 35, 33, 0.4), rgba(36, 35, 33, 0.4) 10px, transparent 10px, transparent 20px);
+            z-index: 20;
+        }
+
+        .moving-dashed-border-y::before {
+            top: 0;
+            animation: dashedMoveLeft 1s linear infinite;
+        }
+
+        .moving-dashed-border-y::after {
+            bottom: 1px;
+            animation: dashedMoveRight 1s linear infinite;
+        }
+
+        @media (min-width: 640px) {
+            .sm\:p-10 {
+                padding: 3rem 2rem !important;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .md\:w-5\/12 {
+                width: 50% !important;
+            }
+
+            .md\:w-7\/12 {
+                width: 50% !important;
+            }
+        }
+
+        @media (max-width: 639px) {
+            .sp\:only {
+                display: inline !important;
+            }
+        }
+
+        @media (min-width: 640px) {
+            .sp\:only {
+                display: none !important;
+            }
+        }
+
+        /* Fixed Masonry Gallery with Staggered Two-Phase Slide (Exit -> Empty -> Enter) */
+        .gallery-slot {
+            position: absolute;
+            overflow: hidden;
+            border-radius: 1.25rem;
+            box-shadow: 0 4px 20px -2px rgba(37, 37, 61, 0.08);
+            background: linear-gradient(145deg, #FFF9F5 0%, #FFF1E6 100%);
+            cursor: pointer;
+            border: 1px solid rgba(242, 140, 40, 0.16);
+            transition: box-shadow 0.4s ease, transform 0.4s ease;
+        }
+
+        @media (min-width: 640px) {
+            .gallery-slot {
+                border-radius: 1.5rem;
+            }
+        }
+
+        .gallery-slot:hover {
+            box-shadow: 0 14px 36px -4px rgba(242, 140, 40, 0.24);
+            transform: translateY(-2px);
+            z-index: 30;
+        }
+
+        .gallery-slot .slot-img-wrap {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .gallery-slot img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            pointer-events: auto;
+            user-select: none;
+            -webkit-user-drag: none;
+        }
+
+        .gallery-slot .current-img {
+            z-index: 1;
+            will-change: transform, opacity;
+            transform: translate(0, 0);
+        }
+
+        .gallery-slot .next-img {
+            z-index: 2;
+            will-change: transform, opacity;
+            opacity: 0;
+        }
+
+        .gallery-slot .wipe-shine {
+            position: absolute;
+            z-index: 3;
+            pointer-events: none;
+            opacity: 0;
+        }
+
+        .gallery-nav-pill {
+            position: relative;
+        }
+
+        .gallery-nav-pill::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            bottom: -10px;
+            left: -8px;
+            right: -8px;
+        }
+
+        .sm\:mb-14 {
+            margin-bottom: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .sm\:mb-14 {
+                margin-bottom: 1rem !important;
+            }
+        }
+
+        .md\:w-96 {
+            width: 10rem !important;
+        }
+
+        @media (min-width: 768px) {
+            .md\:w-96 {
+                width: 10rem !important;
+            }
+        }
+
+        /* Menu Section Continuous Sliding Carousel (Responsive) */
+        /* Desktop: Vertical (Top to Bottom) */
+        @media (min-width: 1024px) {
+            .vertical-marquee-viewport {
+                mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+                -webkit-mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+            }
+
+            .vertical-marquee-track {
+                display: flex;
+                flex-direction: column;
+                animation: verticalScrollDown 28s linear infinite;
+            }
+
+            .vertical-marquee-track>div {
+                display: flex;
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .vertical-marquee-track img {
+                width: 100%;
+                height: auto;
+            }
+
+            .vertical-marquee-track:hover {
+                animation-play-state: paused;
+            }
+
+            @keyframes verticalScrollDown {
+                0% {
+                    transform: translateY(-50%);
+                }
+
+                100% {
+                    transform: translateY(0%);
+                }
+            }
+        }
+
+        /* Mobile/Tablet: Horizontal (Left to Right) */
+        @media (max-width: 1023px) {
+            .vertical-marquee-viewport {
+                mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+                -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            }
+
+            .vertical-marquee-track {
+                display: flex;
+                flex-direction: row;
+                height: 100%;
+                width: max-content;
+                /* Left to right means moving from -50% to 0 */
+                animation: horizontalScrollRight 28s linear infinite;
+                gap: 0.75rem;
+            }
+
+            .vertical-marquee-track>div {
+                display: flex;
+                flex-direction: row;
+                height: 100%;
+                gap: 0.75rem;
+            }
+
+            .vertical-marquee-track img {
+                height: 100% !important;
+                width: auto !important;
+                aspect-ratio: 4/3;
+                object-fit: cover !important;
+                border-radius: 1rem !important;
+            }
+
+            .vertical-marquee-track:hover {
+                animation-play-state: paused;
+            }
+
+            @keyframes horizontalScrollRight {
+                0% {
+                    transform: translateX(-50%);
+                }
+
+                100% {
+                    transform: translateX(0%);
+                }
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased" oncontextmenu="return false;" oncopy="return false;" oncut="return false;"
+    onpaste="return false;">
+
+    <!-- Header -->
+    <header class="w-full sticky top-0 z-50 bg-[#FFFFFF]" id="header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-14 md:h-24 flex justify-between items-center relative z-20">
+            <!-- Logo -->
+            <a href="#" class="hover:opacity-85 transition-opacity flex items-center py-1">
+                <img src="img/logo2.png" alt="Rosense Japan" class="h-9 sm:h-11 md:h-14 w-auto object-contain">
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-6 lg:space-x-8">
+                <nav class="flex items-center space-x-4 lg:space-x-6 text-[13px] font-bold text-[#25253D]">
+                    <a href="#about" class="hover:text-[#FF5C5C] transition-colors uppercase tracking-wider">About</a>
+                    <a href="#features"
+                        class="hover:text-[#FF5C5C] transition-colors uppercase tracking-wider">Service</a>
+                    <a href="#menu" class="hover:text-[#FF5C5C] transition-colors uppercase tracking-wider">Menu</a>
+                    <a href="#gallery"
+                        class="hover:text-[#FF5C5C] transition-colors uppercase tracking-wider">Gallery</a>
+                    <a href="#message"
+                        class="hover:text-[#FF5C5C] transition-colors uppercase tracking-wider">Message</a>
+                    <a href="#access" class="hover:text-[#FF5C5C] transition-colors uppercase tracking-wider">Access</a>
+                </nav>
+                <div class="flex items-center space-x-4 lg:space-x-6">
+                    <a href="jump01.html" target="_blank"
+                        class="text-[#25253D] hover:text-[#FF5C5C] hover:scale-110 transition-all duration-300 block p-1"
+                        title="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-9 h-9 sm:w-10 sm:h-10" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="jump03.html" target="_blank"
+                        class="hidden sm:flex bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] px-5 py-2.5 rounded-full font-bold text-sm tracking-wider hover:scale-105 transition-all shadow-sm items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                        お問い合わせ
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-[#25253D] focus:outline-none hover:text-[#FF5C5C] transition-colors"
+                id="mobile-menu-btn">
+                <svg id="menu-icon-open" class="block" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <svg id="menu-icon-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu (Hidden by default) -->
+        <div class="md:hidden hidden absolute top-full left-0 w-full bg-[#FFFFFF] shadow-soft border-t border-[#E9E9E9]/15 z-40"
+            id="mobile-menu">
+            <nav
+                class="flex flex-col items-center justify-center p-8 space-y-6 text-center text-[15px] font-bold tracking-widest text-[#25253D]">
+                <a href="#about" class="hover:text-[#FF5C5C] transition-colors uppercase">About</a>
+                <a href="#features" class="hover:text-[#FF5C5C] transition-colors uppercase">Service</a>
+                <a href="#menu" class="hover:text-[#FF5C5C] transition-colors uppercase">Menu</a>
+                <a href="#gallery" class="hover:text-[#FF5C5C] transition-colors uppercase">Gallery</a>
+                <a href="#message" class="hover:text-[#FF5C5C] transition-colors uppercase">Message</a>
+                <a href="#access" class="hover:text-[#FF5C5C] transition-colors uppercase">Access</a>
+                <a href="jump01.html" target="_blank"
+                    class="text-[#25253D] hover:text-[#FF5C5C] hover:scale-105 transition-all flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span class="tracking-widest text-lg font-bold">Instagram</span>
+                </a>
+                <a href="jump03.html" target="_blank"
+                    class="text-[#FFFFFF] bg-[#FF5C5C] hover:bg-[#F94F55] px-8 py-3 rounded-full hover:scale-105 transition-all flex items-center gap-3 shadow-md mt-2 w-full justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                    <span class="tracking-widest text-lg font-bold">お問い合わせ</span>
+                </a>
+            </nav>
+        </div>
+
+        <!-- Torn Paper at Bottom of Sticky Header -->
+        <div class="absolute top-full left-0 w-full overflow-hidden leading-[0] z-20 pointer-events-none -mt-px">
+            <svg viewBox="0 0 1440 40" preserveAspectRatio="none" class="w-full h-6 sm:h-10">
+                <path d="M0,0 C320,40 420,40 720,20 C1020,0 1120,0 1440,20 L1440,0 L0,0 Z" fill="#FFFFFF"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- SVG Definition for FV Amoeba Clip Path -->
+    <svg width="0" height="0" class="absolute pointer-events-none"
+        style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true">
+        <defs>
+            <clipPath id="fv-amoeba-clip" clipPathUnits="objectBoundingBox">
+                <path transform="translate(0.02, 0.025) scale(0.96)"
+                    d="M 0.3494,0.0000 C 0.3591,-0.0026 0.3703,-0.0020 0.3807,0.0017 C 0.3912,0.0054 0.4024,0.0128 0.4121,0.0221 C 0.4218,0.0315 0.4302,0.0457 0.4390,0.0579 C 0.4477,0.0701 0.4554,0.0849 0.4647,0.0954 C 0.4741,0.1059 0.4841,0.1158 0.4950,0.1210 C 0.5058,0.1261 0.5181,0.1275 0.5297,0.1261 C 0.5412,0.1246 0.5530,0.1178 0.5644,0.1124 C 0.5758,0.1070 0.5866,0.0985 0.5980,0.0937 C 0.6094,0.0889 0.6213,0.0838 0.6327,0.0835 C 0.6441,0.0832 0.6560,0.0855 0.6663,0.0920 C 0.6766,0.0985 0.6855,0.1107 0.6943,0.1227 C 0.7031,0.1346 0.7102,0.1513 0.7189,0.1635 C 0.7277,0.1758 0.7367,0.1880 0.7469,0.1959 C 0.7572,0.2039 0.7689,0.2084 0.7805,0.2112 C 0.7921,0.2141 0.8044,0.2138 0.8163,0.2129 C 0.8283,0.2121 0.8402,0.2087 0.8522,0.2061 C 0.8641,0.2036 0.8763,0.1988 0.8880,0.1976 C 0.8998,0.1965 0.9117,0.1959 0.9227,0.1993 C 0.9337,0.2027 0.9446,0.2093 0.9541,0.2181 C 0.9636,0.2269 0.9728,0.2388 0.9798,0.2521 C 0.9869,0.2655 0.9933,0.2819 0.9966,0.2981 C 1.0000,0.3143 1.0013,0.3328 1.0000,0.3492 C 0.9987,0.3657 0.9940,0.3816 0.9888,0.3969 C 0.9836,0.4123 0.9742,0.4259 0.9686,0.4412 C 0.9630,0.4566 0.9561,0.4727 0.9552,0.4889 C 0.9543,0.5051 0.9588,0.5224 0.9630,0.5383 C 0.9673,0.5542 0.9770,0.5690 0.9810,0.5843 C 0.9849,0.5997 0.9879,0.6153 0.9866,0.6303 C 0.9853,0.6454 0.9793,0.6604 0.9731,0.6746 C 0.9670,0.6888 0.9561,0.7010 0.9496,0.7155 C 0.9431,0.7300 0.9380,0.7459 0.9339,0.7615 C 0.9298,0.7771 0.9300,0.7964 0.9250,0.8092 C 0.9199,0.8220 0.9128,0.8319 0.9037,0.8382 C 0.8946,0.8444 0.8811,0.8427 0.8701,0.8467 C 0.8591,0.8507 0.8475,0.8541 0.8376,0.8620 C 0.8277,0.8700 0.8199,0.8847 0.8108,0.8944 C 0.8016,0.9040 0.7926,0.9165 0.7828,0.9199 C 0.7729,0.9233 0.7617,0.9208 0.7514,0.9148 C 0.7411,0.9089 0.7314,0.8944 0.7212,0.8842 C 0.7109,0.8739 0.7006,0.8603 0.6898,0.8535 C 0.6790,0.8467 0.6669,0.8419 0.6562,0.8433 C 0.6456,0.8447 0.6346,0.8518 0.6260,0.8620 C 0.6174,0.8722 0.6109,0.8893 0.6047,0.9046 C 0.5985,0.9199 0.5954,0.9398 0.5890,0.9540 C 0.5827,0.9682 0.5758,0.9821 0.5666,0.9898 C 0.5575,0.9974 0.5454,1.0006 0.5342,1.0000 C 0.5230,0.9994 0.5099,0.9940 0.4994,0.9864 C 0.4890,0.9787 0.4795,0.9668 0.4714,0.9540 C 0.4634,0.9412 0.4584,0.9242 0.4513,0.9097 C 0.4442,0.8952 0.4377,0.8785 0.4289,0.8671 C 0.4201,0.8558 0.4095,0.8464 0.3987,0.8416 C 0.3878,0.8367 0.3757,0.8367 0.3639,0.8382 C 0.3522,0.8396 0.3401,0.8453 0.3281,0.8501 C 0.3162,0.8549 0.3042,0.8617 0.2923,0.8671 C 0.2803,0.8725 0.2684,0.8785 0.2564,0.8825 C 0.2445,0.8864 0.2325,0.8904 0.2206,0.8910 C 0.2087,0.8915 0.1962,0.8904 0.1848,0.8859 C 0.1734,0.8813 0.1614,0.8739 0.1523,0.8637 C 0.1432,0.8535 0.1353,0.8396 0.1299,0.8245 C 0.1245,0.8095 0.1209,0.7907 0.1198,0.7734 C 0.1187,0.7561 0.1202,0.7376 0.1232,0.7206 C 0.1262,0.7036 0.1325,0.6854 0.1377,0.6712 C 0.1430,0.6570 0.1504,0.6451 0.1545,0.6354 C 0.1586,0.6258 0.1618,0.6224 0.1624,0.6133 C 0.1629,0.6042 0.1603,0.5911 0.1579,0.5809 C 0.1555,0.5707 0.1527,0.5579 0.1478,0.5520 C 0.1430,0.5460 0.1370,0.5480 0.1288,0.5451 C 0.1206,0.5423 0.1092,0.5400 0.0985,0.5349 C 0.0879,0.5298 0.0756,0.5221 0.0649,0.5145 C 0.0543,0.5068 0.0435,0.4994 0.0347,0.4889 C 0.0259,0.4784 0.0181,0.4656 0.0123,0.4514 C 0.0065,0.4373 0.0021,0.4202 0.0000,0.4037 C -0.0021,0.3873 -0.0022,0.3691 0.0000,0.3526 C 0.0022,0.3362 0.0071,0.3194 0.0134,0.3049 C 0.0198,0.2905 0.0289,0.2771 0.0381,0.2658 C 0.0472,0.2544 0.0579,0.2447 0.0683,0.2368 C 0.0788,0.2288 0.0896,0.2226 0.1008,0.2181 C 0.1120,0.2135 0.1237,0.2112 0.1355,0.2095 C 0.1473,0.2078 0.1596,0.2090 0.1713,0.2078 C 0.1831,0.2067 0.1950,0.2070 0.2060,0.2027 C 0.2171,0.1985 0.2281,0.1919 0.2374,0.1823 C 0.2467,0.1726 0.2549,0.1587 0.2620,0.1448 C 0.2691,0.1309 0.2738,0.1141 0.2800,0.0988 C 0.2861,0.0835 0.2919,0.0664 0.2990,0.0528 C 0.3061,0.0392 0.3141,0.0258 0.3225,0.0170 C 0.3309,0.0082 0.3397,0.0026 0.3494,0.0000 Z" />
+            </clipPath>
+        </defs>
+    </svg>
+
+    <!-- First View (Hero) -->
+    <section id="hero"
+        class="relative min-h-[85vh] md:min-h-[660px] lg:h-[88vh] max-h-[840px] bg-[#FFFFFF] flex items-center justify-center pt-20 pb-16 md:py-0 overflow-hidden z-10">
+
+        <!-- Background Video (BodyBg.mp4) -->
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-80">
+            <source src="img/BodyBg.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-[#FFFFFF]/40 z-0"></div>
+
+        <!-- Background Pink Ambient Glow -->
+        <div
+            class="hidden md:block absolute top-1/2 right-4 -translate-y-1/2 w-[52vw] max-w-[760px] aspect-[1000/657] bg-gradient-to-bl from-[#FFF1F1] via-[#FFEBEB]/60 to-transparent rounded-full blur-3xl z-0 pointer-events-none opacity-85">
+        </div>
+        <div
+            class="absolute top-20 left-10 w-32 h-32 bg-[#F0F2FA] rounded-full blur-2xl opacity-70 z-0 pointer-events-none">
+        </div>
+
+        <div
+            class="max-w-[1440px] mx-auto px-4 sm:px-6 w-full relative z-20 flex flex-col md:flex-row items-center justify-between gap-8 md:gap-4">
+
+            <!-- Left: Text Content -->
+            <div
+                class="w-full md:w-[35%] lg:w-[32%] flex flex-col items-center md:items-start text-center md:text-left space-y-6 md:pr-4 fade-up is-visible order-2 md:order-1 mt-4 md:mt-0 relative z-20">
+                <!-- Japanese Script Tagline -->
+                <div class="bg-[#FFF1F1] px-5 py-2 rounded-full inline-block border border-[#FF5C5C]/20 shadow-sm">
+                    <p
+                        class="font-serif text-[10px] sm:text-xs md:text-sm tracking-widest text-[#FF5C5C] font-bold m-0">
+                        <span class="hidden sm:inline">〜 </span>トルコＮｏ１コスメ正規店 薔薇雑貨と輸入アイテムの店<span
+                            class="hidden sm:inline"> 〜</span>
+                    </p>
+                </div>
+
+                <!-- Main Titles -->
+                <div class="flex flex-col items-center md:items-start">
+                    <h1
+                        class="font-allura text-6xl sm:text-7xl md:text-8xl text-[#25253D] leading-tight drop-shadow-sm mb-2">
+                        Rosense Japan
+                    </h1>
+                    <p class="font-serif text-xl sm:text-2xl font-bold tracking-widest text-[#25253D] uppercase mb-1">
+                        Rosense Japan
+                    </p>
+                    <span class="text-[9px] sm:text-xs tracking-[0.2em] font-semibold text-[#777777] uppercase block">
+                        ROSE & IMPORTED GOODS
+                    </span>
+                </div>
+
+                <!-- Text Description -->
+                <p class="text-[#25253D] text-sm sm:text-base leading-loose tracking-wider font-medium opacity-90">
+                    神楽坂で旅するようなときめきを。<br class="hidden md:inline">
+                    薔薇雑貨と輸入アイテムの店。<br class="sp:only">トルコＮｏ１コスメ正規店。
+                </p>
+            </div>
+
+            <!-- Right: Image Content (Amoeba Shape Slider) -->
+            <div class="w-full md:w-[65%] lg:w-[68%] flex justify-center items-center order-1 md:order-2 relative z-10"
+                id="fv-slider-container">
+
+                <!-- Amoeba Soft Background Aura Layer -->
+                <div class="absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none z-0">
+                    <svg viewBox="0 0 1000 657.3" preserveAspectRatio="none"
+                        class="w-[105%] h-[105%] text-[#FFF1F1] fill-current opacity-80 blur-sm transform scale-105">
+                        <path
+                            d="M 349.3841,0.0000 C 359.0892,-1.6797 370.2874,-1.3065 380.7391,1.1198 C 391.1908,3.5461 402.3889,8.3987 412.0941,14.5577 C 421.7992,20.7167 430.1978,30.0485 438.9698,38.0739 C 447.7417,46.0993 455.3938,55.8044 464.7256,62.7100 C 474.0575,69.6155 484.1359,76.1478 494.9608,79.5073 C 505.7857,82.8667 518.1038,83.7999 529.6752,82.8667 C 541.2467,81.9336 553.0049,77.4543 564.3897,73.9082 C 575.7745,70.3621 586.5995,64.7630 597.9843,61.5901 C 609.3691,58.4173 621.3140,55.0579 632.6988,54.8712 C 644.0836,54.6846 656.0284,56.1777 666.2934,60.4703 C 676.5584,64.7630 685.5170,72.7884 694.2889,80.6271 C 703.0608,88.4658 710.1531,99.4774 718.9250,107.5028 C 727.6969,115.5282 736.6555,123.5536 746.9205,128.7794 C 757.1855,134.0052 768.9437,136.9914 780.5151,138.8578 C 792.0866,140.7241 804.4046,140.5375 816.3494,139.9776 C 828.2941,139.4177 840.2389,137.1780 852.1837,135.4983 C 864.1284,133.8186 876.2598,130.6458 888.0179,129.8992 C 899.7760,129.1527 911.7208,128.7794 922.7324,131.0190 C 933.7440,133.2587 944.5688,137.5513 954.0873,143.3371 C 963.6058,149.1228 972.7510,156.9615 979.8432,165.7335 C 986.9354,174.5054 993.2811,185.3303 996.6406,195.9686 C 1000.0000,206.6069 1001.3060,218.7383 1000.0000,229.5632 C 998.6935,240.3882 994.0276,250.8399 988.8018,260.9182 C 983.5759,270.9966 974.2441,279.9552 968.6450,290.0336 C 963.0459,300.1119 956.1403,310.7502 955.2072,321.3885 C 954.2740,332.0269 958.7532,343.4117 963.0459,353.8633 C 967.3386,364.3150 977.0437,374.0201 980.9631,384.0985 C 984.8824,394.1769 987.8686,404.4420 986.5621,414.3337 C 985.2557,424.2255 979.2833,434.1172 973.1243,443.4490 C 966.9653,452.7808 956.1404,460.8062 949.6081,470.3247 C 943.0758,479.8432 938.0366,490.2949 933.9306,500.5599 C 929.8246,510.8249 930.0112,523.5162 924.9720,531.9149 C 919.9328,540.3135 912.8406,546.8458 903.6954,550.9518 C 894.5502,555.0579 881.1124,553.9380 870.1008,556.5509 C 859.0892,559.1638 847.5177,561.4035 837.6260,566.6293 C 827.7343,571.8552 819.8955,581.5602 810.7503,587.9059 C 801.6051,594.2515 792.6465,602.4636 782.7548,604.7032 C 772.8630,606.9428 761.6648,605.2631 751.3998,601.3438 C 741.1348,597.4244 731.4296,587.9059 721.1646,581.1870 C 710.8996,574.4680 700.6346,565.5095 689.8096,561.0302 C 678.9847,556.5509 666.8533,553.3781 656.2150,554.3113 C 645.5767,555.2444 634.5652,559.9104 625.9799,566.6293 C 617.3945,573.3483 610.8622,584.5464 604.7032,594.6248 C 598.5443,604.7032 595.3714,617.7678 589.0258,627.0996 C 582.6801,636.4315 575.7745,645.5767 566.6293,650.6158 C 557.4841,655.6550 545.3527,657.7081 534.1545,657.3348 C 522.9564,656.9615 509.8918,653.4154 499.4401,648.3762 C 488.9884,643.3370 479.4700,635.4983 471.4446,627.0996 C 463.4192,618.7009 458.3800,607.5028 451.2878,597.9843 C 444.1956,588.4658 437.6633,577.4542 428.8914,569.9888 C 420.1194,562.5233 409.4811,556.3643 398.6562,553.1915 C 387.8313,550.0187 375.6999,550.0187 363.9418,550.9518 C 352.1837,551.8850 340.0523,555.6178 328.1075,558.7906 C 316.1628,561.9634 304.2180,566.4427 292.2732,569.9888 C 280.3285,573.5349 268.3837,577.4542 256.4390,580.0671 C 244.4942,582.6801 232.5495,585.2930 220.6047,585.6663 C 208.6599,586.0396 196.1553,585.2930 184.7704,582.3068 C 173.3856,579.3206 161.4408,574.4681 152.2956,567.7491 C 143.1504,561.0302 135.3117,551.8850 129.8992,541.9932 C 124.4867,532.1014 120.9406,519.7834 119.8208,508.3986 C 118.7010,497.0138 120.1941,484.8824 123.1803,473.6842 C 126.1665,462.4860 132.5121,450.5412 137.7380,441.2094 C 142.9638,431.8775 150.4293,424.0388 154.5353,417.6931 C 158.6413,411.3475 161.8141,409.1078 162.3740,403.1355 C 162.9339,397.1631 160.3210,388.5778 157.8947,381.8589 C 155.4684,375.1399 152.6689,366.7413 147.8163,362.8219 C 142.9638,358.9025 136.9914,360.2090 128.7794,358.3426 C 120.5674,356.4763 109.1825,354.9832 98.5442,351.6237 C 87.9059,348.2642 75.5879,343.2251 64.9496,338.1859 C 54.3113,333.1467 43.4864,328.2941 34.7145,321.3885 C 25.9425,314.4830 18.1038,306.0844 12.3180,296.7525 C 6.5323,287.4207 2.0530,276.2225 0.0000,265.3975 C -2.0530,254.5726 -2.2396,242.6278 0.0000,231.8029 C 2.2396,220.9780 7.0922,209.9664 13.4379,200.4479 C 19.7835,190.9294 28.9287,182.1575 38.0739,174.6920 C 47.2191,167.2266 57.8574,160.8809 68.3091,155.6551 C 78.7607,150.4293 89.5857,146.3232 100.7839,143.3371 C 111.9821,140.3509 123.7402,138.8578 135.4983,137.7380 C 147.2564,136.6181 159.5745,137.3647 171.3326,136.6181 C 183.0907,135.8716 195.0355,136.0582 206.0470,133.2587 C 217.0586,130.4591 228.0702,126.1665 237.4020,119.8208 C 246.7339,113.4752 254.9459,104.3300 262.0381,95.1848 C 269.1303,86.0396 273.7962,75.0280 279.9552,64.9496 C 286.1142,54.8712 291.9000,43.6730 298.9922,34.7144 C 306.0844,25.7559 314.1097,16.9840 322.5084,11.1982 C 330.9070,5.4125 339.6790,1.6797 349.3841,0.0000 Z" />
+                    </svg>
+                </div>
+
+                <!-- Amoeba Outer Card with Drop Shadow -->
+                <div
+                    class="fv-amoeba-wrapper relative w-[105%] sm:w-[110%] md:w-[115%] lg:w-[125%] xl:w-[130%] max-w-[700px] sm:max-w-[800px] md:max-w-[1000px] lg:max-w-[1200px] xl:max-w-[1300px] aspect-[4/3] md:aspect-[1.4/1] group z-10">
+
+                    <!-- Clipped Slides Container -->
+                    <div class="fv-amoeba-clip absolute inset-0 w-full h-full bg-[#FFF1F1] overflow-hidden">
+                        <!-- Slide 1 -->
+                        <div
+                            class="fv-slide absolute inset-0 transition-all duration-700 ease-in-out opacity-100 z-10 pointer-events-auto">
+                            <img src="img/fv01.jpg" alt="Rosense Japan Collection 1"
+                                class="w-full h-full object-cover object-[center_20%]">
+                        </div>
+                        <!-- Slide 2 -->
+                        <div
+                            class="fv-slide absolute inset-0 transition-all duration-700 ease-in-out opacity-0 z-0 pointer-events-none">
+                            <img src="img/fv02.jpg" alt="Rosense Japan Collection 2"
+                                class="w-full h-full object-cover object-[center_20%]">
+                        </div>
+                        <!-- Slide 3 -->
+                        <div
+                            class="fv-slide absolute inset-0 transition-all duration-700 ease-in-out opacity-0 z-0 pointer-events-none">
+                            <img src="img/fv03.jpg" alt="Rosense Japan Collection 3"
+                                class="w-full h-full object-cover object-[center_20%]">
+                        </div>
+                    </div>
+
+                    <!-- Crisp SVG Border Overlay matching Amoeba Shape -->
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none z-20 overflow-visible"
+                        viewBox="0 0 1000 657.3" preserveAspectRatio="none">
+                        <path class="amoeba-border-path" transform="translate(20, 16.4325) scale(0.96)"
+                            d="M 349.3841,0.0000 C 359.0892,-1.6797 370.2874,-1.3065 380.7391,1.1198 C 391.1908,3.5461 402.3889,8.3987 412.0941,14.5577 C 421.7992,20.7167 430.1978,30.0485 438.9698,38.0739 C 447.7417,46.0993 455.3938,55.8044 464.7256,62.7100 C 474.0575,69.6155 484.1359,76.1478 494.9608,79.5073 C 505.7857,82.8667 518.1038,83.7999 529.6752,82.8667 C 541.2467,81.9336 553.0049,77.4543 564.3897,73.9082 C 575.7745,70.3621 586.5995,64.7630 597.9843,61.5901 C 609.3691,58.4173 621.3140,55.0579 632.6988,54.8712 C 644.0836,54.6846 656.0284,56.1777 666.2934,60.4703 C 676.5584,64.7630 685.5170,72.7884 694.2889,80.6271 C 703.0608,88.4658 710.1531,99.4774 718.9250,107.5028 C 727.6969,115.5282 736.6555,123.5536 746.9205,128.7794 C 757.1855,134.0052 768.9437,136.9914 780.5151,138.8578 C 792.0866,140.7241 804.4046,140.5375 816.3494,139.9776 C 828.2941,139.4177 840.2389,137.1780 852.1837,135.4983 C 864.1284,133.8186 876.2598,130.6458 888.0179,129.8992 C 899.7760,129.1527 911.7208,128.7794 922.7324,131.0190 C 933.7440,133.2587 944.5688,137.5513 954.0873,143.3371 C 963.6058,149.1228 972.7510,156.9615 979.8432,165.7335 C 986.9354,174.5054 993.2811,185.3303 996.6406,195.9686 C 1000.0000,206.6069 1001.3060,218.7383 1000.0000,229.5632 C 998.6935,240.3882 994.0276,250.8399 988.8018,260.9182 C 983.5759,270.9966 974.2441,279.9552 968.6450,290.0336 C 963.0459,300.1119 956.1403,310.7502 955.2072,321.3885 C 954.2740,332.0269 958.7532,343.4117 963.0459,353.8633 C 967.3386,364.3150 977.0437,374.0201 980.9631,384.0985 C 984.8824,394.1769 987.8686,404.4420 986.5621,414.3337 C 985.2557,424.2255 979.2833,434.1172 973.1243,443.4490 C 966.9653,452.7808 956.1404,460.8062 949.6081,470.3247 C 943.0758,479.8432 938.0366,490.2949 933.9306,500.5599 C 929.8246,510.8249 930.0112,523.5162 924.9720,531.9149 C 919.9328,540.3135 912.8406,546.8458 903.6954,550.9518 C 894.5502,555.0579 881.1124,553.9380 870.1008,556.5509 C 859.0892,559.1638 847.5177,561.4035 837.6260,566.6293 C 827.7343,571.8552 819.8955,581.5602 810.7503,587.9059 C 801.6051,594.2515 792.6465,602.4636 782.7548,604.7032 C 772.8630,606.9428 761.6648,605.2631 751.3998,601.3438 C 741.1348,597.4244 731.4296,587.9059 721.1646,581.1870 C 710.8996,574.4680 700.6346,565.5095 689.8096,561.0302 C 678.9847,556.5509 666.8533,553.3781 656.2150,554.3113 C 645.5767,555.2444 634.5652,559.9104 625.9799,566.6293 C 617.3945,573.3483 610.8622,584.5464 604.7032,594.6248 C 598.5443,604.7032 595.3714,617.7678 589.0258,627.0996 C 582.6801,636.4315 575.7745,645.5767 566.6293,650.6158 C 557.4841,655.6550 545.3527,657.7081 534.1545,657.3348 C 522.9564,656.9615 509.8918,653.4154 499.4401,648.3762 C 488.9884,643.3370 479.4700,635.4983 471.4446,627.0996 C 463.4192,618.7009 458.3800,607.5028 451.2878,597.9843 C 444.1956,588.4658 437.6633,577.4542 428.8914,569.9888 C 420.1194,562.5233 409.4811,556.3643 398.6562,553.1915 C 387.8313,550.0187 375.6999,550.0187 363.9418,550.9518 C 352.1837,551.8850 340.0523,555.6178 328.1075,558.7906 C 316.1628,561.9634 304.2180,566.4427 292.2732,569.9888 C 280.3285,573.5349 268.3837,577.4542 256.4390,580.0671 C 244.4942,582.6801 232.5495,585.2930 220.6047,585.6663 C 208.6599,586.0396 196.1553,585.2930 184.7704,582.3068 C 173.3856,579.3206 161.4408,574.4681 152.2956,567.7491 C 143.1504,561.0302 135.3117,551.8850 129.8992,541.9932 C 124.4867,532.1014 120.9406,519.7834 119.8208,508.3986 C 118.7010,497.0138 120.1941,484.8824 123.1803,473.6842 C 126.1665,462.4860 132.5121,450.5412 137.7380,441.2094 C 142.9638,431.8775 150.4293,424.0388 154.5353,417.6931 C 158.6413,411.3475 161.8141,409.1078 162.3740,403.1355 C 162.9339,397.1631 160.3210,388.5778 157.8947,381.8589 C 155.4684,375.1399 152.6689,366.7413 147.8163,362.8219 C 142.9638,358.9025 136.9914,360.2090 128.7794,358.3426 C 120.5674,356.4763 109.1825,354.9832 98.5442,351.6237 C 87.9059,348.2642 75.5879,343.2251 64.9496,338.1859 C 54.3113,333.1467 43.4864,328.2941 34.7145,321.3885 C 25.9425,314.4830 18.1038,306.0844 12.3180,296.7525 C 6.5323,287.4207 2.0530,276.2225 0.0000,265.3975 C -2.0530,254.5726 -2.2396,242.6278 0.0000,231.8029 C 2.2396,220.9780 7.0922,209.9664 13.4379,200.4479 C 19.7835,190.9294 28.9287,182.1575 38.0739,174.6920 C 47.2191,167.2266 57.8574,160.8809 68.3091,155.6551 C 78.7607,150.4293 89.5857,146.3232 100.7839,143.3371 C 111.9821,140.3509 123.7402,138.8578 135.4983,137.7380 C 147.2564,136.6181 159.5745,137.3647 171.3326,136.6181 C 183.0907,135.8716 195.0355,136.0582 206.0470,133.2587 C 217.0586,130.4591 228.0702,126.1665 237.4020,119.8208 C 246.7339,113.4752 254.9459,104.3300 262.0381,95.1848 C 269.1303,86.0396 273.7962,75.0280 279.9552,64.9496 C 286.1142,54.8712 291.9000,43.6730 298.9922,34.7144 C 306.0844,25.7559 314.1097,16.9840 322.5084,11.1982 C 330.9070,5.4125 339.6790,1.6797 349.3841,0.0000 Z"
+                            fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="7" />
+                    </svg>
+
+
+
+
+
+                </div>
+
+
+            </div>
+        </div>
+
+        <!-- Torn Paper Bottom -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] z-20"
+            style="transform: rotate(180deg);">
+            <svg viewBox="0 0 1440 40" preserveAspectRatio="none" class="w-full h-6 sm:h-10">
+                <path d="M0,0 C320,40 420,40 720,20 C1020,0 1120,0 1440,20 L1440,0 L0,0 Z" fill="#FFFFFF"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Strength Bar (売りにできる数字) -->
+    <div class="bg-white py-4 relative z-10 overflow-hidden flex w-full">
+        <!-- 1st Marquee Block -->
+        <ul
+            class="flex items-center justify-around space-x-6 md:space-x-10 px-3 md:px-5 text-xs md:text-[13px] whitespace-nowrap text-[#25253D] font-medium tracking-wider shrink-0 min-w-full animate-marquee">
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>ギフト相談対応
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>即日配送対応
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>貸しスペースあり
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>トルコNo1コスメ正規店
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>神楽坂で旅するようなときめきを
+            </li>
+        </ul>
+        <!-- 2nd Marquee Block (Duplicate) -->
+        <ul aria-hidden="true"
+            class="flex items-center justify-around space-x-6 md:space-x-10 px-3 md:px-5 text-xs md:text-[13px] whitespace-nowrap text-[#25253D] font-medium tracking-wider shrink-0 min-w-full animate-marquee">
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>ギフト相談対応
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>即日配送対応
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>貸しスペースあり
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>トルコNo1コスメ正規店
+            </li>
+            <li class="flex items-center"><span class="text-[#FF5C5C] mr-1.5 font-serif text-sm">✦</span>神楽坂で旅するようなときめきを
+            </li>
+        </ul>
+    </div>
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-24 lg:py-32 relative overflow-hidden text-center text-[#25253D] bg-[#F0F2FA] clip-bg">
+        <!-- Background Overlay/Image -->
+        <div class="sticky-bg-img opacity-40 sm:hidden" style="background-image: url('img/ctabg-1.jpg');"></div>
+        <div class="sticky-bg-img opacity-40 hidden sm:block" style="background-image: url('img/ctabg-1.jpg');"></div>
+
+
+
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <!-- Shop Name h3 (Enters from Left) -->
+            <h3
+                class="font-serif text-lg sm:text-2xl font-bold tracking-[0.3em] mb-3 text-[#FF5C5C] drop-shadow-md rotate-in-left delay-100">
+                Rosense Japan
+            </h3>
+
+            <!-- Tel h3 (Enters from Right) -->
+            <a href="tel:05054488118"
+                class="flex justify-center items-center font-serif text-[26px] sm:text-5xl lg:text-5xl font-bold tracking-wider sm:tracking-[0.2em] mb-4 drop-shadow-soft hover:text-[#FF5C5C] transition-colors rotate-in-right delay-200 whitespace-nowrap">
+                <svg class="w-6 h-6 sm:w-10 sm:h-10 mr-2 sm:mr-4 text-[#FF5C5C]" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                    </path>
+                </svg>
+                050-5448-8118
+            </a>
+
+            <!-- Info Text (Enters from Left) -->
+            <div class="drop-shadow-md font-bold rotate-in-left delay-300">
+                <p>営業時間：<br>
+                    平日 11:00〜19:00<br>
+                    土日祝 11:00〜18:00</p>
+                <p>定休日： 不定休</p>
+            </div><br>
+
+            <!-- Buttons (Enters from Right) -->
+            <div
+                class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-2xl mx-auto rotate-in-right delay-400">
+                <!-- Button: Official Instagram -->
+                <a href="jump01.html" target="_blank"
+                    class="w-full sm:w-1/2 bg-[#FFFFFF] border border-[#FF5C5C] text-[#FF5C5C] hover:bg-[#FF5C5C] hover:text-[#FFFFFF] transition-colors py-4 rounded font-bold text-sm sm:text-base tracking-widest flex items-center justify-center gap-2 shadow-soft group">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>公式Instagram</span>
+                </a>
+                <!-- Button: Inquiry -->
+                <a href="jump03.html" target="_blank"
+                    class="w-full sm:w-1/2 bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] transition-colors py-4 rounded font-bold text-sm sm:text-base tracking-widest flex items-center justify-center gap-2 shadow-soft group">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                    <span>お問い合わせ</span>
+                </a>
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- Problems / Troubles Section (Pane Delicia Style Clone) -->
+    <section id="troubles" class="py-20 lg:py-28 bg-[#FFFFFF] relative overflow-hidden">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col lg:flex-row items-start gap-4 sm:gap-6 lg:gap-12">
+            <!-- Vertical Section Side Label -->
+            <div class="w-full lg:w-auto lg:shrink-0 lg:pt-4 text-center lg:text-left">
+                <span class="vertical-side-label">RECOMMEND</span>
+            </div>
+
+            <div class="flex-1 w-full min-w-0 flex flex-col items-center">
+                <!-- Section Header -->
+                <div class="mb-10 lg:mb-14 flex flex-col items-center justify-center text-center fade-down w-full">
+                    <span class="text-[11px] font-serif text-[#FF5C5C] tracking-widest uppercase mb-1">ローズコスメ＆雑貨
+                        Rosense</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-[#25253D] font-bold tracking-widest text-center">
+                        こんな方におすすめ
+                    </h2>
+                </div>
+
+                <!-- Top Image Area -->
+                <div class="relative flex justify-center items-center w-full max-w-[67rem] fade-up pb-8 lg:pb-12">
+                    <!-- Background Blob for depth -->
+                    <div
+                        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[700px] aspect-square bg-[#FFF1F1] rounded-full blur-3xl opacity-80 z-0 pointer-events-none">
+                    </div>
+
+                    <!-- TV Image -->
+                    <div class="w-full flex justify-center relative z-10">
+                        <img src="img/tv.jpg" alt="Rosense Japan Recommend"
+                            class="w-full max-w-[400px] sm:max-w-[550px] md:max-w-[700px] lg:max-w-[850px] object-contain drop-shadow-2xl">
+                    </div>
+
+                    <!-- Floating Circular Watermark Stamp -->
+                    <div
+                        class="absolute -top-4 -right-2 sm:-top-8 sm:-right-4 md:-top-4 md:right-10 lg:right-20 z-30 pointer-events-none">
+                        <div
+                            class="relative w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full bg-white shadow-lg flex flex-col justify-center items-center text-center p-2 border border-[#FF5C5C]/20">
+                            <div
+                                class="absolute inset-0 rounded-full border border-dashed border-[#FF5C5C]/50 animate-[spin_15s_linear_infinite] pointer-events-none">
+                            </div>
+                            <span
+                                class="font-allura text-xl sm:text-2xl lg:text-3xl text-[#FF5C5C] leading-none relative z-10">Rosense</span>
+                            <span
+                                class="text-[8px] sm:text-[9px] lg:text-[10px] font-serif font-bold leading-tight tracking-wider text-[#25253D] mt-0.5 relative z-10">神楽坂で出会う<br>ローズショップ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Cards Area (Checklist) -->
+                <div class="w-full max-w-[67rem]">
+                    <h3
+                        class="font-serif text-xl sm:text-2xl font-bold tracking-widest mb-10 text-[#25253D] text-center fade-up delay-100">
+                        特別な出会いと癒しの空間を<br class="sp:only">体験してみませんか。
+                    </h3>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 w-full">
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-[#FF5C5C]/10 flex items-start gap-4 hover:-translate-y-1 transition-transform fade-up delay-150">
+                            <span
+                                class="w-8 h-8 rounded-full bg-[#FFF1F1] text-[#FF5C5C] flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+                            <p
+                                class="text-sm sm:text-base leading-relaxed tracking-wider text-[#25253D] font-medium pt-1">
+                                <strong class="text-[#25253D]">個性的なアイテム</strong>やプレゼントを<br class="sp:only">探している方
+                            </p>
+                        </div>
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-[#FF5C5C]/10 flex items-start gap-4 hover:-translate-y-1 transition-transform fade-up delay-200">
+                            <span
+                                class="w-8 h-8 rounded-full bg-[#FFF1F1] text-[#FF5C5C] flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+                            <p
+                                class="text-sm sm:text-base leading-relaxed tracking-wider text-[#25253D] font-medium pt-1">
+                                <strong class="text-[#25253D]">実際にお店で手に取って</strong>商品を選びたい方
+                            </p>
+                        </div>
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-[#FF5C5C]/10 flex items-start gap-4 hover:-translate-y-1 transition-transform fade-up delay-250">
+                            <span
+                                class="w-8 h-8 rounded-full bg-[#FFF1F1] text-[#FF5C5C] flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+                            <p
+                                class="text-sm sm:text-base leading-relaxed tracking-wider text-[#25253D] font-medium pt-1">
+                                <strong class="text-[#25253D]">ギフト選び</strong>についてじっくり相談したい方
+                            </p>
+                        </div>
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-[#FF5C5C]/10 flex items-start gap-4 hover:-translate-y-1 transition-transform fade-up delay-300">
+                            <span
+                                class="w-8 h-8 rounded-full bg-[#FFF1F1] text-[#FF5C5C] flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+                            <p
+                                class="text-sm sm:text-base leading-relaxed tracking-wider text-[#25253D] font-medium pt-1">
+                                <strong class="text-[#25253D]">神楽坂の好立地</strong>で教室や<br class="sp:only">ワークショップを開催したい方
+                            </p>
+                        </div>
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-[#FF5C5C]/10 flex items-start gap-4 hover:-translate-y-1 transition-transform fade-up delay-350">
+                            <span
+                                class="w-8 h-8 rounded-full bg-[#FFF1F1] text-[#FF5C5C] flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+                            <p
+                                class="text-sm sm:text-base leading-relaxed tracking-wider text-[#25253D] font-medium pt-1">
+                                <strong class="text-[#25253D]">薔薇雑貨と輸入アイテム</strong>に出会いたい方
+                            </p>
+                        </div>
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-[#FF5C5C]/10 flex items-start gap-4 hover:-translate-y-1 transition-transform fade-up delay-400">
+                            <span
+                                class="w-8 h-8 rounded-full bg-[#FFF1F1] text-[#FF5C5C] flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">✓</span>
+                            <p
+                                class="text-sm sm:text-base leading-relaxed tracking-wider text-[#25253D] font-medium pt-1">
+                                <strong class="text-[#25253D]">トルコから届く</strong><br class="sp:only">香り豊かなローズコスメを<br
+                                    class="sp:only">試したい方
+                            </p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Concept & News Section (Pane Delicia Style with Original Site Text) -->
+    <section id="about" class="py-20 lg:py-28 relative overflow-hidden clip-bg">
+        <div class="sticky-bg-img" style="background-image: url('img/fv02.jpg');"></div>
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 bg-[#F0F2FA]/85 z-0"></div>
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col lg:flex-row items-start gap-4 sm:gap-6 lg:gap-12">
+            <!-- Vertical Section Side Label -->
+            <div class="w-full lg:w-auto lg:shrink-0 lg:pt-4 text-center lg:text-left">
+                <span class="vertical-side-label">ABOUT</span>
+            </div>
+
+            <div class="flex-1 w-full min-w-0">
+                <!-- Section Header Icon & Title -->
+                <div class="mb-14 flex flex-col items-center justify-center text-center fade-down">
+                    <span class="text-[11px] font-serif text-[#FF5C5C] tracking-widest uppercase mb-1">ローズコスメ＆雑貨
+                        Rosense</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-[#25253D] font-bold tracking-widest text-center">
+                        Rosense Japanに<br class="sp:only">ついて
+                    </h2>
+                </div>
+
+                <!-- About Grid Layout -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                    <!-- Left Side: Illustration Sketch & Text (Order 2 on SP, Order 1 on Desktop) -->
+                    <div
+                        class="order-2 lg:order-1 lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left">
+
+                        <!-- Description Text -->
+                        <div class="space-y-4 max-w-lg mb-6 text-[#25253D] w-full px-4 sm:px-0">
+                            <h3
+                                class="text-lg sm:text-xl font-serif leading-relaxed font-bold text-[#25253D] text-center lg:text-left">
+                                <span class="inline-block fade-right">見ているだけで楽しくなり、</span><br>
+                                <span class="inline-block fade-left delay-150">手に取ると旅をしているような気分になる</span><br
+                                    class="sp:only"><span class="inline-block fade-up delay-300">空間をお届けします。</span>
+                            </h3>
+                            <div
+                                class="space-y-3 leading-loose tracking-wider text-[#25253D]/90 font-medium text-left w-full">
+                                <p class="fade-left delay-400">神楽坂にある薔薇雑貨と輸入雑貨のセレクトショップです。</p>
+                                <p class="fade-right delay-500">トルコ直輸入の最高級ダマスクローズコスメや華やかな薔薇雑貨など、神楽坂で旅するようなときめきをご用意。<br>
+                                    神楽坂通り沿いに位置し、お散歩やお買い物の際にも立ち寄りやすいお店です。
+                                </p>
+                                <p class="fade-up delay-600">
+                                    トルコから届く香り豊かなローズコスメや、暮らしを彩る輸入雑貨・アクセサリーなど、ここでしか出会えないアイテムをご用意しています。</p>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+                    <!-- Right Side: About Images -->
+                    <div class="order-1 lg:order-2 lg:col-span-6 relative flex gap-3 sm:gap-5 py-6 rotate-in-right">
+                        <div class="w-1/2 flex flex-col gap-3 sm:gap-5 pt-8 sm:pt-12">
+                            <img src="img/about2.jpg" alt="About Rosense Japan Store"
+                                class="w-full h-48 sm:h-64 object-cover rounded-2xl drop-shadow-lg hover:scale-[1.03] transition-transform duration-500">
+                            <img src="img/about3.jpg" alt="About Rosense Japan Details"
+                                class="w-full h-40 sm:h-56 object-cover rounded-2xl drop-shadow-lg hover:scale-[1.03] transition-transform duration-500">
+                        </div>
+                        <div class="w-1/2 flex flex-col pb-8 sm:pb-12">
+                            <img src="img/about.jpg" alt="About Rosense Japan Main"
+                                class="w-full h-full min-h-[300px] sm:min-h-[400px] object-cover rounded-2xl drop-shadow-xl hover:scale-[1.03] transition-transform duration-500">
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Service Section (Matching About Theme) -->
+    <section id="features" class="py-20 lg:py-28 relative overflow-hidden">
+        <!-- Background Video (BodyBg.mp4) -->
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-80">
+            <source src="img/BodyBg.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-[#FFFFFF]/40 z-0"></div>
+
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col lg:flex-row items-start gap-4 sm:gap-6 lg:gap-12">
+            <!-- Vertical Section Side Label -->
+            <div class="w-full lg:w-auto lg:shrink-0 lg:pt-4 text-center lg:text-left">
+                <span class="vertical-side-label">FEATURE</span>
+            </div>
+
+            <div class="flex-1 w-full min-w-0">
+                <!-- Section Header -->
+                <div class="mb-16 flex flex-col items-center justify-center text-center fade-down">
+                    <span class="text-[11px] font-serif text-[#FF5C5C] tracking-widest uppercase mb-1">ローズコスメ＆雑貨
+                        Rosense</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-[#25253D] font-bold tracking-widest text-center">
+                        Rosense Japanの<br class="sp:only">3つのこだわり
+                    </h2>
+                </div>
+
+                <!-- Features List -->
+                <div class="space-y-16 sm:space-y-24">
+
+                    <!-- Feature 01 -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                        <!-- Image -->
+                        <div class="lg:col-span-6 relative rotate-in-left px-3 sm:px-0">
+                            <div
+                                class="aspect-[4/3] rounded-3xl overflow-hidden shadow-soft border border-[#E9E9E9] group">
+                                <img src="img/service1.jpg" alt="薔薇雑貨"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div
+                                class="absolute -top-3 left-1 sm:-top-5 sm:-left-5 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-soft flex items-center justify-center text-center p-2 z-20">
+                                <div
+                                    class="absolute inset-0 rounded-full border border-dashed border-[#E9E9E9] animate-[spin_12s_linear_infinite] pointer-events-none">
+                                </div>
+                                <span
+                                    class="font-allura text-xl sm:text-2xl text-[#FF5C5C] font-bold leading-none text-center select-none drop-shadow-sm">01.
+                                    Space</span>
+                            </div>
+                        </div>
+                        <!-- Text Card -->
+                        <div class="lg:col-span-6 fade-left delay-150 px-3 sm:px-0">
+                            <div
+                                class="p-8 sm:p-10 bg-white rounded-3xl border border-[#E9E9E9]/25 shadow-md space-y-4">
+                                <span class="font-allura text-4xl text-[#FF5C5C]">01.</span>
+                                <h3
+                                    class="text-xl sm:text-2xl font-serif text-[#25253D] font-bold tracking-widest leading-relaxed">
+                                    貸しスペースあり
+                                </h3>
+                                <p
+                                    class="break-normal text-xs sm:text-sm text-[#25253D] leading-loose tracking-wider font-medium">
+                                    神楽坂の中心地である神楽坂通り沿いに位置し、いつでも気軽にお立ち寄りいただけます。<br>
+                                    ゆっくりと商品をご覧いただけます。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 02 (Alternating Order) -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                        <!-- Text Card -->
+                        <div class="lg:col-span-6 order-2 lg:order-1 fade-right px-3 sm:px-0">
+                            <div
+                                class="p-8 sm:p-10 bg-white rounded-3xl border border-[#E9E9E9]/25 shadow-md space-y-4">
+                                <span class="font-allura text-4xl text-[#FF5C5C]">02.</span>
+                                <h3
+                                    class="text-xl sm:text-2xl font-serif text-[#25253D] font-bold tracking-widest leading-relaxed">
+                                    ギフト相談や<br class="sp:only">各種配送への対応
+                                </h3>
+                                <p
+                                    class="break-normal text-xs sm:text-sm text-[#25253D] leading-loose tracking-wider font-medium">
+                                    大切な方へのラッピングサービスや配送に対応しています。<br>
+                                    お取り寄せやオーダーのご相談、ギフト選びのご提案も承ります。
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Image -->
+                        <div class="lg:col-span-6 order-1 lg:order-2 relative rotate-in-right delay-150 px-3 sm:px-0">
+                            <div
+                                class="aspect-[4/3] rounded-3xl overflow-hidden shadow-soft border border-[#E9E9E9] group">
+                                <img src="img/service2.jpg" alt="ギフト相談・ラッピング"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div
+                                class="absolute -top-3 right-1 sm:-top-5 sm:-right-5 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-soft flex items-center justify-center text-center p-2 z-20">
+                                <div
+                                    class="absolute inset-0 rounded-full border border-dashed border-[#E9E9E9] animate-[spin_12s_linear_infinite] pointer-events-none">
+                                </div>
+                                <span
+                                    class="font-allura text-xl sm:text-2xl text-[#FF5C5C] font-bold leading-none text-center select-none drop-shadow-sm">02.
+                                    Gift</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 03 -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                        <!-- Image -->
+                        <div class="lg:col-span-6 relative zoom-in px-3 sm:px-0">
+                            <div
+                                class="aspect-[4/3] rounded-3xl overflow-hidden shadow-soft border border-[#E9E9E9] group">
+                                <img src="img/service3.jpg" alt="ワークショップスペース"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div
+                                class="absolute -top-3 left-1 sm:-top-5 sm:-left-5 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-soft flex items-center justify-center text-center p-2 z-20">
+                                <div
+                                    class="absolute inset-0 rounded-full border border-dashed border-[#E9E9E9] animate-[spin_12s_linear_infinite] pointer-events-none">
+                                </div>
+                                <span
+                                    class="font-allura text-xl sm:text-2xl text-[#FF5C5C] font-bold leading-none text-center select-none drop-shadow-sm">03.
+                                    Workshop</span>
+                            </div>
+                        </div>
+                        <!-- Text Card -->
+                        <div class="lg:col-span-6 flip-up delay-150 px-3 sm:px-0">
+                            <div
+                                class="p-8 sm:p-10 bg-white rounded-3xl border border-[#E9E9E9]/25 shadow-md space-y-4">
+                                <span class="font-allura text-4xl text-[#FF5C5C]">03.</span>
+                                <h3
+                                    class="text-xl sm:text-2xl font-serif text-[#25253D] font-bold tracking-widest leading-relaxed">
+                                    教室・ワークショップ用<br class="sp:only">スペース
+                                </h3>
+                                <p
+                                    class="break-normal text-xs sm:text-sm text-[#25253D] leading-loose tracking-wider font-medium">
+                                    神楽坂駅・飯田橋駅から徒歩約3分の立地で、お教室やワークショップ、展示会にご利用いただけます。<br>
+                                    集客や販売のサポートコースもございます。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommend Menu -->
+    <!-- Menu / Product Intro Section (Pane Delicia Style Clone) -->
+    <section id="menu" class="py-24 md:py-32 relative overflow-hidden clip-bg">
+        <div class="sticky-bg-img" style="background-image: url('img/fv01.jpg');"></div>
+        <!-- Background Dark Warm Overlay -->
+        <div class="absolute inset-0 bg-[#F0F2FA]/80 z-0"></div>
+
+        <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col lg:flex-row items-center lg:items-stretch justify-center gap-8 lg:gap-12">
+
+            <!-- Left Vertical Continuous Sliding Showcase (menu01.jpg ~ menu12.jpg, Top to Bottom) -->
+            <div
+                class="w-full lg:w-72 shrink-0 relative rounded-3xl bg-white/85 backdrop-blur-md p-3 border border-[#E9E9E9]/60 shadow-soft h-40 sm:h-56 lg:h-auto overflow-hidden zoom-in">
+                <!-- Vignette Overlays (Responsive) -->
+                <div
+                    class="absolute z-10 pointer-events-none inset-y-0 left-0 w-14 bg-gradient-to-r from-white via-white/80 to-transparent lg:inset-auto lg:inset-x-0 lg:top-0 lg:w-full lg:h-14 lg:bg-gradient-to-b lg:from-white lg:via-white/80 lg:to-transparent rounded-l-3xl lg:rounded-l-none lg:rounded-t-3xl">
+                </div>
+                <div
+                    class="absolute z-10 pointer-events-none inset-y-0 right-0 w-14 bg-gradient-to-l from-white via-white/80 to-transparent lg:inset-auto lg:inset-x-0 lg:bottom-0 lg:w-full lg:h-14 lg:bg-gradient-to-t lg:from-white lg:via-white/80 lg:to-transparent rounded-r-3xl lg:rounded-r-none lg:rounded-b-3xl">
+                </div>
+
+                <!-- Continuous Marquee Track (Responsive Flow) -->
+                <div class="vertical-marquee-viewport h-full w-full overflow-hidden relative">
+                    <div class="vertical-marquee-track absolute top-0 left-0 h-full lg:h-auto lg:w-full">
+                        <!-- Set 1 (Items 01 - 12) -->
+                        <div>
+                            <img src="img/menu01.jpg" alt="Menu 01"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu02.jpg" alt="Menu 02"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu03.jpg" alt="Menu 03"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu04.jpg" alt="Menu 04"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu05.jpg" alt="Menu 05"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu06.jpg" alt="Menu 06"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu07.jpg" alt="Menu 07"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu08.jpg" alt="Menu 08"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu09.jpg" alt="Menu 09"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu10.jpg" alt="Menu 10"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu11.jpg" alt="Menu 11"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu12.jpg" alt="Menu 12"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                        </div>
+
+                        <!-- Set 2 (Exact duplicate for seamless infinite loop) -->
+                        <div aria-hidden="true">
+                            <img src="img/menu01.jpg" alt="Menu 01"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu02.jpg" alt="Menu 02"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu03.jpg" alt="Menu 03"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu04.jpg" alt="Menu 04"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu05.jpg" alt="Menu 05"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu06.jpg" alt="Menu 06"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu07.jpg" alt="Menu 07"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu08.jpg" alt="Menu 08"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu09.jpg" alt="Menu 09"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu10.jpg" alt="Menu 10"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu11.jpg" alt="Menu 11"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                            <img src="img/menu12.jpg" alt="Menu 12"
+                                class="w-full h-auto object-cover rounded-2xl shadow-sm hover:shadow-md hover:scale-[1.02] transition-all">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Main Floating Menu Card & Price List -->
+            <div class="flex-1 w-full max-w-xl flex flex-col items-center">
+
+                <!-- Central White Floating Card Window -->
+                <div
+                    class="relative w-full bg-white rounded-3xl p-8 sm:p-12 shadow-soft border border-[#E9E9E9] text-center zoom-in">
+
+                    <!-- Corner Botanical Sprig Accents -->
+                    <div class="absolute -top-4 -left-4 w-12 h-12 pointer-events-none text-[#FF5C5C]/40 rotate-12">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10,90 Q40,50 80,10 M25,65 Q35,45 50,40 M45,45 Q55,25 70,20 M15,80 Q30,70 35,55"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div
+                        class="absolute -bottom-4 -right-4 w-12 h-12 pointer-events-none text-[#FF5C5C]/40 rotate-[192deg]">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10,90 Q40,50 80,10 M25,65 Q35,45 50,40 M45,45 Q55,25 70,20 M15,80 Q30,70 35,55"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <!-- Icon Badge -->
+                    <span class="text-[11px] font-serif text-[#FF5C5C] tracking-widest uppercase mb-1 block">ローズコスメ＆輸入雑貨
+                        Rosense</span>
+
+                    <!-- Title -->
+                    <h2 class="text-2xl sm:text-3xl font-serif text-[#25253D] font-bold tracking-widest mb-6">
+                        商品一覧
+                    </h2>
+
+                    <!-- Center Logo Art (Sized to 10rem via w-40 and .md:w-96) -->
+                    <div class="w-36 sm:w-40 md:w-40 mx-auto mb-6 fade-down delay-150 rounded-full overflow-hidden">
+                        <img src="img/service1.jpg" alt="Rosense Japan" class="w-full h-auto object-contain">
+                    </div>
+
+                    <!-- Description Text -->
+                    <p
+                        class="break-normal text-xs sm:text-sm text-[#25253D]/90 leading-relaxed tracking-wider mb-8 font-medium max-w-md mx-auto text-left">
+                        トルコ最高級ダマスクローズを贅沢に使用したコスメをはじめ、繊細なトルコ伝統のオヤ刺繍雑貨や薔薇モチーフの輸入雑貨など、毎日に華やかなときめきをお届けするアイテムを取り揃えております。
+                    </p>
+
+                    <!-- Button -->
+                    <a href="jump06.html" target="_blank" rel="noopener noreferrer"
+                        class="relative z-20 bg-[#4A2E1B] text-[#E8DED0] px-10 py-3.5 rounded-md font-bold text-sm tracking-widest hover:bg-[#2D1810] hover:scale-105 transition-all shadow-soft inline-flex items-center gap-2 group">
+                        <span>詳しくはこちら</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </a>
+                </div>
+
+                <!-- Menu Price List Dropdown / Card -->
+                <div
+                    class="w-full mt-8 sm:mt-12 bg-white/90 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-[#7A5135]/20 shadow-soft flip-up delay-200">
+                    <h3 class="text-lg font-serif text-center text-[#25253D] mb-6 font-bold tracking-widest">
+                        おすすめ人気メニュー
+                    </h3>
+                    <ul class="divide-y divide-[#7A5135]/15 text-xs sm:text-sm text-[#25253D]">
+                        <li class="py-3 flex justify-between items-center font-medium fade-up delay-100">
+                            <span>ローズウォーター(100％ナチュラル化粧水)</span>
+                            <span class="font-serif font-bold text-[#FF5C5C]">2,860円〜</span>
+                        </li>
+                        <li class="py-3 flex justify-between items-center font-medium fade-up delay-150">
+                            <span>ローズハンドクリーム</span>
+                            <span class="font-serif font-bold text-[#FF5C5C]">1,650円〜</span>
+                        </li>
+                        <li class="py-3 flex justify-between items-center font-medium">
+                            <span>ローズリップ（リップバーム）</span>
+                            <span class="font-serif font-bold text-[#FF5C5C]">1,650円〜</span>
+                        </li>
+                        <li class="py-3 flex justify-between items-center font-medium">
+                            <span>ローズオイル</span>
+                            <span class="font-serif font-bold text-[#FF5C5C]">19,800円〜</span>
+                        </li>
+                        <li class="py-3 flex justify-between items-center font-medium">
+                            <span>ローズヴァセリン</span>
+                            <span class="font-serif font-bold text-[#FF5C5C]">1,320円〜</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Seamless blend gradient for the next section's wave -->
+        <div
+            class="absolute bottom-0 left-0 w-full h-16 sm:h-24 bg-gradient-to-b from-transparent to-[#F0F2FA] z-0 pointer-events-none">
+        </div>
+    </section>
+
+    <!-- Voice Section -->
+    <section id="voice" class="py-24 md:py-32 relative overflow-hidden bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+            <!-- Section Title -->
+            <div class="text-center mb-16 fade-up">
+                <h2 class="font-allura text-5xl md:text-6xl text-[#FF5C5C] mb-2">Voice</h2>
+                <div class="section-title">
+                    <span class="font-serif text-2xl md:text-3xl font-bold tracking-widest text-[#25253D]">お客様の声</span>
+                </div>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Review 1 -->
+                <div
+                    class="bg-[#FFF1F1] rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow fade-up delay-100 flex flex-col">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold overflow-hidden shrink-0">
+                            <svg class="w-7 h-7 text-gray-400" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-[#25253D]">あやこ</p>
+                            <div class="flex text-[#FFC928] text-sm">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[15px] leading-loose text-[#25253D] opacity-90 flex-grow">
+                        お店に入るとバラのアイテムがたぁくさん。バラの香りに魅了されました。<br><br>
+                        あとはトルコ雑貨も豊富！エスニックテイストのものが多く見ていて楽しかった！トルコの伝統手芸、オヤも気になった。<br><br>
+                        ハーバリウムのワークショップはかなりリーズナブルな価格だしギフトにもちょうど良さそうなものたくさんあったのでこりゃリピ決定だな♡
+                    </p>
+                </div>
+
+                <!-- Review 2 -->
+                <div
+                    class="bg-[#FFF1F1] rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow fade-up delay-200 flex flex-col">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 bg-[#9C27B0] rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">
+                            藤嶋
+                        </div>
+                        <div>
+                            <p class="font-bold text-[#25253D]">藤嶋千保子</p>
+                            <div class="flex text-[#FFC928] text-sm">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[15px] leading-loose text-[#25253D] opacity-90 flex-grow">
+                        お誕生日祝いに薔薇の似合う友人にプレゼントを買いに行きました♪大好きな韓国ドラマを観ながら、優雅に過ごしてほしい気持ちでこのBOX付きマグカップとガーゼハンカチのセットを贈りました♪すっごく喜ばれました！<br><br>
+                        嬉しいとこんな素敵なお写真も撮ってくれました。オーナーのセンスがいいので、またここでお祝いはお願いしたいと思います。
+                    </p>
+                </div>
+
+                <!-- Review 3 -->
+                <div
+                    class="bg-[#FFF1F1] rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow fade-up delay-300 flex flex-col">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 bg-[#8D6E63] rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">
+                            吉本
+                        </div>
+                        <div>
+                            <p class="font-bold text-[#25253D]">吉本麻由子</p>
+                            <div class="flex text-[#FFC928] text-sm">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[15px] leading-loose text-[#25253D] opacity-90 flex-grow">
+                        バラ雑貨は眺めているだけで癒される素敵なお店です。他にもトルコ雑貨のレースや食器、アクセサリーなど魅力的なものがたくさん。いつも購入して愛用しています。ギフトとしてもオススメ。<br><br>
+                        様々なワークショップを開催してるので、興味のあるものに参加して、自分時間を過ごしています。神楽坂の立地もよいし、気軽に立ち寄れる雰囲気のいいお店です。
+                    </p>
+                </div>
+            </div>
+
+            <!-- Button -->
+            <div class="text-center fade-up delay-400">
+                <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-3 bg-[#FFFFFF] border-2 border-[#FF5C5C] text-[#FF5C5C] hover:bg-[#FF5C5C] hover:text-[#FFFFFF] transition-colors px-10 py-4 rounded-full font-bold text-sm sm:text-base tracking-widest shadow-soft group">
+                    <span>Googleのクチコミをもっと見る</span>
+                    <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-24 lg:py-32 relative overflow-hidden text-center text-[#25253D] bg-[#F0F2FA] clip-bg">
+        <!-- Background Overlay/Image -->
+        <div class="sticky-bg-img opacity-40" style="background-image: url('img/ctabg-1.jpg');"></div>
+
+
+
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <!-- Shop Name h3 (Enters from Left) -->
+            <h3
+                class="font-serif text-lg sm:text-2xl font-bold tracking-[0.3em] mb-3 text-[#FF5C5C] drop-shadow-md rotate-in-left delay-100">
+                Rosense Japan
+            </h3>
+
+            <!-- Tel h3 (Enters from Right) -->
+            <a href="tel:05054488118"
+                class="flex justify-center items-center font-serif text-[26px] sm:text-5xl lg:text-5xl font-bold tracking-wider sm:tracking-[0.2em] mb-4 drop-shadow-soft hover:text-[#FF5C5C] transition-colors rotate-in-right delay-200 whitespace-nowrap">
+                <svg class="w-6 h-6 sm:w-10 sm:h-10 mr-2 sm:mr-4 text-[#FF5C5C]" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                    </path>
+                </svg>
+                050-5448-8118
+            </a>
+
+            <!-- Info Text (Enters from Left) -->
+            <div class="drop-shadow-md font-bold rotate-in-left delay-300">
+                <p>営業時間：<br>
+                    平日 11:00〜19:00<br>
+                    土日祝 11:00〜18:00</p>
+                <p>定休日： 不定休</p>
+            </div><br>
+
+            <!-- Buttons (Enters from Right) -->
+            <div
+                class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-2xl mx-auto rotate-in-right delay-400">
+                <!-- Button: Official Instagram -->
+                <a href="jump01.html" target="_blank"
+                    class="w-full sm:w-1/2 bg-[#FFFFFF] border border-[#FF5C5C] text-[#FF5C5C] hover:bg-[#FF5C5C] hover:text-[#FFFFFF] transition-colors py-4 rounded font-bold text-sm sm:text-base tracking-widest flex items-center justify-center gap-2 shadow-soft group">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>公式Instagram</span>
+                </a>
+                <!-- Button: Inquiry -->
+                <a href="jump03.html" target="_blank"
+                    class="w-full sm:w-1/2 bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] transition-colors py-4 rounded font-bold text-sm sm:text-base tracking-widest flex items-center justify-center gap-2 shadow-soft group">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                    <span>お問い合わせ</span>
+                </a>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Voice (お客様の声) Section (Pane Delicia Style Theme) -->
+    <section id="voice" class="hidden py-20 lg:py-28 bg-[#F0F2FA] relative overflow-hidden">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col lg:flex-row items-start gap-4 sm:gap-6 lg:gap-12">
+            <!-- Vertical Section Side Label -->
+            <div class="shrink-0 pt-4 w-8 sm:w-auto">
+                <span class="vertical-side-label">VOICE</span>
+            </div>
+
+            <div class="flex-1 w-full min-w-0">
+                <!-- Section Header -->
+                <div class="mb-16 flex flex-col items-center justify-center text-center fade-down">
+                    <span class="text-[11px] font-serif text-[#FF5C5C] tracking-widest uppercase mb-1">ローズコスメ＆雑貨
+                        Rosense</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-[#25253D] font-bold tracking-widest text-center">
+                        お客様の声
+                    </h2>
+                </div>
+
+                <!-- Review Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Review 1 -->
+                    <div
+                        class="bg-white rounded-3xl p-8 border-t border-t-[#C86D3B] border-x border-b border-[#E9E9E9]/25 shadow-md flex flex-col justify-between rotate-in-left delay-100 hover:-translate-y-1.5 hover:shadow-soft transition-all duration-300">
+                        <div>
+                            <div class="flex text-[#FF5C5C] mb-4 space-x-1">
+                                <span class="text-sm">★</span><span class="text-sm">★</span><span
+                                    class="text-sm">★</span><span class="text-sm">★</span><span class="text-sm">★</span>
+                            </div>
+                            <p
+                                class="text-[#25253D] text-xs sm:text-sm leading-loose tracking-wider mb-8 text-left font-medium">
+                                先日初めて伺いました。店内は薔薇の香りに包まれていて、とても癒される空間でした。トルコのローズウォーターは保湿力が高く、毎日のスキンケアに欠かせなくなりました。パッケージも可愛いので、友人へのプレゼントにも喜ばれそうです。
+                            </p>
+                        </div>
+                        <div
+                            class="text-xs font-serif font-bold text-[#25253D] tracking-widest border-t border-dashed border-[#E9E9E9]/20 pt-4 flex justify-between items-center">
+                            <span>20代後半 女性 様</span>
+                            <span class="text-[10px] text-[#FF5C5C] uppercase tracking-wider font-sans">Verified</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div
+                        class="bg-white rounded-3xl p-8 border-t border-t-[#C86D3B] border-x border-b border-[#E9E9E9]/25 shadow-md flex flex-col justify-between zoom-in delay-250 hover:-translate-y-1.5 hover:shadow-soft transition-all duration-300">
+                        <div>
+                            <div class="flex text-[#FF5C5C] mb-4 space-x-1">
+                                <span class="text-sm">★</span><span class="text-sm">★</span><span
+                                    class="text-sm">★</span><span class="text-sm">★</span><span class="text-sm">★</span>
+                            </div>
+                            <p
+                                class="text-[#25253D] text-xs sm:text-sm leading-loose tracking-wider mb-8 text-left font-medium">
+                                神楽坂にあるRosense Japanに行ってきました！アクセスも良くて、店内の雰囲気もおしゃれで落ち着いています。ローズオイルとハンドクリームを購入しました。
+                                スタッフの方の接客がとても丁寧で、安心してお任せできました。薔薇の香りで毎日の気分が上がります。リピートしたい素敵なお店です！
+                            </p>
+                        </div>
+                        <div
+                            class="text-xs font-serif font-bold text-[#25253D] tracking-widest border-t border-dashed border-[#E9E9E9]/20 pt-4 flex justify-between items-center">
+                            <span>山上明美 様</span>
+                            <span class="text-[10px] text-[#FF5C5C] uppercase tracking-wider font-sans">Verified</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div
+                        class="bg-white rounded-3xl p-8 border-t border-t-[#C86D3B] border-x border-b border-[#E9E9E9]/25 shadow-md flex flex-col justify-between rotate-in-right delay-400 hover:-translate-y-1.5 hover:shadow-soft transition-all duration-300">
+                        <div>
+                            <div class="flex text-[#FF5C5C] mb-4 space-x-1">
+                                <span class="text-sm">★</span><span class="text-sm">★</span><span
+                                    class="text-sm">★</span><span class="text-sm">★</span><span class="text-sm">★</span>
+                            </div>
+                            <p
+                                class="text-[#25253D] text-xs sm:text-sm leading-loose tracking-wider mb-8 text-left font-medium">
+                                トルコ直輸入の薔薇コスメとオヤ刺繍雑貨が本当に素敵でした！スタッフの方が丁寧に説明してくれて、香りも使い心地も大満足です。プレゼントにもぴったりです。また神楽坂に来た際には立ち寄りたいと思います！
+                            </p>
+                        </div>
+                        <div
+                            class="text-xs font-serif font-bold text-[#25253D] tracking-widest border-t border-dashed border-[#E9E9E9]/20 pt-4 flex justify-between items-center">
+                            <span>ちーずけーき 様</span>
+                            <span class="text-[10px] text-[#FF5C5C] uppercase tracking-wider font-sans">Verified</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Google Reviews Button -->
+                <div class="mt-14 text-center flip-up delay-200">
+                    <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                        class="bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] border-none px-10 py-4 rounded-full font-bold text-xs sm:text-sm tracking-widest  hover:scale-105 transition-all shadow-soft inline-flex items-center gap-2 group">
+                        <span>Googleのクチコミを見る</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Gallery & Instagram Section (Pane Delicia Style Clone) -->
+    <section id="gallery" class="py-20 lg:py-28 bg-[#FFFFFF] overflow-hidden">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 flex flex-col lg:flex-row items-start gap-4 sm:gap-6 lg:gap-12">
+            <!-- Vertical Section Side Label -->
+            <div class="w-full lg:w-auto lg:shrink-0 lg:pt-4 text-center lg:text-left">
+                <span class="vertical-side-label">GALLERY</span>
+            </div>
+
+            <div class="flex-1 w-full min-w-0">
+                <!-- Section Header -->
+                <div
+                    class="mb-10 sm:mb-14 flex flex-col sm:flex-row items-center sm:items-end justify-between gap-4 fade-down border-b border-[#E9E9E9]/60 pb-6 text-center sm:text-left">
+                    <div class="w-full">
+                        <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif text-[#25253D] font-bold tracking-wider">
+                            ギャラリー
+                        </h2>
+                    </div>
+
+                </div>
+
+                <!-- Continuously Morphing Animated Gallery Container -->
+                <div id="gallery-animated-wrapper"
+                    class="relative w-full rounded-3xl bg-white p-3 sm:p-5 md:p-6 border border-[#E9E9E9]/40 shadow-soft zoom-in">
+                    <!-- Dynamic Responsive Stage for 6 Photos (Fixed Layout Matching Reference) -->
+                    <div id="gallery-stage"
+                        class="relative w-full aspect-[1/1.45] sm:aspect-[16/10] min-h-[520px] sm:min-h-[580px] md:min-h-[640px] overflow-hidden">
+                        <!-- 6 Slots with dual image layers for directional animated transitions -->
+                        <div class="gallery-slot" data-slot="0">
+                            <div class="slot-img-wrap">
+                                <img src="img/gallery5.jpg" alt="Gallery Photo 1" class="current-img">
+                                <img src="img/gallery5.jpg" alt="Next Photo 1" class="next-img">
+                                <div class="wipe-shine"></div>
+                            </div>
+                        </div>
+                        <div class="gallery-slot" data-slot="1">
+                            <div class="slot-img-wrap">
+                                <img src="img/gallery1.jpg" alt="Gallery Photo 2" class="current-img">
+                                <img src="img/gallery1.jpg" alt="Next Photo 2" class="next-img">
+                                <div class="wipe-shine"></div>
+                            </div>
+                        </div>
+                        <div class="gallery-slot" data-slot="2">
+                            <div class="slot-img-wrap">
+                                <img src="img/gallery2.jpg" alt="Gallery Photo 3" class="current-img">
+                                <img src="img/gallery2.jpg" alt="Next Photo 3" class="next-img">
+                                <div class="wipe-shine"></div>
+                            </div>
+                        </div>
+                        <div class="gallery-slot" data-slot="3">
+                            <div class="slot-img-wrap">
+                                <img src="img/gallery3.jpg" alt="Gallery Photo 4" class="current-img">
+                                <img src="img/gallery3.jpg" alt="Next Photo 4" class="next-img">
+                                <div class="wipe-shine"></div>
+                            </div>
+                        </div>
+                        <div class="gallery-slot" data-slot="4">
+                            <div class="slot-img-wrap">
+                                <img src="img/gallery4.jpg" alt="Gallery Photo 5" class="current-img">
+                                <img src="img/gallery4.jpg" alt="Next Photo 5" class="next-img">
+                                <div class="wipe-shine"></div>
+                            </div>
+                        </div>
+                        <div class="gallery-slot" data-slot="5">
+                            <div class="slot-img-wrap">
+                                <img src="img/gallery6.jpg" alt="Gallery Photo 6" class="current-img">
+                                <img src="img/gallery6.jpg" alt="Next Photo 6" class="next-img">
+                                <div class="wipe-shine"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layout Indicator Pills / Navigation (Rotations) -->
+                    <div class="mt-5 sm:mt-6 flex items-center justify-center gap-2.5">
+                        <button
+                            class="gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-gradient-to-r from-[#F28C28] to-[#F47C7C] w-10 shadow-sm"
+                            data-rotation="0" aria-label="Set 1"></button>
+                        <button
+                            class="gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#A78BFA]/50 w-3"
+                            data-rotation="1" aria-label="Set 2"></button>
+                        <button
+                            class="gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#A78BFA]/50 w-3"
+                            data-rotation="2" aria-label="Set 3"></button>
+                        <button
+                            class="gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#A78BFA]/50 w-3"
+                            data-rotation="3" aria-label="Set 4"></button>
+                        <button
+                            class="gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#A78BFA]/50 w-3"
+                            data-rotation="4" aria-label="Set 5"></button>
+                        <button
+                            class="gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#A78BFA]/50 w-3"
+                            data-rotation="5" aria-label="Set 6"></button>
+                    </div>
+                </div>
+
+
+
+    </section>
+
+    <!-- Message & Concept Name -->
+    <section id="message" class="py-24 relative overflow-hidden">
+        <!-- Background Video (BodyBg.mp4) -->
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="img/BodyBg.mp4" type="video/mp4">
+        </video>
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 bg-white/80 backdrop-blur-[2px] z-0"></div>
+
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center zoom-in relative z-10">
+            <div
+                class="bg-[#FFF8EF]/90 backdrop-blur-sm rounded-3xl p-6 sm:p-10 border border-[#E9E9E9]/20 shadow-soft">
+                <div class="mb-8 flex flex-col items-center space-y-3">
+                    <span
+                        class="text-[#FF5C5C] text-[10px] md:text-xs tracking-[0.3em] font-serif uppercase">Message</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-[#25253D] tracking-widest text-center font-bold">
+                        メッセージ
+                    </h2>
+                    <div class="w-12 h-[2px] bg-[#FFF1F1]"></div>
+                </div>
+
+                <div
+                    class="text-[13px] md:text-base leading-loose tracking-wider text-[#25253D] text-left md:text-center font-medium space-y-4 md:space-y-6 [word-break:normal]">
+                    <p>
+                        神楽坂で旅するようなときめきを
+                    </p>
+                    <p>
+                        毎日のスキンケアや暮らしの時間に、優雅な癒しとワクワクを。<br class="hidden sm:block">
+                        当店では、トルコ直輸入の最高級ダマスクローズコスメや繊細な伝統工芸品など、<br class="hidden sm:block">
+                        ここにしかない特別なアイテムを心を込めてご用意しています。
+                    </p>
+                    <p>
+                        神楽坂通り沿いに佇むショップで、<br class="hidden sm:block">
+                        ふわりと広がる薔薇の香りに包まれる特別なひとときをお楽しみください。<br class="hidden sm:block">
+                        皆様との素敵なご縁を心よりお待ちしております。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Access & Contact Section (Pane Delicia Style Theme) -->
+    <section id="access" class="py-20 lg:py-28 bg-[#FFFFFF] text-[#25253D] relative overflow-hidden">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col lg:flex-row items-start gap-4 sm:gap-6 lg:gap-12">
+            <!-- Vertical Section Side Label -->
+            <div class="w-full lg:w-auto lg:shrink-0 lg:pt-4 text-center lg:text-left">
+                <span class="vertical-side-label">ACCESS</span>
+            </div>
+
+            <div class="flex-1 w-full min-w-0">
+                <div class="mb-16 flex flex-col items-center justify-center text-center fade-down">
+                    <span class="text-[11px] font-serif text-[#FF5C5C] tracking-widest uppercase mb-1">ローズコスメ＆雑貨
+                        Rosense</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-[#25253D] font-bold tracking-widest text-center">
+                        店舗情報
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+                    <div
+                        class="lg:col-span-6 bg-white rounded-3xl p-8 sm:p-10 border border-[#E9E9E9]/25 shadow-soft flex flex-col justify-between fade-right">
+                        <div>
+                            <h3
+                                class="font-serif text-2xl sm:text-3xl font-bold tracking-widest border-b border-dashed border-[#E9E9E9]/20 pb-6 mb-8 text-[#25253D] flex items-center gap-2">
+                                <span>Rosense Japan</span>
+                            </h3>
+                            <div
+                                class="space-y-6 text-xs sm:text-sm tracking-wider leading-loose text-[#25253D] font-medium">
+                                <div class="flex items-start">
+                                    <svg class="w-5 h-5 mr-3 shrink-0 mt-1 text-[#FF5C5C]" fill="none"
+                                        stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                        </path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    <div>
+                                        <p class="font-bold text-[#25253D]">〒983-0803</p>
+                                        <p>宮城県仙台市宮城野区小田原１丁目４−２６</p>
+                                        <span class="text-xs text-[#FF5C5C] mt-1 block">（小田原４５ビル 1F 102号）</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <svg class="w-5 h-5 mr-3 shrink-0 mt-1 text-[#FF5C5C]" fill="none"
+                                        stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <p><strong class="text-[#25253D]">営業時間：</strong> 平日 11:00〜19:00<br>
+                                        土日祝 11:00〜18:00<br>
+                                        TEL: 050-5448-8118</p>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 mr-3 shrink-0 text-[#FF5C5C]" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                            d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                        </path>
+                                    </svg>
+                                    <p><strong class="text-[#25253D]">定休日：</strong> 不定休</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-[#E9E9E9]/20 space-y-3">
+                            <!-- Button 1: Rose Shop Kagurazaka Instagram -->
+                            <a href="jump04.html" target="_blank" rel="noopener noreferrer"
+                                class="bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] border border-transparent block w-full text-center py-3.5 px-4 rounded-full font-bold text-xs sm:text-sm tracking-wider hover:scale-[1.02] active:scale-[0.98] transition-all shadow-md flex items-center justify-center gap-2.5 group">
+                                <svg class="w-5 h-5 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                                <span class="truncate">ローズショップ神楽坂 公式Instagram</span>
+                                <span
+                                    class="group-hover:translate-x-1 transition-transform ml-auto text-xs opacity-80">→</span>
+                            </a>
+
+                            <!-- Button 2: Rosense Japan Instagram -->
+                            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                                class="bg-[#FFFFFF] border-2 border-[#FF5C5C] text-[#FF5C5C] hover:bg-[#FFF1F1] block w-full text-center py-3 px-4 rounded-full font-bold text-xs sm:text-sm tracking-wider hover:scale-[1.02] active:scale-[0.98] transition-all shadow-sm flex items-center justify-center gap-2.5 group">
+                                <svg class="w-5 h-5 shrink-0 text-[#FF5C5C]" xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                                <span class="truncate">ローゼンスジャパン 公式Instagram</span>
+                                <span
+                                    class="group-hover:translate-x-1 transition-transform ml-auto text-xs opacity-80">→</span>
+                            </a>
+
+                            <!-- Button 3: Rosense Official Online Shop / Website -->
+                            <a href="jump05.html" target="_blank" rel="noopener noreferrer"
+                                class="bg-[#25253D] text-[#FFFFFF] hover:bg-[#3B3B5E] border border-transparent block w-full text-center py-3.5 px-4 rounded-full font-bold text-xs sm:text-sm tracking-wider hover:scale-[1.02] active:scale-[0.98] transition-all shadow-md flex items-center justify-center gap-2.5 group">
+                                <svg class="w-5 h-5 shrink-0 text-[#FFC928]" xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                    </path>
+                                </svg>
+                                <span class="truncate">公式WEBサイト・ショップ詳細</span>
+                                <span
+                                    class="group-hover:translate-x-1 transition-transform ml-auto text-xs opacity-80">→</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div
+                        class="lg:col-span-6 rounded-3xl overflow-hidden shadow-soft border border-[#E9E9E9] aspect-square lg:aspect-auto min-h-[350px] lg:min-h-[400px] relative zoom-in delay-200 w-full">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.9939171745614!2d139.7388294!3d35.7017673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c5b28a5966d%3A0xa0d4f828e1c13a43!2z44Gw44KJ44Go6Ly45YWl6ZuR6LKo44K744Os44Kv44OI44K344On44OD44OX77yIUm9zZW5zZSBKYXBhbik!5e0!3m2!1sja!2sjp!4v1790565807611!5m2!1sja!2sjp"
+                            class="absolute inset-0 w-full h-full border-0 block" allowfullscreen="" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-24 lg:py-32 relative overflow-hidden text-center text-[#25253D] bg-[#F0F2FA] clip-bg">
+        <!-- Background Overlay/Image -->
+        <div class="sticky-bg-img opacity-40"
+            style="background-image: url('img/ctabg-1.jpg'); background-position: center 20%;"></div>
+
+
+
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <!-- Shop Name h3 (Enters from Left) -->
+            <h3
+                class="font-serif text-lg sm:text-2xl font-bold tracking-[0.3em] mb-3 text-[#FF5C5C] drop-shadow-md rotate-in-left delay-100">
+                Rosense Japan
+            </h3>
+
+            <!-- Tel h3 (Enters from Right) -->
+            <a href="tel:05054488118"
+                class="flex justify-center items-center font-serif text-[26px] sm:text-5xl lg:text-5xl font-bold tracking-wider sm:tracking-[0.2em] mb-4 drop-shadow-soft hover:text-[#FF5C5C] transition-colors rotate-in-right delay-200 whitespace-nowrap">
+                <svg class="w-6 h-6 sm:w-10 sm:h-10 mr-2 sm:mr-4 text-[#FF5C5C]" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                    </path>
+                </svg>
+                050-5448-8118
+            </a>
+
+            <!-- Info Text (Enters from Left) -->
+            <div class="drop-shadow-md font-bold rotate-in-left delay-300">
+                <p>営業時間：<br>
+                    平日 11:00〜19:00<br>
+                    土日祝 11:00〜18:00</p>
+                <p>定休日： 不定休</p>
+            </div><br>
+
+            <!-- Buttons (Enters from Right) -->
+            <div
+                class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-2xl mx-auto rotate-in-right delay-400">
+                <!-- Button: Official Instagram -->
+                <a href="jump01.html" target="_blank"
+                    class="w-full sm:w-1/2 bg-[#FFFFFF] border border-[#FF5C5C] text-[#FF5C5C] hover:bg-[#FF5C5C] hover:text-[#FFFFFF] transition-colors py-4 rounded font-bold text-sm sm:text-base tracking-widest flex items-center justify-center gap-2 shadow-soft group">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>公式Instagram</span>
+                </a>
+
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#F0F2FA] text-[#25253D] py-10 text-center text-[11px] tracking-widest font-medium">
+        <p>&copy; 2026 Rosense Japan. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Fixed Bottom Button for Mobile -->
+    <div id="mobile-cta"
+        class="md:hidden fixed bottom-0 left-0 w-full z-40 bg-white/95 backdrop-blur-md border-t border-[#E9E9E9]/20 p-2 sm:p-3 flex gap-2 transition-transform duration-500 translate-y-[150%]">
+        <a href="tel:05054488118"
+            class="flex-1 bg-white border border-[#E9E9E9] text-[#25253D] text-center py-2 font-bold text-[10px] sm:text-xs tracking-wider flex flex-col justify-center items-center gap-1 shadow-sm rounded-xl">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                </path>
+            </svg>
+            <span>電話</span>
+        </a>
+        <a href="jump01.html" target="_blank"
+            class="flex-1 bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] border-none text-center py-2 font-bold text-[10px] sm:text-xs tracking-wider shadow-sm flex flex-col justify-center items-center gap-1 rounded-xl">
+            <svg class="w-4 h-4 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+        </a>
+        <a href="jump05.html" target="_blank"
+            class="flex-1 bg-[#25253D] text-[#FFFFFF] hover:bg-[#3B3B5E] border-none text-center py-2 font-bold text-[10px] sm:text-xs tracking-wider shadow-sm flex flex-col justify-center items-center gap-1 rounded-xl">
+            <svg class="w-4 h-4 text-[#FFC928]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                </path>
+            </svg>
+            <span>Shop</span>
+        </a>
+    </div>
+    <!-- モバイル用下部余白（固定ボタンの分） -->
+    <div class="h-20 md:hidden bg-[#FFFFFF]"></div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal"
+        class="fixed inset-0 z-[100] hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+        <!-- Close Button -->
+        <button id="lightbox-close"
+            class="absolute top-6 right-6 text-white/80 hover:text-white focus:outline-none transition-colors"
+            aria-label="Close modal">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <!-- Modal Image -->
+        <img id="lightbox-img" src="" alt="Gallery Preview"
+            class="max-w-full max-h-[85vh] rounded-xl object-contain shadow-soft transition-transform duration-300 scale-95">
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" aria-label="ページ上部へ戻る"
+        class="fixed bottom-24 right-6 md:bottom-8 md:right-8 bg-[#FF5C5C] text-[#FFFFFF] hover:bg-[#F94F55] border-none w-12 h-12 rounded-full shadow-soft flex items-center justify-center z-50 transition-all duration-300 opacity-0 pointer-events-none  hover:scale-110 active:scale-95 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script>
+        // ハンバーガーメニューの切り替え
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        if (btn && menu && iconOpen && iconClose) {
+            function toggleMenuState(open) {
+                if (open) {
+                    menu.classList.remove('hidden');
+                    iconOpen.classList.add('hidden');
+                    iconOpen.classList.remove('block');
+                    iconClose.classList.remove('hidden');
+                    iconClose.classList.add('block');
+                } else {
+                    menu.classList.add('hidden');
+                    iconOpen.classList.remove('hidden');
+                    iconOpen.classList.add('block');
+                    iconClose.classList.add('hidden');
+                    iconClose.classList.remove('block');
+                }
+            }
+
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isHidden = menu.classList.contains('hidden');
+                toggleMenuState(isHidden);
+            });
+
+            const menuLinks = menu.querySelectorAll('a');
+            menuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    toggleMenuState(false);
+                });
+            });
+        }
+
+        // ナビバーのアンカーリンク Smooth Scroll 処理（ヘッダー高さオフセット計算）
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (!targetId || targetId === '#') return;
+                const targetElem = document.querySelector(targetId);
+                if (targetElem) {
+                    e.preventDefault();
+                    const headerHeight = document.getElementById('header')?.offsetHeight || 80;
+                    const elementPosition = targetElem.getBoundingClientRect().top + window.pageYOffset;
+                    const offsetPosition = elementPosition - headerHeight - 10;
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // スクロール時のヘッダー表示調整
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (header) {
+                header.classList.remove('shadow-md', 'shadow-sm', 'shadow-soft');
+            }
+        });
+
+        // スクロールアニメーション (ハイエンド演出用 IntersectionObserver)
+        const animClasses = '.fade-up, .fade-down, .fade-left, .fade-right, .zoom-in, .rotate-in-left, .rotate-in-right, .flip-up, .vertical-side-label';
+        const fadeElements = document.querySelectorAll(animClasses);
+
+        if (fadeElements.length > 0) {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px 0px -40px 0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            fadeElements.forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // ギャラリーポップアップ (Lightbox) の処理
+        const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxClose = document.getElementById('lightbox-close');
+        const galleryImages = document.querySelectorAll('#gallery img');
+
+        if (lightboxModal && lightboxImg && lightboxClose) {
+            galleryImages.forEach(img => {
+                img.addEventListener('click', () => {
+                    const src = img.getAttribute('src');
+                    lightboxImg.setAttribute('src', src);
+                    lightboxModal.classList.remove('hidden');
+                    // アニメーション用のクラスを追加
+                    setTimeout(() => {
+                        lightboxImg.classList.remove('scale-95');
+                        lightboxImg.classList.add('scale-100');
+                    }, 10);
+                });
+            });
+
+            // モダルを閉じる関数
+            const closeLightbox = () => {
+                lightboxImg.classList.remove('scale-100');
+                lightboxImg.classList.add('scale-95');
+                setTimeout(() => {
+                    lightboxModal.classList.add('hidden');
+                    lightboxImg.setAttribute('src', '');
+                }, 200);
+            };
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightboxModal.addEventListener('click', (e) => {
+                if (e.target === lightboxModal) {
+                    closeLightbox();
+                }
+            });
+
+            // Escキーで閉じる処理
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) {
+                    closeLightbox();
+                }
+            });
+        }
+
+        // Scroll to Top Button Logic
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        if (scrollTopBtn) {
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                    scrollTopBtn.classList.add('opacity-100');
+                } else {
+                    scrollTopBtn.classList.remove('opacity-100');
+                    scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                }
+            });
+
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // ==========================================
+        // Fixed Masonry Gallery with Left-to-Right Image Animation
+        // The layout of 6 slots remains constant and fixed (matching reference composition)
+        // Images swap with an elegant left-to-right wipe/slide animation wave that finishes on the right
+        // ==========================================
+        (function initGalleryAnimation() {
+            const stage = document.getElementById('gallery-stage');
+            const wrapper = document.getElementById('gallery-animated-wrapper');
+            const slots = Array.from(document.querySelectorAll('.gallery-slot'));
+            const pills = Array.from(document.querySelectorAll('.gallery-nav-pill'));
+
+            if (!stage || slots.length !== 6) return;
+
+            const imageSources = [
+                'img/gallery1.jpg',
+                'img/gallery2.jpg',
+                'img/gallery3.jpg',
+                'img/gallery4.jpg',
+                'img/gallery5.jpg',
+                'img/gallery6.jpg'
+            ];
+
+            // 6 Curated permutations where each slot displays a new photo each rotation
+            // Permutation 0 matches the exact photo arrangement from the user's annotated screenshot:
+            // Slot 0 (Left top): gallery5.jpg (Turkish lamps)
+            // Slot 1 (Left bot): gallery1.jpg (Cosmetics shelves)
+            // Slot 2 (Top wide banner): gallery2.jpg (Rose basket)
+            // Slot 3 (Center mid): gallery3.jpg (Rose stationery)
+            // Slot 4 (Center bot): gallery4.jpg (Turkish lace)
+            // Slot 5 (Right tall): gallery6.jpg (Cosmetics showcase)
+            const rotations = [
+                [4, 0, 1, 2, 3, 5],
+                [1, 2, 3, 4, 5, 0],
+                [2, 3, 4, 5, 0, 1],
+                [3, 4, 5, 0, 1, 2],
+                [5, 1, 0, 3, 2, 4],
+                [0, 5, 2, 1, 4, 3]
+            ];
+
+            let currentRotationIndex = 0;
+            let timer = null;
+            let isPaused = false;
+            let isAnimating = false;
+
+            // Compute fixed positions for the 6 slots (matching reference composition exactly)
+            function layoutSlots() {
+                const W = stage.clientWidth;
+                const H = stage.clientHeight;
+                if (!W || !H) return;
+
+                const isMobile = W < 640;
+                const gap = isMobile ? 10 : Math.min(20, Math.max(12, Math.round(W * 0.015)));
+
+                if (isMobile) {
+                    // Mobile Portrait Composition (Fixed)
+                    const wHalf = Math.round((W - gap) / 2);
+                    const wThird1 = Math.round((W - 2 * gap) / 3);
+                    const wThird2 = Math.round((W - 2 * gap) / 3);
+                    const wThird3 = W - 2 * gap - wThird1 - wThird2;
+
+                    const hTop = Math.round(H * 0.32);
+                    const topMid = hTop + gap;
+                    const hMid = Math.round((H - topMid - gap) * 0.44);
+                    const topBot = topMid + hMid + gap;
+                    const hBot = H - topBot;
+
+                    // Slot 2: Top wide banner
+                    // Slot 0 & 5: Middle row (2 columns)
+                    // Slot 1, 3, 4: Bottom row (3 columns)
+                    const coords = [
+                        { left: 0, top: topMid, width: wHalf, height: hMid }, // Slot 0
+                        { left: 0, top: topBot, width: wThird1, height: hBot }, // Slot 1
+                        { left: 0, top: 0, width: W, height: hTop }, // Slot 2 (Top Banner)
+                        { left: wThird1 + gap, top: topBot, width: wThird2, height: hBot }, // Slot 3
+                        { left: wThird1 + gap + wThird2 + gap, top: topBot, width: wThird3, height: hBot }, // Slot 4
+                        { left: wHalf + gap, top: topMid, width: W - wHalf - gap, height: hMid } // Slot 5
+                    ];
+
+                    slots.forEach((slot, i) => {
+                        const c = coords[i];
+                        slot.style.left = `${c.left}px`;
+                        slot.style.top = `${c.top}px`;
+                        slot.style.width = `${c.width}px`;
+                        slot.style.height = `${c.height}px`;
+                    });
+                    return;
+                }
+
+                // Desktop / Tablet Composition (Reference Grid)
+                const W1 = Math.round((W - 2 * gap) * 0.31);
+                const W2 = Math.round((W - 2 * gap) * 0.38);
+                const W3 = W - 2 * gap - W1 - W2;
+
+                const H_top = Math.round((H - gap) * 0.36);
+                const H_rem = H - gap - H_top;
+                const H_mid1 = Math.round((H_rem - gap) / 2);
+                const H_mid2 = H_rem - gap - H_mid1;
+
+                const H_leftTop = H_top + gap + H_mid1;
+                const H_leftBot = H_mid2;
+
+                const coords = [
+                    // Slot 0: Left Column Top (Tall Portrait)
+                    { left: 0, top: 0, width: W1, height: H_leftTop },
+                    // Slot 1: Left Column Bottom (Landscape)
+                    { left: 0, top: H_leftTop + gap, width: W1, height: H_leftBot },
+                    // Slot 2: Top Wide Banner across Columns 2 & 3
+                    { left: W1 + gap, top: 0, width: W2 + gap + W3, height: H_top },
+                    // Slot 3: Column 2 Middle
+                    { left: W1 + gap, top: H_top + gap, width: W2, height: H_mid1 },
+                    // Slot 4: Column 2 Bottom
+                    { left: W1 + gap, top: H_top + gap + H_mid1 + gap, width: W2, height: H_mid2 },
+                    // Slot 5: Column 3 Middle to Bottom (Tall Portrait)
+                    { left: W1 + gap + W2 + gap, top: H_top + gap, width: W3, height: H_rem }
+                ];
+
+                slots.forEach((slot, i) => {
+                    const c = coords[i];
+                    slot.style.left = `${c.left}px`;
+                    slot.style.top = `${c.top}px`;
+                    slot.style.width = `${c.width}px`;
+                    slot.style.height = `${c.height}px`;
+                });
+            }
+
+            // ==========================================
+            // Custom Directional Staggered Slide (Matching User's Red Arrows)
+            // Slot 0 (Left top tall): DOWN (↓)
+            // Slot 1 (Left bot landscape): LEFT (←)
+            // Slot 2 (Top wide banner): RIGHT (→)
+            // Slot 3 (Center mid landscape): LEFT (←)
+            // Slot 4 (Center bot landscape): RIGHT (→)
+            // Slot 5 (Right tall portrait): UP (↑)
+            //
+            // Phase 1 (Exit / Khali): Photos slide OUT along each slot's red arrow -> slots become EMPTY
+            // Pause: A moment where slots are empty (kali hoye jabe)
+            // Phase 2 (Enter / Abar asbe): New photos slide IN along each slot's red arrow -> settle in place
+            // ==========================================
+            function transitionToRotation(newIndex) {
+                if (isAnimating) return;
+                isAnimating = true;
+
+                const targetPermutation = rotations[newIndex % rotations.length];
+
+                // Red arrow vector configuration for each slot:
+                const slotDirections = [
+                    // Slot 0 (Left top tall): DOWN (↓)
+                    {
+                        dir: 'down',
+                        exitTransform: 'translateY(105%)',
+                        enterStartTransform: 'translateY(-105%)',
+                        shineAxis: 'vertical',
+                        shineStart: '0%',
+                        shineEnd: '100%'
+                    },
+                    // Slot 1 (Left bot landscape): LEFT (←)
+                    {
+                        dir: 'left',
+                        exitTransform: 'translateX(-105%)',
+                        enterStartTransform: 'translateX(105%)',
+                        shineAxis: 'horizontal',
+                        shineStart: '100%',
+                        shineEnd: '0%'
+                    },
+                    // Slot 2 (Top wide banner): RIGHT (→)
+                    {
+                        dir: 'right',
+                        exitTransform: 'translateX(105%)',
+                        enterStartTransform: 'translateX(-105%)',
+                        shineAxis: 'horizontal',
+                        shineStart: '0%',
+                        shineEnd: '100%'
+                    },
+                    // Slot 3 (Center mid landscape): LEFT (←)
+                    {
+                        dir: 'left',
+                        exitTransform: 'translateX(-105%)',
+                        enterStartTransform: 'translateX(105%)',
+                        shineAxis: 'horizontal',
+                        shineStart: '100%',
+                        shineEnd: '0%'
+                    },
+                    // Slot 4 (Center bot landscape): RIGHT (→)
+                    {
+                        dir: 'right',
+                        exitTransform: 'translateX(105%)',
+                        enterStartTransform: 'translateX(-105%)',
+                        shineAxis: 'horizontal',
+                        shineStart: '0%',
+                        shineEnd: '100%'
+                    },
+                    // Slot 5 (Right tall portrait): UP (↑)
+                    {
+                        dir: 'up',
+                        exitTransform: 'translateY(-105%)',
+                        enterStartTransform: 'translateY(105%)',
+                        shineAxis: 'vertical',
+                        shineStart: '100%',
+                        shineEnd: '0%'
+                    }
+                ];
+
+                // Staggered order from left to right:
+                // Slot 0 (Left top) -> Slot 1 (Left bot) -> Slot 3 (Center mid) -> Slot 4 (Center bot) -> Slot 2 (Top banner) -> Slot 5 (Right tall)
+                const exitDelays = [
+                    0,     // Slot 0 (Left top)
+                    100,   // Slot 1 (Left bot)
+                    420,   // Slot 2 (Top banner spanning center & right)
+                    200,   // Slot 3 (Center mid)
+                    300,   // Slot 4 (Center bot)
+                    540    // Slot 5 (Right tall)
+                ];
+
+                const EXIT_DURATION = 420;
+                const EMPTY_PAUSE = 160;
+                const ENTER_DURATION = 450;
+
+                // Base start time for entrance wave (after the last exiting card has fully cleared out)
+                const enterBaseTime = Math.max(...exitDelays) + EXIT_DURATION + EMPTY_PAUSE;
+
+                const enterDelays = [
+                    enterBaseTime + 0,     // Slot 0 (Left top)
+                    enterBaseTime + 100,   // Slot 1 (Left bot)
+                    enterBaseTime + 420,   // Slot 2 (Top banner)
+                    enterBaseTime + 200,   // Slot 3 (Center mid)
+                    enterBaseTime + 300,   // Slot 4 (Center bot)
+                    enterBaseTime + 540    // Slot 5 (Right tall - finishes last!)
+                ];
+
+                // PHASE 1: Slide OUT along each slot's red arrow direction (Leaving each slot EMPTY / khali)
+                slots.forEach((slot, idx) => {
+                    const delay = exitDelays[idx];
+                    const dir = slotDirections[idx];
+                    const currentImg = slot.querySelector('.current-img');
+
+                    setTimeout(() => {
+                        // Keep opacity solid during physical slide out
+                        currentImg.style.transition = `transform ${EXIT_DURATION}ms cubic-bezier(0.35, 0, 0.65, 1)`;
+                        currentImg.style.transform = dir.exitTransform;
+
+                        // After image has completely slid out of the slot boundaries, hide it
+                        setTimeout(() => {
+                            currentImg.style.opacity = '0';
+                        }, EXIT_DURATION);
+                    }, delay);
+                });
+
+                // PHASE 2: Slide IN along each slot's red arrow direction (than abar asbe)
+                slots.forEach((slot, idx) => {
+                    const delay = enterDelays[idx];
+                    const dir = slotDirections[idx];
+                    const nextSrc = imageSources[targetPermutation[idx]];
+                    const currentImg = slot.querySelector('.current-img');
+                    const nextImg = slot.querySelector('.next-img');
+                    const shine = slot.querySelector('.wipe-shine');
+
+                    setTimeout(() => {
+                        nextImg.src = nextSrc;
+                        nextImg.style.transition = 'none';
+                        nextImg.style.transform = dir.enterStartTransform;
+                        nextImg.style.opacity = '1';
+
+                        if (shine) {
+                            shine.style.transition = 'none';
+                            if (dir.shineAxis === 'horizontal') {
+                                shine.style.top = '0';
+                                shine.style.bottom = '0';
+                                shine.style.left = dir.shineStart;
+                                shine.style.right = 'auto';
+                                shine.style.width = '32px';
+                                shine.style.height = '100%';
+                                shine.style.background = 'linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent)';
+                                shine.style.transform = 'translateX(-50%)';
+                            } else {
+                                shine.style.left = '0';
+                                shine.style.right = '0';
+                                shine.style.top = dir.shineStart;
+                                shine.style.bottom = 'auto';
+                                shine.style.width = '100%';
+                                shine.style.height = '32px';
+                                shine.style.background = 'linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.65), transparent)';
+                                shine.style.transform = 'translateY(-50%)';
+                            }
+                            shine.style.opacity = '0.75';
+                        }
+
+                        // Force browser reflow
+                        void nextImg.offsetWidth;
+
+                        // Slide IN to rest position
+                        nextImg.style.transition = `transform ${ENTER_DURATION}ms cubic-bezier(0.16, 1, 0.3, 1)`;
+                        nextImg.style.transform = 'translate(0, 0)';
+
+                        if (shine) {
+                            if (dir.shineAxis === 'horizontal') {
+                                shine.style.transition = `left ${ENTER_DURATION}ms cubic-bezier(0.16, 1, 0.3, 1), opacity 150ms ease ${ENTER_DURATION - 120}ms`;
+                                shine.style.left = dir.shineEnd;
+                            } else {
+                                shine.style.transition = `top ${ENTER_DURATION}ms cubic-bezier(0.16, 1, 0.3, 1), opacity 150ms ease ${ENTER_DURATION - 120}ms`;
+                                shine.style.top = dir.shineEnd;
+                            }
+                            shine.style.opacity = '0';
+                        }
+
+                        // When slide-in finishes, hand off seamlessly to currentImg
+                        setTimeout(() => {
+                            currentImg.src = nextSrc;
+                            currentImg.style.transition = 'none';
+                            currentImg.style.transform = 'translate(0, 0)';
+                            currentImg.style.opacity = '1';
+
+                            nextImg.style.transition = 'none';
+                            nextImg.style.transform = dir.enterStartTransform;
+                            nextImg.style.opacity = '0';
+                        }, ENTER_DURATION + 40);
+                    }, delay);
+                });
+
+                // Update navigation pills
+                currentRotationIndex = newIndex;
+                pills.forEach((pill, idx) => {
+                    if (idx === (currentRotationIndex % rotations.length)) {
+                        pill.className = 'gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-gradient-to-r from-[#F28C28] to-[#F47C7C] w-10 shadow-sm';
+                    } else {
+                        pill.className = 'gallery-nav-pill h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#A78BFA]/50 w-3';
+                    }
+                });
+
+                // Allow next animation cycle after the wave completely finishes
+                const totalCycleTime = Math.max(...enterDelays) + ENTER_DURATION + 100;
+                setTimeout(() => {
+                    isAnimating = false;
+                }, totalCycleTime);
+            }
+
+            function nextRotation() {
+                transitionToRotation((currentRotationIndex + 1) % rotations.length);
+            }
+
+            function scheduleNext() {
+                clearInterval(timer);
+                timer = setInterval(() => {
+                    if (!isPaused && !isAnimating) {
+                        nextRotation();
+                    }
+                }, 5400);
+            }
+
+            // Pause on hover & touch
+            wrapper.addEventListener('mouseenter', () => { isPaused = true; });
+            wrapper.addEventListener('mouseleave', () => { isPaused = false; });
+            wrapper.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
+            wrapper.addEventListener('touchend', () => { isPaused = false; }, { passive: true });
+
+            // Pills click
+            pills.forEach((pill) => {
+                pill.addEventListener('click', () => {
+                    const rotIdx = parseInt(pill.getAttribute('data-rotation'), 10);
+                    if (!isNaN(rotIdx) && rotIdx !== currentRotationIndex) {
+                        transitionToRotation(rotIdx);
+                        scheduleNext();
+                    }
+                });
+            });
+
+            // Lightbox integration on slot click
+            const lightboxModal = document.getElementById('lightbox-modal');
+            const lightboxImg = document.getElementById('lightbox-img');
+            if (lightboxModal && lightboxImg) {
+                slots.forEach(slot => {
+                    slot.addEventListener('click', () => {
+                        const activeImg = slot.querySelector('.current-img');
+                        if (activeImg && activeImg.src) {
+                            lightboxImg.setAttribute('src', activeImg.src);
+                            lightboxModal.classList.remove('hidden');
+                            setTimeout(() => {
+                                lightboxImg.classList.remove('scale-95');
+                                lightboxImg.classList.add('scale-100');
+                            }, 10);
+                        }
+                    });
+                });
+            }
+
+            // Initial render
+            layoutSlots();
+            requestAnimationFrame(layoutSlots);
+            setTimeout(layoutSlots, 60);
+            setTimeout(layoutSlots, 250);
+            window.addEventListener('load', layoutSlots);
+            window.addEventListener('resize', layoutSlots);
+
+            scheduleNext();
+        })();
+        document.addEventListener("DOMContentLoaded", function () {
+            const paragraphs = document.querySelectorAll('p');
+            paragraphs.forEach(p => {
+                // "。"の後に<br>が続いていなければ<br>を挿入する
+                p.innerHTML = p.innerHTML.replace(/。(?!<br[^>]*>)/g, '。<br>');
+            });
+
+            // 縦書きラベルの1文字ずつアニメーション用のスパン分割
+            const verticalLabels = document.querySelectorAll('.vertical-side-label');
+            verticalLabels.forEach(label => {
+                const text = label.textContent.trim();
+                label.textContent = '';
+                [...text].forEach((char, index) => {
+                    const span = document.createElement('span');
+                    span.textContent = char;
+                    // delayを0.15sずつ増やす
+                    span.style.transitionDelay = `${index * 0.15}s`;
+                    label.appendChild(span);
+                });
+            });
+
+            // Reusable Slider Controller for FV and About (3-Image Carousel)
+            function initInteractiveSlider({ containerId, slideClass, dotClass, prevBtnId, nextBtnId, intervalTime = 4500 }) {
+                const container = document.getElementById(containerId);
+                if (!container) return;
+
+                const slides = container.querySelectorAll(`.${slideClass}`);
+                const dots = container.querySelectorAll(`.${dotClass}`);
+                const prevBtn = document.getElementById(prevBtnId);
+                const nextBtn = document.getElementById(nextBtnId);
+
+                if (!slides.length) return;
+
+                let currentIndex = 0;
+                let timer = null;
+                let isPaused = false;
+
+                function showSlide(index) {
+                    currentIndex = (index + slides.length) % slides.length;
+
+                    slides.forEach((slide, idx) => {
+                        if (idx === currentIndex) {
+                            slide.classList.remove('opacity-0', 'pointer-events-none');
+                            slide.classList.add('opacity-100', 'pointer-events-auto', 'z-10');
+                        } else {
+                            slide.classList.remove('opacity-100', 'pointer-events-auto', 'z-10');
+                            slide.classList.add('opacity-0', 'pointer-events-none', 'z-0');
+                        }
+                    });
+
+                    dots.forEach((dot, idx) => {
+                        if (idx === currentIndex) {
+                            dot.className = `${dotClass} h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#FF5C5C] w-8 shadow-sm`;
+                        } else {
+                            dot.className = `${dotClass} h-2.5 rounded-full transition-all duration-500 cursor-pointer bg-[#E9E9E9] hover:bg-[#FF5C5C]/50 w-2.5`;
+                        }
+                    });
+                }
+
+                function nextSlide() {
+                    showSlide(currentIndex + 1);
+                }
+
+                function prevSlide() {
+                    showSlide(currentIndex - 1);
+                }
+
+                function startTimer() {
+                    clearInterval(timer);
+                    timer = setInterval(() => {
+                        if (!isPaused) nextSlide();
+                    }, intervalTime);
+                }
+
+                // Dot navigation
+                dots.forEach(dot => {
+                    dot.addEventListener('click', () => {
+                        const idx = parseInt(dot.getAttribute('data-index'), 10);
+                        if (!isNaN(idx)) {
+                            showSlide(idx);
+                            startTimer();
+                        }
+                    });
+                });
+
+                // Arrow navigation
+                if (prevBtn) {
+                    prevBtn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        prevSlide();
+                        startTimer();
+                    });
+                }
+                if (nextBtn) {
+                    nextBtn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        nextSlide();
+                        startTimer();
+                    });
+                }
+
+                // Pause on hover
+                container.addEventListener('mouseenter', () => { isPaused = true; });
+                container.addEventListener('mouseleave', () => { isPaused = false; });
+
+                // Touch swipe support
+                let touchStartX = 0;
+                let touchEndX = 0;
+                container.addEventListener('touchstart', (e) => {
+                    isPaused = true;
+                    touchStartX = e.changedTouches[0].screenX;
+                }, { passive: true });
+                container.addEventListener('touchend', (e) => {
+                    isPaused = false;
+                    touchEndX = e.changedTouches[0].screenX;
+                    if (touchStartX - touchEndX > 40) {
+                        nextSlide();
+                        startTimer();
+                    } else if (touchEndX - touchStartX > 40) {
+                        prevSlide();
+                        startTimer();
+                    }
+                }, { passive: true });
+
+                // Start
+                showSlide(0);
+                startTimer();
+            }
+
+            // Initialize FV and About Sliders
+            initInteractiveSlider({
+                containerId: 'fv-slider-container',
+                slideClass: 'fv-slide',
+                dotClass: 'fv-dot',
+                prevBtnId: 'fv-prev-btn',
+                nextBtnId: 'fv-next-btn',
+                intervalTime: 4200
+            });
+
+            initInteractiveSlider({
+                containerId: 'about-slider-container',
+                slideClass: 'about-slide',
+                dotClass: 'about-dot',
+                prevBtnId: 'about-prev-btn',
+                nextBtnId: 'about-next-btn',
+                intervalTime: 4600
+            });
+
+            // Mobile CTA visibility based on Hero visibility
+            const heroSection = document.getElementById('hero');
+            const mobileCta = document.getElementById('mobile-cta');
+            if (heroSection && mobileCta) {
+                const ctaObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            mobileCta.classList.add('translate-y-[150%]');
+                        } else {
+                            mobileCta.classList.remove('translate-y-[150%]');
+                        }
+                    });
+                }, { threshold: 0.1 });
+                ctaObserver.observe(heroSection);
+            }
+        });
+    </script>
+</body>
+
+</html>

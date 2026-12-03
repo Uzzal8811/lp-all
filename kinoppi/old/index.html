@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>グループホーム キノッピの家 下町 | 障がい者グループホーム</title>
+    <meta name="description" content="パステルピンク系の上品でナチュラルな空間。茨城県龍ケ崎市の障がい者グループホーム「キノッピの家 下町」の求人・サービス紹介ページです。">
+
+    <!-- Open Graph Protocol -->
+    <meta property="og:title" content="グループホーム キノッピの家 下町">
+    <meta property="og:description" content="パステルピンク系の上品でナチュラルな空間。茨城県龍ケ崎市の障がい者グループホーム「キノッピの家 下町」の求人・サービス紹介ページです。">
+    <meta property="og:image" content="https://kinoppi.happytry.website/img/eye.png">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://kinoppi.happytry.website/img/favi.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#f7f4ef', // Cream Background from FV
+                        'accent': '#a1311b',  // Red-Brown from Header Nav
+                        'gold': '#e4b46c',    // Gold from Header Button
+                        'brown': '#4a3728',   // Dark Brown for text
+                    },
+                    spacing: {
+                        'pc-section': '120px',
+                        'sp-section': '80px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="text-brown leading-[1.8] tracking-[0.05em] bg-white font-['Noto_Sans_JP']">
+
+    <!-- Header -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-accent shadow-lg">
+        <div class="container mx-auto px-4 flex justify-between items-center max-w-7xl">
+            <!-- Logo Section -->
+            <div class="header-logo py-4">
+                <a href="#">
+                    <img src="img/キノLogo.png" alt="キノッピの家" class="h-10 md:h-12 w-auto object-contain">
+                </a>
+            </div>
+
+            <!-- Navigation Bar (Matching Brown from Image) -->
+            <div class="hidden lg:flex items-center gap-4">
+                <nav>
+                    <ul class="flex font-medium text-white">
+                        <li><a href="#about" class="px-4 py-6 hover:bg-white/10 transition block text-sm">キノッピの家について</a>
+                        </li>
+                        <li><a href="#service" class="px-4 py-6 hover:bg-white/10 transition block text-sm">4つの特徴</a>
+                        </li>
+                        <li><a href="#tv" class="px-4 py-6 hover:bg-white/10 transition block text-sm">募集要項</a></li>
+                        <li><a href="#message" class="px-4 py-6 hover:bg-white/10 transition block text-sm">Massage</a>
+                        </li>
+                        <li><a href="#access" class="px-4 py-6 hover:bg-white/10 transition block text-sm">Access</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header-cta flex gap-2 ml-4">
+                    <a href="https://kinoppi.co.jp/" target="_blank"
+                        class="bg-white text-brown px-4 py-3 font-bold hover:bg-gray-100 transition shadow-sm flex items-center gap-2 text-sm">
+                        WEBサイト <span class="text-xs">＞</span>
+                    </a>
+                    <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank"
+                        class="bg-gold text-white px-6 py-3 font-bold hover:brightness-105 transition shadow-sm flex items-center gap-2 text-sm">
+                        応募はコチラ <span class="text-xs">＞</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- SP Mobile Menu Button Overlay -->
+            <div class="lg:hidden flex items-center">
+                <button id="menu-trigger" class="flex flex-col justify-between w-8 h-6 relative z-[60]">
+                    <span class="w-full h-[2px] bg-white transition-transform origin-left"></span>
+                    <span class="w-full h-[2px] bg-white transition-opacity"></span>
+                    <span class="w-full h-[2px] bg-white transition-transform origin-left"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SP Navigation Overlay -->
+    <nav id="sp-nav"
+        class="fixed inset-0 bg-primary z-[55] flex flex-col items-center justify-center translate-x-full transition-transform duration-500">
+        <button id="menu-close" class="absolute top-6 right-6 font-bold flex items-center gap-2 text-accent">
+            <span class="text-2xl">×</span> 閉じる
+        </button>
+        <ul class="text-center space-y-8 text-xl font-bold">
+            <li><a href="#about" class="sp-link">キノッピの家について</a></li>
+            <li><a href="#service" class="sp-link">4つの特徴</a></li>
+            <li><a href="#tv" class="sp-link">募集要項</a></li>
+            <li><a href="#message" class="sp-link">Massage</a></li>
+            <li><a href="https://line.me/R/ti/p/%40529qxbra" target="_blank"
+                    class="sp-link bg-gold text-white px-8 py-4 inline-block">応募はコチラ</a></li>
+        </ul>
+    </nav>
+
+    <main class="pt-[72px] md:pt-0">
+        <!-- FV Section -->
+        <section id="fv" class="relative overflow-hidden w-full h-auto">
+            <div class="swiper fv-swiper h-auto">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide h-auto">
+                        <picture>
+                            <source srcset="img/SPFV.png" media="(max-width: 767px)">
+                            <img src="img/FV3.png" alt="Main Visual 1" class="w-full h-auto vertical-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 2 (Duplicate for effect) -->
+                    <div class="swiper-slide h-auto">
+                        <picture>
+                            <source srcset="img/SPFV.png" media="(max-width: 767px)">
+                            <img src="img/FV3.png" alt="Main Visual 2" class="w-full h-auto vertical-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="pt-12 md:pt-20 mb-10 md:mb-16">
+            <div class="max-w-7xl mx-auto shadow-none">
+                <div class="relative cta-shadow">
+                    <div class="cta-inner-crop">
+                        <picture>
+                            <source srcset="img/CTAsp.png" media="(max-width: 767px)">
+                            <img src="img/CTApc.png" alt="お問い合わせ" class="w-full h-auto block">
+                        </picture>
+                    </div>
+
+                    <!-- Clickable Areas (PC) -->
+                    <div class="hidden md:flex absolute inset-0">
+                        <div class="w-[40%] h-full"></div> <!-- Logo area -->
+                        <a href="tel:05054489654" class="w-[30%] h-full" title="電話で問い合わせ"></a>
+                        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank" class="w-[30%] h-full"
+                            title="LINEから問い合わせ"></a>
+                    </div>
+
+                    <!-- Clickable Areas (SP) -->
+                    <div class="flex md:hidden flex-col absolute inset-0">
+                        <div class="h-[50%] w-full"></div> <!-- Logo/Top area -->
+                        <a href="tel:05054489654" class="h-[25%] w-full" title="電話で問い合わせ"></a>
+                        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank" class="h-[25%] w-full"
+                            title="LINEから問い合わせ"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container mx-auto px-4 pt-2 md:pt-4 mb-sp-section md:mb-pc-section max-w-7xl">
+            <div class="section-heading mb-12 md:mb-16 flex justify-center">
+                <img src="img/about.png" alt="キノッピの家について" class="w-full max-w-2xl h-auto">
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <h3
+                        class="text-[20pt] font-bold mb-8 leading-[2.0] text-center md:text-left font-['Shippori_Mincho']">
+                        未経験・週1日・70歳以上も歓迎。<br>
+                        日常に寄り添う、やさしい職場です。
+                    </h3>
+                    <div class="text-brown text-center md:text-left text-[16pt] leading-loose">
+                        キノッピの家は、<br class="md:hidden">あなたの生活に合ったペースで働ける職場です。<br>
+                        行うのは、<br class="md:hidden">軽度の障がいのある方への生活サポート。<br>
+                        <br>
+                        家事の延長のような関わりが中心で、<br class="md:hidden">資格や経験は必要ありません。<br>
+                        必要なのは「人にやさしくしたい」という気持ちだけ。<br>
+                        <br>
+                        あなたらしい働き方を、<br class="md:hidden">ここから始めてみませんか。
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <div class="img-box w-full md:scale-125 md:translate-x-10">
+                        <img src="img/About2.png" alt="Staff" class="w-full h-auto object-contain">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Service Section -->
+        <section id="service" class="container mx-auto px-4 mb-sp-section md:mb-pc-section max-w-7xl">
+            <div class="section-heading mb-16 md:mb-24 flex justify-center">
+                <img src="img/Features.png" alt="4つの特徴" class="w-full max-w-2xl h-auto">
+            </div>
+
+            <div class="space-y-12 md:space-y-20">
+                <!-- Point 1 -->
+                <div class="flex flex-col md:flex-row items-start gap-12 md:gap-24 relative">
+                    <div class="w-full md:w-1/2">
+                        <div class="service-img overflow-hidden">
+                            <img src="img/OJT.jpg" alt="Point 1"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 pt-4 relative">
+                        <span
+                            class="text-[120px] font-['Shippori_Mincho'] text-[#E3B76B] font-bold block leading-none mb-2 ml-4">01</span>
+                        <h3 class="text-[24pt] font-bold mb-6 border-l-4 border-accent pl-4 font-['Shippori_Mincho']">
+                            未経験から安心スタート</h3>
+                        <p class="text-gray-600 leading-loose text-[16pt]">
+                            基本的な家事ができればOK。<br class="md:hidden">身体介護はほぼなく、40〜70代の未経験スタッフも多数活躍しています。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="flex flex-col md:flex-row-reverse items-start gap-12 md:gap-24 relative">
+                    <div class="w-full md:w-1/2">
+                        <div class="service-img overflow-hidden">
+                            <img src="img/スキマ時間.jpg" alt="Point 2"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 pt-4 relative">
+                        <span
+                            class="text-[120px] font-['Shippori_Mincho'] text-[#E3B76B] font-bold block leading-none mb-2 ml-4">02</span>
+                        <h3 class="text-[24pt] font-bold mb-6 border-l-4 border-accent pl-4 font-['Shippori_Mincho']">
+                            スキマ時間を活かせる柔軟シフト
+                        </h3>
+                        <p class="text-gray-600 leading-loose text-[16pt]">
+                            週1日・1日2時間〜OK。<br class="md:hidden">実働6時間のショート夜勤や高日給シフトなど、Wワークにも最適です。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="flex flex-col md:flex-row items-start gap-12 md:gap-24 relative">
+                    <div class="w-full md:w-1/2">
+                        <div class="service-img overflow-hidden">
+                            <img src="img/安心スタート.jpg" alt="Point 3"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 pt-4 relative">
+                        <span
+                            class="text-[120px] font-['Shippori_Mincho'] text-[#E3B76B] font-bold block leading-none mb-2 ml-4">03</span>
+                        <h3 class="text-[24pt] font-bold mb-6 border-l-4 border-accent pl-4 font-['Shippori_Mincho']">
+                            働きながら学べる研修制度</h3>
+                        <p class="text-gray-600 leading-loose text-[16pt]">
+                            OJT＋15分動画研修が受け放題。<br class="md:hidden">未経験でも段階的に学べ、資格取得支援もあります。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 4 -->
+                <div class="flex flex-col md:flex-row-reverse items-start gap-12 md:gap-24 relative">
+                    <div class="w-full md:w-1/2">
+                        <div class="service-img overflow-hidden">
+                            <img src="img/子連れ.jpg" alt="Point 4"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 pt-4 relative">
+                        <span
+                            class="text-[120px] font-['Shippori_Mincho'] text-[#E3B76B] font-bold block leading-none mb-2 ml-4">04</span>
+                        <h3 class="text-[24pt] font-bold mb-6 border-l-4 border-accent pl-4 font-['Shippori_Mincho']">
+                            自由で続けやすい職場環境</h3>
+                        <p class="text-gray-600 leading-loose text-[16pt]">
+                            ワークライフバランス重視。<br class="md:hidden">完全シフト制・残業ほぼなし。<br class="md:hidden">有給あり。<br
+                                class="md:hidden">服装・髪型自由、ペット・子連れ通勤も可能です。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recruitment/TV Section -->
+        <section id="tv" class="container mx-auto px-4 mb-sp-section md:mb-pc-section max-w-7xl">
+            <div class="section-heading mb-16 md:mb-24 flex justify-center">
+                <img src="img/Application.png" alt="募集要項" class="w-full max-w-2xl h-auto">
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-16">
+                <div class="w-full md:w-1/2">
+                    <img src="img/img_staff.jpg" alt="Recruitment" class="w-full h-auto object-cover sticky top-24">
+                </div>
+                <div class="w-full md:w-1/2 space-y-12">
+                    <div class="space-y-8">
+                        <div>
+                            <dt class="font-bold border-b border-accent pb-2 mb-4 font-['Shippori_Mincho'] text-[20pt]">
+                                給与</dt>
+                            <dd class="text-[16pt] leading-[20pt]">
+                                正職員：月給268,000円〜400,000円<br>
+                                <span class="text-sm text-gray-500">※試用期間3ヵ月（条件変更なし）、交通費別途支給（月額上限3万円）</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold border-b border-accent pb-2 mb-4 font-['Shippori_Mincho'] text-[20pt]">
+                                待遇・福利厚生</dt>
+                            <ul class="list-disc list-inside space-y-2 text-[16pt] leading-[20pt]">
+                                <li>社会保険完備（雇用、労災、健康、厚生年金）</li>
+                                <li>昇給あり</li>
+                                <li>マイカー・バイク・自転車通勤可（駐車場無料）</li>
+                                <li>服装・髪型自由</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <dt class="font-bold border-b border-accent pb-2 mb-4 font-['Shippori_Mincho'] text-[20pt]">
+                                勤務時間</dt>
+                            <dd class="text-[16pt] leading-[20pt]">
+                                ① 07:00～16:00 / ② 09:00～18:00 / ③ 11:00～20:00<br>
+                                <span class="text-sm text-gray-500">実働8時間（休憩60分）、シフト制（月1回提出）</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold border-b border-accent pb-2 mb-4 font-['Shippori_Mincho'] text-[20pt]">
+                                応募要件</dt>
+                            <dd class="text-[16pt] leading-[20pt]">
+                                <p class="mb-4">【必須】サビ管 もしくは 児発管 の資格をお持ちの方</p>
+                                <p class="text-sm">資格をお持ちでない場合は、相談支援従事者初任者研修 ＋ サビ管研修 の修了証が必要です。</p>
+                                <p class="mt-4 text-accent font-bold">★ 40代〜60代・シニア層も元気に活躍中です！</p>
+                            </dd>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="mb-sp-section md:mb-pc-section">
+            <div class="max-w-7xl mx-auto">
+                <div class="relative cta-shadow">
+                    <div class="cta-inner-crop">
+                        <picture>
+                            <source srcset="img/CTAsp.png" media="(max-width: 767px)">
+                            <img src="img/CTApc.png" alt="お問い合わせ" class="w-full h-auto block">
+                        </picture>
+                    </div>
+
+                    <!-- Clickable Areas (PC) -->
+                    <div class="hidden md:flex absolute inset-0">
+                        <div class="w-[40%] h-full"></div> <!-- Logo area -->
+                        <a href="tel:05054489654" class="w-[30%] h-full" title="電話で問い合わせ"></a>
+                        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank" class="w-[30%] h-full"
+                            title="LINEから問い合わせ"></a>
+                    </div>
+
+                    <!-- Clickable Areas (SP) -->
+                    <div class="flex md:hidden flex-col absolute inset-0">
+                        <div class="h-[50%] w-full"></div> <!-- Logo/Top area -->
+                        <a href="tel:05054489654" class="h-[25%] w-full" title="電話で問い合わせ"></a>
+                        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank" class="h-[25%] w-full"
+                            title="LINEから問い合わせ"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Message Section -->
+        <section id="message" class="container mx-auto px-4 mb-sp-section md:mb-pc-section max-w-7xl">
+            <div class="section-heading mb-16 md:mb-24 flex justify-center">
+                <img src="img/Message.png" alt="Message" class="w-full max-w-2xl h-auto">
+            </div>
+
+            <div class="flex flex-col items-center">
+                <!-- Image moved below Message image (heading) -->
+                <div class="flex justify-center mb-12 opacity-80">
+                    <img src="img/手と手.png" alt="" class="w-full max-w-xl h-auto">
+                </div>
+                <div class="w-full max-w-4xl">
+                    <h3 class="text-[24pt] font-bold mb-8 font-['Shippori_Mincho'] text-center">障がいのある人も、ない人も、<br
+                            class="md:hidden"><br class="hidden md:block">同じように安心して暮らせる社会を。</h3>
+                    <div class="space-y-6 text-gray-700 leading-loose text-[16pt] text-center">
+                        <p>特別な資格や経験がなくても大丈夫。<br class="md:hidden">あなたが持っている「やさしさ」を、ここで誰かの支えとして活かしていただけたら嬉しいです。</p>
+                        <p>私たちと一緒に、<br class="md:hidden">あたたかな暮らしを支えていきませんか。</p>
+                    </div>
+                    <div class="mt-12 text-center">
+                        <p class="font-['Shippori_Mincho'] font-normal text-lg">KINOPPI株式会社 代表取締役社長</p>
+                        <p class="font-['Shippori_Mincho'] font-normal text-md mt-1">サービス管理責任者　介護支援専門員　介護福祉士</p>
+                        <p class="font-['Shippori_Mincho'] font-bold text-3xl mt-4 tracking-widest">紀 真美</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access / Contact Section -->
+        <section id="access" class="container mx-auto px-4 mb-sp-section md:mb-pc-section max-w-7xl">
+            <div class="bg-primary/20 p-8 md:p-16">
+                <!-- Centered Logo Above -->
+                <div class="flex justify-center mb-12 md:mb-16">
+                    <img src="img/キノLogo2.png" alt="キノッピの家 ロゴ" class="h-36 md:h-48 w-auto object-contain">
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="w-full md:w-1/2">
+                        <h2
+                            class="text-2xl font-bold mb-8 pb-4 border-b-2 border-accent inline-block font-['Shippori_Mincho']">
+                            Access</h2>
+                        <dl class="space-y-6 text-[16pt]">
+                            <div class="flex flex-col sm:flex-row sm:gap-4 border-b border-brown/10 pb-4">
+                                <dt class="font-bold w-32 shrink-0">店舗名</dt>
+                                <dd>グループホーム キノッピの家 下町</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:gap-4 border-b border-brown/10 pb-4">
+                                <dt class="font-bold w-32 shrink-0">住所</dt>
+                                <dd>〒301-0824 茨城県龍ケ崎市下町２９６０−１</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:gap-4 border-b border-brown/10 pb-4">
+                                <dt class="font-bold w-32 shrink-0">電話番号</dt>
+                                <dd><a href="tel:050-5448-9654" class="hover:text-accent">050-5448-9654</a></dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:gap-4 border-b border-brown/10 pb-4">
+                                <dt class="font-bold w-32 shrink-0">営業時間</dt>
+                                <dd>9:00〜18:00</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:gap-4 items-center">
+                                <dd class="flex items-center gap-6">
+                                    <a href="https://kinoppi.co.jp/" target="_blank"
+                                        class="hover:opacity-80 transition">
+                                        <img src="img/キノLogo3.png" alt="HOME" class="h-12 w-auto">
+                                    </a>
+                                    <a href="https://www.instagram.com/" target="_blank"
+                                        class="hover:opacity-80 transition">
+                                        <img src="img/innsuta.png" alt="INSTAGRAM" class="h-10 w-auto">
+                                    </a>
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="w-full md:w-1/2 min-h-[350px]">
+                        <!-- Google Map -->
+                        <iframe class="w-full h-full min-h-[350px]"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3231.649960820869!2d140.1921169!3d35.9065878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6022651afa72ae9b%3A0x75170d9e8d5793e9!2z44Kw44Or44O844OX44Ob44O844OgIOOCreODjuODg-ODlOOBruWutiDkuIvnlLo!5e0!3m2!1sja!2sjp!4v1771921602210!5m2!1sja!2sjp"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brown text-white/80 py-16">
+        <div class="container mx-auto max-w-7xl text-center">
+            <!-- CTA Section in Footer -->
+            <div class="mb-16">
+                <div class="relative max-w-7xl mx-auto cta-shadow">
+                    <div class="cta-inner-crop">
+                        <picture>
+                            <source srcset="img/CTAsp.png" media="(max-width: 767px)">
+                            <img src="img/CTApc.png" alt="お問い合わせ" class="w-full h-auto block">
+                        </picture>
+                    </div>
+
+                    <!-- Clickable Areas (PC) -->
+                    <div class="hidden md:flex absolute inset-0">
+                        <div class="w-[40%] h-full"></div> <!-- Logo area -->
+                        <a href="tel:05054489654" class="w-[30%] h-full" title="電話で問い合わせ"></a>
+                        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank" class="w-[30%] h-full"
+                            title="LINEから問い合わせ"></a>
+                    </div>
+
+                    <!-- Clickable Areas (SP) -->
+                    <div class="flex md:hidden flex-col absolute inset-0">
+                        <div class="h-[50%] w-full"></div> <!-- Logo/Top area -->
+                        <a href="tel:05054489654" class="h-[25%] w-full" title="電話で問い合わせ"></a>
+                        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank" class="h-[25%] w-full"
+                            title="LINEから問い合わせ"></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="px-4">
+                <div class="mb-12">
+                    <p class="mt-4 font-bold text-white">グループホーム キノッピの家 下町</p>
+                </div>
+                <ul class="flex flex-wrap justify-center gap-6 mb-12 text-sm">
+                    <li><a href="#about" class="hover:text-white transition">キノッピの家について</a></li>
+                    <li><a href="#service" class="hover:text-white transition">4つの特徴</a></li>
+                    <li><a href="#tv" class="hover:text-white transition">募集要項</a></li>
+                    <li><a href="#message" class="hover:text-white transition">Message</a></li>
+                    <li><a href="#access" class="hover:text-white transition">Access</a></li>
+                </ul>
+                <p class="text-xs opacity-50">&copy; 2026 KINOPPI CO., LTD. All Rights Reserved.</p>
+            </div>
+    </footer>
+
+    <!-- Floating UI -->
+    <a href="#" id="to-top"
+        class="fixed bottom-24 right-6 w-12 h-12 bg-gold text-white flex items-center justify-center shadow-lg translate-y-20 opacity-0 transition-all z-40">
+        <span class="text-xl">↑</span>
+    </a>
+
+    <!-- SP Fixed CTA -->
+    <div
+        class="md:hidden fixed bottom-0 left-0 w-full grid grid-cols-2 z-40 bg-white shadow-[0_-5px_15px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054489654" class="flex items-center justify-center gap-2 py-4 font-bold text-accent">
+            <i class="fas fa-phone"></i> 電話する
+        </a>
+        <a href="https://line.me/R/ti/p/%40529qxbra" target="_blank"
+            class="flex items-center justify-center gap-2 py-4 font-bold bg-gold text-white">
+            <i class="fab fa-line"></i> LINE問い合わせ
+        </a>
+    </div>
+
+    <!-- Modal for Gallery -->
+    <div id="gallery-modal" class="fixed inset-0 bg-black/90 z-[100] hidden items-center justify-center p-4">
+        <button id="modal-close" class="absolute top-6 right-6 text-white text-4xl">&times;</button>
+        <img id="modal-img" src="" alt="Modal Image" class="max-w-full max-h-full object-contain">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,359 @@
+/* ============================================================
+   MENU & PRICE SECTION (Consolidated)
+   ============================================================ */
+.menu-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.menu-branch-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+@media (max-width: 767px) {
+  .menu-branch-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .menu-branch-card {
+    padding: 30px 15px;
+  }
+}
+
+.menu-branch-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(58, 53, 48, 0.05);
+  border: 1px solid var(--color-beige-mid);
+}
+
+.branch-name {
+  font-family: var(--font-jp);
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--color-gold);
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--color-beige);
+}
+
+.menu-category {
+  margin-bottom: 30px;
+}
+
+.category-title {
+  font-family: var(--font-jp);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-light);
+  margin-bottom: 15px;
+  padding-left: 10px;
+  border-left: 3px solid var(--color-gold);
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--color-beige-mid);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.item-name {
+  font-family: var(--font-jp);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.item-name small {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text-light);
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+.item-price {
+  font-family: var(--font-en);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-orange);
+  white-space: nowrap;
+}
+
+.item-price small {
+  font-family: var(--font-jp);
+  font-size: 10px;
+  font-weight: 400;
+  margin-left: 2px;
+}
+
+.menu-all-link {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.btn-more-menu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 48px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.btn-more-menu:hover {
+  background: var(--color-gold);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(197, 160, 89, 0.3);
+}
+
+.menu-notes {
+  background: var(--color-beige);
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.notes-title {
+  font-family: var(--font-jp);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: var(--color-text);
+}
+
+.notes-list {
+  font-family: var(--font-jp);
+  font-size: 13px;
+  color: var(--color-text-light);
+  list-style: none;
+  padding: 0;
+}
+
+.notes-list li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 15px;
+  line-height: 1.6;
+}
+
+.notes-list li::before {
+  content: '・';
+  position: absolute;
+  left: 0;
+}
+
+/* ============================================================
+   Q&A SECTION
+   ============================================================ */
+.qa-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.qa-item {
+  margin-bottom: 30px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(58, 53, 48, 0.03);
+  border: 1px solid var(--color-beige-mid);
+}
+
+.qa-question {
+  padding: 24px 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--color-beige);
+}
+
+.qa-icon {
+  font-family: var(--font-en);
+  font-size: 24px;
+  font-weight: 700;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.qa-question .qa-icon {
+  background: var(--color-gold);
+  color: #fff;
+}
+
+.qa-question p {
+  font-family: var(--font-jp);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.qa-answer {
+  padding: 24px 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.qa-answer .qa-icon {
+  background: var(--color-orange);
+  color: #fff;
+  font-size: 20px;
+}
+
+.qa-answer-text {
+  font-family: var(--font-jp);
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--color-text-light);
+}
+
+.qa-answer-text p+p {
+  margin-top: 15px;
+}
+
+@media (max-width: 767px) {
+
+  .qa-question,
+  .qa-answer {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .qa-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .qa-question p {
+    font-size: 15px;
+  }
+
+  .qa-answer-text {
+    font-size: 14px;
+  }
+}
+
+/* ============================================================
+   MESSAGE SECTION ADDITIONS
+   ============================================================ */
+.message-catch {
+  font-family: var(--font-jp);
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 700;
+  color: var(--color-gold);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   BLOG SECTION
+   ============================================================ */
+#blog {
+  background: #fff;
+  margin-bottom: 120px;
+  padding-bottom: 60px;
+  /* Added internal space below the button */
+}
+
+.blog-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.blog-catch {
+  font-family: var(--font-jp);
+  font-size: clamp(20px, 4vw, 32px);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.blog-text {
+  font-family: var(--font-jp);
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--color-text-light);
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.blog-text p+p {
+  margin-top: 20px;
+}
+
+.btn-blog {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 60px;
+  background: var(--color-gold);
+  color: #fff;
+  border-radius: 100px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.btn-blog:hover {
+  background: var(--color-gold);
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(197, 160, 89, 0.3);
+}
+
+@media (min-width: 768px) {
+  #blog {
+    margin-bottom: 160px;
+    padding-bottom: 100px;
+    /* Larger space on desktop */
+  }
+}
+
+/* ============================================================
+   CONTACT SECTION ADDITIONS
+   ============================================================ */
+.contact-branch-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+@media (max-width: 767px) {
+  .contact-branch-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

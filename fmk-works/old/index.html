@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>合同会社 FMK WORKS | 千葉市の住宅設備・水まわり・リフォーム専門業者</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="./img/favicon.jpg">
+    <link rel="apple-touch-icon" href="./img/favicon.jpg">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="合同会社 FMK WORKS">
+    <meta property="og:title" content="合同会社 FMK WORKS | 千葉市の住宅設備・水まわり・リフォーム専門業者">
+    <meta property="og:description" content="千葉市の住宅設備・水まわり・リフォーム専門業者">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://fmk-works.happytry.org//img/icatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://fmk-works.happytry.org//img/icatch.png">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        fmk: {
+                            blue: '#0EA5E9',       // カジュアルな明るい青 (Sky 500)
+                            green: '#10B981',      // 爽やかな緑 (Emerald 500)
+                            greenLight: '#D1FAE5', // 薄い緑
+                            blueLight: '#E0F2FE',  // 薄い青
+                            dark: '#334155',       // テキストの色
+                            light: '#F8FAFC',      // 背景の薄いグレー
+                            gray: '#64748B'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #334155;
+            background-color: #ffffff;
+        }
+
+        /* ハンバーガーアイコン */
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: #334155;
+            margin: 5px 0;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        /* セクション見出し */
+        .section-title {
+            display: inline-block;
+            position: relative;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 6px;
+            background: linear-gradient(90deg, #0EA5E9, #10B981);
+            border-radius: 3px;
+        }
+
+        .section-title-left::after {
+            left: 0;
+            transform: none;
+        }
+
+        /* 画像共通 */
+        .img-cover {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* チェックマークリスト */
+        .check-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .check-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: -2px;
+            color: #10B981;
+            font-weight: 900;
+            font-size: 1.25rem;
+        }
+
+        /* カラフル背景装飾 */
+        .colorful-blob {
+            position: absolute;
+            filter: blur(80px);
+            opacity: 0.4;
+            z-index: -1;
+            border-radius: 50%;
+        }
+
+        .line-green {
+            background-color: #06C755;
+        }
+
+        .hover\:line-green-dark:hover {
+            background-color: #05a647;
+        }
+
+        /* SP表示専用の改行など */
+        @media (min-width: 768px) {
+            .mobile-only {
+                display: none;
+            }
+        }
+
+        /* ギャラリースライダー */
+        @keyframes infiniteSlider {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .gallery-slider-wrap {
+            overflow: hidden;
+            display: flex;
+            width: 100%;
+        }
+
+        .gallery-slider {
+            display: flex;
+            width: max-content;
+            animation: infiniteSlider 30s linear infinite;
+        }
+
+        .gallery-slider:hover {
+            animation-play-state: paused;
+        }
+
+        .gallery-slide-item {
+            width: 250px;
+            height: 200px;
+            margin: 0 10px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .wow {
+            animation-duration: 1.5s !important;
+        }
+
+        @media (min-width: 768px) {
+            .gallery-slide-item {
+                width: 350px;
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased select-none" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header
+        class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <!-- ロゴ/店名 -->
+            <a href="#" class="flex items-center">
+                <img src="./img/logo.png" alt="合同会社 FMK WORKS" class="h-9 md:h-10 w-auto object-contain">
+            </a>
+
+            <!-- PC Nav -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-bold text-fmk-gray">
+                <a href="#about" class="hover:text-fmk-blue transition">当店について</a>
+                <a href="#service" class="hover:text-fmk-green transition">サービス内容</a>
+                <a href="#price" class="hover:text-fmk-blue transition">料金メニュー</a>
+                <a href="#access" class="hover:text-fmk-green transition">会社概要</a>
+
+                <div class="flex items-center gap-3 ml-4">
+                    <a href="https://fmk-works.happytry.org/jump01.html" target="_blank"
+                        class="flex items-center gap-2 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white font-bold px-5 py-2.5 rounded-full shadow-sm hover:opacity-90 transition">
+                        Instagram
+                    </a>
+                    <a href="https://fmk-works.happytry.org/jump02.html" target="_blank"
+                        class="bg-gradient-to-r from-fmk-blue to-fmk-green text-white px-6 py-2.5 rounded-full shadow-md hover:shadow-lg transition flex items-center gap-2 transform hover:-translate-y-0.5">
+                        WEBからお問い合わせ
+                    </a>
+                </div>
+            </nav>
+
+            <!-- SP Hamburger -->
+            <button id="menu-btn" class="lg:hidden hamburger focus:outline-none z-50">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- SP Menu -->
+        <div id="mobile-menu"
+            class="fixed inset-0 h-[100dvh] bg-white z-40 hidden flex-col items-center justify-start space-y-6 pt-28 pb-24 overflow-y-auto">
+            <a href="#about" class="text-xl font-bold text-fmk-dark mobile-link">当店について</a>
+            <a href="#service" class="text-xl font-bold text-fmk-dark mobile-link">サービス内容</a>
+            <a href="#price" class="text-xl font-bold text-fmk-dark mobile-link">料金メニュー</a>
+            <a href="#access" class="text-xl font-bold text-fmk-dark mobile-link">会社概要・アクセス</a>
+
+            <div class="mt-8 flex flex-col gap-4 w-full px-8">
+                <a href="https://fmk-works.happytry.org/jump01.html" target="_blank"
+                    class="bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white font-bold py-4 rounded-full text-center flex justify-center items-center gap-2 text-lg shadow-md">
+                    Instagram
+                </a>
+                <a href="https://fmk-works.happytry.org/jump02.html" target="_blank"
+                    class="bg-gradient-to-r from-fmk-blue to-fmk-green text-white font-bold py-4 rounded-full text-center shadow-md text-lg">
+                    WEBからお問い合わせ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- FV (First View) -->
+    <section
+        class="relative pt-32 pb-20 md:pt-40 md:pb-32 px-4 overflow-hidden flex items-center min-h-[95vh] md:min-h-[800px] xl:min-h-[90vh]">
+        <!-- 背景画像スライダー -->
+        <div class="absolute inset-0 z-0">
+            <div class="swiper fvSwiper w-full h-full">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="./img/fv1.jpg" alt="水回り・リフォーム1" class="w-full h-full object-cover object-center" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./img/fv2.jpg" alt="水回り・リフォーム2" class="w-full h-full object-cover object-center" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./img/fv3.jpg" alt="水回り・リフォーム3" class="w-full h-full object-cover object-center" />
+                    </div>
+                </div>
+            </div>
+            <!-- オーバーレイ: 左側を暗くしてテキストを読みやすく -->
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/60 to-gray-900/10 pointer-events-none z-10">
+            </div>
+            <!-- 全体的に少し暗くするオーバーレイ (モバイル用) -->
+            <div class="absolute inset-0 bg-gray-900/40 md:hidden pointer-events-none z-10"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto relative z-10 w-full">
+            <div class="w-full md:w-[65%] flex flex-col justify-center animate__animated animate__fadeInLeft">
+
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <span
+                        class="bg-fmk-blue text-white border-none font-black px-4 py-1.5 rounded-full text-sm shadow-md">
+                        水まわり修理 5,000円～
+                    </span>
+                    <span
+                        class="bg-fmk-green text-white border-none font-black px-4 py-1.5 rounded-full text-sm shadow-md">
+                        複数工事を一括発注
+                    </span>
+                    <span
+                        class="bg-yellow-400 text-fmk-dark border-none font-black px-4 py-1.5 rounded-full text-sm shadow-md">
+                        顧客満足度92%(当社調べ)
+                    </span>
+                </div>
+
+                <p class="text-blue-300 font-black tracking-widest mb-3 text-lg md:text-2xl drop-shadow-md">
+                    お客様のお困り事を即解決！<br>
+                </p>
+                <h2 class="text-3xl md:text-5xl lg:text-6xl font-black text-white leading-tight mb-8 drop-shadow-lg">
+                    住宅設備トラブルを<br>
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-green-400">即日対応します。</span><br>
+                </h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- FV Bottom CTA -->
+    <section class="py-10 px-4 bg-gradient-to-r from-blue-50 to-green-50 relative z-20 border-y border-blue-100">
+        <div class="max-w-6xl mx-auto flex flex-col items-center justify-center gap-6 text-center">
+            <div class="text-center">
+                <p class="font-black text-lg md:text-2xl text-fmk-dark mb-1">お困りごとがありましたら、<br>まずはご連絡下さい！<br></p>
+            </div>
+            <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 w-full">
+                <a href="tel:05054489543"
+                    class="w-full sm:w-[280px] flex items-center justify-center gap-2 bg-fmk-dark text-white font-bold px-6 py-4 rounded-xl shadow-md hover:bg-gray-800 transition transform hover:-translate-y-1 mx-auto sm:mx-0">
+                    050-5448-9543
+                </a>
+                <a href="https://fmk-works.happytry.org/jump02.html" target="_blank"
+                    class="w-full sm:w-[280px] flex items-center justify-center gap-2 bg-gradient-to-r from-fmk-blue to-fmk-blue/80 text-white font-bold px-6 py-4 rounded-xl shadow-md hover:shadow-lg transition transform hover:-translate-y-1 mx-auto sm:mx-0">
+                    WEBで問い合わせ
+                </a>
+                <a href="https://fmk-works.happytry.org/jump03.html" target="_blank"
+                    class="w-full sm:w-[280px] flex items-center justify-center gap-2 line-green text-white font-bold px-6 py-4 rounded-xl shadow-md hover:line-green-dark transition transform hover:-translate-y-1 mx-auto sm:mx-0">
+                    LINEで相談
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORRIES (おすすめの事業者様) -->
+    <section class="py-24 px-4 bg-fmk-light relative overflow-hidden">
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-12 wow animate__fadeInUp">
+                <!-- 左テキスト -->
+                <div
+                    class="w-full lg:w-[55%] bg-white py-8 px-5 md:p-10 lg:px-12 rounded-3xl shadow-sm border border-gray-100">
+                    <h3 class="text-xl md:text-3xl font-black text-fmk-dark mb-6 leading-relaxed">
+                        以下のような事業者様に<br>おすすめです。<br>
+                    </h3>
+
+                    <ul class="check-list text-fmk-dark font-bold text-base space-y-5 mb-8">
+                        <li>水漏れなどの緊急事態に<br class="mobile-only">当日駆けつけてほしい方<br></li>
+                        <li>多岐にわたる工事手配を<br class="mobile-only">一つの窓口にまとめたい方<br></li>
+                        <li>安全対策や近隣への配慮を<br class="mobile-only">徹底できる業者を探している方<br></li>
+                        <li>末永く付き合える施工パートナーを求めている方<br></li>
+                    </ul>
+
+                    <div
+                        class="bg-gradient-to-r from-fmk-blue to-fmk-green py-5 px-4 md:p-6 rounded-2xl text-white font-black text-base">
+                        これらの課題を経験豊富な職人が、<br>一貫してサポートいたします。<br>
+                    </div>
+                </div>
+
+                <!-- 右画像 -->
+                <div class="w-full lg:w-[45%]">
+                    <div class="relative">
+                        <!-- 装飾枠 -->
+                        <div
+                            class="absolute -inset-4 bg-gradient-to-r from-fmk-green to-fmk-blue rounded-3xl opacity-20 blur-lg">
+                        </div>
+                        <img src="./img/recommend.png" alt="悩んでいる様子"
+                            class="img-cover rounded-3xl shadow-lg relative z-10" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT (お店について) -->
+    <section id="about" class="py-24 px-4 bg-gradient-to-br from-blue-50 via-white to-green-50 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20 wow animate__fadeInUp">
+                <div class="w-full md:w-1/2 h-[350px] md:h-[500px]">
+                    <img src="./img/about.png" alt="職人のイメージ" class="img-cover rounded-3xl shadow-xl" />
+                </div>
+                <div class="w-full md:w-1/2">
+                    <span class="text-fmk-green font-black tracking-widest mb-2 block text-sm">ABOUT US</span>
+                    <h2
+                        class="text-2xl md:text-4xl font-black text-fmk-dark mb-6 leading-tight section-title section-title-left">
+                        千葉市の水回り・<br>リフォーム専門業者<br>
+                    </h2>
+                    <div class="space-y-6 text-fmk-gray leading-relaxed text-base md:text-lg font-medium">
+                        <p>
+                            千葉県を中心に、東京、埼玉などで住宅設備、水まわり、ガス設備、電気工事、外壁塗装などのご依頼を多種多様に承っております。<br>
+                        </p>
+                        <p class="p-6 bg-fmk-blueLight rounded-2xl border border-blue-100 text-fmk-dark font-bold">
+                            住宅、オフィス、店舗の設計施工関連事業者様、オーナー様、管理会社様を対象に、<span
+                                class="text-fmk-blue">ワンストップで対応できる専門業者です。</span><br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE (サービス内容) -->
+    <section id="service" class="py-24 px-4 bg-fmk-dark text-white relative overflow-hidden">
+        <!-- 背景装飾 -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-fmk-green/20 rounded-full blur-3xl -z-0"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-fmk-blue/20 rounded-full blur-3xl -z-0"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10 wow animate__fadeInUp">
+            <div class="text-center mb-16">
+                <span class="text-fmk-green font-black tracking-widest mb-2 block text-sm">SERVICE</span>
+                <h2 class="text-2xl md:text-4xl font-black mb-4">サービス内容</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 01 -->
+                <div
+                    class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 flex flex-col hover:bg-white/15 transition">
+                    <img src="./img/service1.jpg" alt="当日に伺います"
+                        class="w-full h-48 object-cover rounded-2xl mb-6 shadow-md" />
+                    <div
+                        class="w-14 h-14 bg-fmk-blue rounded-2xl flex items-center justify-center text-white font-black text-2xl mb-6 shadow-lg">
+                        1</div>
+                    <h3 class="text-lg md:text-xl font-bold mb-4 leading-tight">当日に伺います！<br>急なご依頼も駆けつけます</h3>
+                    <p class="text-gray-300 leading-relaxed text-sm flex-grow">
+                        急なトラブルが発生した際も、ご連絡をいただければ当日に現場へ伺います。<br>
+                        到着時間は場所によって異なりますが、お困りの事態を迅速に解決するための体制を整えております。<br>
+                    </p>
+                </div>
+                <!-- 02 -->
+                <div
+                    class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 flex flex-col hover:bg-white/15 transition">
+                    <img src="./img/service2.jpg" alt="多種多様な工事"
+                        class="w-full h-48 object-cover rounded-2xl mb-6 shadow-md" />
+                    <div
+                        class="w-14 h-14 bg-fmk-green rounded-2xl flex items-center justify-center text-white font-black text-2xl mb-6 shadow-lg">
+                        2</div>
+                    <h3 class="text-lg md:text-xl font-bold mb-4 leading-tight">多種多様な工事を<br>一つの窓口で承ります</h3>
+                    <p class="text-gray-300 leading-relaxed text-sm flex-grow">
+                        水道、ガス、電気から、大工、内装、クロス、外壁塗装まで幅広い工事に対応可能です。<br>
+                        複数の業者に連絡する手間が省け、一括で発注いただけるため、業務の効率化に貢献いたします。<br>
+                    </p>
+                </div>
+                <!-- 03 -->
+                <div
+                    class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20 flex flex-col hover:bg-white/15 transition relative overflow-hidden">
+                    <img src="./img/service3.jpg" alt="代表が全工程に携わり"
+                        class="w-full h-48 object-cover rounded-2xl mb-6 shadow-md" />
+                    <div
+                        class="w-14 h-14 bg-yellow-400 rounded-2xl flex items-center justify-center text-fmk-dark font-black text-2xl mb-6 shadow-lg">
+                        3</div>
+                    <h3 class="text-lg md:text-xl font-bold mb-4 leading-tight">代表が全工程に携わり<br>品質を保ちます</h3>
+                    <p class="text-gray-300 leading-relaxed text-sm flex-grow">
+                        ご依頼いただいた案件は、すべて代表自らが携わります。<br>
+                        そのため、伝達の抜けや漏れが発生せず、現場での判断も迅速に行えるため、お客様の理想に近い仕上がりを実現いたします。<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICE (料金メニュー) -->
+    <section id="price" class="py-24 px-4 relative bg-fmk-light">
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
+            style="background-image: url('./img/bg.png');"></div>
+        <div class="max-w-5xl mx-auto wow animate__fadeInUp relative z-10">
+
+            <div class="text-center mb-12">
+                <span class="text-fmk-blue font-black tracking-widest mb-2 block text-sm">PRICE</span>
+                <h2 class="text-2xl md:text-4xl font-black text-fmk-dark section-title">料金メニュー</h2>
+            </div>
+
+            <!-- 顧客満足度バナー -->
+            <div
+                class="bg-gradient-to-r from-yellow-300 to-yellow-400 p-8 rounded-3xl shadow-md mb-12 text-center border-4 border-white transform md:scale-105">
+                <h3 class="text-lg md:text-3xl font-black text-fmk-dark mb-4">顧客満足度と確かな技術の証明<br></h3>
+                <p class="text-fmk-dark font-bold text-base md:text-lg leading-relaxed text-left md:text-center">
+                    顧客満足度92%（当社調べ）を獲得しております。<br>
+                    また、指定給水装置工事事業者として、確かな技術と責任をもって各現場の施工を担当いたします。<br>
+                </p>
+            </div>
+
+            <!-- 料金表 -->
+            <div class="bg-white rounded-3xl shadow-sm border border-gray-100 mb-8 overflow-hidden">
+                <div class="bg-gradient-to-r from-fmk-blue to-fmk-green px-8 py-5">
+                    <h3 class="text-xl md:text-2xl font-black text-white text-center">料金表</h3>
+                </div>
+                <div class="divide-y divide-gray-100">
+                    <!-- トイレ -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 hover:bg-blue-50 transition">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-fmk-blueLight text-fmk-blue text-xl flex items-center justify-center rounded-xl">🚽</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">トイレのトラブル</span>
+                        </div>
+                        <span class="font-black text-fmk-blue text-lg md:text-2xl whitespace-nowrap">5,000円～</span>
+                    </div>
+                    <!-- キッチン -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 hover:bg-blue-50 transition">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-fmk-blueLight text-fmk-blue text-xl flex items-center justify-center rounded-xl">🍳</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">キッチンのトラブル</span>
+                        </div>
+                        <span class="font-black text-fmk-blue text-lg md:text-2xl whitespace-nowrap">5,000円～</span>
+                    </div>
+                    <!-- お風呂 -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 hover:bg-blue-50 transition">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-fmk-blueLight text-fmk-blue text-xl flex items-center justify-center rounded-xl">🛁</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">お風呂のトラブル</span>
+                        </div>
+                        <span class="font-black text-fmk-blue text-lg md:text-2xl whitespace-nowrap">5,000円～</span>
+                    </div>
+                    <!-- 洗面・洗濯 -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 hover:bg-blue-50 transition">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-fmk-blueLight text-fmk-blue text-xl flex items-center justify-center rounded-xl">🪣</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">洗面、洗濯のトラブル</span>
+                        </div>
+                        <span class="font-black text-fmk-blue text-lg md:text-2xl whitespace-nowrap">5,000円～</span>
+                    </div>
+                    <!-- ガス器具 -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 hover:bg-green-50 transition">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-fmk-greenLight text-fmk-green text-xl flex items-center justify-center rounded-xl">🔥</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">ガス器具・レンジフード・<br
+                                    class="md:hidden">換気扇のトラブル</span>
+                        </div>
+                        <span class="font-black text-fmk-green text-lg md:text-2xl whitespace-nowrap">6,000円～</span>
+                    </div>
+                    <!-- 電気・TVアンテナ -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 hover:bg-green-50 transition">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-fmk-greenLight text-fmk-green text-xl flex items-center justify-center rounded-xl">⚡</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">電気・TVアンテナのトラブル</span>
+                        </div>
+                        <span class="font-black text-fmk-green text-lg md:text-2xl whitespace-nowrap">6,000円～</span>
+                    </div>
+                    <!-- 住宅設備・内外装工事 -->
+                    <div class="flex items-center justify-between px-6 md:px-10 py-5 bg-yellow-50">
+                        <div class="flex items-center gap-4">
+                            <span
+                                class="w-10 h-10 flex-shrink-0 bg-yellow-100 text-yellow-600 text-xl flex items-center justify-center rounded-xl">🏠</span>
+                            <span class="font-bold text-fmk-dark text-base md:text-lg">住宅設備・内装工事、<br
+                                    class="md:hidden">外装工事のお見積</span>
+                        </div>
+                        <span class="font-black text-yellow-600 text-lg md:text-2xl whitespace-nowrap">無料</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 md:p-10 rounded-3xl shadow-sm border border-gray-100 mb-8 text-center">
+                <h3
+                    class="text-xl md:text-2xl font-black text-fmk-dark mb-6 border-b-2 border-fmk-blue inline-block pb-2">
+                    各種トラブルや工事のご案内<br></h3>
+                <div class="space-y-4 text-base md:text-lg text-fmk-gray font-medium text-left md:text-center">
+                    <p>
+                        水まわり（トイレ・キッチン等）のトラブルは5000円〜、ガス器具や電気関連は6000円〜対応いたします。<br>
+                    </p>
+                    <p>
+                        各住宅設備現場調査は初回3000円〜、住宅設備・内外装工事のお見積は無料です。<br>
+                    </p>
+                    <p class="text-fmk-dark font-bold mt-6 text-base md:text-xl">
+                        お仕事のご依頼は、お気軽にお問い合わせください。<br>
+                    </p>
+                </div>
+
+                <div class="mt-10 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
+                    <a href="https://fmk-works.happytry.org/jump01.html" target="_blank"
+                        class="w-full sm:w-[280px] flex items-center justify-center gap-2 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white font-bold px-8 py-4 rounded-xl shadow-md hover:opacity-90 transition transform hover:-translate-y-1 mx-auto sm:mx-0">
+                        Instagramを見る
+                    </a>
+                    <a href="https://fmk-works.happytry.org/jump02.html" target="_blank"
+                        class="w-full sm:w-[280px] flex items-center justify-center gap-2 bg-gradient-to-r from-fmk-blue to-fmk-green text-white font-bold px-8 py-4 rounded-xl shadow-md hover:shadow-lg transition transform hover:-translate-y-1 mx-auto sm:mx-0">
+                        WEBからお問い合わせ
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALLERY (ギャラリー) -->
+    <section class="py-24 bg-white relative overflow-hidden border-t border-gray-100">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp mb-12 px-4">
+            <div class="text-center">
+                <span class="text-fmk-green font-black tracking-widest mb-2 block text-sm">GALLERY</span>
+                <h2 class="text-2xl md:text-4xl font-black text-fmk-dark section-title">施工ギャラリー</h2>
+            </div>
+        </div>
+
+        <div class="gallery-slider-wrap wow animate__fadeInUp">
+            <div class="gallery-slider">
+                <!-- Set 1 -->
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery1.png" alt="施工ギャラリー1"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery3.png" alt="施工ギャラリー2"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery4.png" alt="施工ギャラリー3"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery6.jpg" alt="施工ギャラリー4"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery8.png" alt="施工ギャラリー5"
+                        class="img-cover"></div>
+                <!-- Set 2 -->
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery1.png" alt="施工ギャラリー1"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery3.png" alt="施工ギャラリー2"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery4.png" alt="施工ギャラリー3"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery6.jpg" alt="施工ギャラリー4"
+                        class="img-cover"></div>
+                <div class="gallery-slide-item shadow-sm"><img src="./img/gallery8.png" alt="施工ギャラリー5"
+                        class="img-cover"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VOICE (お客様の声) -->
+    <section class="py-24 px-4 bg-gradient-to-br from-blue-50 to-green-50 border-t border-blue-100">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-12">
+                <span class="text-fmk-green font-black tracking-widest mb-2 block text-sm">REVIEWS</span>
+                <h2 class="text-2xl md:text-3xl font-black text-fmk-dark section-title">お客様の声</h2>
+            </div>
+
+            <div class="swiper voiceSwiper pb-12">
+                <div class="swiper-wrapper">
+
+                    <!-- Voice 1 -->
+                    <div class="swiper-slide h-auto">
+                        <div
+                            class="bg-white p-8 rounded-3xl h-full flex flex-col relative text-left border border-gray-100 shadow-sm">
+                            <div class="text-yellow-400 text-xl mb-3 font-black tracking-widest">★★★★★</div>
+                            <p class="text-fmk-gray text-sm leading-relaxed flex-grow font-medium">
+                                リフォームをお願いしました。<br>
+                                素早い対応、提案をいただき満足してます。<br>
+                                社長自らが現場作業もしており、親しみやすい会社です！！
+                            </p>
+                            <p class="text-fmk-dark font-bold text-sm mt-6 text-right">- M Y 様</p>
+                        </div>
+                    </div>
+
+                    <!-- Voice 2 -->
+                    <div class="swiper-slide h-auto">
+                        <div
+                            class="bg-white p-8 rounded-3xl h-full flex flex-col relative text-left border border-gray-100 shadow-sm">
+                            <div class="text-yellow-400 text-xl mb-3 font-black tracking-widest">★★★★★</div>
+                            <p class="text-fmk-gray text-sm leading-relaxed flex-grow font-medium">
+                                いつも弊社の依頼で様々な工事を施工いただいてます。<br>
+                                迅速で丁寧、安心してお任せしてます！<br>
+                                今後ともよろしくお願い致します。<br>
+                            </p>
+                            <p class="text-fmk-dark font-bold text-sm mt-6 text-right">- 山越康弘 様</p>
+                        </div>
+                    </div>
+
+                    <!-- Voice 3 -->
+                    <div class="swiper-slide h-auto">
+                        <div
+                            class="bg-white p-8 rounded-3xl h-full flex flex-col relative text-left border border-gray-100 shadow-sm">
+                            <div class="text-yellow-400 text-xl mb-3 font-black tracking-widest">★★★★★</div>
+                            <p class="text-fmk-gray text-sm leading-relaxed flex-grow font-medium">
+                                こちらの要望を親身になって対応して頂きました。<br>
+                                ありがとうございました。<br>
+                            </p>
+                            <p class="text-fmk-dark font-bold text-sm mt-6 text-right">- 市原和明 様</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination mt-4"></div>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="https://fmk-works.happytry.org/jump04.html" target="_blank"
+                    class="inline-flex items-center justify-center gap-2 bg-white border-2 border-gray-200 text-fmk-dark font-bold px-8 py-4 rounded-xl shadow-sm hover:border-fmk-blue hover:text-fmk-blue transition transform hover:-translate-y-1">
+                    <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                        </path>
+                    </svg>
+                    Googleの口コミをもっと見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="py-24 px-4 bg-fmk-light border-t border-gray-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-16 wow animate__fadeInUp">
+                <div class="w-full md:w-1/2 flex flex-col justify-center">
+                    <span class="text-fmk-blue font-black tracking-widest mb-2 block text-sm">MESSAGE</span>
+                    <h2
+                        class="text-[22px] md:text-3xl font-black text-fmk-dark mb-8 leading-relaxed section-title section-title-left">
+                        安全とコミュニケーションの徹底<br>
+                    </h2>
+                    <div class="space-y-6 text-fmk-gray leading-relaxed text-base md:text-lg font-medium">
+                        <p>
+                            弊社は2023年に独立し、経験豊富な職人が揃っております。<br>
+                        </p>
+                        <p>
+                            近隣へのご挨拶から安全対策、清掃までを徹底し、事故がないよう細心の注意を払って施工いたします。<br>
+                        </p>
+                        <p class="font-bold text-fmk-dark">
+                            新規で末永くお付き合いいただける元請様や管理会社様とのお取引を心よりお待ちしております。<br>
+                        </p>
+                    </div>
+                    <p class="mt-8 font-black text-fmk-dark text-lg">合同会社 FMK WORKS 代表</p>
+                </div>
+                <div class="w-full md:w-1/2 h-[350px] md:h-[500px]">
+                    <img src="./img/message.jpg" alt="笑顔のスタッフ" class="img-cover rounded-3xl shadow-xl" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT (会社概要・アクセス) -->
+    <section id="access" class="py-24 px-4 bg-white">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-12">
+                <span class="text-fmk-green font-black tracking-widest mb-2 block text-sm">ACCESS</span>
+                <h2 class="text-2xl md:text-3xl font-black text-fmk-dark section-title">会社概要・アクセス</h2>
+            </div>
+
+            <div
+                class="flex flex-col lg:flex-row gap-10 bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden">
+                <!-- Info -->
+                <div class="w-full lg:w-1/2 p-8 md:p-10 flex flex-col justify-between">
+                    <div>
+                        <div class="mb-8">
+                            <h3 class="text-xl md:text-2xl font-black text-fmk-dark">合同会社 FMK WORKS</h3>
+                        </div>
+
+                        <table class="w-full text-left text-base md:text-lg border-collapse text-fmk-dark font-medium">
+                            <tbody>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-fmk-gray w-28 align-top font-bold">住所</th>
+                                    <td class="py-4 leading-relaxed">
+                                        〒262-6045<br>
+                                        千葉県千葉市花見川区作新台４丁目３−１１ 205
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-fmk-gray align-top font-bold">電話番号</th>
+                                    <td class="py-4">
+                                        <a href="tel:05054489543"
+                                            class="text-fmk-dark font-black hover:text-fmk-blue transition text-xl md:text-2xl tracking-wider">050-5448-9543</a>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-fmk-gray align-top font-bold">営業時間</th>
+                                    <td class="py-4">9:00～18:00</td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-fmk-gray align-top font-bold">定休日</th>
+                                    <td class="py-4">土曜日</td>
+                                </tr>
+                                <tr>
+                                    <th class="py-4 text-fmk-gray align-top font-bold">WEB</th>
+                                    <td class="py-4">
+                                        <a href="https://fmk-works.happytry.org/jump05.html" target="_blank"
+                                            class="inline-block bg-white border-2 border-fmk-blue text-fmk-blue font-bold px-4 py-1.5 rounded-lg hover:bg-blue-50 transition text-sm shadow-sm">Home
+                                            page</a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="mt-10 flex flex-col gap-4 items-center w-full">
+                        <div class="flex flex-row gap-3 sm:gap-4 justify-center w-full">
+                            <a href="https://fmk-works.happytry.org/jump03.html" target="_blank"
+                                class="w-[45%] sm:w-[280px] line-green text-white font-bold text-center py-4 px-2 rounded-xl hover:line-green-dark transition shadow-md flex items-center justify-center text-sm md:text-base">
+                                LINE
+                            </a>
+                            <a href="https://fmk-works.happytry.org/jump01.html" target="_blank"
+                                class="w-[45%] sm:w-[280px] bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white font-bold text-center py-4 px-2 rounded-xl hover:opacity-90 transition shadow-md flex items-center justify-center text-sm md:text-base">
+                                instagram
+                            </a>
+                        </div>
+                        <a href="https://fmk-works.happytry.org/jump02.html" target="_blank"
+                            class="w-[90%] sm:w-[280px] bg-fmk-dark text-white font-bold text-center py-4 px-2 rounded-xl hover:bg-gray-800 transition shadow-md flex items-center justify-center text-sm md:text-base">
+                            WEBからお問い合わせ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Google Map -->
+                <div class="w-full lg:w-1/2 h-[400px] lg:h-auto bg-gray-200">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.277559068375!2d140.0819495!3d35.694786799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x602281502b538689%3A0x6e3f014b87ef946!2z5ZCI5ZCM5Lya56S-IEZNSyBXT1JLUw!5e0!3m2!1sja!2sjp!4v1782100140902!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- LP Links -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-5xl mx-auto wow animate__fadeIn" data-wow-duration="2s">
+            <div class="flex flex-col md:flex-row gap-8 justify-center items-center">
+
+                <!-- 個人客様向け -->
+                <a href="https://fmk-works.happytry.org/" target="_blank" class="block w-full md:w-1/2 group">
+                    <div
+                        class="overflow-hidden rounded-2xl shadow-lg border border-gray-100 group-hover:shadow-xl transition duration-300 aspect-video">
+                        <img src="img/icatch.png" alt="個人客様向け"
+                            class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="text-center mt-4">
+                        <span
+                            class="inline-block bg-fmk-blue text-white font-bold px-8 py-2.5 rounded-full text-lg shadow-md group-hover:bg-blue-800 transition">個人客様向け</span>
+                    </div>
+                </a>
+                <!-- 法人客様向け -->
+                <a href="https://fmk-works.happytry.org/" target="_blank" class="block w-full md:w-1/2 group">
+                    <div
+                        class="overflow-hidden rounded-2xl shadow-lg border border-gray-100 group-hover:shadow-xl transition duration-300 aspect-video">
+                        <img src="img/icatch2.png" alt="法人客様向け"
+                            class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="text-center mt-4">
+                        <span
+                            class="inline-block bg-fmk-dark text-white font-bold px-8 py-2.5 rounded-full text-lg shadow-md group-hover:bg-black transition">法人客様向け</span>
+                    </div>
+                </a>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-fmk-dark text-gray-400 text-center py-10">
+        <p class="text-sm">&copy; 合同会社 FMK WORKS All Rights Reserved.</p>
+    </footer>
+
+    <!-- Fixed Floating CTA (SP Only) -->
+    <div class="lg:hidden fixed bottom-0 w-full z-50 flex shadow-[0_-4px_10px_-1px_rgba(0,0,0,0.2)]">
+        <a href="tel:05054489543"
+            class="w-1/2 bg-fmk-dark text-white text-center font-bold py-3 text-xs border-r border-gray-700 flex flex-col items-center justify-center">
+            <span>お電話</span>
+        </a>
+        <a href="https://fmk-works.happytry.org/jump03.html" target="_blank"
+            class="w-1/2 line-green text-white text-center font-bold py-3 text-xs flex flex-col items-center justify-center">
+            <span>LINE相談</span>
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop"
+        class="fixed bottom-20 lg:bottom-10 right-4 lg:right-10 bg-fmk-dark/80 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-fmk-dark transition-all duration-300 z-40 opacity-0 invisible translate-y-4">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal"
+        class="fixed inset-0 bg-black/90 z-[100] hidden items-center justify-center p-4 cursor-pointer opacity-0 transition-opacity duration-300">
+        <button id="closeModal"
+            class="absolute top-6 right-6 text-white text-4xl hover:text-gray-300 transition z-10">&times;</button>
+        <img id="modalImage" src="" alt="Gallery Full"
+            class="max-w-full max-h-[90vh] rounded-lg shadow-2xl cursor-default relative z-20">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script>
+        // WOW.js Initialization
+        new WOW().init();
+
+        // Swiper Initialization
+        const fvSwiper = new Swiper('.fvSwiper', {
+            effect: 'fade',
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+            },
+            speed: 2000,
+            loop: true,
+            allowTouchMove: false,
+        });
+
+        const swiper = new Swiper('.voiceSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            breakpoints: {
+                768: { slidesPerView: 2, spaceBetween: 30 },
+                1024: { slidesPerView: 3, spaceBetween: 30 },
+            },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+        });
+
+        // Hamburger Menu Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            menuBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+            if (mobileMenu.classList.contains('flex')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // Gallery Modal Logic
+        const galleryModal = document.getElementById('galleryModal');
+        const modalImage = document.getElementById('modalImage');
+        const closeModal = document.getElementById('closeModal');
+        const galleryImages = document.querySelectorAll('.gallery-slide-item img');
+
+        function openModal(src) {
+            modalImage.src = src;
+            galleryModal.classList.remove('hidden');
+            galleryModal.classList.add('flex');
+            // Small delay to allow CSS transition to work
+            setTimeout(() => {
+                galleryModal.classList.remove('opacity-0');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeGalleryModal() {
+            galleryModal.classList.add('opacity-0');
+            setTimeout(() => {
+                galleryModal.classList.add('hidden');
+                galleryModal.classList.remove('flex');
+            }, 300);
+            document.body.style.overflow = '';
+        }
+
+        galleryImages.forEach(img => {
+            img.style.cursor = 'pointer';
+            img.classList.add('transition-transform', 'duration-300', 'hover:scale-110');
+            img.addEventListener('click', () => {
+                openModal(img.src);
+            });
+        });
+
+        galleryModal.addEventListener('click', closeGalleryModal);
+        closeModal.addEventListener('click', (e) => {
+            e.stopPropagation();
+            closeGalleryModal();
+        });
+        modalImage.addEventListener('click', (e) => {
+            e.stopPropagation(); // 画像本体をクリックしても閉じないようにする
+        });
+
+        // Back to Top Button Logic
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible', 'translate-y-4');
+                backToTopBtn.classList.add('opacity-100', 'visible', 'translate-y-0');
+            } else {
+                backToTopBtn.classList.add('opacity-0', 'invisible', 'translate-y-4');
+                backToTopBtn.classList.remove('opacity-100', 'visible', 'translate-y-0');
+            }
+        });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>

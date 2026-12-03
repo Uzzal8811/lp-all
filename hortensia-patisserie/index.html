@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>パティスリー&カフェ HORTENSIA オルタンシア | 河内長野 千代田駅徒歩1分</title>
+    <meta name="description"
+        content="河内長野市、千代田駅から徒歩1分のパティスリー&カフェ HORTENSIA（オルタンシア）。ヨーロッパの空気感を味わえる落ち着いた空間で本格フランス菓子をお楽しみください。">
+
+    <!-- OGP -->
+    <meta property="og:title" content="パティスリー&カフェ HORTENSIA オルタンシア">
+    <meta property="og:description" content="ヨーロッパの空気感を味わう、街のパティスリーカフェ。千代田駅から徒歩1分。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hortensia-patisserie.happytry.org/">
+    <meta property="og:image" content="https://hortensia-patisserie.happytry.org/img/eyecatch.png">
+    <link rel="icon" href="img/favicon.ico">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Zen Old Mincho"', 'serif'],
+                        serif: ['"EB Garamond"', 'serif'],
+                    },
+                    colors: {
+                        theme: {
+                            gold: '#9CB4D6',
+                            silver: '#E5E4E2',
+                            dark: '#1F1A17',
+                            light: '#FFFFFF',
+                            btn: '#D9A7C7'
+                        }
+                    },
+                    letterSpacing: {
+                        wider: '0.05em',
+                        widest: '0.1em',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-sans text-gray-800 tracking-wider min-h-screen relative anti-copy" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 left-0 z-50 transition-all duration-300" id="header">
+        <div class="w-full h-16 md:h-20 flex justify-between items-stretch pl-4 md:pl-8">
+
+            <!-- Logo -->
+            <a href="/"
+                class="self-center h-12 w-12 md:h-16 md:w-16 bg-white rounded-full flex items-center justify-center shadow-md p-2 hover:scale-105 transition-transform">
+                <img src="img/ロゴ.png" alt="HORTENSIA" class="h-full w-full object-contain">
+            </a>
+
+            <!-- Navigation (Always visible) -->
+            <nav
+                class="flex items-center space-x-3 sm:space-x-4 md:space-x-5 lg:space-x-8 text-white font-medium text-[11px] sm:text-[13px] md:text-sm lg:text-base tracking-wider md:tracking-widest ml-auto pr-4 md:pr-0 drop-shadow-[0_2px_2px_rgba(0,0,0,0.5)]">
+                <a href="#about" class="hover:text-theme-gold transition shrink-0">About</a>
+                <a href="#menu" class="hover:text-theme-gold transition shrink-0">Menu</a>
+                <a href="#service" class="hover:text-theme-gold transition shrink-0">Service</a>
+
+                <a href="#reviews" class="hover:text-theme-gold transition shrink-0">Voice</a>
+                <a href="#access" class="hover:text-theme-gold transition shrink-0">Access</a>
+                <a href="jump02.html" target="_blank"
+                    class="hidden md:flex bg-theme-gold text-white px-8 lg:px-12 h-full items-center justify-center hover:bg-theme-btn transition ml-6 lg:ml-10 tracking-widest text-sm lg:text-base drop-shadow-none shrink-0">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="w-full overflow-hidden">
+
+        <!-- FV Section -->
+        <section class="relative h-[75vh] md:h-[85vh] w-full overflow-hidden bg-[#1F1A17]">
+            <!-- Swiper Slider Background -->
+            <div class="swiper fv-swiper absolute inset-0 w-full h-full z-0">
+                <div class="swiper-wrapper">
+                    <!-- Slides with Ken Burns Effect -->
+                    <div class="swiper-slide">
+                        <div class="w-full h-full bg-cover bg-center ken-burns-anim"
+                            style="background-image: url('img/fv1.jpg');"></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="w-full h-full bg-cover bg-center ken-burns-anim"
+                            style="background-image: url('img/fv2.jpg');"></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="block md:hidden w-full h-full bg-cover bg-center ken-burns-anim"
+                            style="background-image: url('img/fv3_sp.jpg');"></div>
+                        <div class="hidden md:block w-full h-full bg-cover bg-center ken-burns-anim"
+                            style="background-image: url('img/fv3.jpg');"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dark overlay for better text readability -->
+            <div class="absolute inset-0 bg-black/40 z-10 pointer-events-none"></div>
+
+            <!-- Content overlay -->
+            <div class="relative z-20 h-full flex flex-col justify-center px-6 md:px-20 max-w-7xl mx-auto w-full">
+                <div class="anim-fade-up max-w-2xl mt-12 md:mt-0">
+                    <span
+                        class="text-white/90 font-serif text-[0.75rem] sm:text-[0.85rem] md:text-sm font-bold tracking-[0.2em] sm:tracking-[0.3em] md:tracking-[1em] block mb-6 uppercase leading-relaxed">
+                        Patisserie & Cafe<br class="block md:hidden">HORTENSIA
+                    </span>
+                    <h1
+                        class="text-4xl md:text-6xl lg:text-7xl font-serif text-white leading-[1.8] tracking-[0.2em] mb-8 drop-shadow-2xl font-bold">
+                        日常に咲く<br>
+                        小さなフランス
+                    </h1>
+
+                    <!-- Elegant Badges (Lines instead of pills) -->
+                    <div
+                        class="flex flex-wrap items-center gap-3 md:gap-5 text-white/90 text-[11px] md:text-sm tracking-[0.15em] font-medium">
+                        <span>千代田駅 徒歩1分</span>
+                        <span class="w-px h-3 md:h-4 bg-white/50"></span>
+                        <span>元製菓学校教員25年</span>
+                        <span class="w-px h-3 md:h-4 bg-white/50"></span>
+                        <span>予算2,000円前後</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept New -->
+        <section id="concept"
+            class="py-12 md:py-20 text-center px-4 relative overflow-hidden bg-fixed bg-cover bg-center"
+            style="background-color: #ffffff; background-image: url('img/bg.jpg');">
+            <!-- Background Filters: 全体のぼかしと明るくするオーバーレイ -->
+            <div class="absolute inset-0 bg-white/60 backdrop-blur-[4px] z-0 pointer-events-none"></div>
+            <!-- Background Filters: 上下端を単色で塗りつぶし、中央だけ画像を透けさせるグラデーション -->
+            <div class="absolute inset-0 z-0 pointer-events-none"
+                style="background: linear-gradient(to bottom, #ffffff 0%, #ffffff 10%, transparent 40%, transparent 60%, #ffffff 90%, #ffffff 100%);">
+            </div>
+
+            <div class="max-w-4xl mx-auto anim-fade-up relative z-10">
+                <div class="relative z-10 flex flex-col items-center">
+                    <span
+                        class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">コンセプト</span>
+                    <h2
+                        class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#5A4B41] relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                        <span
+                            class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        Concept
+                        <span
+                            class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                    </h2>
+                </div>
+                <br>
+
+                <h2
+                    class="text-3xl md:text-5xl font-serif font-bold text-[#4A3B31] leading-[1.8] mb-10 tracking-widest">
+                    フランスの<br class="md:hidden"> 洗練された<br>スイーツを楽しむ<br>上質なひとときを
+                </h2>
+                <p
+                    class="text-[13px] md:text-base text-gray-700 leading-[2rem] tracking-[0.15em] font-medium text-left md:text-center">
+                    “今日を少し幸せにするためのお菓子”をご提案。<br>
+                    フランスの空気感と少し特別なカフェ時間を地域の皆様にお届けし、<br class="hidden md:block">
+                    毎日を彩るお手伝いをさせていただきます。
+                </p>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="py-24 px-3 md:px-8 bg-[#F5F7FA]">
+            <div class="text-center mb-16 md:mb-24 w-full relative">
+
+                <div class="relative z-10 flex flex-col items-center">
+                    <span
+                        class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">当店について</span>
+                    <h2
+                        class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#5A4B41] relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                        <span
+                            class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        ABOUT
+                        <span
+                            class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="max-w-6xl w-full mx-auto relative px-4">
+                <!-- Top Part: Text + Background on Left, Image on Right -->
+                <div class="flex flex-col lg:flex-row relative z-10 items-start mt-8 lg:mt-12">
+
+                    <!-- Text Background (Left, Bottom Layer) -->
+                    <div
+                        class="w-full lg:w-[45%] bg-[#D9A7C7]/40 p-6 md:p-10 lg:pr-16 lg:py-12 relative z-0 order-2 lg:order-1 flex flex-col justify-center lg:mt-[15rem] lg:-mr-8">
+                        <h2 class="text-4xl md:text-5xl font-serif font-bold tracking-widest mb-3 text-[#4A3B31]">
+                            HORTENSIA</h2>
+                        <h3
+                            class="text-[#4A3B31] text-[15px] md:text-[18px] font-bold tracking-widest mb-8 leading-[1.6]">
+                            ヨーロッパの空気感漂う<br>街のパティスリーカフェ</h3>
+                        <div
+                            class="space-y-4 text-[14px] md:text-[15px] font-medium tracking-[0.15em] leading-[2.2] text-[#333]">
+                            <p>河内長野市にある、ヨーロッパ風の落ち着いた雰囲気のパティスリーカフェです。<br>本格的なフランス菓子や軽食とともに、心ほどける時間をお過ごしいただけます。<br><br>北海道産バターや和三盆糖をはじめ、厳選した国内製造の小麦粉・卵・乳製品を使用しています。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Image about1 (Right, Top Layer) -->
+                    <div
+                        class="w-full lg:w-[65%] z-10 order-1 lg:order-2 relative aspect-video mt-8 lg:mt-0 ml-auto anim-fade-up">
+                        <img src="img/about1.jpg" alt="About 1" class="w-full h-full object-cover shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- Bottom Part: about2, about3 lined up -->
+                <div
+                    class="flex flex-col md:flex-row gap-10 lg:gap-12 mt-12 lg:mt-[15rem] lg:w-[80%] mx-auto relative z-20 justify-center">
+                    <div class="w-[85%] md:w-1/2 mr-auto md:mr-0 relative anim-fade-up">
+                        <div class="about-photo-frame hover:-translate-y-2 transition-transform duration-500">
+                            <img src="img/about2.jpg" alt="About 2"
+                                class="relative z-10 w-full aspect-[4/3] object-cover object-[50%_70%] shadow-xl block">
+                        </div>
+                    </div>
+                    <div class="w-[85%] md:w-1/2 ml-auto md:ml-0 mt-8 md:mt-16 relative anim-fade-up anim-delay-1">
+                        <div class="about-photo-frame hover:-translate-y-2 transition-transform duration-500">
+                            <img src="img/about3.jpg" alt="About 3"
+                                class="relative z-10 w-full aspect-[4/3] object-cover shadow-xl block">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-24 md:py-32 relative overflow-hidden bg-[#F3EBF2]">
+            <!-- Background Filters: 上下端を白で塗りつぶし、中央へ透けさせるグラデーション -->
+            <div class="absolute inset-0 z-0 pointer-events-none"
+                style="background: linear-gradient(to bottom, #ffffff 0%, transparent 10%, transparent 90%, #ffffff 100%);">
+            </div>
+            <!-- Decorative Elements -->
+            <div class="absolute inset-0 z-0 opacity-20 shimmer-bg"></div>
+
+            <div class="max-w-6xl mx-auto px-4 relative z-10">
+
+
+                <div class="relative z-10 flex flex-col items-center">
+                    <span
+                        class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">Sweets
+                        & Drinks</span>
+                    <h2
+                        class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#5A4B41] relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                        <span
+                            class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        MENU
+                        <span
+                            class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                    </h2>
+                </div>
+                <br>
+                <!-- Menu Images: PC (Grid) / SP (Swiper) -->
+                <div class="mb-16 md:mb-24 anim-fade-up w-full max-w-4xl mx-auto">
+                    <!-- PC Display: Grid -->
+                    <div class="hidden md:grid grid-cols-2 gap-8">
+                        <div class="overflow-hidden shadow-lg bg-white">
+                            <img src="img/menu04.jpg" alt="季節のキッシュ"
+                                class="w-full h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="overflow-hidden shadow-lg bg-white">
+                            <img src="img/menu03.jpg" alt="ケーク・サレ"
+                                class="w-full h-64 lg:h-80 object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                    </div>
+
+                    <!-- SP Display: Swiper -->
+                    <div class="md:hidden swiper menu-img-swiper w-full pb-8">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="overflow-hidden shadow-md mx-2 bg-white">
+                                    <img src="img/menu04.jpg" alt="季節のキッシュ" class="w-full h-56 object-cover">
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="overflow-hidden shadow-md mx-2 bg-white">
+                                    <img src="img/menu03.jpg" alt="ケーク・サレ" class="w-full h-56 object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24">
+                    <!-- Category 1: Cakes & Sweets -->
+                    <div class="anim-fade-up">
+                        <div class="mb-10 border-b border-black/10 pb-4">
+                            <h3 class="text-2xl font-serif text-[#4A3B31] tracking-widest flex items-center gap-4 mb-2">
+                                <span class="w-2 h-2 rotate-45 bg-[#4A3B31]"></span>
+                                CAKES & SWEETS
+                            </h3>
+                            <p class="text-[0.85rem] text-[#4A3B31] font-medium ml-6 tracking-wider mb-1">【一部ご紹介】</p>
+                            <p class="text-[0.8rem] text-[#4A3B31]/80 ml-6 tracking-wider">※季節によってケーキに変更がございます。</p>
+                        </div>
+                        <ul class="space-y-6">
+                            <li
+                                class="border-b border-black/10 pb-3 hover:border-[#4A3B31]/30 transition-colors flex flex-col gap-1.5">
+                                <div class="flex justify-between items-end w-full">
+                                    <span class="text-[#4A3B31] text-[1rem]">モンブラン</span>
+                                    <span class="text-[#4A3B31] font-serif">780円(税込)</span>
+                                </div>
+                                <p class="text-[0.85rem] text-gray-600 leading-relaxed">
+                                    メレンゲ、クレーム・シャンティ、クレーム・オ・マロンの組み合わせ。<br>熊本県産の蒸し栗を使用。
+                                </p>
+                            </li>
+                            <li
+                                class="border-b border-black/10 pb-3 hover:border-[#4A3B31]/30 transition-colors flex flex-col gap-1.5">
+                                <div class="flex justify-between items-end w-full">
+                                    <span class="text-[#4A3B31] text-[1rem]">季節のショートケーキ</span>
+                                    <span class="text-[#4A3B31] font-serif">750円(税込)</span>
+                                </div>
+                                <p class="text-[0.85rem] text-gray-600 leading-relaxed">季節のフルーツを使用したショートケーキ
+                                </p>
+                            </li>
+                            <li
+                                class="border-b border-black/10 pb-3 hover:border-[#4A3B31]/30 transition-colors flex flex-col gap-1.5">
+                                <div class="flex justify-between items-end w-full">
+                                    <span class="text-[#4A3B31] text-[1rem]">クレーム・キャラメル</span>
+                                    <span class="text-[#4A3B31] font-serif">459円(税込)</span>
+                                </div>
+                                <p class="text-[0.85rem] text-gray-600 leading-relaxed">
+                                    北海道十勝産の牛乳と和三盆糖の優しい甘さにバニラビーンズをプラス
+                                </p>
+                            </li>
+                            <li
+                                class="border-b border-black/10 pb-3 hover:border-[#4A3B31]/30 transition-colors flex flex-col gap-1.5">
+                                <div class="flex justify-between items-end w-full">
+                                    <span class="text-[#4A3B31] text-[1rem]">カヌレ・ド・ボルドー</span>
+                                    <span class="text-[#4A3B31] font-serif">320円(税込)</span>
+                                </div>
+                                <p class="text-[0.85rem] text-gray-600 leading-relaxed">ラム酒とバニラが香る、外はカリッと中はモチッとした伝統菓子。
+                                </p>
+                            </li>
+                            <li
+                                class="border-b border-black/10 pb-3 hover:border-[#4A3B31]/30 transition-colors flex flex-col gap-1.5">
+                                <div class="flex justify-between items-end w-full">
+                                    <span class="text-[#4A3B31] text-[1rem]">バンド・オ・ポム</span>
+                                </div>
+                                <p class="text-[0.85rem] text-gray-600 leading-relaxed">フランス版アップルパイ
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-16">
+                        <!-- Category: FOOD -->
+                        <div class="anim-fade-up">
+                            <div class="mb-10 border-b border-black/10 pb-4">
+                                <h3
+                                    class="text-2xl font-serif text-[#4A3B31] tracking-widest flex flex-wrap items-baseline gap-3">
+                                    <span class="w-2 h-2 rotate-45 bg-[#4A3B31] self-center"></span>
+                                    FOOD
+                                </h3>
+                            </div>
+                            <div class="space-y-6">
+                                <div
+                                    class="bg-white/60 p-6 border border-black/10 hover:border-[#4A3B31]/50 transition-all group">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <h4 class="text-[#4A3B31] text-[1rem] font-bold">季節のキッシュ</h4>
+                                    </div>
+                                    <div class="space-y-1.5 text-sm text-gray-700">
+                                        <div class="flex justify-between items-center">
+                                            <span>単品</span>
+                                            <span class="text-[#4A3B31] font-serif">900円(税込)</span>
+                                        </div>
+                                        <div class="flex justify-between items-center">
+                                            <span>サラダ付き</span>
+                                            <span class="text-[#4A3B31] font-serif">980円(税込)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="bg-white/60 p-6 border border-black/10 hover:border-[#4A3B31]/50 transition-all group">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <h4 class="text-[#4A3B31] text-[1rem] font-bold">ケーク・サレ</h4>
+                                    </div>
+                                    <div class="space-y-1.5 text-sm text-gray-700">
+                                        <div class="flex justify-between items-center">
+                                            <span>単品</span>
+                                            <span class="text-[#4A3B31] font-serif">850円(税込)</span>
+                                        </div>
+                                        <div class="flex justify-between items-center">
+                                            <span>サラダ付き</span>
+                                            <span class="text-[#4A3B31] font-serif">930円(税込)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category 2: Drinks -->
+                        <div class="anim-fade-up">
+                            <h3
+                                class="text-2xl font-serif text-[#4A3B31] mb-10 border-b border-black/10 pb-4 tracking-widest flex items-center gap-4">
+                                <span class="w-2 h-2 rotate-45 bg-[#4A3B31]"></span>
+                                DRINKS
+                            </h3>
+                            <ul class="space-y-6">
+                                <li class="flex justify-between items-end border-b border-black/10 pb-2">
+                                    <span class="text-[#4A3B31] text-[1rem]">コーヒー</span>
+                                    <span class="text-[#4A3B31] font-serif">500円(税込)</span>
+                                </li>
+                                <li class="flex justify-between items-end border-b border-black/10 pb-2">
+                                    <span class="text-[#4A3B31] text-[1rem]">紅茶</span>
+                                    <span class="text-[#4A3B31] font-serif">500円(税込)</span>
+                                </li>
+                                <li class="flex justify-between items-end border-b border-black/10 pb-2">
+                                    <span class="text-[#4A3B31] text-[1rem]">アップルジュース</span>
+                                    <span class="text-[#4A3B31] font-serif">500円(税込)</span>
+                                </li>
+                                <li class="flex justify-between items-end border-b border-black/10 pb-2">
+                                    <span class="text-[#4A3B31] text-[1rem]">ジンジャーエール</span>
+                                    <span class="text-[#4A3B31] font-serif">500円(税込)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Accordion Removed -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service -->
+        <section id="service" class="section-gap py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-3 md:px-4">
+                <div class="text-center mb-16 md:mb-24 anim-fade-up w-full relative">
+                    <div class="relative z-10 flex flex-col items-center">
+                        <span
+                            class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">サービス</span>
+                        <h2
+                            class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#4A3B31] relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                            <span
+                                class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                            SERVICE
+                            <span
+                                class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        </h2>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 lg:gap-12 mt-16 relative z-10 px-3 md:px-0">
+                    <!-- Service 01 -->
+                    <div class="relative group anim-fade-up mt-6 md:mt-0">
+                        <div
+                            class="bg-white/20 backdrop-blur-lg flex flex-col h-full shadow-[0_8px_30px_rgb(0,0,0,0.1)] border border-white/40 overflow-hidden relative z-10 transition-all duration-500 hover:bg-white/30 hover:-translate-y-2">
+                            <div class="relative overflow-hidden h-[260px]">
+                                <img src="img/SERVICE1.png" alt="Sweets"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80">
+                                </div>
+                            </div>
+                            <div class="p-6 xl:p-8 flex-1 flex flex-col relative text-left">
+                                <h3
+                                    class="text-left text-base xl:text-lg font-bold mb-5 text-[#4A3B31] border-b-2 border-theme-gold/30 pb-4 leading-relaxed">
+                                    01　<span class="inline-block">手間暇かけた</span><span
+                                        class="inline-block">本格フランス菓子</span></h3>
+                                <p
+                                    class="text-[14px] lg:text-[15px] text-[#333] leading-relaxed tracking-wider font-medium">
+                                    旬の食材を使用した季節ごとの味わいをお楽しみいただけます。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 02 -->
+                    <div class="relative group anim-fade-up md:mt-12">
+                        <div
+                            class="bg-white/20 backdrop-blur-lg flex flex-col h-full shadow-[0_8px_30px_rgb(0,0,0,0.1)] border border-white/40 overflow-hidden relative z-10 transition-all duration-500 hover:bg-white/30 hover:-translate-y-2">
+                            <div class="relative overflow-hidden h-[260px]">
+                                <img src="img/SERVICE2.png" alt="Gift"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80">
+                                </div>
+                            </div>
+                            <div class="p-6 xl:p-8 flex-1 flex flex-col relative text-left">
+                                <h3
+                                    class="text-left text-base xl:text-lg font-bold mb-5 text-[#4A3B31] border-b-2 border-theme-gold/30 pb-4 leading-relaxed">
+                                    02　<span class="inline-block">ほっと一息つける</span><span
+                                        class="inline-block">特別なカフェ空間</span></h3>
+                                <p
+                                    class="text-[14px] lg:text-[15px] text-[#333] leading-relaxed tracking-wider font-medium">
+                                    ケーキや軽食、喫茶のみでのご利用も可能です。<br>落ち着いた空間で、少し特別な気分を感じられるひとときをお過ごしください。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 03 -->
+                    <div class="relative group anim-fade-up md:mt-24">
+                        <div
+                            class="bg-white/20 backdrop-blur-lg flex flex-col h-full shadow-[0_8px_30px_rgb(0,0,0,0.1)] border border-white/40 overflow-hidden relative z-10 transition-all duration-500 hover:bg-white/30 hover:-translate-y-2">
+                            <div class="relative overflow-hidden h-[260px]">
+                                <img src="img/SERVICE3.png" alt="Cafe"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80">
+                                </div>
+                            </div>
+                            <div class="p-6 xl:p-8 flex-1 flex flex-col relative text-left">
+                                <h3
+                                    class="text-left text-base xl:text-lg font-bold mb-5 text-[#4A3B31] border-b-2 border-theme-gold/30 pb-4 leading-relaxed">
+                                    03　<span class="inline-block">千代田駅から</span><span class="inline-block">徒歩１分</span>
+                                </h3>
+                                <p
+                                    class="text-[14px] lg:text-[15px] text-[#333] leading-relaxed tracking-wider font-medium">
+                                    千代田駅から徒歩1分とアクセス良好。<br>ご自宅用や、心のこもった手土産のテイクアウトにもぜひご利用ください。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="gallery" class="py-24 md:py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-16 md:mb-24 anim-fade-up w-full relative">
+
+                    <div class="relative z-10 flex flex-col items-center">
+                        <span
+                            class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">写真一覧</span>
+                        <h2
+                            class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#5A4B41] relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                            <span
+                                class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                            GALLERY
+                            <span
+                                class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                    <div class="aspect-square bg-gray-100 anim-fade-up overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_01.jpg">
+                        <img src="img/gallery_01.jpg" alt="Gallery 1"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-200 anim-fade-up anim-delay-1 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_02.jpg">
+                        <img src="img/gallery_02.jpg" alt="Gallery 2"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-100 anim-fade-up anim-delay-2 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_03.jpg">
+                        <img src="img/gallery_03.jpg" alt="Gallery 3"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-200 anim-fade-up anim-delay-3 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_04.jpg">
+                        <img src="img/gallery_04.jpg" alt="Gallery 4"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-200 anim-fade-up overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_05.jpg">
+                        <img src="img/gallery_05.jpg" alt="Gallery 5"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-100 anim-fade-up anim-delay-1 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_06.jpg">
+                        <img src="img/gallery_06.jpg" alt="Gallery 6"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-200 anim-fade-up anim-delay-2 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_07.jpg">
+                        <img src="img/gallery_07.jpg" alt="Gallery 7"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-100 anim-fade-up anim-delay-3 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_08.jpg">
+                        <img src="img/gallery_08.jpg" alt="Gallery 8"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-100 anim-fade-up overflow-hidden group cursor-pointer gallery-item relative md:col-start-2"
+                        data-src="img/gallery_09.jpg">
+                        <img src="img/gallery_09.jpg" alt="Gallery 9"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-gray-200 anim-fade-up anim-delay-1 overflow-hidden group cursor-pointer gallery-item relative"
+                        data-src="img/gallery_10.jpg">
+                        <img src="img/gallery_10.jpg" alt="Gallery 10"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Instagram Icon at bottom of Gallery Section -->
+                <div class="mt-12 text-center anim-fade-up">
+                    <p class="text-theme-gold font-serif tracking-widest mb-4">Follow us on Instagram</p>
+                    <a href="jump02.html" target="_blank"
+                        class="text-4xl text-[#1F1A17] hover:text-theme-gold transition-all hover:scale-110 inline-block">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="gallery-modal"
+            class="fixed inset-0 z-[200] bg-black/90 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+            <button id="close-modal"
+                class="absolute top-6 right-6 text-white text-4xl hover:text-theme-gold transition-colors">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="max-w-[90%] max-h-[90%] overflow-hidden">
+                <img id="modal-img" src="" alt="Zoom"
+                    class="max-w-full max-h-full object-contain scale-95 transition-transform duration-300">
+            </div>
+        </div>
+
+
+
+        <!-- Customer Voice Section -->
+        <section id="reviews" class="py-24 md:py-32 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-16 md:mb-24 w-full relative">
+
+                    <div class="relative z-10 flex flex-col items-center">
+                        <span
+                            class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-4 font-bold">お客様の声</span>
+                        <h2
+                            class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#5A4B41] relative inline-block px-12 md:px-16 py-2">
+                            <span
+                                class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                            VOICE
+                            <span
+                                class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+                    <!-- Review 1 -->
+                    <div class="bg-white p-8  shadow-sm border border-gray-100 flex flex-col h-full anim-fade-up">
+                        <div class="flex text-theme-gold mb-4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-4 text-theme-dark">誕生日ケーキを注文しました。</h4>
+                        <div
+                            class="text-gray-600 leading-relaxed flex-1 relative overflow-hidden transition-all duration-300 review-content">
+                            子どもの頃、絵本で見て以来あこがれていたシュバルツベルター・キルシュトルテがショーケースに並んでいて！誕生日ケーキ用にホールで作って頂けないかとお伺いしたところ、快く応じてくださいました。
+                            デコレーションもかわいらしく、箱をあけると家族みんな歓声をあげたほど。お味は最高！チョコケーキのほろ苦さとクリームの甘さにチェリーの甘酸っぱさ。そしてケーキの下のジャムのついたサクサクのクッキー…全てが一体となってお口の中が幸せいっぱいになりました。とっても美味しかったです。素敵なバースデーケーキ、本当にありがとうございました！
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div
+                        class="bg-white p-8  shadow-sm border border-gray-100 flex flex-col h-full anim-fade-up anim-delay-1">
+                        <div class="flex text-theme-gold mb-4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-4 text-theme-dark">応援したいので、また利用したいです。</h4>
+                        <div
+                            class="text-gray-600 leading-relaxed flex-1 relative overflow-hidden transition-all duration-300 review-content">
+                            新しいケーキ屋さんが出来たと聞いて、まずはお試しで数点買って帰りどれもとても美味しかったです。そこで息子のお誕生日ケーキを注文しました。家族満場一致で、HORTENSIAがこの地域で一番美味しいケーキ屋だと思っています。
+                            後日、近所のママ友にも教えたら、ママ友もすごく美味しくてびっくりした！と言っていました。
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div
+                        class="bg-white p-8  shadow-sm border border-gray-100 flex flex-col h-full anim-fade-up anim-delay-2">
+                        <div class="flex text-theme-gold mb-4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-4 text-theme-dark">とても感じの良いお店です。</h4>
+                        <div
+                            class="text-gray-600 leading-relaxed flex-1 relative overflow-hidden transition-all duration-300 review-content">
+                            辻製菓専門学校の先生でいらした方がオーナーさんで、とても感じの良いお店です。
+                            アーモンドのタルトと紅茶
+                            どちらも上品なお味でとても美味しかったです。
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center anim-fade-up">
+                    <a href="https://www.google.com/search?sca_esv=7df939b265e22e41&sxsrf=ANbL-n4Yb0e6nO4FszTqsySzWVTI8LlRdw:1778117510796&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOR7R_KRc12u8atM4zvDP6ASwZMsN29RSVrj9BETM1dvqlPlrdDrHJcfQG1cjWtgDhGer-EzQLW-20FGUaYyPMuTLw8nvS_eRcxr33yQ2r29yFuqeTAghzjAqMiWvrOE-DkU6r6eXH5lK_fLcqNrYcO3hYb8G&q=%E3%83%91%E3%83%86%E3%82%A3%E3%82%B9%E3%83%AA%E3%83%BC%26%E3%82%AB%E3%83%95%E3%82%A7+HORTENSIA+%E3%82%AA%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%82%A2+%E3%82%AF%E3%83%81%E3%82%B3%E3%83%9F&sa=X&ved=2ahUKEwiU9eX0g6aUAxWZcGwGHdR2GPkQ0bkNegQIIhAH&cshid=1778117630857025&biw=1920&bih=911&dpr=1"
+                        target="_blank"
+                        class="inline-block bg-theme-gold text-white px-10 py-4 rounded-full font-bold hover:bg-theme-btn transition-all shadow-md">口コミを全て読む</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="greeting" class="py-24 md:py-32 relative overflow-hidden bg-fixed bg-cover bg-center"
+            style="background-image: url('img/Messagebackground.png');">
+            <div class="max-w-4xl mx-auto px-4 relative z-10">
+                <div class="text-center mb-16 md:mb-24 w-full relative">
+
+                    <div class="relative z-10 flex flex-col items-center">
+                        <span
+                            class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">日常の中で少し特別なひとときを</span>
+                        <h2
+                            class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-white relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                            <span
+                                class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                            MESSAGE
+                            <span
+                                class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="bg-white/90 p-8 md:p-16  shadow-sm border border-gray-100 anim-fade-up relative">
+                    <div
+                        class="space-y-4 text-left md:text-center text-gray-700 leading-[2.2] tracking-wider text-[15px] md:text-[16px] font-medium">
+                        <p>素材選びから丁寧に、“日常の特別なひととき”を感じるお菓子づくりを大切にしています。<br>
+                            お客様にとってほっと一息つける、笑顔になれる場所をお届けします。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="py-24 md:py-32 bg-[#F5F7FA] relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="text-center mb-16 md:mb-24 w-full relative">
+
+                    <div class="relative z-10 flex flex-col items-center">
+                        <span
+                            class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">プロフィール</span>
+                        <h2
+                            class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-[#5A4B41] relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                            <span
+                                class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                            PROFILE
+                            <span
+                                class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full md:w-5/12 anim-fade-up">
+                        <div
+                            class="aspect-square relative overflow-hidden shadow-2xl border-[8px] border-white max-w-sm mx-auto">
+                            <img src="img/prof.jpg" alt="Chef" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-7/12 anim-fade-up anim-delay-1 pt-8 md:pt-0">
+                        <h3 class="text-2xl md:text-3xl font-serif text-[#4A3B31] mb-6 tracking-widest font-bold">
+                            確かな技術を持つ<br>パティシエ
+                        </h3>
+                        <div class="w-12 h-1 bg-theme-gold mb-8"></div>
+                        <div
+                            class="space-y-4 text-[14px] md:text-[15px] text-gray-700 leading-[2.4] tracking-wider font-medium">
+                            <p>辻製菓専門学校卒業後、ホテル日航大阪に勤務。<br>
+                                その後、辻調理師専門学校の製菓教員として25年勤務し、フランス校への出向や名店での研修も経験いたしました。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access -->
+        <section id="access" class="py-20 md:py-32 bg-[#1F1A17] text-white">
+            <div class="max-w-7xl mx-auto px-3 md:px-8">
+                <div class="text-center mb-16 md:mb-24 w-full relative">
+
+                    <div class="relative z-10 flex flex-col items-center">
+                        <span
+                            class="text-theme-gold text-sm md:text-base tracking-[0.3em] font-serif uppercase mb-0 font-bold leading-none">店舗情報</span>
+                        <h2
+                            class="text-3xl md:text-5xl font-serif font-bold tracking-[0.2em] text-white relative inline-block px-12 md:px-16 pt-0 pb-2 leading-none">
+                            <span
+                                class="absolute left-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                            ACCESS
+                            <span
+                                class="absolute right-0 top-1/2 w-8 md:w-12 h-px bg-theme-gold transform -translate-y-1/2"></span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12 items-stretch">
+                    <!-- Store Info Left -->
+                    <div
+                        class="w-full lg:w-1/2 bg-white/5 backdrop-blur-md p-8 md:p-12 shadow-2xl border border-white/10  anim-fade-up">
+                        <h3 class="text-2xl font-serif font-bold text-theme-gold mb-8 border-b border-white/10 pb-4">
+                            SHOP INFO</h3>
+                        <dl class="space-y-6 text-gray-200">
+                            <div class="flex flex-col sm:flex-row sm:items-start border-b border-white/5 pb-4">
+                                <dt class="w-32 font-bold text-theme-gold shrink-0">店舗名</dt>
+                                <dd class="text-white">パティスリー&カフェ <br>HORTENSIA オルタンシア</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:items-start border-b border-white/5 pb-4">
+                                <dt class="w-32 font-bold text-theme-gold shrink-0">住所</dt>
+                                <dd class="text-white">〒586-0009 <br>大阪府河内長野市木戸西町1丁目1-35</dd>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row sm:items-start border-b border-white/5 pb-4">
+                                <dt class="w-32 font-bold text-theme-gold shrink-0">営業時間</dt>
+                                <dd class="text-white">11:00〜18:00<br>(ランチL.O. 15:00)<br>
+                                    (カフェL.O. 17:30)</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row sm:items-start">
+                                <dt class="w-32 font-bold text-theme-gold shrink-0">定休日</dt>
+                                <dd class="text-white">月、日、不定休あり</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <!-- Map Right -->
+                    <div
+                        class="w-full lg:w-1/2  overflow-hidden shadow-2xl anim-fade-up h-[400px] lg:h-auto border border-white/10">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3289.379885387459!2d135.56345097573436!3d34.467886073003335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000d7003ea5b78d%3A0xe39fbd7525d967bb!2z44OR44OG44Kj44K544Oq44O8JuOCq-ODleOCpyBIT1JURU5TSUEg44Kq44Or44K_44Oz44K344Ki!5e0!3m2!1sja!2sjp!4v1778119449768!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <!-- Instagram Icon at bottom of Access Section -->
+                <div class="mt-16 text-center anim-fade-up">
+                    <p class="text-theme-gold font-serif tracking-widest mb-4">Follow us on Instagram</p>
+                    <a href="jump02.html" target="_blank"
+                        class="text-5xl text-white hover:text-theme-gold transition-all hover:scale-110 inline-block">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#1F1A17] py-12 pb-28 md:pb-12 text-center">
+        <div class="container mx-auto px-4">
+            <p class="text-gray-400 text-sm">&copy; 2026 HORTENSIA. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div
+        class="fixed bottom-0 left-0 w-full z-[150] bg-white/95 backdrop-blur-md shadow-[0_-4px_10px_rgba(0,0,0,0.1)] flex md:hidden h-24 border-t border-gray-100 px-4 py-3 gap-2">
+        <a href="jump02.html" target="_blank"
+            class="flex-1 flex items-center justify-center gap-2 bg-theme-gold text-white font-bold  shadow-sm">
+            <i class="fa-brands fa-instagram"></i>
+            <span class="text-base">Instagram</span>
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top"
+        class="fixed bottom-24 md:bottom-8 right-6 md:right-8 w-12 h-12 bg-theme-gold text-white rounded-full flex items-center justify-center shadow-lg z-[100] hover:bg-theme-btn transition-all">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Swiper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Unified JS logic -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

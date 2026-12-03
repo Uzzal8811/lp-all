@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="HenryGYM">
+  <defs>
+    <linearGradient id="hgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#0D3F82"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#hgBg)"/>
+  <path d="M16 16h9v12h14V16h9v32h-9V36H25v12h-9V16z" fill="#FFFFFF"/>
+  <rect x="16" y="51" width="32" height="5" rx="2.5" fill="#F5C518"/>
+</svg>
