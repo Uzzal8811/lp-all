@@ -1,0 +1,380 @@
+:root {
+    --primary-color: #fdfaf6;
+    /* Example base color based on spa theme */
+    --accent-color: #6d5d6e;
+    /* Elegant purple-ish/neutral */
+    --text-color: #333333;
+    --spacer-sp: 80px;
+    --spacer-pc: 120px;
+}
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    color: var(--text-color);
+    background-color: var(--primary-color);
+    -webkit-user-select: none;
+    /* Simple prevent select */
+    user-select: none;
+}
+
+/* Section Margins */
+section {
+    margin-bottom: var(--spacer-sp);
+}
+
+@media (min-width: 1024px) {
+    section {
+        margin-bottom: var(--spacer-pc);
+    }
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+    font-weight: 500;
+}
+
+/* Section Header Layout (Text Only) */
+.section-title-wrapper {
+    margin-bottom: 60px;
+    text-align: center;
+    position: relative;
+}
+
+.section-title-en {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    opacity: 0.6;
+    margin-bottom: 12px;
+}
+
+.section-title-jp {
+    font-size: 1.75rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+.section-title-jp::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 1px;
+    background: var(--accent-color);
+}
+
+@media (min-width: 1024px) {
+    .section-title-wrapper {
+        margin-bottom: 80px;
+    }
+
+    .section-title-jp {
+        font-size: 2.25rem;
+    }
+}
+
+/* Parallax */
+.parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Swiper Fade Optimization */
+.swiper-fade .swiper-slide {
+    pointer-events: none;
+    transition-property: opacity;
+}
+
+.swiper-fade .swiper-slide-active {
+    pointer-events: auto;
+}
+
+/* Floating Button & CTA */
+#page-top {
+    position: fixed;
+    right: 20px;
+    bottom: 80px;
+    z-index: 50;
+    display: none;
+}
+
+.sp-fixed-cta {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 40;
+    display: flex;
+}
+
+/* Branded Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--primary-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+    border-radius: 4px;
+}
+
+/* Animations */
+@keyframes scroll-indicator {
+    0% {
+        transform: translateY(-100%);
+    }
+
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+.animate-scroll-indicator {
+    animation: scroll-indicator 2s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+}
+
+.animate-reveal {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Prevent horizontal scroll */
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Hamburger Menu Overlay */
+#hamburger-menu {
+    transform: translateX(100%);
+    transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+#hamburger-menu.is-active {
+    transform: translateX(0);
+}
+
+.menu-link {
+    transition: all 0.3s;
+    position: relative;
+}
+
+.menu-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #000;
+    transition: width 0.3s;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+}
+
+/* Custom spacing and utility */
+.broken-grid-img {
+    padding: 20px;
+    background: #fff;
+    z-index: 10;
+}
+
+/* CTA Follow SP */
+@media (max-width: 768px) {
+    body {
+        padding-bottom: 60px;
+    }
+}
+
+/* --- Section Specific Backgrounds & Creative Styles --- */
+/* Base padding for sections with backgrounds */
+.section-with-bg {
+    padding: 80px 0;
+}
+
+@media (min-width: 1024px) {
+    .section-with-bg {
+        padding: 120px 0;
+    }
+}
+
+/* TV: Gentle Warm Tint */
+.bg-tv {
+    background-color: rgba(109, 93, 110, 0.03);
+    /* Tiny bit of accent color */
+}
+
+/* About: Pure Minimalist */
+.bg-about {
+    background-color: #ffffff;
+    /* Contrast with TV and Service */
+}
+
+/* Service: Soft Gray-Greenish or Accent Tint */
+.bg-service {
+    background-color: rgba(109, 93, 110, 0.06);
+}
+
+/* Message: Deep & Elegant */
+.bg-message {
+    background-color: #6d5d6e;
+    /* Using the accent color fully */
+    color: #ffffff;
+}
+
+.bg-message .section-title-jp {
+    color: #ffffff;
+}
+
+.bg-message .section-title-jp::after {
+    background: #ffffff;
+}
+
+.bg-message .section-title-en {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.bg-message p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Contact: Simple Flat */
+.bg-contact {
+    background-color: #ffffff;
+}
+
+/* Text color helper for dark sections */
+.text-on-dark {
+    color: #ffffff;
+}
+
+/* Adjustment for text colors across the site */
+p,
+li {
+    color: #4a4a4a;
+    /* Slightly softer than pure black */
+}
+
+.bg-message p,
+.bg-message li {
+    color: #ffffff;
+}
+
+/* --- Enhanced Image Styles --- */
+/* TV: Offset Frame */
+.img-frame-tv {
+    position: relative;
+    display: inline-block;
+}
+
+.img-frame-tv::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: -20px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--accent-color);
+    z-index: -1;
+    transition: all 0.5s ease;
+}
+
+.img-frame-tv:hover::before {
+    top: 10px;
+    left: -10px;
+}
+
+/* About: Background Block */
+.img-block-about {
+    position: relative;
+}
+
+.img-block-about::after {
+    content: '';
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    width: 80%;
+    height: 80%;
+    background-color: var(--accent-color);
+    opacity: 0.05;
+    z-index: -1;
+}
+
+/* Service: Modern Label & Thin Border */
+.img-service-wrap {
+    position: relative;
+    padding: 15px;
+    border: 1px solid #eee;
+}
+
+.img-service-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: var(--accent-color);
+    color: #fff;
+    font-size: 10px;
+    padding: 4px 12px;
+    letter-spacing: 0.2em;
+    transform: translateY(-50%);
+}
+
+/* Message: Vertical Accent */
+.img-message-wrap {
+    position: relative;
+}
+
+.img-message-wrap::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 10%;
+    height: 80%;
+    width: 1px;
+    background: var(--accent-color);
+}
+
+/* Hover Zoom Effect for all */
+.hover-zoom {
+    overflow: hidden;
+}
+
+.hover-zoom img {
+    transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.hover-zoom:hover img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .img-frame-tv::before {
+        top: 10px;
+        left: -10px;
+    }
+
+    .img-block-about::after {
+        bottom: -15px;
+        right: -15px;
+    }
+}

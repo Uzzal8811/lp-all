@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社Sunny Farm小関 | 山形県の豊かな自然ととともに、安心と美味しさを</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="山形県山辺町にある農業法人「Sunny Farm小関」は、微生物の力を活かした土壌づくりに取り組み、農薬や化学肥料の使用を抑えた安心で美味しいお米をお届けしています。つや姫・はえぬき・雪若丸など。">
+
+    <!-- Favicon / OGP -->
+    <link rel="icon" href="https://sunnyfarm-koseki.happytry.org/img/logo.jpg">
+    <link rel="apple-touch-icon" href="https://sunnyfarm-koseki.happytry.org/img/logo.jpg">
+    <meta property="og:site_name" content="株式会社Sunny Farm小関">
+    <meta property="og:title" content="株式会社Sunny Farm小関 | 山形県の豊かな自然ととともに、安心と美味しさを">
+    <meta property="og:description"
+        content="山形県山辺町にある農業法人「Sunny Farm小関」は、微生物の力を活かした土壌づくりに取り組み、農薬や化学肥料の使用を抑えた安心で美味しいお米をお届けしています。つや姫・はえぬき・雪若丸など。">
+    <meta property="og:image" content="https://sunnyfarm-koseki.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://sunnyfarm-koseki.happytry.org/img/eyecatch.png">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Luminous (Lightbox) CSS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css?v=1.3">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header__logo">
+            <a href="#"><img src="img/logo.jpg" alt="株式会社Sunny Farm小関"></a>
+        </div>
+        <nav class="header__nav">
+            <a href="#about" class="header__nav-item">私たちについて</a>
+            <a href="#service" class="header__nav-item">こだわり</a>
+            <!-- <a href="#menu" class="header__nav-item">商品案内</a> -->
+            <a href="#gallery" class="header__nav-item">ギャラリー</a>
+            <a href="#contact" class="header__nav-item">お問い合わせ</a>
+        </nav>
+        <div class="hidden lg:block">
+            <div class="header__cta-group">
+                <a href="https://sunnyfarm-koseki.happytry.org/jumpo.html" target="_blank"
+                    class="header__cta">WEBサイト</a>
+                <a href="https://sunnyfarm-koseki.happytry.org/jumpo2.html"
+                    class="header__cta header__cta--outline">お問い合わせ</a>
+            </div>
+        </div>
+
+        <div class="hamburger" id="js-hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- SP Full Screen Menu -->
+    <div class="sp-menu" id="js-sp-menu">
+        <div class="sp-menu__close" id="js-sp-close">×</div>
+        <ul class="sp-menu__list">
+            <li class="sp-menu__item"><a href="#about">私たちについて</a></li>
+            <li class="sp-menu__item"><a href="#service">こだわり</a></li>
+            <!-- <li class="sp-menu__item"><a href="#menu">商品案内</a></li> -->
+            <li class="sp-menu__item"><a href="#gallery">ギャラリー</a></li>
+            <li class="sp-menu__item"><a href="#contact">お問い合わせ</a></li>
+        </ul>
+        <div class="mt-10 px-6 w-full space-y-4">
+            <a href="https://sunnyfarm-koseki.happytry.org/jumpo.html" target="_blank"
+                class="block w-full py-4 bg-[#D4AF37] text-white text-center font-bold shadow-md">WEBサイト</a>
+            <a href="#contact"
+                class="block w-full py-4 border-2 border-[#D4AF37] text-[#D4AF37] text-center font-bold">お問い合わせ</a>
+        </div>
+    </div>
+
+    <!-- FV (First View) -->
+    <section class="fv">
+        <div class="swiper fv-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="img/1.webp" alt="Sunny Farm 1">
+                </div>
+                <div class="swiper-slide">
+                    <img src="img/2.webp" alt="Sunny Farm 2">
+                </div>
+                <div class="swiper-slide">
+                    <img src="img/fv3.jpg" alt="Sunny Farm 3">
+                </div>
+            </div>
+        </div>
+        <div class="fv-content">
+            <p class="fv-content__sub">土を育てる農家がつくる、</p>
+            <h1 class="fv-content__main">本気の一杯。</h1>
+            <p class="fv-content__desc">自然の力を活かして育てた、<br class="sp-only">安心で美味しいお米をお届けします。</p>
+        </div>
+    </section>
+
+    <!-- CTA 1 -->
+    <section class="cta-area">
+        <div class="l-container">
+            <div class="cta-area__grid">
+                <a href="tel:05054486667" class="cta-card">
+                    <span class="cta-card__label">050-5448-6667</span>
+                </a>
+                <a href="https://sunnyfarm-koseki.happytry.org/jumpo.html" target="_blank"
+                    class="cta-card cta-card--gold">
+                    <span class="cta-card__label">WEBサイト</span>
+                </a>
+                <a href="https://sunnyfarm-koseki.happytry.org/jumpo3.html" target="_blank" class="cta-card">
+                    <span class="cta-card__label">Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-spacing bg-about fade-in-up">
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">ABOUT US</span>
+                <span class="c-section-header__jp">私たちについて</span>
+            </div>
+
+            <div class="flex-asymmetry">
+                <div class="flex-asymmetry__text">
+                    <h2 class="text-3xl lg:text-4xl font-black mb-10 leading-tight">土からこだわる、<br
+                            class="lg:hidden">山形の米づくり</h2>
+                    <p class="mb-8 text-lg">
+                        山形県山辺町にある農業法人「Sunny Farm小関」は、
+                        自然の恵みを活かしながら、環境と人にやさしい米づくりを行っています。<br>
+                    </p>
+                    <p class="mb-8">
+                        「美味しいお米は土づくりから」という考えのもと、
+                        微生物の力を活かした土壌づくりに取り組み、農薬や化学肥料の使用を抑えた栽培を実施。<br>
+                    </p>
+                    <p class="mb-10 text-sm opacity-80">
+                        受け継がれてきた田園と技術を大切にしながら、<br>
+                        毎日の食卓に安心と美味しさをお届けしています。<br>
+                    </p>
+                    <a href="https://sunnyfarm-koseki.happytry.org/jumpo.html" class="btn-more">詳しく見る</a>
+                </div>
+                <div class="flex-asymmetry__img">
+                    <img src="img/3.jpg" alt="Sunny Farm About">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service (Alternating) -->
+    <section id="service" class="section-spacing bg-service fade-in-up">
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">OUR SERVICE</span>
+                <span class="c-section-header__jp">こだわり</span>
+            </div>
+
+            <!-- Point 1 -->
+            <div class="flex-asymmetry mb-40">
+                <div class="flex-asymmetry__text">
+                    <h3 class="text-2xl lg:text-3xl font-bold mb-8 text-[#D4AF37]">土づくりから始まる美味しさ</h3>
+                    <p class="text-lg leading-relaxed">
+                        微生物を活性化させる独自の取り組みにより、土壌の力を引き出し、
+                        お米本来の旨みをしっかりと育てています。<br>
+                        健康・環境・人にやさしい農業を大切にしています。<br>
+                    </p>
+                </div>
+                <div class="flex-asymmetry__img">
+                    <img src="img/1-1.jpg" alt="Service Point 1">
+                </div>
+            </div>
+
+            <!-- Point 2 (Reverse) -->
+            <div class="flex-asymmetry flex-reverse mb-40">
+                <div class="flex-asymmetry__text">
+                    <h3 class="text-2xl lg:text-3xl font-bold mb-8 text-[#D4AF37]">自然と調和したやさしい栽培</h3>
+                    <p class="text-lg leading-relaxed">
+                        農薬や化学肥料に頼りすぎない栽培を心がけ、
+                        安心して食べられるお米づくりを実践。<br>
+                        自然環境への配慮と品質の両立を目指しています。<br>
+                    </p>
+                </div>
+                <div class="flex-asymmetry__img">
+                    <img src="img/9-1.jpg" alt="Service Point 2">
+                </div>
+            </div>
+
+            <!-- Point 3 -->
+            <div class="flex-asymmetry">
+                <div class="flex-asymmetry__text">
+                    <h3 class="text-2xl lg:text-3xl font-bold mb-8 text-[#D4AF37]">産地直送の新鮮なお米</h3>
+                    <p class="text-lg leading-relaxed">
+                        山辺の豊かな自然で育てたお米を、農家直送でお届け。<br>
+                        つや姫・はえぬき・雪若丸など、品質にこだわったお米を取り揃えています。<br>
+                    </p>
+                </div>
+                <div class="flex-asymmetry__img">
+                    <img src="img/2-1.jpg" alt="Service Point 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 2 -->
+    <section class="cta-area">
+        <div class="l-container">
+            <div class="cta-area__grid">
+                <a href="tel:05054486667" class="cta-card">
+                    <span class="cta-card__label">050-5448-6667</span>
+                </a>
+                <a href="https://sunnyfarm-koseki.happytry.org/jumpo.html" target="_blank"
+                    class="cta-card cta-card--gold">
+                    <span class="cta-card__label">WEBサイト</span>
+                </a>
+                <a href="https://sunnyfarm-koseki.happytry.org/jumpo3.html" target="_blank" class="cta-card">
+                    <span class="cta-card__label">Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu/Recommend (Video Background) -->
+    <!--
+    <section id="menu" class="section-spacing bg-menu video-bg-section parallax-bg" style="background-image: none;">
+        <div class="video-bg-container">
+            <video src="img/10-1.mp4" muted autoplay loop playsinline></video>
+            <div class="video-bg-overlay"></div>
+        </div>
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">PRODUCT</span>
+                <span class="c-section-header__jp">商品案内</span>
+            </div>
+            <div class="bg-white/95 p-10 lg:p-24 max-w-5xl mx-auto">
+                <div class="flex-asymmetry items-start">
+                    <div class="flex-asymmetry__img">
+                        <img src="img/10-2.jpg" alt="Recommend Menu">
+                    </div>
+                    <div class="flex-asymmetry__text">
+                        <h2 class="text-2xl lg:text-3xl font-bold mb-6">お得な年間予約精米<br>（白米）5kg 定期便</h2>
+                        <div class="text-right text-xl font-bold text-[#D4AF37] mb-10 border-b border-[#D4AF37] pb-2">
+                            定期便価格でご案内中</div>
+                        <p class="mb-6 leading-loose">
+                            毎日の食卓に、新鮮で美味しいお米を。<br>
+                            年間予約の定期便で、精米したてのお米を定期的にお届けします。<br>
+                        </p>
+                        <p class="text-sm opacity-70">
+                            ご希望の内容に合わせてご案内いたしますので、<br>
+                            詳細はお気軽にお問い合わせください。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-spacing py-20 bg-service fade-in-up">
+        <div class="l-container">
+            <div class="flex-asymmetry items-center">
+                <div class="flex-asymmetry__img">
+                    <img src="img/12.jpg" alt="Other products">
+                </div>
+                <div class="flex-asymmetry__text">
+                    <h2 class="text-3xl font-bold mb-10">その他商品ラインナップ</h2>
+                    <p class="mb-12 leading-loose">
+                        つや姫、はえぬき、雪若丸など, 各種取り揃えております。<br>
+                        こちらから全商品をご覧いただけます。<br>
+                    </p>
+                    <a href="https://www.sunnyfarm.info/item" class="btn-cta btn-cta--gold">その他商品はこちら</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-spacing bg-gallery fade-in-up">
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">GALLERY</span>
+                <span class="c-section-header__jp">ギャラリー</span>
+            </div>
+        </div>
+
+        <div class="gallery-marquee gallery-marquee--full">
+            <div class="gallery-marquee__group">
+                <div class="gallery-marquee__item">
+                    <a href="img/10.jpg" class="gallery-item-link">
+                        <img src="img/10.jpg" alt="Gallery 1">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/5-1.jpg" class="gallery-item-link">
+                        <img src="img/5-1.jpg" alt="Gallery 2">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/9-1.jpg" class="gallery-item-link">
+                        <img src="img/9-1.jpg" alt="Gallery 3">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/9-2.jpg" class="gallery-item-link">
+                        <img src="img/9-2.jpg" alt="Gallery 4">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/10-2.jpg" class="gallery-item-link">
+                        <img src="img/10-2.jpg" alt="Gallery 5">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/3.jpg" class="gallery-item-link">
+                        <img src="img/3.jpg" alt="Gallery 6">
+                    </a>
+                </div>
+            </div>
+            <!-- Duplicate group for seamless loop -->
+            <div class="gallery-marquee__group" aria-hidden="true">
+                <div class="gallery-marquee__item">
+                    <a href="img/10.jpg" class="gallery-item-link">
+                        <img src="img/10.jpg" alt="Gallery 1">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/5-1.jpg" class="gallery-item-link">
+                        <img src="img/5-1.jpg" alt="Gallery 2">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/9-1.jpg" class="gallery-item-link">
+                        <img src="img/9-1.jpg" alt="Gallery 3">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/9-2.jpg" class="gallery-item-link">
+                        <img src="img/9-2.jpg" alt="Gallery 4">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/10-2.jpg" class="gallery-item-link">
+                        <img src="img/10-2.jpg" alt="Gallery 5">
+                    </a>
+                </div>
+                <div class="gallery-marquee__item">
+                    <a href="img/3.jpg" class="gallery-item-link">
+                        <img src="img/3.jpg" alt="Gallery 6">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="l-container text-center mt-16">
+            <a href="https://www.sunnyfarm.info/gallery" target="_blank" class="btn-more">ギャラリー一覧へ</a>
+        </div>
+    </section>
+
+    <!-- Farm Visuals -->
+    <section id="visuals" class="section-spacing fade-in-up">
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">FARM VISUALS</span>
+                <span class="c-section-header__jp">農園の風景</span>
+            </div>
+            <div class="video-grid">
+                <div class="video-item">
+                    <video src="img/gallery_movie001.mp4" muted autoplay loop playsinline></video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message -->
+    <section class="section-spacing bg-message fade-in-up">
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">MESSAGE</span>
+                <span class="c-section-header__jp">代表挨拶</span>
+            </div>
+            <div class="flex-asymmetry">
+                <div class="flex-asymmetry__text">
+                    <!-- Removing old h2 as it is now in the header -->
+                    <p class="mb-10 text-2xl font-bold text-[#D4AF37] leading-relaxed">
+                        「毎日食べるお米だからこそ、<br>本当に美味しく、安心できるものを」
+                    </p>
+                    <p class="mb-8 leading-loose">
+                        私たちは、そんな想いで、日々米づくりに向き合っています。<br>
+                    </p>
+                    <p class="mb-8 leading-loose">
+                        そのために何より大切にしているのが「土づくり」です。<br>
+                        目に見えない部分にこそ手間をかけ、自然の力を最大限に活かすことで、お米本来の味わいを引き出しています。<br>
+                    </p>
+                    <p class="leading-loose">
+                        これからも、山辺の豊かな自然とともに、<br>
+                        皆さまの食卓に安心と美味しさをお届けできるよう努めてまいります。<br>
+                    </p>
+                </div>
+                <div class="flex-asymmetry__img">
+                    <img src="img/logo.jpg" alt="Sunny Farm Message">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Access -->
+    <section id="contact" class="section-spacing bg-contact fade-in-up">
+        <div class="l-container">
+            <div class="c-section-header">
+                <span class="c-section-header__en">CONTACT & ACCESS</span>
+                <span class="c-section-header__jp">お問い合わせ</span>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="text-3xl font-black mb-10">株式会社<br class="lg:hidden"> Sunny Farm小関</h3>
+                    <table class="w-full text-sm">
+                        <tr class="border-b border-gray-300">
+                            <th class="py-6 text-left font-bold w-1/3">住所</th>
+                            <td class="py-6">〒990-0323 <br> 山形県東村山郡山辺町大塚７６</td>
+                        </tr>
+                        <tr class="border-b border-gray-300">
+                            <th class="py-6 text-left font-bold">電話番号</th>
+                            <td class="py-6 font-bold text-2xl text-[#4B3621]"><a
+                                    href="tel:05054486667">050-5448-6667</a></td>
+                        </tr>
+                        <tr class="border-b border-gray-300">
+                            <th class="py-6 text-left font-bold">営業時間</th>
+                            <td class="py-6">9:00〜17:00</td>
+                        </tr>
+                        <tr class="border-b border-gray-300">
+                            <th class="py-6 text-left font-bold">定休日</th>
+                            <td class="py-6">土・日・祝日</td>
+                        </tr>
+                    </table>
+
+                    <!-- SNS Buttons -->
+                    <div class="mt-12 flex gap-4 justify-center lg:justify-start">
+                        <a href="https://sunnyfarm-koseki.happytry.org/jumpo.html" target="_blank"
+                            class="px-4 py-4 border border-[#D4AF37] text-[#D4AF37] font-bold hover:bg-[#D4AF37] hover:text-white transition flex items-center gap-2 text-sm lg:text-base lg:px-8">
+                            WEBサイト
+                        </a>
+                        <a href="https://sunnyfarm-koseki.happytry.org/jumpo3.html"
+                            class="px-4 py-4 border border-[#E1306C] text-[#E1306C] font-bold hover:bg-[#E1306C] hover:text-white transition flex items-center gap-2 text-sm lg:text-base lg:px-8">
+                            Instagram
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3132.002443697949!2d140.2636386!3d38.2794362!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8bb792b3a8ffff%3A0x669b03c6be9f0272!2z5qCq5byP5Lya56S-IFN1bm55IEZhcm3lsI_plqLvvIjmoKrlvI_kvJrnpL4g44K144OL44O844OV44Kh44O844Og5bCP6Zai77yJ!5e0!3m2!1sja!2sjp!4v1775630969314!5m2!1sja!2sjp"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="l-container">
+            <div class="footer__grid">
+                <div>
+                    <img src="img/logo.jpg" alt="株式会社Sunny Farm小関" class="h-12 w-auto mb-6">
+                    <p class="text-sm opacity-80 leading-relaxed">
+                        山形県の豊かな大地で、<br>
+                        安心と美味しさを追求し続ける<br>
+                        農業法人です。<br>
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-[#D4AF37]">MENU</h4>
+                    <ul class="text-sm space-y-3 opacity-90">
+                        <li><a href="#about">私たちについて</a></li>
+                        <li><a href="#service">こだわり</a></li>
+                        <!-- <li><a href="#menu">商品案内</a></li> -->
+                        <li><a href="#gallery">ギャラリー</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-[#D4AF37]">CONTACT</h4>
+                    <ul class="text-sm space-y-3 opacity-90">
+                        <li><a href="#contact">お問い合わせ</a></li>
+                        <li><a href="tel:05054486667">050-5448-6667</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copy">&copy; Sunny Farm KOSEKI. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="js-back-to-top">↑</a>
+
+    <!-- SP Fixed CTA -->
+    <div class="sp-fixed-cta">
+        <a href="tel:05054486667" class="sp-fixed-cta__btn sp-fixed-cta__btn--tel">電話予約</a>
+        <a href="https://www.sunnyfarm.info" target="_blank" class="sp-fixed-cta__btn sp-fixed-cta__btn--web">Web予約</a>
+    </div>
+
+    <!-- Swiper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Luminous (Lightbox) JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>合同会社Happy Hours - 青森八戸の斧投げBAR</title>
+    <meta name="description" content="青森県八戸市に誕生した、斧投げをメインとする新感覚エンタメBAR「合同会社Happy Hours」。日頃のストレスを思い切り発散できる非日常空間です。">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        theme: {
+                            black: '#1a1a1a',
+                            wood: '#b3702f', // Brand wood color
+                            gold: '#C5A059',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        wide: '0.05em',
+                    },
+                    lineHeight: {
+                        relaxed: '1.8',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-sans text-theme-black antialiased flex flex-col min-h-screen"
+    style="background-image: url('img/bodyBg.jpg'); background-attachment: fixed; background-size: cover;"
+    oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header id="header" class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm shadow-md">
+        <div class="container mx-auto px-4 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <h1 class="text-xl md:text-2xl font-bold tracking-widest">
+                <a href="#" class="text-theme-wood">合同会社Happy Hours</a>
+            </h1>
+
+            <!-- PC Navigation -->
+            <nav class="hidden lg:flex items-center space-x-8">
+                <a href="#tv" class="hover:text-theme-wood transition-colors">こんな方へ</a>
+                <a href="#about" class="hover:text-theme-wood transition-colors">店舗紹介</a>
+                <a href="#service" class="hover:text-theme-wood transition-colors">サービス</a>
+                <a href="#menu" class="hover:text-theme-wood transition-colors">メニュー</a>
+                <a href="#gallery" class="hover:text-theme-wood transition-colors">ギャラリー</a>
+                <a href="#access" class="hover:text-theme-wood transition-colors">アクセス</a>
+            </nav>
+
+            <!-- Reserve Button (PC) -->
+            <div class="hidden lg:block">
+                <a href="tel:05054489223"
+                    class="bg-[#b3702f] text-white px-6 py-3 rounded-full hover:opacity-90 transition-opacity shadow-lg font-bold">
+                    電話予約
+                </a>
+            </div>
+
+            <!-- Hamburger Button (SP) -->
+            <button id="menu-btn"
+                class="lg:hidden flex flex-col justify-center items-center space-y-1.5 w-10 h-10 z-50 relative group">
+                <span class="block w-8 h-0.5 bg-black transition-all duration-300 origin-center"></span>
+                <span class="block w-8 h-0.5 bg-black transition-all duration-300"></span>
+                <span class="block w-8 h-0.5 bg-black transition-all duration-300 origin-center"></span>
+            </button>
+        </div>
+
+        <!-- SP Menu Overlay -->
+        <div id="sp-menu"
+            class="fixed inset-0 bg-white z-40 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col justify-center items-center space-y-8">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-2xl font-bold p-2">× 閉じる</button>
+            <a href="#tv" class="sp-nav-link text-xl font-medium">こんな方へ</a>
+            <a href="#about" class="sp-nav-link text-xl font-medium">店舗紹介</a>
+            <a href="#service" class="sp-nav-link text-xl font-medium">サービス</a>
+            <a href="#menu" class="sp-nav-link text-xl font-medium">メニュー</a>
+            <a href="#gallery" class="sp-nav-link text-xl font-medium">ギャラリー</a>
+            <a href="#access" class="sp-nav-link text-xl font-medium">アクセス</a>
+            <a href="tel:05054489223"
+                class="bg-[#b3702f] text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl">電話予約</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- FV -->
+        <section class="relative w-full h-screen overflow-hidden mt-0 pt-0" id="fv">
+            <div class="swiper fv-swiper w-full h-full">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide w-full h-full">
+                        <picture>
+                            <source media="(min-width: 768px)" srcset="img/pcfv01.jpg">
+                            <img src="img/spfv01.jpg" alt="FV Image 1"
+                                class="w-full h-full object-cover object-center align-bottom">
+                        </picture>
+                    </div>
+                    <div class="swiper-slide w-full h-full">
+                        <picture>
+                            <source media="(min-width: 768px)" srcset="img/pcfv02.jpg">
+                            <img src="img/spfv02.jpg" alt="FV Image 2"
+                                class="w-full h-full object-cover object-center align-bottom">
+                        </picture>
+                    </div>
+                    <div class="swiper-slide w-full h-full">
+                        <picture>
+                            <source media="(min-width: 768px)" srcset="img/pcfv03.jpg">
+                            <img src="img/spfv03.jpg" alt="FV Image 3"
+                                class="w-full h-full object-cover object-center align-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 text-white text-center animate-bounce">
+                <span class="block text-sm tracking-widest mb-2">Scroll Down</span>
+                <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- CTA 1 -->
+        <section class="section-margin w-full bg-theme-wood py-12 md:py-16">
+            <div class="container mx-auto px-4 text-center">
+                <a href="tel:05054489223"
+                    class="inline-block bg-white text-theme-wood text-2xl md:text-3xl font-bold py-6 px-12 rounded-full shadow-lg hover:scale-105 transition-transform duration-300">
+                    電話発信 (050-5448-9223)
+                </a>
+            </div>
+        </section>
+
+        <!-- Third View (TV) -->
+        <!-- Third View (TV) -->
+        <section id="tv" class="section-margin pt-16 md:pt-24 bg-white pb-16 md:pb-24">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-theme-wood">
+                        RECOMMEND
+                        <span class="block text-sm md:text-base mt-2 font-normal text-theme-black">こんな方におすすめ</span>
+                    </h2>
+                </div>
+                <!-- 2 column asymmetrical -->
+                <div class="flex flex-col md:flex-row items-center gap-4 md:gap-8">
+                    <div class="w-full md:w-[45%] fade-in-up">
+                        <img src="img/tv_intro.jpg" alt="TV Image"
+                            class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-[55%] fade-in-up delay-100">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 text-[#b3702f]">こんな方におすすめ</h3>
+                        <ul
+                            class="space-y-4 text-base md:text-lg leading-relaxed list-disc list-inside marker:text-theme-wood">
+                            <li>日頃のストレスを思い切り発散したい</li>
+                            <li>体験したことのない非日常を楽しみたい</li>
+                            <li>気兼ねなく楽しめるアットホームな場所を探している</li>
+                            <li>お金を気にせず飲んで遊びたい</li>
+                            <li>変わった二次会会場で幹事を成功させたい</li>
+                        </ul>
+                        <p class="mt-8 text-lg font-bold text-theme-wood">そのお悩み、斧投場 青森八戸店で解決しませんか。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section-margin relative py-16 md:py-24 bg-white/75">
+            <div class="max-w-[1000px] mx-auto px-4 relative">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-theme-wood">
+                        ABOUT
+                        <span class="block text-sm md:text-base mt-2 font-normal text-theme-black">店舗紹介</span>
+                    </h2>
+                </div>
+                <!-- Broken Grid / Asymmetric -->
+                <div class="flex flex-col-reverse md:flex-row items-center gap-10 md:gap-20">
+                    <div class="w-full md:w-[50%] z-10 fade-in-up delay-100">
+                        <div class="bg-white/85 p-8 md:p-12 shadow-xl md:-mr-12 relative rounded-[10%]">
+                            <h3 class="text-2xl font-bold mb-6 text-theme-wood">新感覚エンタメBAR</h3>
+                            <p class="leading-relaxed mb-4">
+                                青森県八戸市に誕生した、斧投げをメインとする新感覚エンタメBARです。<br>
+                                体験できない非日常をお酒を呑みながら体験できます。
+                            </p>
+                            <p class="leading-relaxed">
+                                大人が心から楽しく遊ぶためだけにある空間です。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[60%] fade-in-up">
+                        <img src="img/about_main.jpg" alt="About Image"
+                            class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service -->
+        <section id="service" class="section-margin bg-white py-16 md:py-24">
+            <div class="max-w-[1100px] mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-theme-wood">
+                        SERVICE
+                        <span class="block text-sm md:text-base mt-2 font-normal text-theme-black">サービス</span>
+                    </h2>
+                </div>
+
+                <div class="space-y-24 md:space-y-32">
+                    <!-- Item 1: Text Left, Img Right -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="w-full md:w-1/2 order-2 md:order-1 fade-in-up">
+                            <h3 class="text-2xl font-bold mb-4 text-theme-wood">【居心地の良いアットホームな空間】</h3>
+                            <p class="leading-relaxed">
+                                店内は広くゆったりとしており、スタッフとの距離が近くアットホームな居心地のよさが自慢のお店です！
+                            </p>
+                        </div>
+                        <div class="w-full md:w-1/2 order-1 md:order-2 fade-in-up delay-100">
+                            <img src="img/service_01.jpg" alt="Service 1"
+                                class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Img Left, Text Right -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="w-full md:w-1/2 fade-in-up">
+                            <img src="img/service_02.jpg" alt="Service 2"
+                                class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                        </div>
+                        <div class="w-full md:w-1/2 fade-in-up delay-100">
+                            <h3 class="text-2xl font-bold mb-4 text-theme-wood md:whitespace-nowrap">
+                                【斧投げをはじめ非日常アクティビティを体験】</h3>
+                            <p class="leading-relaxed mb-4">
+                                斧投げや手裏剣、ナイフ、シャベル、三角定規、アイスピックなど、全部で9種類の刃物投げをオプションで体験可能。
+                            </p>
+                            <p class="leading-relaxed">
+                                世界大会も開催される本格的な競技であり、日頃のストレスを思い切りぶつけることができます。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Text Left, Img Right -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="w-full md:w-1/2 order-2 md:order-1 fade-in-up">
+                            <h3 class="text-2xl font-bold mb-4 text-theme-wood">【遊ぶことに特化した大人の社交場】</h3>
+                            <p class="leading-relaxed mb-4">
+                                とにかくお酒をのんで遊ぶためにあるお店です！投げる、読む、吸う、見る、ゲームするなど、多様な楽しみ方ができます。
+                            </p>
+                            <p class="leading-relaxed">
+                                店内にはボードゲーム、カードゲーム、発火モデルガン、漫画本、プロジェクターもあり、二次会、結婚式の二次会、貸切にも対応可能です。喫煙も可能です。
+                            </p>
+                        </div>
+                        <div class="w-full md:w-1/2 order-1 md:order-2 fade-in-up delay-100">
+                            <img src="img/service_03.jpg" alt="Service 3"
+                                class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Img Left, Text Right -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="w-full md:w-1/2 fade-in-up">
+                            <img src="img/service_04.jpg" alt="Service 4"
+                                class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                        </div>
+                        <div class="w-full md:w-1/2 fade-in-up delay-100">
+                            <h3 class="text-2xl font-bold mb-4 text-theme-wood">【驚きの価格！格安フードメニュー】</h3>
+                            <p class="leading-relaxed">
+                                食べ物が安いです！他のお店の方からもクレームが来るくらいに格安でご提供しています。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Text Left, Img Right -->
+                    <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="w-full md:w-1/2 order-2 md:order-1 fade-in-up">
+                            <h3 class="text-2xl font-bold mb-4 text-theme-wood">【サプライズ対応など柔軟なサービス】</h3>
+                            <p class="leading-relaxed">
+                                色々サービスしちゃいます！誕生日、結婚式、お祝い事など、何でも当日でもご相談ください！可能な限り柔軟に対応いたします。
+                            </p>
+                        </div>
+                        <div class="w-full md:w-1/2 order-1 md:order-2 fade-in-up delay-100">
+                            <img src="img/service_05.jpg" alt="Service 5"
+                                class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA 2 -->
+        <section class="section-margin w-full bg-theme-wood py-12 md:py-16">
+            <div class="container mx-auto px-4 text-center">
+                <a href="tel:05054489223"
+                    class="inline-block bg-white text-theme-wood text-2xl md:text-3xl font-bold py-6 px-12 rounded-full shadow-lg hover:scale-105 transition-transform duration-300">
+                    電話発信 (050-5448-9223)
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu -->
+        <section id="menu" class="section-margin relative py-16 md:py-24 bg-white/75">
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-theme-wood">
+                        MENU
+                        <span class="block text-sm md:text-base mt-2 font-normal text-theme-black">メニュー</span>
+                    </h2>
+                </div>
+
+                <div
+                    class="bg-white/80 backdrop-blur-md p-8 md:p-12 rounded-lg max-w-4xl mx-auto border border-theme-wood/20">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="w-full md:w-1/2">
+                            <img src="img/menu_recommend_img.jpg" alt="Recommend Menu"
+                                class="w-full h-auto object-cover rounded shadow-lg">
+                        </div>
+                        <div class="w-full md:w-1/2 text-left">
+                            <h3 class="text-3xl font-bold mb-2 text-theme-wood">二次会プラン</h3>
+                            <p class="text-lg mb-4 text-theme-black opacity-90">斧投60分 + 飲み放題60分 ※おつまみ付</p>
+                            <p class="text-4xl font-bold text-right text-theme-wood">￥3,480<span
+                                    class="text-lg font-normal text-theme-black">円</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu / Price -->
+        <section class="section-margin bg-white/75 py-16 md:py-24">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row gap-12 items-center">
+                    <div class="w-full md:w-1/2 fade-in-up">
+                        <img src="img/menu_price_img.jpg" alt="Price Menu Image"
+                            class="w-full h-auto object-cover shadow-xl">
+                    </div>
+                    <div class="w-full md:w-1/2 fade-in-up delay-100 space-y-10">
+                        <!-- Item 1 -->
+                        <div class="border-b border-gray-200 pb-8 text-center md:text-left">
+                            <h4 class="text-xl font-bold mb-2">団体プラン</h4>
+                            <p class="text-sm text-gray-600 mb-2">斧投90分 + 軽食セット ※1ドリンク付</p>
+                            <p class="text-2xl font-bold text-theme-wood">￥4,980<span
+                                    class="text-sm text-theme-black font-normal">円/人</span></p>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="border-b border-gray-200 pb-8 text-center md:text-left">
+                            <h4 class="text-xl font-bold mb-2">女子会プラン</h4>
+                            <p class="text-sm text-gray-600 mb-2">斧投60分 + 1オプション ※1ドリンク付</p>
+                            <p class="text-2xl font-bold text-theme-wood">￥3,480<span
+                                    class="text-sm text-theme-black font-normal">円/人</span></p>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="border-b border-gray-200 pb-8 text-center md:text-left">
+                            <h4 class="text-xl font-bold mb-2">法人プラン</h4>
+                            <p class="text-sm text-gray-600 mb-2">斧投90分 + 軽食セット ※1ドリンク付</p>
+                            <p class="text-2xl font-bold text-theme-wood">￥4,480<span
+                                    class="text-sm text-theme-black font-normal">円/人</span></p>
+                        </div>
+
+                        <div class="bg-gray-100 p-6 rounded text-sm text-gray-700 leading-relaxed">
+                            <p class="font-bold mb-2">※オプション（9種類の刃物投げ）</p>
+                            手裏剣、トランプ、三角定規、アイスピック、チャクラム、ククリナイフ、シャベル、ナイフ、中華包丁
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section-margin overflow-hidden bg-[#1a1a1a]/75 py-16 md:py-24">
+            <div class="container mx-auto px-4 mb-12 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-theme-wood">
+                    GALLERY
+                    <span class="block text-sm md:text-base mt-2 font-normal text-white">ギャラリー</span>
+                </h2>
+            </div>
+
+            <!-- Grid -->
+            <div class="max-w-[960px] mx-auto px-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                    <img src="img/gallery_01.jpg"
+                        class="w-full h-64 object-cover rounded shadow-md cursor-pointer hover:opacity-80 transition-opacity gallery-img"
+                        onclick="openModal(this)">
+                    <img src="img/gallery_02.jpg"
+                        class="w-full h-64 object-cover rounded shadow-md cursor-pointer hover:opacity-80 transition-opacity gallery-img"
+                        onclick="openModal(this)">
+                    <img src="img/gallery_03.jpg"
+                        class="w-full h-64 object-cover rounded shadow-md cursor-pointer hover:opacity-80 transition-opacity gallery-img"
+                        onclick="openModal(this)">
+                    <img src="img/gallery_04.jpg"
+                        class="w-full h-64 object-cover rounded shadow-md cursor-pointer hover:opacity-80 transition-opacity gallery-img"
+                        onclick="openModal(this)">
+                    <img src="img/gallery_05.jpg"
+                        class="w-full h-64 object-cover rounded shadow-md cursor-pointer hover:opacity-80 transition-opacity gallery-img"
+                        onclick="openModal(this)">
+                    <img src="img/gallery_06.jpg"
+                        class="w-full h-64 object-cover rounded shadow-md cursor-pointer hover:opacity-80 transition-opacity gallery-img"
+                        onclick="openModal(this)">
+                </div>
+            </div>
+        </section>
+
+        <!-- Message -->
+        <section id="message" class="section-margin bg-white py-16 md:py-24">
+            <div class="max-w-[1110px] mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-theme-wood">
+                        MESSAGE
+                        <span class="block text-sm md:text-base mt-2 font-normal text-theme-black">代表挨拶</span>
+                    </h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <div class="w-full md:w-1/2 fade-in-up">
+                        <div class="bg-theme-wood p-8 md:p-10 rounded-lg text-white shadow-xl">
+                            <p class="text-lg leading-relaxed mb-6 font-medium">
+                                絶対！…と断言することはできませんが（笑）、当店の楽しさは間違いありません。<br><br>
+                                非日常の体験やアットホームな空間で、心ゆくまで満喫していただけるはずです。<br>
+                                まずは一度、この場所で、あなたのストレスを思い切りぶつけてみてください。<br><br>
+                                スタッフ一同、心よりご来店をお待ちしております！
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 fade-in-up delay-100">
+                        <img src="img/message_img.jpg" alt="Message"
+                            class="w-full max-w-[410px] aspect-square mx-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Access -->
+        <section id="access" class="section-margin bg-theme-wood py-16 md:py-24">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-widest uppercase text-white">
+                        ACCESS
+                        <span class="block text-sm md:text-base mt-2 font-normal text-[#1a1a1a]">アクセス</span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12 lg:justify-between">
+                    <!-- Info -->
+                    <div class="w-full lg:w-[48%] space-y-6">
+                        <div class="bg-white p-8 shadow-lg rounded-lg border-l-4 border-theme-wood">
+                            <dl class="space-y-4">
+                                <!-- Store Name -->
+                                <div class="border-b border-gray-100 pb-2 flex items-baseline gap-x-2">
+                                    <dt
+                                        class="font-normal text-gray-500 text-sm whitespace-nowrap w-[4.5rem] flex-shrink-0 text-right">
+                                        店舗名</dt>
+                                    <span class="text-gray-400 w-4 text-center flex-shrink-0">:</span>
+                                    <dd class="text-lg font-normal text-theme-black">斧投場</dd>
+                                </div>
+                                <!-- Phone -->
+                                <div class="border-b border-gray-100 pb-2 flex items-baseline gap-x-2">
+                                    <dt
+                                        class="font-normal text-gray-500 text-sm whitespace-nowrap w-[4.5rem] flex-shrink-0 text-right">
+                                        電話番号</dt>
+                                    <span class="text-gray-400 w-4 text-center flex-shrink-0">:</span>
+                                    <dd class="text-lg font-normal">
+                                        <a href="tel:05054489223"
+                                            class="text-theme-black hover:opacity-70 transition-opacity">050-5448-9223</a>
+                                    </dd>
+                                </div>
+                                <!-- Address -->
+                                <div class="border-b border-gray-100 pb-2 flex items-baseline gap-x-2">
+                                    <dt
+                                        class="font-normal text-gray-500 text-sm whitespace-nowrap w-[4.5rem] flex-shrink-0 text-right">
+                                        住所</dt>
+                                    <span class="text-gray-400 w-4 text-center flex-shrink-0">:</span>
+                                    <dd class="text-lg font-normal text-theme-black">〒031-0042 青森県八戸市十三日町１ ヴィアノヴァビル B1F
+                                    </dd>
+                                </div>
+                                <!-- Hours -->
+                                <div class="border-b border-gray-100 pb-2 flex items-baseline gap-x-2">
+                                    <dt
+                                        class="font-normal text-gray-500 text-sm whitespace-nowrap w-[4.5rem] flex-shrink-0 text-right">
+                                        営業時間</dt>
+                                    <span class="text-gray-400 w-4 text-center flex-shrink-0">:</span>
+                                    <dd class="text-lg font-normal text-theme-black">水曜日～金曜日 19時～24時 / 土日 17時～24時</dd>
+                                </div>
+                                <!-- Holiday -->
+                                <div class="flex items-baseline gap-x-2">
+                                    <dt
+                                        class="font-normal text-gray-500 text-sm whitespace-nowrap w-[4.5rem] flex-shrink-0 text-right">
+                                        定休日</dt>
+                                    <span class="text-gray-400 w-4 text-center flex-shrink-0">:</span>
+                                    <dd class="text-lg font-normal text-theme-black">月曜日、火曜日</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="w-full lg:w-[48%] h-[400px] lg:h-auto shadow-lg rounded-lg overflow-hidden">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3033.492998667663!2d141.488081!3d40.5085931!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f9b530d03e70d19%3A0xfb1d2704e4db2c9f!2z5pan5oqV5aC0IOmdkuajruWFq-aIuOW6lw!5e0!3m2!1sja!2sjp!4v1770107968306!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <!-- SNS Buttons (Bottom Center) -->
+                <div class="flex gap-6 justify-center mt-12">
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/8axebomber/" target="_blank"
+                        class="w-14 h-14 bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500 text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"
+                        aria-label="Instagram">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M19,5A1,1 0 0,1 20,6A1,1 0 0,1 19,7A1,1 0 0,1 18,6A1,1 0 0,1 19,5Z" />
+                        </svg>
+                    </a>
+
+                    <!-- Official Web (Globe) -->
+                    <a href="https://theaxethrowingbar.com/store/aomori-hachinohe/" target="_blank"
+                        class="w-14 h-14 bg-theme-black text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"
+                        aria-label="Official Website">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                        </svg>
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/@8axe_bomber" target="_blank"
+                        class="w-14 h-14 bg-black text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"
+                        aria-label="TikTok">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-8">
+                <a href="#" class="text-xl font-bold tracking-widest text-theme-wood">合同会社Happy Hours</a>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400 mb-8">
+                <a href="#tv" class="hover:text-white transition">こんな方へ</a>
+                <a href="#about" class="hover:text-white transition">店舗紹介</a>
+                <a href="#service" class="hover:text-white transition">サービス</a>
+                <a href="#menu" class="hover:text-white transition">メニュー</a>
+                <a href="#gallery" class="hover:text-white transition">ギャラリー</a>
+                <a href="#access" class="hover:text-white transition">アクセス</a>
+            </div>
+            <p class="text-xs text-gray-500">&copy; Happy Hours LLC. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Buttons -->
+    <!-- Scroll Top -->
+    <button id="scroll-top"
+        class="fixed bottom-24 right-4 md:bottom-8 md:right-8 bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 pointer-events-none transition-all duration-300 z-40 hover:bg-gray-800">
+        ↑
+    </button>
+
+    <!-- Sticky CTA (SP only) -->
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-3 flex justify-around items-center z-50 lg:hidden shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054489223"
+            class="flex-1 bg-[#b3702f] text-white text-center py-3 rounded font-bold shadow-md mx-1">
+            電話問い合わせ
+        </a>
+        <a href="#access" class="flex-1 bg-gray-800 text-white text-center py-3 rounded font-bold shadow-md mx-1">
+            Web問い合わせ
+        </a>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="image-modal"
+        class="fixed inset-0 bg-black/90 z-[60] hidden flex justify-center items-center opacity-0 transition-opacity duration-300"
+        onclick="closeModal()">
+        <img id="modal-img" src=""
+            class="max-w-[90%] max-h-[90vh] object-contain transform scale-95 transition-transform duration-300">
+        <button class="absolute top-4 right-4 text-white text-4xl">&times;</button>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

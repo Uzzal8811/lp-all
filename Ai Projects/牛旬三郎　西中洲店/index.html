@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牛旬三郎 西中洲店 - 西中洲で味わう最高品質の黒毛和牛</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="福岡・西中洲の「牛旬三郎 西中洲店」。九州各地から厳選した「未経産 雌牛」を一頭買い。希少部位や鮮度抜群のホルモンを、洗練されたモダンな空間でご堪能ください。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://gyuusyun.happytry.org/img/favicon.png">
+    <link rel="apple-touch-icon" href="https://gyuusyun.happytry.org/img/favicon.png">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="株式会社８・８">
+    <meta property="og:title" content="株式会社８・８ | 牛旬三郎 西中洲店">
+    <meta property="og:description" content="西中洲で味わう最高品質の黒毛和牛。こだわりの一頭買いで提供する希少部位。">
+    <meta property="og:image" content="https://gyuusyun.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.gyuusyun.jp/">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gyuusyun.happytry.org/img/eyecatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#1a1a1a',
+                            brown: '#3d2b1f',
+                            red: '#8b0000',
+                            gold: '#c5a059',
+                            cream: '#fdfbf7',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-brand-black text-brand-cream font-sans leading-relaxed tracking-wider antialiased">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 py-4 px-[10px] md:px-12 flex items-center justify-between transition-all duration-500 bg-[#1a1a1af2]">
+        <div class="logo">
+            <h1 class="text-lg md:text-2xl font-bold tracking-[0.2em] uppercase text-brand-red">
+                <a href="#">牛旬三郎 西中洲店</a>
+            </h1>
+        </div>
+
+        <!-- PC Navigation -->
+        <nav class="hidden lg:block">
+            <ul class="flex space-x-8 text-sm font-medium uppercase tracking-[0.1em]">
+                <li><a href="#about" class="text-brand-gold hover:text-brand-red transition">About</a></li>
+                <li><a href="#service" class="text-brand-gold hover:text-brand-red transition">Service</a></li>
+                <li><a href="#menu" class="text-brand-gold hover:text-brand-red transition">Menu</a></li>
+                <li><a href="#gallery" class="text-brand-gold hover:text-brand-red transition">Gallery</a></li>
+                <li><a href="#message" class="text-brand-gold hover:text-brand-red transition">Message</a></li>
+                <li><a href="#contact" class="text-brand-gold hover:text-brand-red transition">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="flex items-center space-x-4">
+            <a href="jump01.html" target="_blank"
+                class="hidden sm:inline-block bg-brand-red text-white px-6 py-2 text-sm font-bold tracking-widest hover:bg-opacity-80 transition">INSTAGRAM</a>
+
+            <!-- Hamburger Menu Icon -->
+            <button id="menu-toggle" class="lg:hidden flex flex-col space-y-1.5 focus:outline-none z-50">
+                <span class="w-8 h-0.5 bg-brand-cream transition-transform duration-300"></span>
+                <span class="w-8 h-0.5 bg-brand-cream transition-opacity duration-300"></span>
+                <span class="w-8 h-0.5 bg-brand-cream transition-transform duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-brand-black z-[60] translate-x-full transition-transform duration-500">
+
+        <button id="menu-close"
+            class="absolute top-6 right-6 md:top-8 md:right-8 text-brand-cream text-sm flex items-center space-x-2 z-[70] focus:outline-none">
+            <span class="text-2xl">&times;</span>
+            <span class="tracking-widest">閉じる</span>
+        </button>
+
+        <div class="w-full h-full overflow-y-auto flex flex-col items-center justify-start pt-24 pb-12 px-6">
+            <ul class="text-center space-y-8 text-2xl font-light tracking-[0.2em] uppercase my-auto w-full max-w-sm">
+                <li><a href="#about" class="mobile-link block w-full py-2">About</a></li>
+                <li><a href="#service" class="mobile-link block w-full py-2">Service</a></li>
+                <li><a href="#menu" class="mobile-link block w-full py-2">Menu</a></li>
+                <li><a href="#gallery" class="mobile-link block w-full py-2">Gallery</a></li>
+                <li><a href="#message" class="mobile-link block w-full py-2">Message</a></li>
+                <li><a href="#contact" class="mobile-link block w-full py-2">Contact</a></li>
+                <li class="pt-8 flex flex-col space-y-4">
+                    <a href="jump01.html" target="_blank"
+                        class="block border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-white transition px-10 py-4 text-lg font-bold tracking-widest w-full">INSTAGRAM</a>
+                    <a href="tel:050-5448-9607"
+                        class="block bg-brand-red text-white px-10 py-4 text-lg font-bold tracking-widest w-full">050-5448-9607</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <main class="pt-[60px] md:pt-[80px]">
+        <!-- Split-Screen FV (First View) with Sticky Image -->
+        <section id="fv" class="relative w-full flex flex-col lg:flex-row bg-[#fdfbf7]">
+
+            <!-- Left Side: Content & CTA (Scrolling) -->
+            <div
+                class="w-full lg:w-[40%] flex flex-col items-center justify-center gap-12 lg:gap-16 py-[60px] md:py-[100px] px-0 md:px-6 z-20 order-2 lg:order-1">
+                <!-- Top Catchphrase -->
+                <div class="text-center animate-float-slow">
+                    <p class="text-xs md:text-sm tracking-[0.3em] font-medium mb-6 text-brand-gold">気取らず、それでいて上質</p>
+                    <div class="w-24 h-[1px] bg-brand-gold mx-auto mb-8"></div>
+                    <h2 class="text-lg md:text-xl font-bold tracking-[0.2em] leading-relaxed text-brand-black">
+                        鹿児島の銘店が西中洲へ<br>
+                        一頭買いの黒毛和牛をお手頃価格で
+                    </h2>
+                </div>
+
+                <!-- Center: Logo/Symbol (Vertical Style) -->
+                <div class="flex flex-col items-center animate-float-mid">
+                    <div class="logo-symbol mb-12 relative">
+                        <!-- Stylized Vertical Logo Text -->
+                        <div class="writing-vertical flex items-center text-brand-red relative z-10">
+                            <span class="text-6xl md:text-8xl font-bold tracking-[0.3em]">牛旬三郎</span>
+                            <span class="text-xl md:text-2xl tracking-[0.5em] mt-4 font-light">西中洲店</span>
+                        </div>
+                        <!-- Decorative Vertical Line -->
+                        <div class="absolute -left-6 top-0 h-full w-[2px] bg-brand-red"></div>
+                    </div>
+
+                </div>
+
+                <!-- Small Gallery Grid (Circular Style) -->
+                <div class="grid grid-cols-2 gap-6 w-full max-w-[400px] mt-12 fade-in">
+                    <div class="flex flex-col items-center">
+                        <img src="img/13.jpg" alt="Interior 1"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-brand-gold/30 hover:border-brand-gold transition duration-500 shadow-xl animate-float-slow">
+                    </div>
+                    <div class="flex flex-col items-center mt-8">
+                        <img src="img/02.jpg" alt="Interior 2"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-brand-gold/30 hover:border-brand-gold transition duration-500 shadow-xl animate-float-mid">
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="img/9.jpg" alt="Interior 3"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-brand-gold/30 hover:border-brand-gold transition duration-500 shadow-xl animate-float-fast">
+                    </div>
+                    <div class="flex flex-col items-center mt-8">
+                        <img src="img/11.jpg" alt="Food 1"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-brand-gold/30 hover:border-brand-gold transition duration-500 shadow-xl animate-float-slow">
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="img/19.jpg" alt="Food 2"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-brand-gold/30 hover:border-brand-gold transition duration-500 shadow-xl animate-float-mid">
+                    </div>
+                    <div class="flex flex-col items-center mt-8">
+                        <img src="img/18.jpg" alt="Food 3"
+                            class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-brand-gold/30 hover:border-brand-gold transition duration-500 shadow-xl animate-float-fast">
+                    </div>
+                </div>
+
+                <!-- Extra spacer (Reduced) -->
+                <div class="h-8 lg:h-12"></div>
+
+                <!-- Bottom: CTA Area -->
+                <div class="w-full max-w-xs space-y-4">
+                    <div class="border border-brand-red p-4 text-center">
+                        <p class="text-[10px] tracking-[0.2em] mb-1 text-brand-gold uppercase">お電話でのご予約</p>
+                        <a href="tel:050-5448-9607"
+                            class="text-xl md:text-2xl font-bold tracking-widest text-brand-red">050-5448-9607</a>
+                    </div>
+                    <a href="jump01.html" target="_blank"
+                        class="block w-full bg-brand-red text-white py-4 text-center font-bold tracking-[0.2em] hover:bg-opacity-90 transition">
+                        INSTAGRAM
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Image Slider (Sticky) -->
+            <div
+                class="relative w-full h-[50vh] md:h-[80vh] lg:h-[calc(100vh-80px)] lg:w-[60%] lg:sticky lg:top-[80px] overflow-hidden order-1 lg:order-2">
+                <div class="swiper fv-swiper h-full w-full">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 01 -->
+                        <div class="swiper-slide">
+                            <img src="img/fv1.jpg" alt="牛旬三郎 西中洲店" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Slide 02 -->
+                        <div class="swiper-slide">
+                            <img src="img/fv2.jpg" alt="最高品質の黒毛和牛" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Slide 03 -->
+                        <div class="swiper-slide">
+                            <img src="img/24.jpg" alt="職人の技" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stylized Feature Tags (Right Side) -->
+                <div
+                    class="absolute top-1/2 -translate-y-1/2 right-6 md:right-10 z-30 flex flex-row space-x-4 md:space-x-8 pointer-events-none">
+                    <div
+                        class="writing-vertical bg-brand-gold text-white px-1.5 py-4 md:px-3 md:py-10 text-[10px] md:text-base font-bold tracking-[0.3em] flex items-center shadow-2xl animate-float-slow">
+                        鹿児島黒牛を一頭買い
+                    </div>
+                    <div
+                        class="writing-vertical bg-brand-black/80 text-brand-gold border border-brand-gold px-1.5 py-4 md:px-3 md:py-10 text-[10px] md:text-base font-bold tracking-[0.3em] flex items-center shadow-2xl animate-float-mid">
+                        完全個室・カウンター有
+                    </div>
+                    <div
+                        class="writing-vertical bg-brand-black/80 text-white px-1.5 py-4 md:px-3 md:py-10 text-[10px] md:text-base font-bold tracking-[0.3em] flex items-center shadow-2xl animate-float-fast">
+                        <span class="text-brand-gold mb-2 italic">顧客満足度９９％</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- TV (Third View) / Concept -->
+        <section class="section- relative overflow-hidden py-[70px]">
+            <div class="absolute inset-0 z-0">
+                <img src="img/concept_bg.jpg" alt="" class="w-full h-full object-cover opacity-80 animate-slow-zoom">
+                <div class="absolute inset-0 bg-brand-black/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">CONCEPT
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">コンセプト</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-center">
+                    <div class="order-1 md:order-1 fade-in">
+                        <div class="img-style-tv">
+                            <div class="inner">
+                                <img src="img/25.jpg" alt="Introduction Image"
+                                    class="w-full aspect-square object-cover object-center">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-2 md:order-2 fade-in">
+                        <div
+                            class="inline-block bg-brand-red text-white px-6 py-2 text-lg font-bold mb-8 transform -skew-x-12">
+                            <span class="inline-block transform skew-x-12">こんな方におすすめ</span>
+                        </div>
+                        <ul class="space-y-4 mb-12">
+                            <li class="bg-white/5 border-l-4 border-brand-gold p-4 transition hover:bg-white/10 group">
+                                <p class="text-sm md:text-base leading-relaxed group-hover:text-brand-gold transition">
+                                    大切な接待や会食で、<br class="md:hidden">絶対に失敗したくない。<br>
+                                </p>
+                            </li>
+                            <li class="bg-white/5 border-l-4 border-brand-gold p-4 transition hover:bg-white/10 group">
+                                <p class="text-sm md:text-base leading-relaxed group-hover:text-brand-gold transition">
+                                    西中洲で落ち着いて焼肉を<br class="md:hidden">楽しめる空間を探している。<br>
+                                </p>
+                            </li>
+                            <li class="bg-white/5 border-l-4 border-brand-gold p-4 transition hover:bg-white/10 group">
+                                <p class="text-sm md:text-base leading-relaxed group-hover:text-brand-gold transition">
+                                    質の高いお肉を、<br class="md:hidden">納得感のある価格で存分に味わいたい。<br>
+                                </p>
+                            </li>
+                            <li class="bg-white/5 border-l-4 border-brand-gold p-4 transition hover:bg-white/10 group">
+                                <p class="text-sm md:text-base leading-relaxed group-hover:text-brand-gold transition">
+                                    子供連れでも周りを気にせず、<br class="md:hidden">ゆっくりと食事を楽しみたい。<br>
+                                </p>
+                            </li>
+                        </ul>
+                        <p
+                            class="text-lg md:text-xl font-medium tracking-[0.15em] leading-loose border-l-2 border-brand-red pl-6">
+                            洗練されたモダンな空間で、<br>
+                            至福のひとときを<br class="md:hidden">ご提供いたします。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section- relative overflow-hidden py-[70px]">
+            <div class="absolute inset-0 z-0">
+                <img src="img/about_bg.jpg" alt="" class="w-full h-full object-cover opacity-80 animate-slow-zoom">
+                <div class="absolute inset-0 bg-brand-black/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-[10px] md:px-12 relative">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">ABOUT US
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">店舗について</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="w-full md:w-[55%] z-10 md:pr-12 mb-12 md:mb-0 fade-in order-2 md:order-1">
+                        <p class="text-brand-gold text-sm tracking-[0.3em] uppercase mb-4">Quality & Location</p>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-10 leading-[1.6]">福岡・西中洲で味わう<br>最高品質の黒毛和牛<br></h3>
+                        <div class="space-y-6 text-brand-cream/70 text-sm md:text-base leading-[2]">
+                            <p>中央区西中洲、那珂川の情緒を感じる静かな一角に佇む「牛旬三郎 西中洲店」は、鹿児島で愛される焼肉店の味を博多で愉しめるお店です。<br></p>
+                            <p>九州各地から厳選し、特にこだわりの「未経産 雌牛」を一頭買いすることで、他ではなかなかお目にかかれない希少部位や鮮度抜群のホルモンをご提供いたします。<br></p>
+                            <p>職人の目利きによる確かな品質と、肉の旨味を引き立てる秘伝のタレ、そして西中洲ならではの洗練されたロケーションが、特別な夜を彩ります。<br></p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[45%] md:-ml-24 fade-in order-1 md:order-2">
+                        <div class="img-style-about group">
+                            <div class="inner">
+                                <img src="img/about.jpg" alt="About Shop Image" class="w-full h-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section- relative overflow-hidden py-[70px]">
+            <div class="absolute inset-0 z-0">
+                <img src="img/bg1.jpg" alt="" class="w-full h-full object-cover opacity-80 animate-slow-zoom">
+                <div class="absolute inset-0 bg-brand-black/40"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">SERVICE
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">こだわり</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="space-y-24 md:space-y-32">
+                    <!-- Point 01 -->
+                    <div class="grid grid-cols-1 md:grid-cols-[45%_55%] gap-12 md:gap-24 items-center relative">
+                        <!-- BG Number -->
+                        <div
+                            class="absolute -top-12 -left-8 text-[120px] md:text-[200px] font-bold text-white/5 pointer-events-none select-none">
+                            01</div>
+                        <div class="order-2 md:order-1 fade-in relative z-10">
+                            <div class="mb-4 flex items-center">
+                                <span class="text-brand-gold font-bold mr-4 tracking-widest">POINT 01</span>
+                                <div class="h-[1px] flex-grow bg-brand-gold/30"></div>
+                            </div>
+                            <h3 class="text-xl md:text-3xl font-bold mb-8 leading-tight">未経産の雌牛を<br>まるごと一頭買い<br></h3>
+                            <div class="space-y-6 text-brand-cream/70 text-sm md:text-base leading-[2]">
+                                <p>私たちのこだわりは「未経産の雌牛」の一頭買いです。<br>一頭買いだからこそ実現できる、希少部位の豊富なラインナップを西中洲の落ち着いた空間でお愉しみいただけます。<br>
+                                </p>
+                                <p>きめ細やかな肉質と雌牛特有の深い旨味をご堪能ください。<br></p>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 fade-in">
+                            <div class="img-style-service">
+                                <img src="img/service1.jpg" alt="Service Point 01">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 02 -->
+                    <div class="grid grid-cols-1 md:grid-cols-[55%_45%] gap-12 md:gap-24 items-center relative">
+                        <!-- BG Number -->
+                        <div
+                            class="absolute -top-12 -right-8 text-[120px] md:text-[200px] font-bold text-white/5 text-right pointer-events-none select-none">
+                            02</div>
+                        <div class="order-2 md:order-2 fade-in relative z-10">
+                            <div class="mb-4 flex items-center">
+                                <span class="text-brand-gold font-bold mr-4 tracking-widest">POINT 02</span>
+                                <div class="h-[1px] flex-grow bg-brand-gold/30"></div>
+                            </div>
+                            <h3 class="text-xl md:text-3xl font-bold mb-8 leading-tight">職人の技が光る<br>カウンターと個室<br></h3>
+                            <div class="space-y-6 text-brand-cream/70 text-sm md:text-base leading-[2]">
+                                <p>ライブ感溢れるカウンター席は、職人の繊細な手さばきを間近で愉しめる特等席。<br>また、全室扉付きの完全個室は、接待や大切な記念日に最適なプライベート空間を提供します。<br>
+                                </p>
+                                <p>用途に合わせた上質な空間で、至福の焼肉体験を。<br></p>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-1 fade-in">
+                            <div class="img-style-service">
+                                <img src="img/service2.jpg" alt="Service Point 02">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 03 -->
+                    <div class="grid grid-cols-1 md:grid-cols-[45%_55%] gap-12 md:gap-24 items-center relative">
+                        <!-- BG Number -->
+                        <div
+                            class="absolute -top-12 -left-8 text-[120px] md:text-[200px] font-bold text-white/5 pointer-events-none select-none">
+                            03</div>
+                        <div class="order-2 md:order-1 fade-in relative z-10">
+                            <div class="mb-4 flex items-center">
+                                <span class="text-brand-gold font-bold mr-4 tracking-widest">POINT 03</span>
+                                <div class="h-[1px] flex-grow bg-brand-gold/30"></div>
+                            </div>
+                            <h3 class="text-xl md:text-3xl font-bold mb-8 leading-tight">顧客満足度99％を<br>支えるおもてなし<br></h3>
+                            <div class="space-y-6 text-brand-cream/70 text-sm md:text-base leading-[2]">
+                                <p>鹿児島の人気店として培った「おもてなしの心」を大切にし、スタッフ一同が皆様をお迎えいたします。<br></p>
+                                <p>高い顧客満足度（当社調べ）を誇るサービスと、天神南駅から徒歩5分という好立地で、至福の焼肉体験をお約束します。<br></p>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 fade-in">
+                            <div class="img-style-service">
+                                <img src="img/point3.jpg" alt="Service Point 03">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section
+            class="section- bg-brand-red py-[70px] px-[10px] md:px-12 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+            <h2 class="text-xl md:text-2xl font-bold text-center md:text-left fade-in">今夜、最高の一皿に出会う。<br></h2>
+            <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto fade-in">
+                <a href="jump01.html" target="_blank"
+                    class="flex-1 w-full md:w-[280px] inline-flex items-center justify-center bg-white text-brand-black px-8 py-4 text-sm font-bold tracking-widest hover:bg-brand-black hover:text-white transition group">
+                    INSTAGRAM
+                </a>
+                <a href="tel:050-5448-9607"
+                    class="flex-1 w-full md:w-[280px] inline-flex items-center justify-center border-2 border-white text-white px-8 py-4 text-sm font-bold tracking-widest hover:bg-white hover:text-brand-red transition">
+                    TEL: 050-5448-9607
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend Section -->
+        <section id="menu" class="section- relative overflow-hidden py-[40px] md:py-[60px]">
+            <div class="absolute inset-0 z-0">
+                <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-100 animate-slow-zoom">
+                    <source src="img/recommend_bg.mp4" type="video/mp4">
+                </video>
+                <div class="absolute inset-0 bg-brand-black/30"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">RECOMMEND
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">おすすめ料理</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-stretch p-4 md:p-6 border border-white/10 bg-brand-black/20">
+                    <div class="fade-in h-full">
+                        <div class="swiper recommend-swiper h-full w-full overflow-hidden">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="img/recommend1.jpg" alt="Recommend Menu 1" class="w-full h-full object-cover">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/14.jpg" alt="Recommend Menu 2" class="w-full h-full object-cover">
+                                </div>
+                            
+                                <div class="swiper-slide">
+                                    <img src="img/rec4.jpg" alt="Recommend Menu 4" class="w-full h-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in flex flex-col justify-center">
+                        <h3 class="text-xl md:text-2xl font-bold mb-3">厳選された盛り合わせと<br>職人自慢の逸品</h3>
+                        <p class="text-brand-cream/80 text-sm md:text-base leading-[1.8] mb-4">
+                            一頭買いだからこそ提供できる希少部位や、<br>職人が厳選した盛り合わせをご用意。</p>
+
+                        <ul class="space-y-2 text-sm md:text-base">
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>盛り合わせ<br class="md:hidden">（各種）</span>
+                                <span class="text-brand-gold">6,000円 / 8,000円 / 12,000円</span>
+                            </li>
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>タン元</span>
+                                <span class="text-brand-gold">2,200円</span>
+                            </li>
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>ミノ</span>
+                                <span class="text-brand-gold">750円</span>
+                            </li>
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>キムチ盛り合わせ</span>
+                                <span class="text-brand-gold">550円</span>
+                            </li>
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span>石焼ビビンバ</span>
+                                <span class="text-brand-gold">950円</span>
+                            </li>
+                            <li class="flex justify-between border-b border-white/10 pb-2">
+                                <span class="text-xs opacity-80">テイクアウト：焼肉弁当・牛タン弁当</span>
+                                <span class="text-brand-gold">各3,000円</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price Section -->
+        <section class="section- bg-brand-black py-[70px]">
+            <div class="max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">MENU LIST
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">メニュー一覧</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-[40%_60%] gap-12 md:gap-24 items-stretch">
+                    <div class="fade-in h-full">
+                        <div
+                            class="md:sticky md:top-32 h-[50vh] md:h-[calc(100vh-160px)] min-h-[300px] md:min-h-[400px]">
+                            <div class="swiper menu-swiper h-full overflow-hidden border border-white/10">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide bg-brand-black/50">
+                                        <img src="img/menulist1.jpg" alt="Menu Image 1"
+                                            class="w-full h-full object-contain menu-popup-item cursor-pointer">
+                                    </div>
+                                    <div class="swiper-slide bg-brand-black/50">
+                                        <img src="img/menulist2.jpg" alt="Menu Image 2"
+                                            class="w-full h-full object-contain menu-popup-item cursor-pointer">
+                                    </div>
+                                    <div class="swiper-slide bg-brand-black/50">
+                                        <img src="img/menulist3.jpg" alt="Menu Image 2"
+                                            class="w-full h-full object-contain menu-popup-item cursor-pointer">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-16 fade-in">
+                        <!-- Category: 霜降り -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-8 pb-2 border-b-2 border-brand-red inline-block">霜降り -
+                                Marbled Beef</h4>
+                            <div class="grid grid-cols-1 gap-4 text-sm md:text-base">
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">リブ芯</span><span class="font-bold">¥2,800</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">サーロイン</span><span class="font-bold">¥2,800</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ザブトン</span><span class="font-bold">¥2,800</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ミスジ</span><span class="font-bold">¥2,000</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">トモ三角</span><span class="font-bold">¥2,000</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">カルビ</span><span class="font-bold">¥2,000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category: 赤身系 -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-8 pb-2 border-b-2 border-brand-red inline-block">赤身系 - Lean
+                                Beef</h4>
+                            <div class="grid grid-cols-1 gap-4 text-sm md:text-base">
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">トンピ</span><span class="font-bold">¥1,200</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">内モモ</span><span class="font-bold">¥1,200</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">カメノコ</span><span class="font-bold">¥1,200</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">クリミ</span><span class="font-bold">¥1,200</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category: タン系 -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-8 pb-2 border-b-2 border-brand-red inline-block">タン系 -
+                                Tongue</h4>
+                            <div class="grid grid-cols-1 gap-4 text-sm md:text-base">
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">タン元</span><span class="font-bold">¥2,200</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">タン塩</span><span class="font-bold">¥1,700</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">タン先</span><span class="font-bold">¥1,200</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">タン下</span><span class="font-bold">¥1,000</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-gold font-bold">タン食べ比べ3種盛り</span><span
+                                        class="font-bold">¥2,600</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Category: 特上赤身 -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-8 pb-2 border-b-2 border-brand-red inline-block">特上赤身 -
+                                Premium Lean</h4>
+                            <div class="grid grid-cols-1 gap-4 text-sm md:text-base">
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">シャトーブリアン</span><span class="font-bold">¥3,300</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ヒレ赤身</span><span class="font-bold">¥2,200</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ハラミサガリ</span><span class="font-bold">¥2,000</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">イチボ</span><span class="font-bold">¥1,800</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ラム芯</span><span class="font-bold">¥1,800</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">マル芯</span><span class="font-bold">¥1,700</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">カイノミ</span><span class="font-bold">¥1,700</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ササミ</span><span class="font-bold">¥1,700</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category: ホルモン系 -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-8 pb-2 border-b-2 border-brand-red inline-block">ホルモン系 -
+                                Offal</h4>
+                            <div class="grid grid-cols-1 gap-4 text-sm md:text-base">
+                                <div class="flex justify-between items-center"><span class="text-brand-cream/80">マルチョウ /
+                                        シマチョウ</span><span class="font-bold">各¥750</span></div>
+                                <div class="flex justify-between items-center"><span class="text-brand-cream/80">ミノ /
+                                        アカセン / ハチノス</span><span class="font-bold">各¥750</span></div>
+                                <div class="flex justify-between items-center"><span class="text-brand-cream/80">センマイ /
+                                        ハート / レバー</span><span class="font-bold">各¥750</span></div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-gold font-bold">ホルモン盛り合わせ</span><span
+                                        class="font-bold">¥1,700</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Category: 珍味ホルモン系 -->
+                        <div>
+                            <h4 class="text-lg font-bold mb-8 pb-2 border-b-2 border-brand-red inline-block">珍味ホルモン系 -
+                                Rare Offal</h4>
+                            <div class="grid grid-cols-1 gap-4 text-sm md:text-base">
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">コリコリ（大動脈）</span><span class="font-bold">¥750</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ウルテ（気管）</span><span class="font-bold">¥750</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">ネクタイ（食道）</span><span class="font-bold">¥750</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">リードボー（胸腺）</span><span class="font-bold">¥750</span>
+                                </div>
+                                <div class="flex justify-between items-center"><span
+                                        class="text-brand-cream/80">アブシン（ハートの脂付き）</span><span
+                                        class="font-bold">¥750</span></div>
+                            </div>
+                        </div>
+
+                        <div class="pt-8 text-center">
+                            <a href="jump02.html" target="_blank"
+                                class="inline-block border border-brand-gold text-brand-gold px-12 py-4 text-sm font-bold tracking-widest hover:bg-brand-gold hover:text-white transition">
+                                すべてのMENUを見る
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section (Marquee) -->
+        <section id="gallery" class="section- bg-[#0f0f0f] py-[70px] overflow-hidden">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">GALLERY</h2>
+                <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">ギャラリー</p>
+                <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+            </div>
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <img src="img/gallery01.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/gallery02.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/gallery03.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/g1.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/12.jpg" alt="Gallery 02" class="gallery-item" data-index="1">
+                    <img src="img/13.jpg" alt="Gallery 03" class="gallery-item" data-index="2">
+                    <img src="img/g2.jpg" alt="Gallery 04" class="gallery-item" data-index="3">
+                    <img src="img/15.jpg" alt="Gallery 05" class="gallery-item" data-index="4">
+                    <img src="img/g3.jpg" alt="Gallery 06" class="gallery-item" data-index="5">
+                    <img src="img/g4.jpg" alt="Gallery 06" class="gallery-item" data-index="6">
+                    <img src="img/g5.jpg" alt="Gallery 06" class="gallery-item" data-index="7">
+                    <img src="img/g6.jpg" alt="Gallery 06" class="gallery-item" data-index="8">
+                    <img src="img/g7.jpg" alt="Gallery 06" class="gallery-item" data-index="9">
+                    <img src="img/g8.jpg" alt="Gallery 06" class="gallery-item" data-index="10">
+
+
+                    <!-- Duplicate for seamless scroll -->
+                    <img src="img/gallery01.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/gallery02.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/gallery03.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/g1.jpg" alt="Gallery 01" class="gallery-item" data-index="0">
+                    <img src="img/12.jpg" alt="Gallery 02" class="gallery-item" data-index="1">
+                    <img src="img/13.jpg" alt="Gallery 03" class="gallery-item" data-index="2">
+                    <img src="img/g2.jpg" alt="Gallery 04" class="gallery-item" data-index="3">
+                    <img src="img/15.jpg" alt="Gallery 05" class="gallery-item" data-index="4">
+                    <img src="img/g3.jpg" alt="Gallery 06" class="gallery-item" data-index="5">
+                    <img src="img/g4.jpg" alt="Gallery 06" class="gallery-item" data-index="6">
+                    <img src="img/g5.jpg" alt="Gallery 06" class="gallery-item" data-index="7">
+                    <img src="img/g6.jpg" alt="Gallery 06" class="gallery-item" data-index="8">
+                    <img src="img/g7.jpg" alt="Gallery 06" class="gallery-item" data-index="9">
+                    <img src="img/g8.jpg" alt="Gallery 06" class="gallery-item" data-index="10">
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section class="section- bg-brand-brown/20 py-[70px]">
+            <div class="max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">VOICE
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">お客様の声</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="swiper voice-swiper fade-in">
+                    <div class="swiper-wrapper">
+                        <!-- Voice 01 -->
+                        <div class="swiper-slide h-auto">
+                            <div class="bg-brand-black/40 p-8 md:p-12 border border-white/5 h-full flex flex-col">
+                                <div class="flex items-center mb-6">
+                                    <div
+                                        class="w-12 h-12 bg-brand-gold rounded-full flex items-center justify-center text-xl font-bold mr-4">
+                                        イ</div>
+                                    <div>
+                                        <p class="font-bold">インスピジジ 様</p>
+                                        <div class="text-brand-gold flex text-sm">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p class="text-brand-cream/70 text-sm md:text-base leading-relaxed italic">
+                                    西中洲の焼肉店に行ってきました！コスパが最高で、価格もとても良心的でした。<br>質の高いお肉を楽しめました。<br>お肉が口の中にとろけて無くなりました。思わず拍手が出る美味しさでした👏また来ます！！
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Voice 02 -->
+                        <div class="swiper-slide h-auto">
+                            <div class="bg-brand-black/40 p-8 md:p-12 border border-white/5 h-full flex flex-col">
+                                <div class="flex items-center mb-6">
+                                    <div
+                                        class="w-12 h-12 bg-brand-brown rounded-full flex items-center justify-center text-xl font-bold mr-4">
+                                        川</div>
+                                    <div>
+                                        <p class="font-bold">川崎康平 様</p>
+                                        <div class="text-brand-gold flex text-sm">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p class="text-brand-cream/70 text-sm md:text-base leading-relaxed italic">
+                                    肉も美味しく、お店の雰囲気、店員さんの対応も素晴らしかったです。<br>
+
+                                    個室もあり、接待などでも利用できそうでいいお店を知ることができました！ </p>
+                            </div>
+                        </div>
+                        <!-- Voice 03 -->
+                        <div class="swiper-slide h-auto">
+                            <div class="bg-brand-black/40 p-8 md:p-12 border border-white/5 h-full flex flex-col">
+                                <div class="flex items-center mb-6">
+                                    <div
+                                        class="w-12 h-12 bg-brand-red rounded-full flex items-center justify-center text-xl font-bold mr-4">
+                                        の</div>
+                                    <div>
+                                        <p class="font-bold">のいぷ 様</p>
+                                        <div class="text-brand-gold flex text-sm">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p class="text-brand-cream/70 text-sm md:text-base leading-relaxed italic">
+                                    お店も綺麗で個室もあるので、使えそう！<br>
+                                    なんと言っても、お肉がサイコー！
+                                </p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="mt-12 text-center fade-in">
+                <a href="jump03.html" target="_blank"
+                    class="inline-block border border-brand-gold text-brand-gold px-12 py-4 text-sm font-bold tracking-widest hover:bg-brand-gold hover:text-white transition">
+                    すべてのクチコミを見る
+                </a>
+            </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section- bg-brand-black py-[70px]">
+            <div class="max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2">MESSAGE
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">メッセージ</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-[40%_60%] gap-12 md:gap-24 items-center">
+                    <div class="fade-in order-1 md:order-1">
+                        <div class="img-style-message-round overflow-hidden">
+                            <img src="img/7.jpg" alt="Representative Image"
+                                class="w-full h-auto aspect-square object-cover rounded-full border-2 border-brand-gold/30">
+                        </div>
+                    </div>
+                    <div class="fade-in order-2 md:order-2">
+                        <p class="text-brand-gold text-sm tracking-[0.3em] uppercase mb-4">GREETING</p>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-10">鹿児島の至宝を<br>西中洲の地で</h3>
+                        <div class="space-y-6 text-brand-cream/70 text-sm md:text-base leading-[2]">
+                            <p>鹿児島で多くのお客様に支えられてきた「牛旬三郎」が、ここ西中洲に上陸いたしました。<br>
+                                一頭買いだからこそお届けできる本物の味を、上質な空間でお楽しみいただきたい。<br>
+                                その一心で、職人が一枚一枚丁寧に仕込んでおります。<br>
+                                皆様の特別な時間がより輝くものとなるよう、心を込めてお迎えいたします。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section- bg-[#121212] py-[70px]">
+            <div class="max-w-7xl mx-auto px-[10px] md:px-12">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-gold text-2xl md:text-4xl font-bold tracking-[0.3em] uppercase mb-2"> CONTACT
+                    </h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.5em] opacity-60 uppercase">お問い合わせ</p>
+                    <div class="w-12 h-[1px] bg-brand-gold mx-auto mt-4"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24">
+                    <div class="space-y-8 fade-in">
+                        <div>
+                            <h3 class="text-xl md:text-2xl font-bold mb-6">牛旬三郎 西中洲店</h3>
+                            <dl class="space-y-4 text-brand-cream/80 text-sm md:text-base">
+                                <div class="flex">
+                                    <dt class="w-24 md:w-32 flex-shrink-0 text-brand-gold">ADDRESS</dt>
+                                    <dd>〒810-0002<br> 福岡県福岡市中央区西中洲３−１<br> ＤＥＬＴＡ ＷＥＳＴ １階<br></dd>
+                                </div>
+                                <div class="flex">
+                                    <dt class="w-24 md:w-32 flex-shrink-0 text-brand-gold">TEL</dt>
+                                    <dd><a href="tel:050-5448-9607"
+                                            class="hover:text-brand-gold transition">050-5448-9607</a><br></dd>
+                                </div>
+                                <div class="flex">
+                                    <dt class="w-24 md:w-32 flex-shrink-0 text-brand-gold">OPEN</dt>
+                                    <dd>18:00～24:00（L.O 23:00）<br></dd>
+                                </div>
+                                <div class="flex">
+                                    <dt class="w-24 md:w-32 flex-shrink-0 text-brand-gold">CLOSED</dt>
+                                    <dd>日曜日<br></dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="pt-8 flex flex-col space-y-4">
+                            <a href="jump01.html" target="_blank"
+                                class="block w-full bg-brand-red text-center py-4 font-bold tracking-widest hover:bg-opacity-80 transition">INSTAGRAM</a>
+                        </div>
+                    </div>
+                    <div class="h-[300px] md:h-auto bg-brand-black border border-white/10 fade-in">
+                        <iframe class="w-full h-full"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.5597354524098!2d130.40605560000003!3d33.5907786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35419100649b57f7%3A0x4b7620c6d7bf954f!2z54mb5pes5LiJ6YOO6KW_5Lit5rSy5bqX!5e0!3m2!1sja!2sjp!4v1778655238324!5m2!1sja!2sjp"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-black border-t border-white/5 py-12 px-[10px] md:px-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0">
+            <div class="text-center md:text-left">
+                <p class="text-lg font-bold tracking-widest mb-2 uppercase">牛旬三郎 西中洲店</p>
+                <p class="text-[10px] opacity-40 uppercase tracking-[0.2em]">&copy; 2026 Gyuusyun Saburo Nishinakasu All
+                    Rights Reserved.<br></p>
+            </div>
+            <nav>
+                <ul
+                    class="flex flex-wrap justify-center md:justify-end gap-6 text-[10px] tracking-[0.2em] uppercase opacity-60">
+                    <li><a href="#about" class="hover:text-brand-gold transition">About</a></li>
+                    <li><a href="#service" class="hover:text-brand-gold transition">Service</a></li>
+                    <li><a href="#menu" class="hover:text-brand-gold transition">Menu</a></li>
+                    <li><a href="#gallery" class="hover:text-brand-gold transition">Gallery</a></li>
+                    <li><a href="#contact" class="hover:text-brand-gold transition">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top"
+        class="fixed bottom-24 right-6 w-12 h-12 bg-brand-gold text-white flex items-center justify-center rounded-full opacity-0 translate-y-10 transition-all duration-300 z-40 hover:bg-brand-red">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+                d="M8 12a.5.5 0 0 0 .5-.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 .5.5z" />
+        </svg>
+    </button>
+
+    <!-- Sticky CTA (Mobile) -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full grid grid-cols-2 z-50">
+        <a href="tel:050-5448-9607"
+            class="bg-brand-brown text-white py-4 text-center font-bold text-sm tracking-widest">050-5448-9607</a>
+        <a href="jump01.html" target="_blank"
+            class="bg-brand-red text-white py-4 text-center font-bold text-sm tracking-widest">INSTAGRAM</a>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4">
+        <button id="lightbox-close" class="absolute top-8 right-8 text-white text-4xl z-[110]">&times;</button>
+        <button id="lightbox-prev" class="absolute left-4 md:left-8 text-white text-4xl z-[110]">&larr;</button>
+        <button id="lightbox-next" class="absolute right-4 md:right-8 text-white text-4xl z-[110]">&rarr;</button>
+        <div class="relative w-full h-full flex items-center justify-center">
+            <img id="lightbox-img" src="" alt="Zoomed Image"
+                class="w-full max-w-[90vw] md:max-w-[80vh] aspect-square object-cover">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

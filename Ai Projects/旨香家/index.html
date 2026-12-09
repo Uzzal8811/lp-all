@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>合同会社旨香家 | 大分市高松の居酒屋×パン屋 | 宴会から日常の食文化へ</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="大分市高松、高城駅そば。最大40名様まで対応の居酒屋「旨香家」。焼き鳥、鉄板焼き、鮮魚と店内で焼き上げる手作りパン。宴会、飲み会、ファミリーで。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://umakaya.happytry.org/favicon.jpg" sizes="any">
+    <link rel="apple-touch-icon" href="https://umakaya.happytry.org/favicon.jpg">
+
+    <!-- OGP (Open Graph Protocol) -->
+    <meta property="og:site_name" content="合同会社旨香家">
+    <meta property="og:title" content="合同会社旨香家 | 大分市高松の居酒屋×パン屋">
+    <meta property="og:description" content="最大40名様まで対応の居酒屋「旨香家」。焼き鳥、鉄板焼き、鮮魚と店内で焼き上げる手作りパン。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://umakaya.happytry.org/img/eyecatch.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="合同会社旨香家 | 大分市高松の居酒屋×パン屋">
+    <meta name="twitter:description" content="最大40名様まで対応の居酒屋「旨香家」。焼き鳥、鉄板焼き、鮮魚と店内で焼き上げる手作りパン。">
+    <meta name="twitter:image" content="https://umakaya.happytry.org/img/eyecatch.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;500;700;900&family=Noto+Serif+JP:wght@200;400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Spotlight.js (Modern Lightbox) -->
+    <script src="https://cdn.jsdelivr.net/npm/spotlight.js@0.7.8/dist/spotlight.bundle.js"></script>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#b3a28d',
+                        accent: '#8b1d1d',
+                        dark: '#1a1a1a',
+                        light: '#f9f9f9',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        serif: ['"Noto Serif JP"', 'serif'],
+                    },
+                    spacing: {
+                        'section-sp': '80px',
+                        'section-pc': '120px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body class="bg-white text-dark font-sans leading-relaxed tracking-[0.05em] overflow-x-hidden">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 w-full z-[100] transition-all duration-300 bg-dark">
+        <div class="container mx-auto px-[10px] lg:px-8 flex justify-between items-center h-16 lg:h-20 shadow-sm">
+            <h1 class="logo text-xl font-bold tracking-widest text-white">合同会社旨香家</h1>
+
+            <nav class="hidden lg:flex items-center space-x-12">
+                <ul class="flex space-x-8 text-sm font-medium tracking-normal items-center text-white">
+                    <li><a href="#about" class="hover:text-accent transition-colors">About</a></li>
+                    <li><a href="#service" class="hover:text-accent transition-colors">Service</a></li>
+                    <li><a href="#menu" class="hover:text-accent transition-colors">Menu</a></li>
+                    <li><a href="#gallery" class="hover:text-accent transition-colors">Gallery</a></li>
+                    <li><a href="#voice" class="hover:text-accent transition-colors">Voice</a></li>
+                    <li><a href="#contact" class="hover:text-accent transition-colors">Contact</a></li>
+                </ul>
+                <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                    class="px-6 py-3 bg-accent text-white rounded-none hover:bg-dark transition-colors inline-block text-xs uppercase tracking-widest">
+                    RESERVE
+                </a>
+            </nav>
+
+            <!-- Hamburger Icon (SP) -->
+            <button id="nav-toggle" class="lg:hidden flex flex-col space-y-1.5 focus:outline-none" aria-label="Menu">
+                <span class="w-6 h-0.5 bg-white"></span>
+                <span class="w-6 h-0.5 bg-white"></span>
+                <span class="w-6 h-0.5 bg-white"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Full Screen Menu -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-dark text-white z-[200] opacity-0 pointer-events-none transition-all duration-500 flex flex-col items-center justify-center space-y-10 lg:hidden">
+        <button id="nav-close" class="absolute top-6 right-6 text-xl tracking-widest">× 閉じる</button>
+        <ul class="text-center space-y-8 text-xl tracking-wider">
+            <li><a href="#about" class="nav-link-sp">About</a></li>
+            <li><a href="#service" class="nav-link-sp">Service</a></li>
+            <li><a href="#menu" class="nav-link-sp">Menu</a></li>
+            <li><a href="#gallery" class="nav-link-sp">Gallery</a></li>
+            <li><a href="#voice" class="nav-link-sp">Voice</a></li>
+            <li><a href="#contact" class="nav-link-sp">Contact</a></li>
+        </ul>
+        <div class="flex flex-col space-y-4 items-center">
+            <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                class="w-64 py-4 bg-accent text-white text-center">WEB予約</a>
+            <a href="https://umakaya.happytry.org/jumpo2.html" target="_blank"
+                class="w-64 py-4 border border-white text-white text-center">Instagram</a>
+            <a href="tel:050-5448-7527"
+                class="w-64 py-4 border border-white text-white text-center font-bold">電話で問い合わせ</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- FV Section (Swiper Crossfade) -->
+        <section id="fv" class="relative overflow-hidden w-full h-auto pt-16 lg:pt-20">
+
+
+            <div class="swiper fvSwiper w-full h-auto">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide w-full h-auto">
+                        <picture>
+                            <source srcset="./img/spfv01.jpg" media="(max-width: 768px)">
+                            <img src="./img/pcfv01.jpg" alt="旨香家 イメージ1" class="w-full h-auto block">
+                        </picture>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide w-full h-auto">
+                        <picture>
+                            <source srcset="./img/spfv02.jpg" media="(max-width: 768px)">
+                            <img src="./img/pcfv02.jpg" alt="旨香家 イメージ2" class="w-full h-auto block">
+                        </picture>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide w-full h-auto">
+                        <picture>
+                            <source srcset="./img/spfv03.jpg" media="(max-width: 768px)">
+                            <img src="./img/pcfv03.jpg" alt="旨香家 イメージ3" class="w-full h-auto block">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+
+        </section>
+
+        <!-- Optimized CTA Section 1 (Aligned with CTA 2) -->
+        <section class="py-16 bg-black text-white border-y border-white/10">
+            <div class="container mx-auto px-[10px] md:px-4 text-center space-y-8 reveal">
+                <div class="space-y-4">
+                    <h3 class="text-2xl lg:text-3xl font-bold tracking-widest text-white">ご予約・お問い合わせ</h3>
+                    <p class="text-[11px] lg:text-xs text-gray-400 tracking-[0.2em] font-light">【営業時間】17:30 - 24:00
+                        (L.O. 23:30)</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 lg:gap-10">
+                    <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                        class="px-16 py-6 bg-accent text-white font-bold w-full sm:w-80 hover:bg-white hover:text-dark transition-all text-sm tracking-widest uppercase shadow-2xl">HOT
+                        PEPPER</a>
+                    <a href="https://umakaya.happytry.org/jumpo2.html" target="_blank"
+                        class="px-16 py-6 border border-white/30 text-white hover:bg-white/10 transition-all font-bold w-full sm:w-80 uppercase tracking-widest text-sm shadow-2xl">Instagram</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Third View (TV) -->
+        <section id="tv" class="bg-dark text-white overflow-hidden">
+            <div class="section-header reveal">
+                <span class="section-title-en-bg !text-white !opacity-[0.06]">INTRO</span>
+                <h2 class="section-title-jp !text-white">はじめに</h2>
+                <span class="section-title-sub-en !text-gray-400">Introduction</span>
+            </div>
+
+            <div
+                class="container mx-auto px-[10px] lg:px-0 lg:max-w-6xl flex flex-col lg:flex-row items-stretch gap-12 lg:gap-20 reveal">
+                <div class="w-full lg:w-1/2">
+                    <img src="./img/tv_intro.jpg" alt="旨香家へお越しください"
+                        class="w-full h-full min-h-[400px] object-cover grayscale-[0.2] shadow-2xl">
+                </div>
+                <div class="w-full lg:w-1/2 space-y-8 flex flex-col justify-center">
+                    <h3 class="text-2xl lg:text-4xl font-bold leading-tight text-white">こんな方にお勧めです</h3>
+                    <ul class="space-y-4">
+                        <li class="relative overflow-hidden cursor-default group border border-white/10">
+                            <!-- Background Sweep Layer -->
+                            <div
+                                class="absolute inset-0 bg-accent -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0">
+                            </div>
+
+                            <div class="relative z-10 p-5 lg:p-6 flex items-center gap-6">
+                                <span
+                                    class="text-accent group-hover:text-white transition-colors duration-500 text-2xl font-serif">01</span>
+                                <span
+                                    class="text-lg font-bold text-gray-300 group-hover:text-white transition-colors duration-500 tracking-widest pl-4 border-l border-white/10">家族や親戚で集まる<br
+                                        class="block md:hidden">食事の場に。</span>
+                            </div>
+                        </li>
+                        <li class="relative overflow-hidden cursor-default group border border-white/10">
+                            <!-- Background Sweep Layer -->
+                            <div
+                                class="absolute inset-0 bg-accent -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0">
+                            </div>
+
+                            <div class="relative z-10 p-5 lg:p-6 flex items-center gap-6">
+                                <span
+                                    class="text-accent group-hover:text-white transition-colors duration-500 text-2xl font-serif">02</span>
+                                <span
+                                    class="text-lg font-bold text-gray-300 group-hover:text-white transition-colors duration-500 tracking-widest pl-4 border-l border-white/10">職場の仲間との<br
+                                        class="block md:hidden">飲み会や宴会に。</span>
+                            </div>
+                        </li>
+                        <li class="relative overflow-hidden cursor-default group border border-white/10">
+                            <!-- Background Sweep Layer -->
+                            <div
+                                class="absolute inset-0 bg-accent -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0">
+                            </div>
+
+                            <div class="relative z-10 p-5 lg:p-6 flex items-center gap-6">
+                                <span
+                                    class="text-accent group-hover:text-white transition-colors duration-500 text-2xl font-serif">03</span>
+                                <span
+                                    class="text-lg font-bold text-gray-300 group-hover:text-white transition-colors duration-500 tracking-widest pl-4 border-l border-white/10">お子さまから大人まで<br
+                                        class="block md:hidden">楽しめる居酒屋を<br class="block md:hidden">探している方に。</span>
+                            </div>
+                        </li>
+                        <li class="relative overflow-hidden cursor-default group border border-white/10">
+                            <!-- Background Sweep Layer -->
+                            <div
+                                class="absolute inset-0 bg-accent -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0">
+                            </div>
+
+                            <div class="relative z-10 p-5 lg:p-6 flex items-center gap-6">
+                                <span
+                                    class="text-accent group-hover:text-white transition-colors duration-500 text-2xl font-serif">04</span>
+                                <span
+                                    class="text-lg font-bold text-gray-300 group-hover:text-white transition-colors duration-500 tracking-widest pl-4 border-l border-white/10">落ち着いた空間で<br
+                                        class="block md:hidden">ゆっくり食事をしたい方に。</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Broken Grid) -->
+        <section id="about" class="bg-[#240a0a] text-white relative">
+            <div class="section-header reveal">
+                <span class="section-title-en-bg !text-white !opacity-[0.06]">ABOUT</span>
+                <h2 class="section-title-jp !text-white">私たちについて</h2>
+                <span class="section-title-sub-en !text-gray-400">About Umakaya</span>
+            </div>
+
+            <div class="container mx-auto px-[10px] md:px-4 lg:max-w-7xl reveal">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
+                    <!-- Image Area -->
+                    <div class="w-full lg:w-1/2 relative group">
+                        <div class="absolute -top-6 -left-6 w-full h-full border-2 border-accent/30 z-0"></div>
+                        <img src="./img/2-1.jpg" alt="Umakaya Store"
+                            class="w-full h-[500px] object-cover relative z-10 filter grayscale-[0.3] group-hover:grayscale-0 transition-all duration-700">
+                        <div class="absolute -bottom-10 -right-10 hidden lg:block z-20">
+                            <span
+                                class="text-[120px] font-serif italic text-white/5 select-none font-bold">Umakaya</span>
+                        </div>
+                    </div>
+
+                    <!-- Text Area -->
+                    <div class="w-full lg:w-1/2 space-y-10">
+                        <div class="space-y-4">
+                            <h3
+                                class="text-3xl lg:text-5xl font-serif font-bold text-white leading-snug tracking-widest">
+                                大分市高松、<br>高城駅そばに<br class="block md:hidden">店を構える居酒屋
+
+                            </h3>
+                        </div>
+
+                        <div class="space-y-8 text-gray-300">
+                            <p class="text-[14px] lg:text-[15px] leading-loose tracking-[0.1em]">
+                                掘りごたつやカウンターを備え、少人数から最大40名様まで対応。<br>
+                                焼き鳥や鉄板焼き、鮮度にこだわった刺身など、家庭では味わえない手作り料理が自慢です。<br>
+                                串焼きや熱々の鉄板料理に加え、居酒屋の人気メニューを活かした店内仕込みの手作りパンもご用意。<br>
+                                ここでしか味わえない楽しみ方をご提案しています。<br>
+                            </p>
+                        </div>
+
+                        <div class="pt-0 border-l-2 border-accent pl-8">
+                            <p class="text-white font-serif italic text-lg lg:text-xl leading-relaxed">
+                                ここでしか味わえない楽しみ方をご提案しています。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section (Alternating) -->
+        <section id="service" class="bg-black text-white">
+            <div class="section-header reveal">
+                <span class="section-title-en-bg !text-white !opacity-[0.06]">SERVICE</span>
+                <h2 class="section-title-jp !text-white">サービス内容</h2>
+                <span class="section-title-sub-en !text-gray-400">Our Services</span>
+            </div>
+
+            <div class="container mx-auto px-[10px] lg:px-0 lg:max-w-6xl space-y-12 lg:space-y-20 reveal">
+                <!-- S1 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[60%] lg:order-2 space-y-6">
+                        <span class="text-accent text-xs font-bold uppercase tracking-widest">Service 01</span>
+                        <h3 class="text-2xl font-bold text-white">最大40名様まで対応の広々空間</h3>
+                        <p class="text-sm text-gray-300 leading-loose">
+                            掘りごたつ席は2名様から最大40名様まで対応可能。<br>
+                            カーテンロールを使えば半個室としても利用でき、歓送迎会・各種宴会・サシ飲みにも最適です。<br>
+                        </p>
+                    </div>
+                    <div class="w-full lg:w-[40%] lg:order-1">
+                        <img src="./img/3-1.jpg" alt="Space" class="w-full h-[350px] object-cover">
+                    </div>
+                </div>
+
+                <!-- S2 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[60%] space-y-6">
+                        <span class="text-accent text-xs font-bold uppercase tracking-widest">Service 02</span>
+                        <h3 class="text-2xl font-bold text-white">宴会に嬉しい<br class="block md:hidden">飲み放題付きコース</h3>
+                        <p class="text-sm text-gray-300 leading-loose">
+                            120分飲み放題付きコースは3,300円（税込）〜。<br>
+                            ご予算・人数に合わせて選べる豊富なコースをご用意しています。<br>
+                        </p>
+
+                    </div>
+                    <div class="w-full lg:w-[40%]">
+                        <img src="./img/3-2.jpg" alt="Course" class="w-full h-[350px] object-cover">
+                    </div>
+                </div>
+
+                <!-- S3 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[60%] lg:order-2 space-y-6">
+                        <span class="text-accent text-xs font-bold uppercase tracking-widest">Service 03</span>
+                        <h3 class="text-2xl font-bold text-white">昼はパン屋、夜は居酒屋</h3>
+                        <p class="text-sm text-gray-300 leading-loose">
+                            湯種製法のもちもちパンを店内で焼き上げ。<br>
+                            定番のサンドイッチやカレーパン、やきとりパンなどの居酒屋ならではの味わいをお土産や朝ごはんでも楽しめます。<br>
+                        </p>
+                        <a href="https://pan-umakaya.com/" target="_blank"
+                            class="inline-block px-10 py-4 bg-dark text-white text-xs tracking-widest uppercase hover:bg-accent transition-all mt-4">
+                            パン　うまかや
+                        </a>
+                    </div>
+                    <div class="w-full lg:w-[40%] lg:order-1">
+                        <img src="./img/4-1.jpg" alt="Bread" class="w-full h-[350px] object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation CTA Section (Restored) -->
+        <section class="py-16 bg-black text-white border-y border-white/10">
+            <div class="container mx-auto px-[10px] md:px-4 text-center space-y-8 reveal">
+                <div class="space-y-4">
+                    <h3 class="text-2xl lg:text-3xl font-bold tracking-widest text-white">ご予約・お問い合わせ</h3>
+                    <p class="text-[11px] lg:text-xs text-gray-400 tracking-[0.2em] font-light">【営業時間】17:30 - 24:00
+                        (L.O. 23:30)</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 lg:gap-10">
+                    <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                        class="px-16 py-6 bg-accent text-white font-bold w-full sm:w-80 hover:bg-white hover:text-dark transition-all text-sm tracking-widest uppercase shadow-2xl">WEB予約（HOT
+                        PEPPER）</a>
+                    <a href="https://umakaya.happytry.org/jumpo2.html" target="_blank"
+                        class="px-16 py-6 border border-white/30 text-white hover:bg-white/10 transition-all font-bold w-full sm:w-80 uppercase tracking-widest text-sm shadow-2xl">公式INSTAGRAM</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Plans (New Coverage Section) -->
+        <section id="plans" class="bg-dark py-20 lg:py-32">
+            <div class="container mx-auto px-[10px] md:px-4">
+                <div class="section-header">
+                    <span class="section-title-en-bg !text-white !opacity-[0.03]">COURSE</span>
+                    <h2 class="section-title-jp !text-white">限定プラン・コース</h2>
+                    <span class="section-title-sub-en !text-accent">Special Course Plans</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12 mt-16">
+                    <!-- Plan 1 -->
+                    <div
+                        class="glass-effect overflow-hidden border-t-4 border-accent relative group hover:-translate-y-2 transition-transform duration-500 shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="./img/service_course.jpg" alt="国産牛サーロインコース"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 opacity-80 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark/90 to-transparent"></div>
+                            <div class="absolute bottom-4 left-6">
+                                <span class="text-accent text-[9px] font-bold uppercase tracking-[0.4em]">Premium
+                                    Plan</span>
+                            </div>
+                        </div>
+                        <div class="p-8 lg:p-10 space-y-2">
+                            <span class="text-white/30 text-[10px] font-bold uppercase tracking-[0.4em] block">Selection
+                                01</span>
+                            <h3 class="text-accent text-sm font-bold mb-2 tracking-widest">【店長おすすめコース】</h3>
+                            <h4 class="text-xl lg:text-2xl font-serif font-bold text-white mb-6 leading-relaxed">
+                                国産牛サーロイン！！<br>13品 120分飲み放題付き
+                            </h4>
+                            <div class="space-y-6">
+                                <p class="text-3xl font-serif font-bold text-white text-right lg:text-left">5,500円
+                                    <small
+                                        class="text-sm font-light text-gray-500 uppercase tracking-widest">（税込）</small>
+                                </p>
+                                <div class="w-12 h-[1px] bg-white/20"></div>
+                                <p class="text-xs text-gray-400 leading-loose italic">
+                                    刺身盛り合わせ、串焼き、鉄板焼き、国産牛サーロインステーキまで、旨香家の魅力を詰め込んだ人気コースです。<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Plan 2 -->
+                    <div
+                        class="glass-effect overflow-hidden border-t-4 border-white/20 relative group hover:-translate-y-2 transition-transform duration-500 shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="./img/5-1.jpg" alt="宴会コース"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 opacity-80 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark/90 to-transparent"></div>
+                            <div class="absolute bottom-4 left-6">
+                                <span class="text-white/60 text-[9px] font-bold uppercase tracking-[0.4em]">Banquet
+                                    Selection</span>
+                            </div>
+                        </div>
+                        <div class="p-8 lg:p-10 space-y-2">
+                            <span
+                                class="text-white/30 text-[10px] font-bold uppercase tracking-[0.4em] block">Recommended</span>
+                            <h3 class="text-white text-sm font-bold mb-2 tracking-widest">【各種宴会にオススメ！】</h3>
+                            <h4 class="text-xl lg:text-2xl font-serif font-bold text-white mb-6 leading-relaxed">
+                                全12品&120分飲放付き！<br>焼き鳥・刺盛り宴会コース
+                            </h4>
+                            <div class="space-y-6">
+                                <p class="text-3xl font-serif font-bold text-white text-right lg:text-left">3,850円
+                                    <small
+                                        class="text-sm font-light text-gray-500 uppercase tracking-widest">（税込）</small>
+                                </p>
+                                <div class="w-12 h-[1px] bg-white/20"></div>
+                                <p class="text-xs text-gray-400 leading-loose italic">
+                                    焼き鳥・刺身・鉄板焼きまで楽しめる全12品＆120分飲み放題付き宴会コース。<br>
+                                    歓送迎会や各種宴会にぴったりの、ボリューム満点プランです。<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Plan 3 -->
+                    <div
+                        class="glass-effect overflow-hidden border-t-4 border-white/20 relative group hover:-translate-y-2 transition-transform duration-500 shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="./img/5-2.jpg" alt="串焼き盛合せ"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 opacity-80 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark/90 to-transparent"></div>
+                            <div class="absolute bottom-4 left-6">
+                                <span
+                                    class="text-white/60 text-[9px] font-bold uppercase tracking-[0.4em]">Craftsmanship</span>
+                            </div>
+                        </div>
+                        <div class="p-8 lg:p-10 space-y-2">
+                            <span class="text-white/30 text-[10px] font-bold uppercase tracking-[0.4em] block">Must
+                                Order</span>
+                            <h3 class="text-white text-sm font-bold mb-2 tracking-widest">【迷ったらこれ！】</h3>
+                            <h4 class="text-xl lg:text-2xl font-serif font-bold text-white mb-6 leading-relaxed">
+                                職人の技が光る<br>串焼き盛合せ
+                            </h4>
+                            <div class="space-y-6">
+                                <p class="text-3xl font-serif font-bold text-white text-right lg:text-left">613円 <small
+                                        class="text-sm font-light text-gray-500 uppercase tracking-widest">（税込）</small>
+                                </p>
+                                <div class="w-12 h-[1px] bg-white/20"></div>
+                                <p class="text-xs text-gray-400 leading-loose italic">
+                                    一本一本丁寧に焼き上げる串焼きの盛合わせ☆<br>
+                                    迷ったらまずはこれをご注文下さい！！<br>
+                                    店長オススメの逸品です！！<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center">
+                    <a href="https://www.hotpepper.jp/strJ001115967/course/" target="_blank"
+                        class="inline-block px-12 py-4 bg-accent text-white text-[10px] tracking-[0.4em] uppercase hover:bg-white hover:text-dark transition-all duration-500 shadow-xl">
+                        コースプランをもっと見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- A La Carte Menu (Solid Background) -->
+        <section id="menu" class="relative py-20 lg:py-24 overflow-hidden bg-[#222222]">
+
+            <div class="container mx-auto px-[10px] md:px-4 relative z-10">
+                <div class="max-w-4xl mx-auto glass-effect p-6 lg:p-8 shadow-2xl">
+                    <div class="section-header !mb-12 !py-4">
+                        <span class="section-title-en-bg !text-white !opacity-[0.03] !text-7xl">MENU</span>
+                        <h3 class="section-title-jp !text-white !text-xl lg:!text-2xl">アラカルト</h3>
+                        <span class="section-title-sub-en !text-accent text-[10px]">A La Carte</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                        <!-- Item 1 -->
+                        <div
+                            class="flex justify-between items-start border-b border-white/10 pb-6 group hover:border-accent/30 transition-colors">
+                            <div class="space-y-2">
+                                <h4
+                                    class="text-lg font-bold text-white tracking-widest group-hover:text-accent transition-colors">
+                                    せせり鉄板焼き</h4>
+                                <p class="text-[10px] text-gray-400 italic font-light leading-relaxed">創業以来の不動の人気。炭火が香る。
+                                </p>
+                            </div>
+                            <div class="text-right pl-4">
+                                <span class="text-lg font-bold text-accent whitespace-nowrap">547円 <small
+                                        class="text-sm text-gray-500 font-light block">（税込）</small></span>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div
+                            class="flex justify-between items-start border-b border-white/10 pb-6 group hover:border-accent/30 transition-colors">
+                            <div class="space-y-2">
+                                <h4
+                                    class="text-lg font-bold text-white tracking-widest group-hover:text-accent transition-colors">
+                                    エビチリソース</h4>
+                                <p class="text-[10px] text-gray-400 italic font-light leading-relaxed">
+                                    大ぶりのエビがプリプリ。ピリ辛味が絶品。</p>
+                            </div>
+                            <div class="text-right pl-4">
+                                <span class="text-lg font-bold text-accent whitespace-nowrap">877円 <small
+                                        class="text-sm text-gray-500 font-light block">（税込）</small></span>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div
+                            class="flex justify-between items-start border-b border-white/10 pb-6 group hover:border-accent/30 transition-colors">
+                            <div class="space-y-2">
+                                <h4
+                                    class="text-lg font-bold text-white tracking-widest group-hover:text-accent transition-colors">
+                                    もちチーズ焼き</h4>
+                                <p class="text-[10px] text-gray-400 italic font-light leading-relaxed">
+                                    もちとチーズの黄金組合せ。女性に大人気。</p>
+                            </div>
+                            <div class="text-right pl-4">
+                                <span class="text-lg font-bold text-accent whitespace-nowrap">437円 <small
+                                        class="text-sm text-gray-500 font-light block">（税込）</small></span>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div
+                            class="flex justify-between items-start border-b border-white/10 pb-6 group hover:border-accent/30 transition-colors">
+                            <div class="space-y-2">
+                                <h4
+                                    class="text-lg font-bold text-white tracking-widest group-hover:text-accent transition-colors">
+                                    ジャガベーコンチーズ焼き</h4>
+                                <p class="text-[10px] text-gray-400 italic font-light leading-relaxed">
+                                    ボリューム満点！お酒に合う濃厚な味わい。</p>
+                            </div>
+                            <div class="text-right pl-4">
+                                <span class="text-lg font-bold text-accent whitespace-nowrap">503円 <small
+                                        class="text-sm text-gray-500 font-light block">（税込）</small></span>
+                            </div>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div
+                            class="flex justify-between items-start border-b border-white/10 pb-6 group hover:border-accent/30 transition-colors">
+                            <div class="space-y-2">
+                                <h4
+                                    class="text-lg font-bold text-white tracking-widest group-hover:text-accent transition-colors">
+                                    職人の串焼き盛合せ</h4>
+                                <p class="text-[10px] text-gray-400 italic font-light leading-relaxed">
+                                    一本一本丁寧に焼き上げる店長オススメの逸品。</p>
+                            </div>
+                            <div class="text-right pl-4">
+                                <span class="text-lg font-bold text-accent whitespace-nowrap">613円 <small
+                                        class="text-sm text-gray-500 font-light block">（税込）</small></span>
+                            </div>
+                        </div>
+
+                        <!-- Item 6 -->
+                        <div
+                            class="flex justify-between items-start border-b border-white/10 pb-6 group hover:border-accent/30 transition-colors">
+                            <div class="space-y-2">
+                                <h4
+                                    class="text-lg font-bold text-white tracking-widest group-hover:text-accent transition-colors">
+                                    鮮魚の刺身三点盛り</h4>
+                                <p class="text-[10px] text-gray-400 italic font-light leading-relaxed">
+                                    市場直送の新鮮な魚介を贅沢に盛り合わせました。</p>
+                            </div>
+                            <div class="text-right pl-4">
+                                <span class="text-lg font-bold text-accent whitespace-nowrap">748円 <small
+                                        class="text-sm text-gray-500 font-light block">（税込）</small></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 text-center">
+                        <a href="https://www.hotpepper.jp/strJ001115967/food/" target="_blank"
+                            class="inline-block px-8 py-3 glass-effect text-white text-[10px] tracking-widest uppercase hover:bg-white/10 transition-all">その他のメニューを見る</a>
+                    </div>
+
+                    <!-- Cancellation Policy (Redesigned) -->
+                    <div
+                        class="mt-12 p-6 lg:p-8 bg-white/[0.03] border-l-4 border-accent relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+
+                        <div class="relative z-10 space-y-4">
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="bg-accent text-white text-[9px] font-bold px-3 py-1 uppercase tracking-widest">Notice</span>
+                                <h4 class="text-sm font-bold text-white tracking-widest">キャンセル規定</h4>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                                <div class="space-y-2">
+                                    <p class="text-[10px] text-accent font-bold tracking-widest uppercase">Course
+                                        Reservation</p>
+                                    <p class="text-xs text-gray-300 leading-relaxed font-light">
+                                        ご来店当日<span class="text-white font-bold ml-1">15時以降</span>より、コース料金の<span
+                                            class="text-white font-bold">100%</span>を申し受けます。<br>
+                                    </p>
+                                </div>
+                                <div
+                                    class="space-y-2 border-t md:border-t-0 md:border-l border-white/10 pt-4 md:pt-0 md:pl-6">
+                                    <p class="text-[10px] text-accent font-bold tracking-widest uppercase">Seat
+                                        Reservation</p>
+                                    <p class="text-xs text-gray-300 leading-relaxed font-light">
+                                        ご来店当日<span class="text-white font-bold ml-1">16時以降</span>より、お一人様あたり<span
+                                            class="text-white font-bold">3,000円</span>を申し受けます。<br>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Info Section -->
+        <section id="payment" class="relative py-20 lg:py-32 overflow-hidden">
+
+            <!-- Background Parallax with Dark Overlay -->
+            <div class="parallax-bg after:content-[''] after:absolute after:inset-0 after:bg-black/70"
+                style="background-image: url('./img/tv_intro.jpg');"></div>
+
+            <div class="container mx-auto px-[10px] md:px-4 relative z-10 lg:max-w-5xl">
+                <div
+                    class="glass-effect p-8 lg:p-16 flex flex-col lg:flex-row items-center gap-12 lg:gap-20 shadow-2xl">
+                    <div class="w-full lg:w-1/2">
+                        <div class="grid grid-cols-2 gap-4">
+                            <!-- Icon 1: Cash -->
+                            <div
+                                class="bg-white/5 border border-white/10 p-6 flex flex-col items-center justify-center space-y-3 group hover:bg-accent/10 transition-all cursor-default">
+                                <svg class="w-10 h-10 text-accent group-hover:scale-110 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Cash</span>
+                                <span class="text-xs font-bold text-white">現金</span>
+                            </div>
+                            <!-- Icon 2: Card -->
+                            <div
+                                class="bg-white/5 border border-white/10 p-6 flex flex-col items-center justify-center space-y-3 group hover:bg-accent/10 transition-all cursor-default">
+                                <svg class="w-10 h-10 text-accent group-hover:scale-110 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z">
+                                    </path>
+                                </svg>
+                                <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Card</span>
+                                <span class="text-xs font-bold text-white">決済カード</span>
+                            </div>
+                            <!-- Icon 3: E-Money -->
+                            <div
+                                class="bg-white/5 border border-white/10 p-6 flex flex-col items-center justify-center space-y-3 group hover:bg-accent/10 transition-all cursor-default">
+                                <svg class="w-10 h-10 text-accent group-hover:scale-110 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                                <span
+                                    class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Digital</span>
+                                <span class="text-xs font-bold text-white">電子マネー</span>
+                            </div>
+                            <!-- Icon 4: QR -->
+                            <div
+                                class="bg-white/5 border border-white/10 p-6 flex flex-col items-center justify-center space-y-3 group hover:bg-accent/10 transition-all cursor-default">
+                                <svg class="w-10 h-10 text-accent group-hover:scale-110 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z">
+                                    </path>
+                                </svg>
+                                <span class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">QR
+                                    Code</span>
+                                <span class="text-xs font-bold text-white">QR決済</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 lg:pl-10 space-y-10">
+                        <div class="space-y-4">
+                            <h3 class="text-3xl lg:text-4xl font-bold text-white tracking-[0.2em] leading-snug">
+                                支払い方法
+                                <span
+                                    class="block text-[10px] text-accent uppercase tracking-[0.5em] mt-2 font-normal">Payment
+                                    Methods</span>
+                            </h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-8 pt-6 border-t border-white/10">
+                            <div class="space-y-2">
+                                <p
+                                    class="text-[10px] text-accent font-bold uppercase tracking-[0.3em] border-b border-accent/20 pb-1">
+                                    Credit Card</p>
+                                <p class="text-[13px] text-gray-300 leading-relaxed font-bold">クレジットカード</p>
+                                <p class="text-[12px] text-gray-400">VISA / マスター / 銀聯</p>
+                            </div>
+                            <div class="space-y-2">
+                                <p
+                                    class="text-[10px] text-accent font-bold uppercase tracking-[0.3em] border-b border-accent/20 pb-1">
+                                    Digital Money</p>
+                                <p class="text-[13px] text-gray-300 leading-relaxed font-bold">電子マネー</p>
+                                <p class="text-[12px] text-gray-400">Suica / PASMO / nanaco <br> ICOCA / iD</p>
+                            </div>
+                            <div class="space-y-2">
+                                <p
+                                    class="text-[10px] text-accent font-bold uppercase tracking-[0.3em] border-b border-accent/20 pb-1">
+                                    QR Code</p>
+                                <p class="text-[13px] text-gray-300 leading-relaxed font-bold">QRコード決済（利用可）</p>
+                                <p class="text-[12px] text-gray-400">PayPay / 支付宝(Alipay) <br> 微信支付(WeChat Pay)</p>
+                            </div>
+                            <div class="space-y-2">
+                                <p
+                                    class="text-[10px] text-accent font-bold uppercase tracking-[0.3em] border-b border-accent/20 pb-1">
+                                    Cash</p>
+                                <p class="text-[13px] text-gray-300 leading-relaxed font-bold">現金</p>
+                                <p class="text-[12px] text-gray-400 italic">Japanese Yen Only</p>
+                            </div>
+                        </div>
+                        <p class="text-[10px] text-gray-500 italic mt-6">※詳細は店舗スタッフまでお気軽にお問い合わせください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Gallery Section -->
+        <!-- Gallery Section -->
+        <!-- Gallery Section (Marquee Style) -->
+        <section id="gallery" class="bg-[#1e1e1e] text-white overflow-hidden py-0 reveal">
+            <div class="section-header !mb-0">
+                <span class="section-title-en-bg !text-white !opacity-[0.08]">GALLERY</span>
+                <h2 class="section-title-jp !text-white">ギャラリー</h2>
+                <span class="section-title-sub-en !text-gray-300">Photo Gallery</span>
+            </div>
+
+            <div class="marquee-container mt-12 mb-20">
+                <div class="marquee-content">
+                    <!-- Set 1 -->
+                    <div class="marquee-item"><a href="./img/gallery_01.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_01.jpg" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_02.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_02.jpg" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_03.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_03.jpg" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_04.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_04.jpg" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_05.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_05.jpg" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_06.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_06.jpg" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_07.webp" class="spotlight"
+                            data-autofit="false"><img src="./img/gallery_07.webp" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_08.webp" class="spotlight"
+                            data-autofit="false"><img src="./img/gallery_08.webp" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_09.webp" class="spotlight"
+                            data-autofit="false"><img src="./img/gallery_09.webp" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_10.webp" class="spotlight"
+                            data-autofit="false"><img src="./img/gallery_10.webp" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_11.webp" class="spotlight"
+                            data-autofit="false"><img src="./img/gallery_11.webp" alt=""></a></div>
+                    <div class="marquee-item"><a href="./img/gallery_12.jpg" class="spotlight" data-autofit="false"><img
+                                src="./img/gallery_12.jpg" alt=""></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glassmorphism CTA Section -->
+        <section id="cta" class="relative py-24 lg:py-40 overflow-hidden bg-accent border-y border-white/10">
+            <!-- Background Image Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="./img/tv_intro.jpg" alt="CTA Background"
+                    class="w-full h-full object-cover opacity-40 grayscale scale-110">
+            </div>
+
+            <div class="container mx-auto px-[10px] md:px-4 relative z-10 flex flex-col items-center">
+                <!-- Glass Card -->
+                <div
+                    class="max-w-screen-md w-full glass-effect p-10 lg:p-20 text-center shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+                    <span
+                        class="text-accent text-[10px] lg:text-xs font-bold tracking-[0.8em] mb-6 block uppercase">Reservation</span>
+
+                    </h2>
+                    <p class="text-xs lg:text-sm text-gray-300 mb-12 max-w-lg mx-auto tracking-widest leading-loose">
+                        炭火が香る焼き鳥と、店内で焼き上げる薫り高いパン。<br>
+                        個室もご用意しておりますので、宴会やご家族でのお食事に。<br>
+                        最高のおもてなしをご用意いたします。
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row justify-center gap-8">
+                        <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                            class="w-full sm:w-80 py-6 glass-effect text-white font-bold tracking-[0.4em] hover:bg-white/20 transition-all duration-500 text-sm">
+                            WEB予約
+                        </a>
+                        <a href="https://umakaya.happytry.org/jumpo2.html" target="_blank"
+                            class="w-full sm:w-80 py-6 glass-effect text-white font-bold tracking-[0.4em] hover:bg-white/10 transition-all duration-500 text-sm">
+                            INSTAGRAM
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="bg-[#2d0f0f] text-white py-24">
+            <div class="section-header reveal">
+                <span class="section-title-en-bg !text-white !opacity-[0.06]">VOICE</span>
+                <h2 class="section-title-jp !text-white">お客様の声</h2>
+                <span class="section-title-sub-en !text-gray-400">Customer Voice</span>
+            </div>
+
+            <div class="container mx-auto px-[10px] md:px-4 max-w-7xl reveal">
+                <div class="swiper voiceSwiper">
+                    <div class="swiper-wrapper">
+                        <!-- V1: north fake -->
+                        <div class="swiper-slide h-auto text-dark">
+                            <div
+                                class="bg-white/75 p-10 flex flex-col items-start text-left space-y-4 h-full shadow-xl backdrop-blur-sm">
+                                <div class="flex items-center gap-4 mb-2">
+                                    <div
+                                        class="w-12 h-12 bg-gray-100/50 rounded-full flex items-center justify-center text-gray-500">
+                                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                            <path
+                                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-dark">north fake 様</p>
+                                        <div class="flex text-accent space-x-0.5 text-xs">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-xs text-gray-800 italic leading-loose">
+                                    「知り合いに連れたってもらいました。<br>刺身も鳥天も美味しかったです！<br>マスターの人柄も最高です！」<br>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- V2: kao yo -->
+                        <div class="swiper-slide h-auto text-dark">
+                            <div
+                                class="bg-white/75 p-10 flex flex-col items-start text-left space-y-4 h-full shadow-xl backdrop-blur-sm">
+                                <div class="flex items-center gap-4 mb-2">
+                                    <div
+                                        class="w-12 h-12 bg-gray-100/50 rounded-full flex items-center justify-center text-gray-500">
+                                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                            <path
+                                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-dark">kao yo 様</p>
+                                        <div class="flex text-accent space-x-0.5 text-xs">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-xs text-gray-800 italic leading-loose">
+                                    「昼間は「パンうまかや」としてパン屋をされてます。<br>パンをまとった焼き鳥がおもしろい！<br>ぼんじりパンが大好きです！」<br>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- V3: 橋本文治 -->
+                        <div class="swiper-slide h-auto text-dark">
+                            <div
+                                class="bg-white/75 p-10 flex flex-col items-start text-left space-y-4 h-full shadow-xl backdrop-blur-sm">
+                                <div class="flex items-center gap-4 mb-2">
+                                    <div
+                                        class="w-12 h-12 bg-gray-100/50 rounded-full flex items-center justify-center text-gray-500">
+                                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                            <path
+                                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-dark">橋本文治 様</p>
+                                        <div class="flex text-accent space-x-0.5 text-xs">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-xs text-gray-800 italic leading-loose">
+                                    「雰囲気良好、大将や従業員の対応も最高です😃」<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-16 text-center">
+                    <a href="https://www.google.com/search?q=%E5%90%88%E5%90%8C%E4%BC%9A%E7%A4%BE%E6%97%A8%E9%A6%99%E5%AE%B6"
+                        target="_blank"
+                        class="inline-flex items-center gap-4 px-12 py-4 border border-white/20 text-white text-[10px] tracking-[0.4em] uppercase hover:bg-white hover:text-dark transition-all duration-500 glass-effect">
+                        <span>口コミをもっと見る</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Message Section (Artistic Dual-Tone Redesign) -->
+        <section id="message" class="py-24 lg:py-40 overflow-hidden relative"
+            style="background: linear-gradient(to right, #000000 50%, #1a1111 50%);">
+            <!-- Mobile Fallback (Stack) -->
+            <div class="absolute inset-0 lg:hidden bg-gradient-to-b from-black to-[#1a1111]"></div>
+            <div class="container mx-auto px-[10px] md:px-4 lg:max-w-7xl relative reveal">
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-32">
+                    <!-- Image Wrapper with Floating Accents -->
+                    <div class="w-full lg:w-1/2 relative group">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 border-t border-l border-accent opacity-30 z-0">
+                        </div>
+                        <div class="relative z-10 overflow-hidden shadow-2xl">
+                            <img src="./img/message_interior.jpg" alt="Umakaya Message"
+                                class="w-full h-[450px] lg:h-[600px] object-cover filter grayscale-[0.2] group-hover:scale-105 transition-transform duration-1000">
+                        </div>
+                        <div
+                            class="absolute -bottom-10 -right-10 w-full h-full border-r border-b border-white/5 -z-10 hidden lg:block">
+                        </div>
+                    </div>
+
+                    <!-- Text Wrapper (Editorial Style) -->
+                    <div class="w-full lg:w-1/2 space-y-12">
+                        <div class="space-y-6">
+
+                            <h3
+                                class="text-4xl lg:text-6xl font-serif font-bold text-white leading-tight tracking-[0.1em]">
+                                食卓を、<br>もっと自由に。<br>日常に、幸せを。
+                            </h3>
+                        </div>
+
+                        <div class="space-y-10 relative">
+                            <!-- Large Quote Mark Overlay -->
+                            <span class="absolute -top-10 -left-6 text-9xl text-white/5 select-none font-serif">“</span>
+
+                            <p
+                                class="text-sm lg:text-base text-gray-300 leading-loose italic tracking-widest font-light">
+                                旨香家は、宴会にも家族の食事にも使える、地域に寄り添う居酒屋です。<br>
+                                手作りにこだわった料理と、居酒屋の味を活かしたパンを通して、<br>
+                                誰もが気軽に集える場所を目指しています。<br>
+                            </p>
+
+
+                        </div>
+
+                        <div class="pt-8">
+                            <div class="inline-flex items-center gap-4 group cursor-default">
+                                <div class="w-12 h-[1px] bg-accent group-hover:w-20 transition-all duration-500"></div>
+                                <span class="text-white text-xs font-bold uppercase tracking-[0.4em]">Umakaya Team
+                                    Spirits</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Abstract Layout Accent -->
+                <div class="absolute top-1/2 -right-40 -translate-y-1/2 hidden xl:block">
+                    <span
+                        class="text-[200px] font-serif italic text-white/[0.02] select-none pointer-events-none transform rotate-90 inline-block font-bold">UMAKAYA</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact & Access Section (Compact Design) -->
+        <section id="contact" class="bg-[#e5e7eb] py-16 lg:py-24 font-light text-[#111111]">
+            <div class="container mx-auto px-[10px] md:px-4 lg:max-w-6xl reveal">
+                <div class="flex flex-col lg:flex-row gap-8 lg:gap-16 items-center">
+                    <!-- Text Area (Compact) -->
+                    <div class="w-full lg:w-5/12 space-y-10">
+                        <div class="space-y-2">
+                            <span
+                                class="text-accent text-[10px] font-bold uppercase tracking-[0.5em] block">Location</span>
+                            <h2 class="text-2xl lg:text-3xl font-serif font-bold text-[#111111] tracking-widest">
+                                店舗・アクセス
+                            </h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-6">
+                            <!-- Block 1 -->
+                            <div
+                                class="border-l-4 border-accent bg-white/40 p-5 shadow-sm transition-all hover:bg-white/60">
+                                <span
+                                    class="text-[9px] text-gray-500 uppercase tracking-widest block mb-1 opacity-60">Store
+                                    Name</span>
+                                <h4 class="text-lg font-bold text-[#111111] tracking-widest">旨香家 (うまかや)</h4>
+                            </div>
+
+                            <!-- Block 2 -->
+                            <div
+                                class="border-l-4 border-black/10 bg-white/40 p-5 shadow-sm transition-all hover:bg-white/60">
+                                <span
+                                    class="text-[9px] text-gray-500 uppercase tracking-widest block mb-1 opacity-60">Address</span>
+                                <p class="text-xs text-gray-600 font-light leading-relaxed">
+                                    〒870-0917 大分県大分市高松１丁目７−２１<br>
+                                </p>
+                            </div>
+
+                            <!-- Block 3 -->
+                            <div
+                                class="border-l-4 border-black/10 bg-white/40 p-5 shadow-sm transition-all hover:bg-white/60">
+                                <span
+                                    class="text-[9px] text-gray-500 uppercase tracking-widest block mb-1 opacity-60">Contact</span>
+                                <a href="tel:050-5448-7527"
+                                    class="text-lg font-bold text-[#111111] font-serif tracking-widest hover:text-accent transition-colors">050-5448-7527</a>
+                            </div>
+
+                            <!-- Block 4 -->
+                            <div
+                                class="border-l-4 border-black/10 bg-white/40 p-5 shadow-sm transition-all hover:bg-white/60">
+                                <span
+                                    class="text-[9px] text-gray-500 uppercase tracking-widest block mb-1 opacity-60">Business
+                                    Hours</span>
+                                <div class="text-[11px] text-gray-600 space-y-0.5 font-light">
+                                    <p>17:30 - 24:00 (L.O. 23:30)</p>
+                                    <p class="text-gray-500">定休日：火曜日</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Main Action Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                            <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                                class="flex-1 px-10 py-5 bg-accent text-white font-bold text-center text-[10px] tracking-[0.4em] uppercase hover:bg-[#111111] hover:text-white transition-all duration-500 shadow-xl border border-accent hover:border-[#111111]">
+                                Reserve via Web
+                            </a>
+                            <a href="tel:050-5448-7527"
+                                class="flex-1 px-10 py-5 border border-black/20 text-[#111111] font-bold text-center text-[10px] tracking-[0.4em] uppercase hover:bg-black/5 transition-all duration-500">
+                                Call Now
+                            </a>
+                        </div>
+
+                        <div class="flex items-center gap-4 pt-6 border-t border-black/5">
+                            <span class="text-[9px] text-gray-500 uppercase tracking-widest opacity-60">Follow Us</span>
+                            <div class="flex gap-4">
+                                <a href="https://umakaya.happytry.org/jumpo2.html" target="_blank"
+                                    class="w-10 h-10 rounded-full border border-black/10 flex items-center justify-center hover:bg-black hover:text-white transition-all group">
+                                    <svg class="w-5 h-5 fill-current text-[#111111] group-hover:text-white"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                    </svg>
+                                </a>
+                                <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+                                    class="w-10 h-10 rounded-full border border-black/10 flex items-center justify-center hover:bg-[#ff0000] hover:text-white transition-all group">
+                                    <span
+                                        class="text-lg font-serif font-bold text-[#111111] group-hover:text-white transition-colors">H</span>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Area (Compact) -->
+                    <div class="w-full lg:w-7/12">
+                        <div
+                            class="w-full h-[350px] lg:h-[450px] shadow-2xl relative overflow-hidden group border border-black/5">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3336.73879673526!2d131.65435589999998!3d33.2471458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35469e391d09d69b%3A0x3f9049f50d7ba21!2z5peo6aaZ5a62!5e0!3m2!1sja!2sjp!4v1774581732513!5m2!1sja!2sjp"
+                                class="w-full h-full border-0 transition-all duration-700" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <div class="absolute bottom-4 right-4">
+                                <a href="https://maps.google.com/?q=旨香家" target="_blank"
+                                    class="px-5 py-2.5 bg-dark/80 backdrop-blur-md text-white text-[9px] tracking-[0.2em] uppercase hover:bg-accent transition-all flex items-center gap-2">
+                                    <span>Google Maps</span>
+                                    <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8 lg:py-12">
+        <div class="container mx-auto px-[10px] md:px-4 flex flex-col lg:flex-row justify-between items-center gap-12">
+            <div class="text-center lg:text-left">
+                <h3 class="text-2xl font-bold tracking-[0.3em] mb-4">合同会社旨香家</h3>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">© Umakaya All Rights Reserved.</p>
+            </div>
+
+            <nav>
+                <ul
+                    class="flex flex-wrap justify-center lg:justify-end gap-x-8 gap-y-4 text-[10px] uppercase tracking-widest text-gray-300">
+                    <li><a href="#about" class="hover:text-accent transition-colors">About</a></li>
+                    <li><a href="#service" class="hover:text-accent transition-colors">Service</a></li>
+                    <li><a href="#menu" class="hover:text-accent transition-colors">Menu</a></li>
+                    <li><a href="#gallery" class="hover:text-accent transition-colors">Gallery</a></li>
+                    <li><a href="#contact" class="hover:text-accent transition-colors">Access</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="back-to-top"
+        class="fixed bottom-24 right-6 lg:bottom-10 lg:right-10 w-12 h-12 bg-dark text-white opacity-0 pointer-events-none transition-all duration-300 z-[90] flex items-center justify-center">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Persistent CTA Button (SP) -->
+    <div
+        class="fixed bottom-0 left-0 w-full glass-effect flex lg:hidden z-[150] h-16 shadow-[0_-5px_20px_rgba(0,0,0,0.5)]">
+        <a href="tel:050-5448-7527"
+            class="flex-1 flex flex-col items-center justify-center border-r border-white/10 text-white">
+            <span class="text-[10px] text-gray-400 uppercase tracking-widest mb-1">Call</span>
+            <span class="text-xs font-bold font-serif">電話予約</span>
+        </a>
+        <a href="https://umakaya.happytry.org/jumpo.html" target="_blank"
+            class="flex-1 flex flex-col items-center justify-center bg-accent text-white">
+            <span class="text-[10px] opacity-70 uppercase tracking-widest mb-1">Hot Pepper</span>
+            <span class="text-xs font-bold font-serif">WEB予約</span>
+        </a>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="./Js/main.js"></script>
+</body>
+
+</html>
