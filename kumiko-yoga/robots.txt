@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap:https://kumiko-yoga.happytry.fun/sitemap.xml
