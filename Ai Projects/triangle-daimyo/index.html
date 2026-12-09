@@ -1,0 +1,977 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <!-- ▼ ここを差し替えてください -->
+  <title>トライアングル大名 | 天然石とオリジナルブレスレット</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+
+  <meta name="description"
+    content="福岡市中央区大名にあるトライアングル 大名では、天然石やアクセサリーをはじめ、浄化アイテムや水晶クラスター、天然素材のアロマスプレー、海外直輸入のタロット・ペンジュラムなどの占いアイテムまで幅広く取り揃えています。">
+  <meta property="og:site_name" content="トライアングル大名">
+  <meta property="og:title" content="トライアングル大名 | 天然石とオリジナルブレスレット">
+  <meta property="og:description" content="福岡市中央区大名にあるトライアングル 大名では、天然石やアクセサリーをはじめ、占いアイテムまで幅広く取り揃えています。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://triangle-daimyo.com/">
+  <meta property="og:image" content="https://triangle-daimyo.happytry.org/img/eyecatch.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://triangle-daimyo.happytry.org/img/eyecatch.png">
+  <link rel="icon" href="https://triangle-daimyo.happytry.org/img/favicon.jpg" type="image/png">
+  <link rel="apple-touch-icon" href="https://triangle-daimyo.happytry.org/img/favicon.jpg">
+  <!-- ▲ ここまで差し替え -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500&family=Cinzel:wght@400;500&family=Mrs+Saint+Delafield&family=Yuji+Mai&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Swiper CSS CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="css/style.css?v=20240513d">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+  <style>
+    /* FV Switcher */
+    .sp-only-fv {
+      display: none !important;
+    }
+
+    @media (max-width: 768px) {
+      .pc-only-fv {
+        display: none !important;
+      }
+
+      .sp-only-fv {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+
+<body oncontextmenu="return false;" oncopy="return false;" onselectstart="return false;">
+
+  <!-- Global SVG Gradient for Instagram -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none;">
+    <defs>
+      <linearGradient id="ig-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#fdf497" />
+        <stop offset="5%" stop-color="#fdf497" />
+        <stop offset="45%" stop-color="#fd5949" />
+        <stop offset="60%" stop-color="#d6249f" />
+        <stop offset="90%" stop-color="#285ae1" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ====================== SP全画面メニュー ====================== -->
+  <div id="sp-menu" role="dialog" aria-modal="true" aria-label="メニュー">
+    <button class="sp-menu-close" id="sp-menu-close" aria-label="メニューを閉じる">
+      <span class="lang-ja">× 閉じる</span>
+      <span class="lang-en">× Close</span>
+    </button>
+    <nav>
+      <a href="#about" onclick="closeSPMenu()"><span class="lang-ja">About</span><span class="lang-en">About</span></a>
+      <a href="#service" onclick="closeSPMenu()"><span class="lang-ja">Service</span><span
+          class="lang-en">Service</span></a>
+      <a href="#menu" onclick="closeSPMenu()"><span class="lang-ja">Menu</span><span class="lang-en">Menu</span></a>
+      <a href="#gallery" onclick="closeSPMenu()"><span class="lang-ja">Gallery</span><span
+          class="lang-en">Gallery</span></a>
+      <a href="#staff" onclick="closeSPMenu()"><span class="lang-ja">Staff</span><span class="lang-en">Staff</span></a>
+      <a href="#contact" onclick="closeSPMenu()"><span class="lang-ja">Access</span><span
+          class="lang-en">Access</span></a>
+    </nav>
+    <div class="sp-menu-bottom-actions">
+      <a href="tel:0927411785" class="btn-primary">
+        <span class="lang-ja">電話する</span>
+        <span class="lang-en">Call</span>
+      </a>
+      <a href="https://triangle-daimyo.happytry.org/jump01.html" target="_blank" rel="noopener" class="btn-outline">
+        <span class="lang-ja">Web予約 </span>
+        <span class="lang-en">Booking / Contact</span>
+      </a>
+      <a href="https://triangle-daimyo.happytry.org/jump02.html" target="_blank" rel="noopener" class="btn-dark">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" class="instagram-original-color"
+          style="fill:url(#ig-gradient);">
+          <path
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+        </svg>
+        Instagram
+      </a>
+    </div>
+  </div>
+
+  <!-- ====================== HEADER ====================== -->
+  <header id="site-header">
+    <a href="#" class="logo" aria-label="トライアングル大名 トップへ">
+      <img src="img/logo.png" alt="トライアングル大名" style="height:40px; width:auto; display:block;">
+    </a>
+    <nav class="nav-links">
+      <a href="#about"><span class="lang-ja">About</span><span class="lang-en">About</span></a>
+      <a href="#service"><span class="lang-ja">Service</span><span class="lang-en">Service</span></a>
+      <a href="#menu"><span class="lang-ja">Menu</span><span class="lang-en">Menu</span></a>
+      <a href="#gallery"><span class="lang-ja">Gallery</span><span class="lang-en">Gallery</span></a>
+      <a href="#staff"><span class="lang-ja">Staff</span><span class="lang-en">Staff</span></a>
+      <a href="#contact"><span class="lang-ja">Access</span><span class="lang-en">Access</span></a>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://triangle-daimyo.happytry.org/jump02.html" target="_blank" class="insta-btn"
+        style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; padding: 8px 15px; text-decoration: none; font-size: 0.75rem; font-weight: 700; border-radius: 4px;">Instagram</a>
+      <a href="https://triangle-daimyo.happytry.org/jump01.html" target="_blank" class="btn-primary"
+        style="background: var(--color-text); color: white; padding: 8px 15px; text-decoration: none; font-size: 0.75rem; font-weight: 700; border-radius: 4px;">
+        <span class="lang-ja">Web予約</span><span class="lang-en">Booking</span>
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- ====================== FV ====================== -->
+  <main id="main">
+    <!-- ====================== FIRST VIEW ====================== -->
+    <section id="fv" aria-label="First View">
+      <!-- Background Video -->
+      <div class="fv-bg-video">
+        <video autoplay loop muted playsinline preload="auto" style="width: 100%; height: 100%; object-fit: cover;">
+          <source src="img/triangle.mp4?v=3" type="video/mp4">
+        </video>
+      </div>
+      <!-- FV Text Overlay (moved outside swiper for better mobile stacking) -->
+      <div class="fv-content-overlay">
+        <div class="fv-text-inner reveal">
+          <h1 class="fv-main-catch">
+            <span class="lang-ja">
+              <span style="display: inline-block; white-space: nowrap;">福岡市で出逢う</span><br>
+              <span style="display: inline-block; white-space: nowrap;"><span
+                  class="text-crystal">天然石</span>と</span><br>
+              <span style="display: inline-block; white-space: nowrap;">オリジナルブレスレット</span>
+            </span>
+            <span class="lang-en">Encountering in Fukuoka City<br>Natural Stones and<br>Original Bracelets</span>
+          </h1>
+          <div class="fv-badges">
+            <span class="fv-badge">
+              <span class="lang-ja">創業1981年</span>
+              <span class="lang-en">Est. 1981</span>
+            </span>
+            <span class="fv-badge">
+              <span class="lang-ja">赤坂駅徒歩約7分</span>
+              <span class="lang-en">7 min walk from Akasaka Sta.</span>
+            </span>
+            <span class="fv-badge">
+              <span class="lang-ja">ギフト対応</span>
+              <span class="lang-en">Gift Wrapping</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================== CTA 1 ====================== -->
+    <section aria-label="お問い合わせ・ショップへのリンク">
+      <div class="cta-section">
+        <div class="cta-inner reveal">
+          <span class="section-label">Contact &amp; Shop</span>
+          <h2 class="cta-title">
+            <span class="lang-ja">ご来店・<br class="sp-only">お問い合わせはこちら</span>
+            <span class="lang-en">Visit us or<br class="sp-only">contact us here</span>
+          </h2>
+
+          <p class="cta-sub">
+            <span class="lang-ja">Web予約、LINE、 <span class="sp-only"></span>お電話にて承っております。</span>
+            <span class="lang-en">Web reservations, LINE, and phone calls are accepted.</span>
+          </p>
+          <p class="cta-business-hours">11:00～20:00 / 金曜日11:00～16:30 / 木曜定休</p>
+
+          <div class="cta-buttons">
+            <div class="cta-tel-wrap">
+              <a href="tel:050-5448-5218" class="btn-primary" aria-label="電話発信 050-5448-5218">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                </svg>
+                050-5448-5218
+              </a>
+            </div>
+            <a href="https://triangle-daimyo.happytry.org/jump01.html" target="_blank" rel="noopener"
+              class="btn-outline" aria-label="Web予約を開く">
+              <span class="lang-ja">Web予約</span>
+              <span class="lang-en">Online Booking</span>
+            </a>
+            <a href="https://triangle-daimyo.happytry.org/jump02.html" target="_blank" rel="noopener" class="btn-dark"
+              style="display:inline-flex; align-items:center; gap:8px;" aria-label="Instagramを開く">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" class="instagram-original-color"
+                style="fill:url(#ig-gradient);">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+              </svg>
+              Instagram
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SV ====================== -->
+    <section id="sv" aria-label="サブビジュアル">
+      <a href="#menu" class="sv-parallax-link" aria-label="Menuへ進む">
+        <div class="sv-parallax-bg"></div>
+      </a>
+    </section>
+
+
+
+    <!-- ====================== TV ====================== -->
+    <section id="tv" aria-labelledby="tv-heading">
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Trouble</span>
+          <h2 id="tv-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            <span class="lang-ja">当店はこのような方に<br class="sp-only">選ばれています</span>
+            <span class="lang-en">Recommended for<br class="sp-only">these people</span>
+          </h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image-wrap reveal-left">
+            <img src="img/Trouble.jpg" alt="私たちの想い" loading="lazy">
+          </div>
+          <div class="about-text reveal-right">
+            <h3>
+              <span class="lang-ja">こんな方におすすめです</span>
+              <span class="lang-en">Recommended for these people</span>
+            </h3>
+
+            <div class="accent-line accent-line-left"></div>
+            <ul>
+              <li>
+                <span class="lang-ja">石の選び方や使い方を<br class="sp-only">スタッフに案内してほしい方</span>
+                <span class="lang-en">Those who want staff guidance on selecting and using stones</span>
+              </li>
+              <li>
+                <span class="lang-ja">自分だけの組み合わせで<br class="sp-only">ブレスレットを作りたい方</span>
+                <span class="lang-en">Those who want to create a custom bracelet with their own combination</span>
+              </li>
+              <li>
+                <span class="lang-ja">大切な人へ喜ばれる天然石ギフトを贈りたい方</span>
+                <span class="lang-en">Those who want to give a natural stone gift that will be appreciated</span>
+              </li>
+              <li>
+                <span class="lang-ja">アロマや占い雑貨など豊富な種類から選びたい方</span>
+                <span class="lang-en">Those who want to choose from a wide variety of aromas and fortune-telling
+                  goods</span>
+              </li>
+            </ul>
+            <p style="margin-top:24px; color: var(--color-text-mid); line-height: 2; font-size: 0.9rem;">
+              <span class="lang-ja">自分らしさを引き出す一品と、<br class="sp-only">出会える時間を大切にしています。<br></span>
+              <span class="lang-en">We value the time you spend discovering a piece that brings out your
+                individuality.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ABOUT ====================== -->
+    <section id="about" aria-labelledby="about-heading" style="padding-top:80px;">
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Concept</span>
+          <h2 id="about-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            <span class="lang-ja">トライアングル大名に<br class="sp-only">ついて</span>
+            <span class="lang-en">About Triangle Daimyo</span>
+          </h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <h3>
+              <span class="lang-ja">
+                世界各地の鉱物標本が集う<br>天然石専門店
+              </span>
+              <span class="lang-en">A natural stone specialty shop with mineral specimens from all over the world</span>
+            </h3>
+
+            <div class="accent-line accent-line-left"></div>
+            <p>
+              <span class="lang-ja">
+                福岡市中央区大名にあるトライアングル
+                大名では、天然石やアクセサリーをはじめ、浄化アイテムや水晶クラスター、天然素材のアロマスプレー、海外直輸入のタロット・ペンジュラムなどの占いアイテムまで幅広く取り揃えています。<span
+                  class="br-gap"></span>
+                世界各地の鉱物標本やK18アクセサリーを揃え、石の種類や意味がわからなくてもスタッフが使い方や選び方を丁寧にご案内いたします。<span class="br-gap"></span>
+                また、店内では色やサイズを自由に組み合わせて作るオリジナルブレスレット制作も行っており、自分用はもちろん、誕生日や記念日などの贈り物としても喜ばれています。<span
+                  class="br-gap"></span>
+                その場で制作できるため、選ぶ楽しさと完成したときの満足感の両方を味わっていただけます。
+              </span>
+              <span class="lang-en">
+                Triangle Daimyo, located in Daimyo, Chuo-ku, Fukuoka City, offers a wide range of items, including
+                natural stones, accessories, purification items, crystal clusters, natural aroma sprays, and
+                fortune-telling items such as tarot cards and pendulums imported directly from overseas.<br><br>
+                We also make original bracelets by freely combining colors and sizes, which are appreciated as gifts.
+                You can enjoy both the fun of choosing and the satisfaction of completion.
+              </span>
+            </p>
+            <div style="margin-top:32px;">
+            </div>
+          </div>
+          <div class="about-image-wrap reveal-right">
+            <div class="swiper about-slider">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/about2.webp" alt="About 1" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/about3.webp" alt="About 2" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/about4.webp" alt="About 3" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/about6.webp" alt="About 4" loading="lazy"></div>
+              </div>
+              <div class="swiper-pagination about-slider-pagination" style="bottom: 16px; --swiper-theme-color: #fff;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SERVICE ====================== -->
+    <section id="service" aria-labelledby="service-heading" style="padding-top:80px;">
+      <div class="bokeh-wrap">
+        <div class="bokeh-ball"
+          style="top:10%; left:10%; width:200px; height:200px; --mov-x:200px; --mov-y:300px; --duration:25s;"></div>
+        <div class="bokeh-ball"
+          style="top:60%; left:85%; width:180px; height:180px; --mov-x:-300px; --mov-y:150px; --duration:22s; --delay:-5s;">
+        </div>
+        <div class="bokeh-ball"
+          style="top:40%; left:45%; width:150px; height:150px; --mov-x:180px; --mov-y:-250px; --duration:28s; --delay:-10s;">
+        </div>
+      </div>
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Service</span>
+          <h2 id="service-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            <span class="lang-ja">心地よく、華やぐ。</span>
+            <span class="lang-en">Comfortable and brilliant.</span>
+          </h2>
+        </div>
+
+        <div class="service-new-grid">
+          <article class="service-new-card reveal" style="transition-delay: 0.1s;">
+            <div class="img-wrap"><img src="img/service1.webp" alt="Service 1" loading="lazy"></div>
+            <div class="text-wrap">
+              <h3>
+                <span class="lang-ja">豊富なラインナップから<br>選べる魅力</span>
+                <span class="lang-en">The charm of choosing from a rich lineup</span>
+              </h3>
+
+              <div class="accent-line"></div>
+              <p>
+                <span class="lang-ja">
+                  シーンやスタイルを問わず活躍するアクセサリーを豊富に揃え、その多彩さが選ぶ時間を特別なひとときへと導きます。<span class="br-gap"></span>
+                  洗練されたミニマルなものから個性を際立たせる印象的なデザインまで取り揃え、ファッションに合わせて自由にお選びいただけます。<span class="br-gap"></span>
+                  定番から旬の新作まで充実した売り場は、訪れるたびに新たな発見があり、日々の装いにさりげない彩りを添えております。
+                </span>
+                <span class="lang-en">
+                  We have a rich selection of accessories that play an active role regardless of the scene or style, and
+                  its variety guides the time you spend choosing to a special moment.
+                </span>
+              </p>
+            </div>
+          </article>
+
+          <article class="service-new-card reveal" style="transition-delay: 0.3s;">
+            <div class="img-wrap"><img src="img/service2.webp" alt="Service 2" loading="lazy"></div>
+            <div class="text-wrap">
+              <h3>
+                <span class="lang-ja">世界に一つの<br>ブレスレットを制作</span>
+                <span class="lang-en">Create a one-of-a-kind bracelet</span>
+              </h3>
+
+              <div class="accent-line"></div>
+              <p>
+                <span class="lang-ja">
+                  種類豊富なパワーストーンを取り揃え、色合いや意味合いを大切にしながら、自分だけの組み合わせでオリジナルブレスレットをお作りいただけます。<span class="br-gap"></span>
+                  石の持つエネルギーや表情に触れながら、選ぶ時間そのものを楽しめるのも魅力の一つです。<span class="br-gap"></span>
+                  既製品にはない特別感と自分らしさを形にできる自由さを備えたサービスで、装いにも気持ちにも心地よい変化をもたらしてまいります。
+                </span>
+                <span class="lang-en">
+                  We have a wide variety of power stones, and while valuing the colors and meanings, you can make an
+                  original bracelet with your own combination.
+                </span>
+              </p>
+            </div>
+          </article>
+
+          <article class="service-new-card reveal" style="transition-delay: 0.5s;">
+            <div class="img-wrap"><img src="img/service3.webp" alt="Service 3" loading="lazy"></div>
+            <div class="text-wrap">
+              <h3>
+                <span class="lang-ja">自然体で長く寄り添う<br>美しい一品</span>
+                <span class="lang-en">A beautiful piece that naturally stays with you for a long time</span>
+              </h3>
+
+              <div class="accent-line"></div>
+              <p>
+                <span class="lang-ja">
+                  日々の装いにすっとなじみ、長く愛用できるアクセサリーを求める方に向けて、素材選びから細部の仕上げまで丁寧に考え抜いた品々を用意しています。<span class="br-gap"></span>
+                  華美になりすぎず、控えめすぎない絶妙なバランスを備えたデザインは、様々なシーンに自然に溶け込み、身につける人の魅力を引き立てます。<span class="br-gap"></span>
+                  店舗では一人ひとりの感性やスタイルに丁寧に寄り添った提案を大切にしております。
+                </span>
+                <span class="lang-en">
+                  For those looking for accessories that blend seamlessly into everyday outfits and can be used for a
+                  long time, we offer items carefully thought out from material selection to detailed finishing.
+                </span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== CTA 2 ====================== -->
+    <section aria-label="2回目のお問い合わせ・ショップへのリンク">
+      <div class="cta-section">
+        <div class="cta-inner reveal">
+          <span class="section-label">Contact &amp; Shop</span>
+          <h2 class="cta-title">
+            <span class="lang-ja">ご来店・<br class="sp-only">お問い合わせはこちら</span>
+            <span class="lang-en">Visit or<br class="sp-only">Contact Us Here</span>
+          </h2>
+          <p class="cta-sub">
+            <span class="lang-ja">Web予約、LINE、 <span class="sp-only"></span>お電話にて承っております。</span>
+            <span class="lang-en">We accept Web reservations, LINE, and phone calls.</span>
+          </p>
+          <p class="cta-business-hours">11:00～20:00 / 金曜日11:00～16:30 / 木曜定休</p>
+          <div class="cta-buttons">
+            <div class="cta-tel-wrap">
+              <a href="tel:050-5448-5218" class="btn-primary" aria-label="電話発信 050-5448-5218">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                </svg>
+                050-5448-5218
+              </a>
+            </div>
+            <a href="https://triangle-daimyo.happytry.org/jump01.html" target="_blank" rel="noopener"
+              class="btn-outline">
+              <span class="lang-ja">Web予約</span>
+              <span class="lang-en">Online Booking</span>
+            </a>
+            <a href="https://triangle-daimyo.happytry.org/jump02.html" target="_blank" rel="noopener" class="btn-dark"
+              style="display:inline-flex; align-items:center; gap:8px;" aria-label="Instagramを開く">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" class="instagram-original-color"
+                style="fill:url(#ig-gradient);">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+              </svg>
+              Instagram
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================== MENU / RECOMMEND ====================== -->
+    <section id="menu" aria-labelledby="menu-heading" class="menu-section">
+      <div class="menu-bg-wrap">
+        <img src="img/menu1.webp" alt="" class="menu-bg-img">
+      </div>
+      <div class="menu-overlay"></div>
+
+      <div class="section-wrap" style="position:relative; z-index:1;">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label" style="opacity:0.8;">Menu &amp; Recommend</span>
+          <h2 id="menu-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.8rem, 4vw, 3rem); font-weight:400; letter-spacing:0.15em; color:#fff;">
+            <span class="lang-ja">商品紹介 / おすすめ</span>
+            <span class="lang-en">Products / Recommendations</span>
+          </h2>
+        </div>
+
+        <div class="menu-intro-card reveal">
+          <div class="menu-intro-img swiper menu-slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="img/menu2.webp" alt="クラッシックの中にモダンを" loading="lazy"></div>
+              <div class="swiper-slide"><img src="img/menu3.webp" alt="クラッシックの中にモダンを" loading="lazy"></div>
+              <div class="swiper-slide"><img src="img/menu4.webp" alt="クラッシックの中にモダンを" loading="lazy"></div>
+              <div class="swiper-slide"><img src="img/menu5.webp" alt="クラッシックの中にモダンを" loading="lazy"></div>
+            </div>
+            <!-- Optional pagination or navigation can be added here if needed -->
+          </div>
+          <div class="menu-intro-text">
+            <h3>
+              <span class="lang-ja">海外直輸入アイテムや<br>標本を多数用意</span>
+              <span class="lang-en">We have many items and specimens imported directly from overseas</span>
+            </h3>
+
+            <div class="accent-line accent-line-left" style="background:#fff;"></div>
+            <p>
+              <span class="lang-ja">
+                世界各地の鉱物標本、K18アクセサリー、海外直輸入のタロットやペンジュラムなどを取り揃えております。<span class="br-gap"></span>
+                赤坂駅から徒歩約7分の店内で、自分らしさをさりげなく映し出せる一品とともに、心に残るひとときを提供します。<span class="br-gap"></span>
+                050-5448-5218　<br><a href="https://triangle-daimyo.happytry.org/jump01.html" target="_blank"
+                  style="color: #fff; text-decoration: underline;">https://triangle-daimyo.happytry.org/jump01.html</a>
+              </span>
+              <span class="lang-en">
+                We have a selection of mineral specimens from all over the world, K18 accessories, tarot cards and
+                pendulums imported directly from overseas.
+              </span>
+            </p>
+            <div class="menu-tags">
+              <a href="https://triangle-daimyo.happytry.org/jump03.html" target="_blank"><span
+                  class="lang-ja">天然石</span><span class="lang-en">Natural Stone</span></a>
+              <a href="https://triangle-daimyo.happytry.org/jump04.html" target="_blank"><span
+                  class="lang-ja">ブレスレット</span><span class="lang-en">Bracelets</span></a>
+              <a href="https://triangle-daimyo.happytry.org/jump05.html" target="_blank"><span
+                  class="lang-ja">ペンジュラム</span><span class="lang-en">Pendulum</span></a>
+              <a href="https://triangle-daimyo.happytry.org/jump06.html" target="_blank"><span
+                  class="lang-ja">18K</span><span class="lang-en">18K</span></a>
+              <a href="https://triangle-daimyo.happytry.org/jump07.html" target="_blank"><span
+                  class="lang-ja">ネックレス</span><span class="lang-en">Necklaces</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== MENU / PRICE ====================== -->
+    <section id="price" aria-labelledby="price-heading" style="padding-top:80px;">
+      <div class="bokeh-wrap">
+        <div class="bokeh-ball"
+          style="top:20%; left:75%; width:220px; height:220px; --mov-x:-350px; --mov-y:200px; --duration:30s;"></div>
+        <div class="bokeh-ball"
+          style="top:70%; left:15%; width:140px; height:140px; --mov-x:280px; --mov-y:-300px; --duration:24s; --delay:-8s;">
+        </div>
+      </div>
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Feature</span>
+          <h2
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            当店の特徴</h2>
+        </div>
+        <div class="price-premium-card reveal">
+          <div class="price-img-side">
+            <div class="swiper price-vertical-slider" style="width:100%; height:100%;">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/f1.webp" alt="Enchante with D 1" loading="lazy">
+                </div>
+                <div class="swiper-slide"><img src="img/f2.webp" alt="Enchante with D 2" loading="lazy">
+                </div>
+                <div class="swiper-slide"><img src="img/f3.webp" alt="Enchante with D 3" loading="lazy">
+                </div>
+                <div class="swiper-slide"><img src="img/f4.webp" alt="Enchante with D 3" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="price-text-side">
+            <h3>
+              <span class="lang-ja">アロマや占いも楽しめる<br>種類豊富な店舗</span>
+              <span class="lang-en">A store with a wide variety of items where you can also enjoy aromas and
+                fortune-telling</span>
+            </h3>
+            <div class="accent-line"></div>
+
+            <p>
+              <span class="lang-ja">
+                天然石やアクセサリーに加え、アロマ、占い雑貨まで種類豊富に揃え、目的に合った商品選びをスタッフがサポートします。<span class="br-gap"></span>
+                装いに深みを与えるだけでなく、天然石の持つ独特の輝きのある表情は、自分と向き合う時間を静かに整えてくれます。<span class="br-gap"></span>
+                透明感や色彩の繊細な差異、素材そのものが持つ質感の豊かさに触れながら、自身の感覚に導かれるように選ぶひとときが生まれます。<span class="br-gap"></span>
+                穏やかな気持ちを保つ存在としても日常に調和しつつ、装いに個性と穏やかさを加えるようご案内してまいります。
+              </span>
+              <span class="lang-en">
+                In addition to natural stones and accessories, we have a wide variety of aromas and fortune-telling
+                goods, and our staff will support you in selecting products that suit your purpose.
+              </span>
+            </p>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- ====================== GALLERY ====================== -->
+    <section id="gallery" aria-labelledby="gallery-heading" style="padding-top:80px; padding-bottom:120px;">
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Gallery</span>
+          <h2 id="gallery-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.8rem, 4vw, 3rem); font-weight:400; letter-spacing:0.15em; color:var(--color-heading);">
+            <span class="lang-ja">ギャラリー</span>
+            <span class="lang-en">Gallery</span>
+          </h2>
+        </div>
+
+        <div class="gallery-grid-main reveal">
+          <div class="gallery-grid-item"><img src="img/g1.webp" class="lightbox-trigger" alt="Gallery 1"></div>
+          <div class="gallery-grid-item"><img src="img/g10.webp" class="lightbox-trigger" alt="Gallery 2"></div>
+          <div class="gallery-grid-item"><img src="img/g11.webp" class="lightbox-trigger" alt="Gallery 3"></div>
+          <div class="gallery-grid-item"><img src="img/g112.webp" class="lightbox-trigger" alt="Gallery 4"></div>
+          <div class="gallery-grid-item"><img src="img/g3.webp" class="lightbox-trigger" alt="Gallery 5"></div>
+          <div class="gallery-grid-item"><img src="img/g117.webp" class="lightbox-trigger" alt="Gallery 6"></div>
+          <div class="gallery-grid-item"><img src="img/g8.webp" class="lightbox-trigger" alt="Gallery 7"></div>
+          <div class="gallery-grid-item"><img src="img/g12.webp" class="lightbox-trigger" alt="Gallery 8"></div>
+          <div class="gallery-grid-item"><img src="img/g121.webp" class="lightbox-trigger" alt="Gallery 9"></div>
+          <div class="gallery-grid-item"><img src="img/g13.webp" class="lightbox-trigger" alt="Gallery 10"></div>
+          <div class="gallery-grid-item"><img src="img/g5.webp" class="lightbox-trigger" alt="Gallery 11"></div>
+          <div class="gallery-grid-item"><img src="img/g9.webp" class="lightbox-trigger" alt="Gallery 12"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================== MESSAGE ====================== -->
+    <section id="message" aria-labelledby="message-heading" style="padding-top:80px;">
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Message</span>
+          <h2 id="message-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            <span class="lang-ja">オーナー・スタッフ<br class="sp-only">から一言</span>
+            <span class="lang-en">Message from the Owner</span>
+          </h2>
+        </div>
+        <div class="message-premium-card reveal">
+          <div class="message-img">
+            <img src="img/about.webp" alt="私たちの世界観" loading="lazy">
+            <div class="img-decorative-frame"></div>
+          </div>
+          <div class="message-text-card">
+            <div class="quote-mark">“</div>
+            <h3>
+              <span class="lang-ja">
+                天然石を通して<br>生活の豊かさをご提供
+              </span>
+              <span class="lang-en">Providing richness of life through natural stones</span>
+            </h3>
+            <div class="accent-line accent-line-left"></div>
+            <p>
+              <span class="lang-ja">
+                1981年創業パワーストーン専門店「トライアングル大名」にて、代表取締役社長を務めております津曲 千里です。<span class="br-gap"></span>
+                2022年7月に先代の社長より店舗を引き継ぎ、リニューアルさせていただきました。<span class="br-gap"></span>
+                わたしたちは、天然石を通して、お客様に新しい価値を生み出し続け、生活の豊かさをご提供していきます。<span class="br-gap"></span>
+                地域社会に貢献し、皆さまの幸せに関わる革新的な企業であり続けたいと思っております。
+              </span>
+              <span class="lang-en">
+                We will continue to create new value for our customers through natural stones and provide richness to
+                their lives.
+              </span>
+            </p>
+            <div class="message-signature">
+              <div class="lang-ja">
+                <span class="sig-title">代表取締役社長</span>
+                <span class="sig-name">津曲 千里</span>
+              </div>
+              <div class="lang-en">
+                <span>Chisato Tsumagari</span>
+                <small>Representative Director</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== STAFF (Glossary) ====================== -->
+    <section id="staff" aria-labelledby="staff-heading" style="padding-top:80px;">
+      <div class="bokeh-wrap">
+        <div class="bokeh-ball"
+          style="top:15%; left:25%; width:190px; height:190px; --mov-x:300px; --mov-y:400px; --duration:32s;"></div>
+        <div class="bokeh-ball"
+          style="top:55%; left:75%; width:210px; height:210px; --mov-x:-250px; --mov-y:180px; --duration:26s; --delay:-12s;">
+        </div>
+        <div class="bokeh-ball"
+          style="top:80%; left:40%; width:130px; height:130px; --mov-x:150px; --mov-y:-350px; --duration:20s; --delay:-4s;">
+        </div>
+      </div>
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">FAQ</span>
+          <h2 id="staff-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            <span class="lang-ja">よくある質問</span>
+            <span class="lang-en">Frequently Asked Questions</span>
+          </h2>
+        </div>
+        <div class="faq-container reveal" style="max-width: 800px; margin: 0 auto;">
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>どのような商品を扱っていますか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>天然石やアクセサリーを中心に、水晶クラスターなどの浄化アイテム、天然素材のアロマスプレー、タロットカードといった占い雑貨まで幅広く取り揃えております。
+            </p>
+          </div>
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>天然石について詳しくないのですが、お店に行っても大丈夫ですか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>はい、ご安心ください。石の種類や意味、選び方がわからなくても、専門のスタッフがお客様のお話をお伺いしながら、丁寧にサポートさせていただきます。お気軽にお声がけください。
+            </p>
+          </div>
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>オリジナルのブレスレットは作れますか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>はい、店内の豊富な天然石パーツからお好きな色やサイズのものを自由に組み合わせて、世界に一つだけのオリジナルブレスレットをお作りいただけます。その場で制作いたしますので、すぐにお持ち帰りいただけます。
+            </p>
+          </div>
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>予約しないと入店できませんか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>ご予約なしでもご来店いただけます。お気軽にご来店ください。</p>
+          </div>
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>プレゼントを探しているのですが、ギフト用のラッピングは可能ですか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>はい、可能です。お誕生日や記念日などの贈り物としてお選びいただくお客様も多くいらっしゃいます。ご予算や贈るお相手のイメージに合わせてご提案もいたしますので、お気軽にスタッフまでご相談ください。
+            </p>
+          </div>
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>持っている石の加工や買い取りはできますか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>申し訳ありません、現在は承っておりません。</p>
+          </div>
+          <div class="faq-item" style="margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid #ddd;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 12px;"><span
+                style="color: var(--color-primary); margin-right: 8px;">Q.</span>浄化アイテムの取り扱いはありますか？</p>
+            <p style="color: var(--color-text-mid); line-height: 1.8;"><span
+                style="color: #666; margin-right: 8px;">A.</span>はい、ございます。ホワイトセージ、クリスタルチューナー、水晶のさざれ石などご用意ございます。お気軽にお問い合わせください。
+            </p>
+          </div>
+          <div style="text-align: center; margin-top: 32px;">
+            <a href="https://triangle-daimyo.happytry.org/jump08.html" target="_blank" rel="noopener"
+              class="btn-outline">
+              <span class="lang-ja">もっと見る</span>
+              <span class="lang-en">View More</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ====================== CONTACT / ACCESS ====================== -->
+    <section id="contact" aria-labelledby="contact-heading" style="padding-top:80px; padding-bottom:120px;">
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center; margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Access</span>
+          <h2 id="contact-heading"
+            style="font-family:var(--font-heading); font-size:clamp(1.6rem, 3vw, 2.4rem); font-weight:400; letter-spacing:0.1em; color:var(--color-heading);">
+            <span class="lang-ja">アクセス・店舗情報</span>
+            <span class="lang-en">Access & Store Info</span>
+          </h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info-card reveal-left">
+            <address style="font-style:normal;">
+              <p class="contact-info-label">
+                <span class="lang-ja">Store Name</span>
+                <span class="lang-en">Store Name</span>
+              </p>
+              <p class="contact-info-value" style="font-weight: 500;">
+                <span class="lang-ja">トライアングル 大名</span>
+                <span class="lang-en">Triangle Daimyo</span>
+              </p>
+
+              <p class="contact-info-label">
+                <span class="lang-ja">Address</span>
+                <span class="lang-en">Address</span>
+              </p>
+              <p class="contact-info-value">
+                <span class="lang-ja">
+                  〒810-0041 <br>福岡県福岡市中央区大名１丁目５−７ <br>ＫＫビル １Ｆ<br>
+                  赤坂駅から徒歩約7分
+                </span>
+                <span class="lang-en">
+                  810-0041 <br>1-5-7 Daimyo, Chuo-ku, Fukuoka-shi, Fukuoka<br>
+                  7 min walk from Akasaka Station
+                </span>
+              </p>
+
+              <p class="contact-info-label">
+                <span class="lang-ja">Contact</span>
+                <span class="lang-en">Contact</span>
+              </p>
+              <p class="contact-info-value">
+                Tel: <a href="tel:050-5448-5218">050-5448-5218</a><br>
+              </p>
+
+              <p class="contact-info-label">
+                <span class="lang-ja">Hours / Closed</span>
+                <span class="lang-en">Hours / Closed</span>
+              </p>
+              <p class="contact-info-value">
+                <span class="lang-ja">11:00～20:00/金曜日11:00～16:30<br>定休日: 木曜日</span>
+                <span class="lang-en">11:00-20:00 / Fri 11:00-16:30<br>Closed: Thursdays</span><br>
+              </p>
+            </address>
+            <div class="sns-list">
+              <a href="https://triangle-daimyo.happytry.org/jump09.html" target="_blank" rel="noopener"
+                class="btn-outline" style="flex: 1 1 calc(50% - 16px); min-width: 140px; padding: 12px 10px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                </svg>
+                Web
+              </a>
+              <a href="https://triangle-daimyo.happytry.org/jump10.html" target="_blank" rel="noopener"
+                class="btn-outline" style="flex: 1 1 calc(50% - 16px); min-width: 140px; padding: 12px 10px;">
+                Ameblo
+              </a>
+              <a href="https://triangle-daimyo.happytry.org/jump02.html" target="_blank" rel="noopener"
+                class="btn-outline" aria-label="Instagramを開く"
+                style="flex: 1 1 calc(50% - 16px); min-width: 140px; padding: 12px 10px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" class="instagram-original-color"
+                  style="fill:url(#ig-gradient);">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                </svg>
+                Instagram
+              </a>
+              <a href="https://triangle-daimyo.happytry.org/jump11.html" target="_blank" rel="noopener"
+                class="btn-outline" style="flex: 1 1 calc(50% - 16px); min-width: 140px; padding: 12px 10px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                  <path
+                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 2.23-1.13 4.45-2.88 5.86-1.76 1.4-4.14 1.93-6.38 1.48-2.22-.44-4.16-1.89-5.26-3.83-1.1-1.95-1.15-4.35-.38-6.38.77-2.02 2.44-3.66 4.45-4.45 2.02-.79 4.41-.83 6.36-.06v4.06c-.85-.3-1.77-.38-2.65-.24-.87.14-1.69.58-2.29 1.22-.59.63-.94 1.49-1.01 2.37-.06.87.17 1.76.64 2.5.47.74 1.21 1.28 2.06 1.52.84.24 1.76.17 2.55-.18.79-.35 1.42-.99 1.76-1.78.34-.78.43-1.66.27-2.5V.02z" />
+                </svg>
+                TikTok
+              </a>
+              <a href="https://triangle-daimyo.happytry.org/jump12.html" target="_blank" rel="noopener"
+                class="btn-outline" style="flex: 1 1 100%; padding: 12px 10px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+                X (Twitter)
+              </a>
+            </div>
+          </div>
+          <div class="map-wrap reveal">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.772381589978!2d130.3916404!3d33.5852587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3541918672378127%3A0xa0b4378239d18093!2z44OI44Op44Kk44Ki44Oz44Kw44OrIOWkp-WQjQ!5e0!3m2!1sja!2sjp!4v1780993190239!5m2!1sja!2sjp"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#" class="footer-logo" aria-label="トライアングル大名 トップへ">
+          <img src="img/logo.png" alt="トライアングル大名" style="height:48px; width:auto; display:block;">
+        </a>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="#about"><span class="lang-ja">About</span><span class="lang-en">About</span></a>
+          <a href="#service"><span class="lang-ja">Service</span><span class="lang-en">Service</span></a>
+          <a href="#menu"><span class="lang-ja">Menu</span><span class="lang-en">Menu</span></a>
+          <a href="#gallery"><span class="lang-ja">Gallery</span><span class="lang-en">Gallery</span></a>
+          <a href="#staff"><span class="lang-ja">Staff</span><span class="lang-en">Staff</span></a>
+          <a href="#contact"><span class="lang-ja">Access</span><span class="lang-en">Access</span></a>
+        </nav>
+      </div>
+      <p class="footer-copy">
+        &copy; 2026 Triangle Daimyo. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed CTA -->
+  <div id="sp-fixed-cta" aria-label="スマートフォン固定CTA">
+    <a href="tel:0927411785" class="cta-phone" aria-label="電話発信">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+      </svg>
+      <span class="lang-ja">電話する</span>
+      <span class="lang-en">Call</span>
+    </a>
+    <a href="https://triangle-daimyo.happytry.org/jump01.html" target="_blank" rel="noopener" class="cta-shop"
+      aria-label="Web予約">
+      <span class="lang-ja">予約/お問い合わせ</span>
+      <span class="lang-en">Booking / Contact</span>
+    </a>
+  </div>
+
+  <!-- ====================== TOPへ戻る ====================== -->
+  <button id="scroll-top" aria-label="ページトップへ戻る">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- ====================== Swiper JS ====================== -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+  <!-- ====================== LIGHTBOX ====================== -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="拡大画像">
+    <button class="lightbox-close" aria-label="閉じる">&times;</button>
+    <button class="lightbox-prev" aria-label="前の画像">&#10094;</button>
+    <div id="lightbox-body">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <button class="lightbox-next" aria-label="次の画像">&#10095;</button>
+  </div>
+
+  <div class="lang-switcher">
+    <button class="lang-btn active" data-lang-target="ja">JP</button>
+    <button class="lang-btn" data-lang-target="en">EN</button>
+  </div>
+  <!-- Site JS -->
+  <script src="js/main.js"></script>
+
+  <!-- 「。」の後に改行を自動挿入 -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // 「。」の後に<br>を自動挿入（p, li, span 対象）
+      document.querySelectorAll('p, li, span.lang-ja').forEach(function (el) {
+        // 子要素を持たないテキストノードのみ処理
+        el.childNodes.forEach(function (node) {
+          if (node.nodeType === Node.TEXT_NODE && node.textContent.includes('。')) {
+            var span = document.createElement('span');
+            span.innerHTML = node.textContent.replace(/。/g, '。<br>');
+            node.parentNode.replaceChild(span, node);
+          }
+        });
+      });
+      // 右クリック禁止
+      document.addEventListener('contextmenu', function (e) {
+        e.preventDefault();
+      });
+    });
+  </script>
+
+</body>
+
+</html>

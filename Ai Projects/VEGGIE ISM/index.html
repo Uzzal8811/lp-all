@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VEGGIE ISM (ベジー イズム) | 北浜・天満橋のサラダボウルと自家焙煎コーヒー専門店</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+  <meta name="description"
+    content="天満橋駅徒歩4分・北浜駅近郊。新鮮野菜のサラダボウルと自家焙煎コーヒーのテイクアウト専門店「VEGGIE ISM（ベジー イズム）」。筋トレ・ダイエットに嬉しい高たんぱくフードもご用意しています。">
+
+  <!-- FAVICON & OGP -->
+  <link rel="icon" href="img/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="img/favicon.jpg">
+  <meta property="og:site_name" content="VEGGIE ISM">
+  <meta property="og:title" content="VEGGIE ISM (ベジー イズム) | 北浜・天満橋のサラダボウルと自家焙煎コーヒー専門店">
+  <meta property="og:description" content="天満橋駅徒歩4分・北浜駅近郊。新鮮野菜のサラダボウルと自家焙煎コーヒー of テイクアウト専門店「VEGGIE ISM」。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/8.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="img/8.webp">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#90ee90',      /* Light Green */
+            accent: '#2d5016',       /* Dark Forest Green */
+            accentLight: '#ffffff',  /* White */
+            black: '#111111',        /* Neutral dark gray */
+            bg: '#ffffff',           /* White */
+          },
+          maxWidth: {
+            'lg': '36rem',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body class="relative bg-bg text-black">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 flex items-center px-4 md:px-10">
+    <!-- Logo -->
+    <div class="flex-none z-50 py-1">
+      <a href="#" class="block transform transition-transform hover:scale-105">
+        <img src="img/logo.png" alt="VEGGIE ISM"
+          class="h-20 md:h-28 w-auto object-contain bg-white px-3 py-1 shadow-sm">
+      </a>
+    </div>
+
+    <!-- PC Nav (Centered) -->
+    <nav class="hidden lg:flex flex-1 justify-center space-x-6 items-center">
+      <a href="#about" class="text-black hover:text-primary transition-colors font-medium">About</a>
+      <a href="#service" class="text-black hover:text-primary transition-colors font-medium">Service</a>
+      <a href="#menu" class="text-black hover:text-primary transition-colors font-medium">Menu</a>
+      <a href="#gallery" class="text-black hover:text-primary transition-colors font-medium">Gallery</a>
+      <a href="#voice" class="text-black hover:text-primary transition-colors font-medium">Voice</a>
+      <a href="#message" class="text-black hover:text-primary transition-colors font-medium">Message</a>
+      <a href="#access" class="text-black hover:text-primary transition-colors font-medium">Access</a>
+    </nav>
+
+    <!-- Spacer on non-lg (push buttons to right) -->
+    <div class="lg:hidden flex-1"></div>
+
+    <!-- PC/SP Right Actions -->
+    <div class="flex-none flex items-center gap-2 md:gap-3 z-50">
+      <!-- Peraichi Online Order button -->
+      <a href="jump04.html" target="_blank"
+        class="bg-accent text-white px-4 py-2 lg:w-64 lg:py-3 rounded-full font-bold hover:opacity-90 transition-opacity flex items-center justify-center shadow-sm text-sm lg:text-base whitespace-nowrap">
+        <i class="fas fa-shopping-cart mr-1 lg:mr-2"></i> <span class="hidden sm:inline">オンライン注文</span><span
+          class="sm:hidden">注文</span>
+      </a>
+
+      <!-- LINE Button (PC only) -->
+      <a href="jump01.html" target="_blank"
+        class="hidden lg:flex bg-[#06C755] text-white w-64 py-3 rounded-full font-bold hover:opacity-90 transition-opacity items-center justify-center shadow-sm text-base whitespace-nowrap">
+        <i class="fab fa-line mr-2 text-base"></i> LINE公式アカウント
+      </a>
+
+      <!-- SP/Tablet Hamburger Button -->
+      <button id="btn-menu" class="lg:hidden flex flex-col space-y-1.5 w-8 h-8 justify-center items-center z-50">
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Menu Overlay -->
+  <div id="menu-overlay" class="menu-overlay">
+    <button id="btn-close-menu" class="absolute top-6 right-6 text-4xl text-black">&times;</button>
+    <nav class="w-full flex flex-col space-y-6 text-center text-xl font-bold px-6">
+      <a href="#about" class="hover:text-primary transition-colors">About</a>
+      <a href="#service" class="hover:text-primary transition-colors">Service</a>
+      <a href="#menu" class="hover:text-primary transition-colors">Menu</a>
+      <a href="#gallery" class="hover:text-primary transition-colors">Gallery</a>
+      <a href="#voice" class="hover:text-primary transition-colors">Voice</a>
+      <a href="#message" class="hover:text-primary transition-colors">Message</a>
+      <a href="#access" class="hover:text-primary transition-colors">Access</a>
+
+      <!-- CTA Buttons in Menu -->
+      <div class="flex flex-col space-y-4 pt-10">
+        <a href="jump04.html" target="_blank"
+          class="w-full bg-accent text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fas fa-shopping-cart mr-3 text-2xl"></i> オンライン注文
+        </a>
+        <a href="jump01.html" target="_blank"
+          class="w-full bg-[#06C755] text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fab fa-line mr-3 text-2xl"></i> LINE公式アカウント
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fab fa-instagram mr-3 text-2xl"></i> Instagram
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- First View -->
+  <section id="fv" class="relative w-full mt-[80px] min-h-[calc(100vh-80px)] bg-white">
+    <div class="flex flex-col lg:flex-row lg:min-h-[calc(100vh-80px)] w-full">
+      <!-- Left/Top Image -->
+      <div
+        class="w-full lg:w-[30%] h-[28vh] sm:h-[35vh] lg:h-auto lg:min-h-full relative overflow-hidden border-b lg:border-b-0 lg:border-r border-white/5"
+        data-aos="fade-down" data-aos-duration="1500">
+        <div class="swiper fv-left-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="img/8.webp" alt="新鮮なサラダボウル" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/6.webp" alt="サラダボウル" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/22.jpg" alt="プロテインボウル" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/23.jpg" alt="メキシカンタコボウル" class="opacity-90 brightness-95"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center Content (Stylized Logo) -->
+      <div class="flex-1 py-6 lg:py-0 relative flex flex-col justify-center items-center px-4"
+        style="background-color: #FFF76F;">
+        <div class="relative z-10 flex flex-col items-center" data-aos="zoom-in" data-aos-duration="1200">
+
+          <!-- Stylized Text Layout -->
+          <div class="relative flex items-stretch mb-6 fv-title-row">
+            <!-- Vertical Green Tag (Sub) -->
+            <div
+              class="text-white px-1.5 text-[10px] md:text-xs font-bold leading-none tracking-[0.5em] flex items-center justify-center font-branding"
+              style="writing-mode: vertical-rl; background-color: #2d5016;">
+              サラダ＆珈琲
+            </div>
+
+            <!-- Main Title (Large Green) -->
+            <h2
+              class="font-black text-4xl sm:text-5xl md:text-7xl lg:text-8xl leading-none tracking-tight font-branding text-center"
+              style="color: #2d5016;">
+              VEGGIE<br> ISM
+            </h2>
+
+            <!-- Vertical English Tag -->
+            <div class="text-sm md:text-lg font-bold flex items-center justify-center pl-4 font-branding"
+              style="writing-mode: vertical-rl; color: #2d5016; border-left: 2px solid #2d5016; align-self: stretch;">
+              KITAHAMA
+            </div>
+          </div>
+
+          <!-- Message Text -->
+          <div class="text-center space-y-4 max-w-lg mt-4 px-2">
+            <div class="text-black text-base sm:text-lg md:text-2xl font-bold tracking-[0.1em] leading-tight">
+              北浜・天満橋<br class="md:hidden">自家焙煎コーヒーと<br>サラダボウル専門店
+            </div>
+            <div class="w-16 h-0.5 bg-primary mx-auto"></div>
+            <div class="text-black/70 text-[10px] sm:text-xs md:text-sm font-medium tracking-widest leading-loose">
+              天満橋駅徒歩4分 / テイクアウト対応 / 公園ランチに最適
+            </div>
+          </div>
+
+          <!-- 4 Round Images Showcase -->
+          <div class="flex gap-2 sm:gap-3 md:gap-4 mt-4 sm:mt-6 md:mt-8 justify-center" data-aos="fade-up"
+            data-aos-delay="400">
+            <!-- Salad -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/8.webp" alt="サラダボウル" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <!-- Soup -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/3.webp" alt="日替わりポタージュ" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <!-- Coffee -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/10.webp" alt="自家焙煎コーヒー" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <!-- Protein -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/22.jpg" alt="プロテインボウル" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right/Bottom Image -->
+      <div
+        class="w-full lg:w-[30%] h-[28vh] sm:h-[35vh] lg:h-auto lg:min-h-full relative overflow-hidden border-t lg:border-t-0 lg:border-l border-white/5"
+        data-aos="fade-up" data-aos-duration="1500">
+        <div class="swiper fv-right-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="img/11.webp" alt="自家焙煎コーヒー" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/15.webp" alt="自家焙煎コーヒーの淹れ方" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/10.webp" alt="ホットコーヒー" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/1.webp" alt="店舗外観" class="opacity-90 brightness-95"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animated Wave (Subtle Bottom Wave) -->
+    <div class="wave-container">
+      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(144,238,144,0.5)" />
+          <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(144,238,144,0.3)" />
+          <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(144,238,144,0.15)" />
+          <use xlink:href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- CTA 1 -->
+  <section class="bg-accentLight text-black py-12 border-b border-gray-100">
+    <div class="container mx-auto text-center" data-aos="fade-up">
+      <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider" style="color: #2d5016;">
+        <a href="tel:050-5795-3531" class="hover:opacity-75 transition-opacity font-branding"
+          style="color: #2d5016;">050-5795-3531</a>
+      </h3>
+      <p class="mb-8 font-medium">
+        【営業時間】平日 8:00〜15:00 / <br class="md:hidden">土日祝 10:00〜15:00<br>
+        【定休日】不定休<br class="md:hidden">（テイクアウト対応・イートインあり）
+      </p>
+      <div class="flex flex-col md:flex-row justify-center items-center gap-4 max-w-3xl mx-auto">
+        <a href="jump04.html" target="_blank"
+          class="w-full md:w-64 bg-accent text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fas fa-shopping-cart mr-2"></i> オンライン注文はこちら
+        </a>
+        <a href="jump01.html" target="_blank"
+          class="w-full md:w-64 bg-[#06C755] text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fab fa-line mr-2"></i> LINE公式アカウント
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full md:w-64 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fab fa-instagram mr-2"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TV (Third View) -->
+  <section class="section bg-white text-black bg-organic-light">
+    <div class="container mx-auto">
+      <div class="grid-40-60 items-stretch text-center md:text-left">
+        <div class="mb-10 md:mb-0 broken-grid-left overflow-hidden" data-aos="fade-up">
+          <img src="img/A.jpg" alt="VEGGIE ISM 店舗イメージ" class="w-full h-full object-cover">
+        </div>
+        <div class="md:pl-10 broken-grid-right" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-left w-full">
+            <h3 class="text-base sm:text-xl md:text-3xl font-bold mb-6 md:mb-10 leading-tight">
+              <span class="bg-primary text-black px-3 sm:px-6 py-2 sm:py-3 inline-block shadow-sm">
+                毎日の食事を健康的に楽しみたい方へ
+              </span>
+            </h3>
+
+            <ul class="space-y-6">
+              <li
+                class="hover-slide group flex items-center p-4 bg-white border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-black rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">ボディメイクやトレーニングを<br class="md:hidden">意識される方</span>
+              </li>
+              <li
+                class="hover-slide group flex items-center p-4 bg-white border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-black rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">しっかりした味付けの<br class="md:hidden">ヘルシーフードを食べたい方</span>
+              </li>
+              <li
+                class="hover-slide group flex items-center p-4 bg-white border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-black rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">仕事前の朝コーヒーやランチ後の<br class="md:hidden">一杯を楽しみたい方</span>
+              </li>
+            </ul>
+            <p class="font-bold text-accent mt-8 leading-relaxed">気軽に立ち寄れるヘルシーカフェとして、<br
+                class="md:hidden">皆様の日常をサポートします。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section bg-primary text-black">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">ABOUT US</span>
+        <span class="jp text-black">私たちについて</span>
+      </h2>
+      <div class="grid-60-40 items-center">
+        <div class="order-2 md:order-1 broken-grid-left mb-10 md:mb-0" data-aos="fade-up" data-aos-delay="200">
+          <h2 class="section-title" data-aos="fade-up">
+            <span class="jp text-black">
+              <span class="inline-block">北浜で楽しむ</span><span class="inline-block">サラダと</span><br
+                class="hidden md:block"><span class="inline-block">コーヒーの</span><span class="inline-block">専門店</span>
+            </span>
+          </h2>
+          <p class="mb-6 leading-loose text-black/80">
+            大阪の北浜東にお店を構える<strong class="text-black">VEGGIE ISM 北浜 | COFFEE &
+              SALAD</strong>は、北浜駅や天満橋駅から徒歩圏内にあるテイクアウトスタイルのカフェです。
+          </p>
+          <p class="mb-6 leading-loose text-black/80">
+            新鮮な野菜をたっぷり使用したサラダボウルや、筋トレ中の方にも嬉しい高たんぱくフード、長年親しまれる味わいの自家焙煎コーヒーをお届けしています。
+          </p>
+          <p class="leading-loose text-black/80">
+            外からそのまま注文できるため、お仕事の移動中やペットのお散歩がてら気軽にお立ち寄りいただける店舗です。
+          </p>
+        </div>
+        <div class="order-1 md:order-2 broken-grid-right flex justify-center" data-aos="fade-up">
+          <img src="img/6.webp" alt="Veggie Garden Bowl"
+            class="w-full max-w-sm md:max-w-none h-auto object-cover border border-black/10">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service" class="section bg-white text-black bg-organic-light">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">SERVICE</span>
+        <span class="jp">こだわりとサービス</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Item 1 -->
+        <div
+          class="bg-white rounded-none border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300 group"
+          data-aos="fade-up">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/8.webp" alt="栄養を意識した豊富なサラダ"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-black font-bold py-1 px-3 text-sm shadow">01</div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl font-bold mb-4" style="color: #2d5016;">栄養を意識した<br class="md:hidden">豊富なサラダ</h3>
+            <p class="text-gray-700 leading-relaxed text-sm md:text-base">
+              自家製サラダチキンや温泉卵をトッピングしたメニューをはじめ、たんぱく質をしっかり摂りたい方向けのプロテインチャージボウル、男性に人気のヤンニョム風チキンボウル、植物性プラントタコミートを使用したメキシカンタコボウルなど、食べ応えと美味しさを両立したサラダをご用意しています。
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div
+          class="bg-white rounded-none border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/cofi.jpg" alt="こだわり味わう自家焙煎の珈琲"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-black font-bold py-1 px-3 text-sm shadow">02</div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl font-bold mb-4" style="color: #2d5016;">こだわり味わう<br class="md:hidden">自家焙煎の珈琲</h3>
+            <p class="text-gray-700 leading-relaxed">
+              ブラジルやコロンビアの豆を使用したすっきり飲みやすい自家焙煎ホットコーヒーや、低温抽出で雑味を抑えた水出しアイスコーヒーをご提供しています。<br
+                class="md:hidden">コーヒーの香ばしさと豆乳のやさしい甘みを楽しめる、飲みやすいソイラテも仕事前の朝やランチ後の一杯として人気です。
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div
+          class="bg-white rounded-none border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/2.webp" alt="気軽に立ち寄れるテイクアウト"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-black font-bold py-1 px-3 text-sm shadow">03</div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl font-bold mb-4" style="color: #2d5016;">気軽に立ち寄れる<br class="md:hidden">テイクアウト</h3>
+            <p class="text-gray-700 leading-relaxed">
+              外から直接ご注文いただけるスタイルを導入しており、車でのご利用やペットのお散歩途中にも便利です。<br
+                class="md:hidden">毎日食べたいをコンセプトにしたヘルシーなサラダやドリンクを購入し、近くの公園でゆっくりと食事やコーヒータイムを楽しむといった日常に寄り添う使い方に対応しています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 2 -->
+  <section class="bg-accentLight text-black py-12 border-b border-gray-100">
+    <div class="container mx-auto text-center" data-aos="fade-up">
+      <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider" style="color: #2d5016;">
+        <a href="tel:050-5795-3531" class="hover:opacity-75 transition-opacity font-branding"
+          style="color: #2d5016;">050-5795-3531</a>
+      </h3>
+      <p class="mb-8 font-medium">
+        【営業時間】平日 8:00〜15:00 / <br class="md:hidden">土日祝 10:00〜15:00<br>
+        【定休日】不定休<br class="md:hidden">（テイクアウト対応・イートインあり）
+      </p>
+      <div class="flex flex-col md:flex-row justify-center items-center gap-4 max-w-3xl mx-auto">
+        <a href="jump04.html" target="_blank"
+          class="w-full md:w-64 bg-accent text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fas fa-shopping-cart mr-2"></i> オンライン注文
+        </a>
+        <a href="jump01.html" target="_blank"
+          class="w-full md:w-64 bg-[#06C755] text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fab fa-line mr-2"></i> LINE公式アカウント
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full md:w-64 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fab fa-instagram mr-2"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Recommend (Parallax) -->
+  <section id="menu" class="parallax-section section text-black">
+    <div class="absolute inset-0 bg-accent/85"></div>
+    <div class="container mx-auto relative z-10">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en !text-primary">SET MENU</span>
+        <span class="jp !text-white">お得なセットメニュー</span>
+      </h2>
+
+      <div class="grid-40-60 items-center bg-white/80 p-6 md:p-10 mt-10 backdrop-blur-md border border-primary/20">
+        <div class="mb-8 md:mb-0 flex justify-center" data-aos="fade-up">
+          <img src="img/4.webp" alt="セットメニューイメージ" class="w-full max-w-sm h-auto object-cover border border-primary/10">
+        </div>
+        <div class="md:pl-10 flex flex-col justify-center" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-2xl font-bold mb-2 font-branding text-black">SET MENU<br class="md:hidden">（セットメニュー）</h3>
+          <p class="text-accent font-black mb-4">お好きなサラダボウルにプラスしてお得に！</p>
+          <div class="text-right text-3xl font-bold mb-6 font-branding text-black">各 ＋350 yen</div>
+
+          <p class="mb-6 text-black/80 leading-relaxed">
+            サラダボウルをご注文いただいたお客様へ、日替わりの特製ポタージュやこだわりの自家焙煎コーヒーをセットでご提供いたします。<br class="md:hidden">ランチタイムや朝の軽食にぴったりなお得なプランです。
+          </p>
+
+          <div class="bg-primary/20 p-5 border-l-4 border-primary backdrop-blur-sm">
+            <ul class="space-y-4">
+              <li class="flex items-start">
+                <span
+                  class="bg-primary text-black text-xs px-2 py-0.5 mr-3 font-bold uppercase tracking-wider shrink-0 mt-1">A
+                  SET</span>
+                <div>
+                  <p class="font-bold text-black">ポタージュのセット</p>
+                  <div class="text-xs text-black/80 mt-1">サラダボウル ＋ 日替わりポタージュ (通常価格 450円)</div>
+                </div>
+              </li>
+              <li class="flex items-start">
+                <span
+                  class="bg-primary text-black text-xs px-2 py-0.5 mr-3 font-bold uppercase tracking-wider shrink-0 mt-1">B
+                  SET</span>
+                <div>
+                  <p class="font-bold text-black">コーヒーのセット</p>
+                  <div class="text-xs text-black/80 mt-1">サラダボウル ＋ ホット／アイスコーヒー (通常価格 380円)</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Price / Details -->
+  <section class="section bg-primary text-black">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">MENU</span>
+        <span class="jp text-black">メニューのご案内</span>
+      </h2>
+
+      <!-- Salad Bowls Grid -->
+      <h3
+        class="text-xl md:text-2xl font-bold text-black border-b border-black/10 pb-3 mb-8 tracking-wider font-branding flex items-center">
+        <i class="fas fa-leaf mr-3"></i> SALAD BOWL
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+
+        <!-- Salad 1 -->
+        <div class="bg-white border border-primary/20 overflow-hidden group" data-aos="fade-up">
+          <div class="h-56 overflow-hidden relative">
+            <img src="img/8.webp" alt="ベジーガーデンボウル"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-3 right-3 bg-primary text-black text-xs font-bold px-2.5 py-1 tracking-wider">SIGNATURE</span>
+          </div>
+          <div class="p-6">
+            <h4 class="text-lg font-bold mb-1" style="color: #2d5016;">ベジーガーデンボウル</h4>
+            <span class="text-xs text-black/60 block uppercase tracking-wider mb-2 font-branding">VEGGIE GARDEN</span>
+            <p class="text-black/80 leading-relaxed mb-6">
+              8種の彩り豊かなサラダボウル。<br class="md:hidden">自慢の自家製サラダチキンと温玉のトッピング of 相性抜群！
+            </p>
+            <div class="flex justify-between items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-black/60 text-xs font-bold">価格</span>
+              <span class="text-xl font-bold text-black font-branding">800 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salad 2 -->
+        <div class="bg-white border border-primary/20 overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-56 overflow-hidden relative">
+            <img src="img/22.jpg" alt="プロテインチャージボウル"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-3 right-3 bg-primary text-black text-xs font-bold px-2.5 py-1 tracking-wider">PROTEIN
+              30g</span>
+          </div>
+          <div class="p-6">
+            <h4 class="text-lg font-bold mb-1" style="color: #2d5016;">プロテインチャージボウル</h4>
+            <span class="text-xs text-black/60 block uppercase tracking-wider mb-2 font-branding">PROTEIN CHARGE</span>
+            <p class="text-black/80 leading-relaxed mb-6">
+              自慢の自家製サラダチキン・温玉・ブロッコリー・トマトのみのたんぱく質約30gのシンプルサラダボウル。<br class="md:hidden">トレーニング後の栄養補給に最適。
+            </p>
+            <div class="flex justify-between items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-black/60 text-xs font-bold">価格</span>
+              <span class="text-xl font-bold text-black font-branding">1,100 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salad 3 -->
+        <div class="bg-white border border-primary/20 overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
+          <div class="h-56 overflow-hidden relative">
+            <img src="img/6.webp" alt="ヤンニョム風チキンボウル"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-3 right-3 bg-primary text-black text-xs font-bold px-2.5 py-1 tracking-wider">LUNCH
+              NO.1</span>
+          </div>
+          <div class="p-6">
+            <h4 class="text-lg font-bold mb-1" style="color: #2d5016;">ヤンニョム風チキンボウル</h4>
+            <span class="text-xs text-black/60 block uppercase tracking-wider mb-2 font-branding">YANGNYEOM
+              CHICKEN</span>
+            <p class="text-black/80 leading-relaxed mb-6">
+              食べ応えのあるランチ人気No.1メニュー。<br class="md:hidden">しっかり食べたい方や男性のお客様にもおすすめのスタミナヘルシーボウル。
+            </p>
+            <div class="flex justify-between items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-black/60 text-xs font-bold">価格</span>
+              <span class="text-xl font-bold text-black font-branding">1,300 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salad 4 -->
+        <div class="bg-white border border-primary/20 overflow-hidden group" data-aos="fade-up">
+          <div class="h-56 overflow-hidden relative">
+            <img src="img/23.jpg" alt="メキシカンタコボウル"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-3 right-3 bg-primary text-black text-xs font-bold px-2.5 py-1 tracking-wider">SPICY
+              VEGAN</span>
+          </div>
+          <div class="p-6">
+            <h4 class="text-lg font-bold mb-1" style="color: #2d5016;">メキシカンタコボウル</h4>
+            <span class="text-xs text-black/60 block uppercase tracking-wider mb-2 font-branding">MEXICAN TACO</span>
+            <p class="text-black/80 leading-relaxed mb-6">
+              植物性プラントタコミートを使用した、スパイシーで満足感のあるクセになるサラダボウル。<br class="md:hidden">ヴィーガンフレンドリーな一品。
+            </p>
+            <div class="flex justify-between items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-black/60 text-xs font-bold">価格</span>
+              <span class="text-xl font-bold text-black font-branding">1,300 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salad 5 -->
+        <div class="bg-white border border-primary/20 overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-56 overflow-hidden relative">
+            <img src="img/13.webp" alt="海藻ベジーボウル"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-3 right-3 bg-primary text-black text-xs font-bold px-2.5 py-1 tracking-wider">MINERAL
+              CHARGE</span>
+          </div>
+          <div class="p-6">
+            <h4 class="text-lg font-bold mb-1" style="color: #2d5016;">海藻ベジーボウル</h4>
+            <span class="text-xs text-black/60 block uppercase tracking-wider mb-2 font-branding">SEAWEED VEGGIE</span>
+            <p class="text-black/80 leading-relaxed mb-6">
+              海藻とたっぷり野菜を楽しめるヘルシーサラダボウル。<br class="md:hidden">食物繊維やミネラルを手軽に摂りたい方におすすめ。
+            </p>
+            <div class="flex justify-between items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-black/60 text-xs font-bold">価格</span>
+              <span class="text-xl font-bold text-black font-branding">1,300 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soup & Drinks Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <!-- Potage Section -->
+        <div data-aos="fade-up">
+          <h3
+            class="text-xl md:text-2xl font-bold text-black border-b border-black/10 pb-3 mb-6 tracking-wider font-branding flex items-center">
+            <i class="fas fa-mug-hot mr-3"></i> POTAGE
+          </h3>
+          <div class="bg-white border border-primary/20 p-6 flex flex-col md:flex-row gap-6 items-center">
+            <div class="w-full md:w-1/3 text-center overflow-hidden">
+              <img src="img/19.jpg" alt="日替わりポタージュ" class="w-full h-32 md:h-full object-cover border border-primary/20">
+            </div>
+            <div class="flex-1">
+              <h4 class="text-lg font-bold text-black mb-1">ポタージュ</h4>
+              <span class="text-xs text-black/60 block uppercase tracking-wider mb-2 font-branding">POTAGE (日替わり)</span>
+              <p class="text-black/80 leading-relaxed mb-4">
+                日替わりでカボチャ・サツマイモ・コーンなどの有機野菜を使用。<br class="md:hidden">野菜が苦手な方でも飲みやすく、手軽に野菜を摂りたい方におすすめ。
+              </p>
+              <div class="flex justify-between items-baseline border-t border-black/10 pt-3">
+                <span class="text-black/60 text-xs font-bold">価格</span>
+                <span class="text-xl font-bold text-black font-branding">450 <span
+                    class="text-xs text-black/60">yen</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks Section -->
+        <div data-aos="fade-up" data-aos-delay="100">
+          <h3
+            class="text-xl md:text-2xl font-bold text-black border-b border-black/10 pb-3 mb-6 tracking-wider font-branding flex items-center">
+            <i class="fas fa-coffee mr-3"></i> DRINKS
+          </h3>
+          <div class="bg-white border border-primary/20 p-6 space-y-4">
+            <div class="flex items-start justify-between gap-4 pb-4 border-b border-black/10">
+              <div>
+                <h4 class="text-base md:text-lg font-bold text-black">自家焙煎<br class="md:hidden">ホットコーヒー <span
+                    class="text-xs text-black/60 font-branding ml-2"><br class="md:hidden">HOT COFFEE</span></h4>
+                <p class="text-black/80 text-xs md:text-sm leading-relaxed mt-1">
+                  ブラジル・コロンビアの自家焙煎豆を使用したすっきり飲みやすい味わい。
+                </p>
+              </div>
+              <span class="text-lg font-bold text-black font-branding shrink-0">380 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+
+            <div class="flex items-start justify-between gap-4 pb-4 border-b border-black/10">
+              <div>
+                <h4 class="text-base md:text-lg font-bold text-black">水出しアイスコーヒー <span
+                    class="text-xs text-black/60 font-branding ml-2">ICED COFFEE</span></h4>
+                <p class="text-black/80 text-xs md:text-sm leading-relaxed mt-1">
+                  時間をかけてじっくり低温抽出。苦味や雑味を抑えたまろやかな味わい。
+                </p>
+              </div>
+              <span class="text-lg font-bold text-black font-branding shrink-0">380 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h4 class="text-base md:text-lg font-bold text-black">ソイラテ <span
+                    class="text-xs text-black/60 font-branding ml-2">SOY LATTE (HOT／ICE)</span></h4>
+                <p class="text-black/80 text-xs md:text-sm leading-relaxed mt-1">
+                  豆乳のやさしい甘みとコーヒーの香ばしさを楽しめるまろやかなラテ。
+                </p>
+              </div>
+              <span class="text-lg font-bold text-black font-branding shrink-0">430 <span
+                  class="text-xs text-black/60">yen</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section text-black" style="background-color: #FFF76F;">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">GALLERY</span>
+        <span class="jp">ギャラリー</span>
+      </h2>
+    </div>
+
+    <div class="marquee-container mt-10">
+      <div class="marquee-content">
+        <!-- Set 1 -->
+        <div class="marquee-item"><img src="img/8.webp" alt="Veggie Garden Salad"></div>
+        <div class="marquee-item"><img src="img/15.webp" alt="Specialty Drip Coffee"></div>
+        <div class="marquee-item"><img src="img/1.webp" alt="VEGGIE ISM Kitahama Cafe"></div>
+        <div class="marquee-item"><img src="img/22.jpg" alt="Protein Charge Salad"></div>
+        <div class="marquee-item"><img src="img/23.jpg" alt="Mexican Taco Salad"></div>
+        <!-- Set 2 for infinite scroll -->
+        <div class="marquee-item"><img src="img/8.webp" alt="Veggie Garden Salad"></div>
+        <div class="marquee-item"><img src="img/15.webp" alt="Specialty Drip Coffee"></div>
+        <div class="marquee-item"><img src="img/1.webp" alt="VEGGIE ISM Kitahama Cafe"></div>
+        <div class="marquee-item"><img src="img/22.jpg" alt="Protein Charge Salad"></div>
+        <div class="marquee-item"><img src="img/23.jpg" alt="Mexican Taco Salad"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="section bg-accentLight text-black bg-organic-light">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">VOICE</span>
+        <span class="jp">お客様の声</span>
+      </h2>
+
+      <div class="swiper voice-swiper pb-12 max-w-6xl mx-auto" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <!-- Voice 1 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black border border-gray-100 flex flex-col justify-start">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">Dg Rr 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="leading-relaxed text-gray-700">
+                外からサッと注文できるスタイルで、お仕事の合間やペットのお散歩のついでに、美味しい新鮮なサラダや自家焙煎コーヒーをお届けします。<br>
+              </p>
+            </div>
+          </div>
+          <!-- Voice 2 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black border border-gray-100 flex flex-col justify-start">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">kaho ishima 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="leading-relaxed text-gray-700">
+                北浜駅と天満橋駅の間にある、外観が特徴的でOPEN前から気になっていたサラダボウルとコーヒーのお店🥗<br
+                  class="md:hidden">人気のプロテインチャージボウルと自家焙煎ホットコーヒーをテイクアウト注文。<br
+                  class="md:hidden">窓からそのまま注文できるスタイルなので、車でパッと寄ってテイクアウトできるのも便利でした🚗<br
+                  class="md:hidden">サラダチキンと温玉の組み合わせも良く、高たんぱくで満足感もあり、北浜周辺のテイクアウトランチや公園ランチにも良さそう。<br
+                  class="md:hidden">コーヒーは酸味が少なく、酸味が苦手な自分でも飲みやすくて好みでした☕️
+              </p>
+            </div>
+          </div>
+          <!-- Voice 3 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black border border-gray-100 flex flex-col justify-start">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">Yuki Tanaka 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="leading-relaxed text-gray-700">
+                ダイエット中でも食べ応えのあるメニューが揃っていて、毎週通っています🥗
+                ヤンニョム風チキンボウルが特にお気に入りで、スパイシーなチキンとさっぱりした野菜の組み合わせが最高です。
+                コーヒーも一緒に注文するのが定番になりました☕ スタッフの方もフレンドリーで気持ちよく利用できます。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="text-center mt-6" data-aos="fade-up">
+        <a href="jump03.html" target="_blank"
+          class="inline-block border-2 px-8 py-3 font-bold transition shadow-sm hover:opacity-80"
+          style="border-color: #2d5016; color: #2d5016;">
+          Googleの口コミを見る
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message -->
+  <section id="message" class="section bg-primary text-black relative overflow-hidden">
+    <!-- Decorative background element -->
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-white/10 hidden lg:block"></div>
+
+    <div class="container mx-auto relative z-10">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">MESSAGE</span>
+        <span class="jp text-black">毎日に寄り添うヘルシーカフェ</span>
+      </h2>
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+        <!-- Image with decorative elements -->
+        <div class="w-full lg:w-5/12 order-1 lg:order-2" data-aos="fade-left">
+          <div class="relative max-w-md mx-auto lg:max-w-none">
+            <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary z-0"></div>
+            <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary z-0"></div>
+            <img src="img/logo.png" alt="VEGGIE ISM ロゴ"
+              class="w-full h-auto relative z-10 shadow-2xl transition-all duration-700 max-w-[300px] mx-auto bg-white p-4">
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="w-full lg:w-7/12 order-2 lg:order-1 text-center lg:text-left" data-aos="fade-right">
+          <div class="space-y-8 text-black/80">
+            <div class="text-xl md:text-2xl leading-loose font-bold text-black font-branding">
+              当店は“毎日食べたい”を<br class="md:hidden">コンセプトに、<br>
+              食べ応えと美味しさを<br class="md:hidden">両立したメニューを提供する<br>
+              北浜東のテイクアウト<br class="md:hidden">専門店です。
+            </div>
+            <p class="leading-loose font-medium text-black/80">
+              購入後は近くの公園や川沿いで、<br class="md:hidden">心地よい時間をぜひお楽しみください。
+            </p>
+            <div class="pt-8 border-t border-black/10">
+              <div class="text-xl md:text-2xl font-bold text-black font-branding">
+                皆様のご来店を、<br class="md:hidden">心よりお待ちしております。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Access -->
+  <section id="access" class="section bg-white text-black bg-organic-light pb-32 md:pb-48">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">ACCESS</span>
+        <span class="jp">アクセス</span>
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-10 items-stretch">
+        <div class="bg-white border border-gray-100 p-8 flex flex-col justify-center shadow-sm" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-6 border-b border-gray-200 pb-4 font-branding" style="color: #2d5016;">VEGGIE
+            ISM 北浜 |
+            COFFEE & SALAD</h3>
+          <dl class="space-y-4 mb-8">
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">住所</dt>
+              <dd class="text-gray-700">〒540-0031<br>大阪府大阪市中央区北浜東３丁目２−１７<br>ART AJITO １９６１ １Ｆ</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">電話番号</dt>
+              <dd class="text-xl font-bold font-branding" style="color: #2d5016;"><a href="tel:050-5795-3531"
+                  style="color: #2d5016;">050-5795-3531</a></dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">営業時間</dt>
+              <dd class="text-gray-700">平日 8:00〜15:00<br>土日祝 10:00〜15:00</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">定休日</dt>
+              <dd class="text-gray-700">不定休（-）</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">その他情報</dt>
+              <dd class="text-gray-700">テイクアウトOK / イートインスペースあり / デリバリー対応 (準備中)<br><span
+                  class="text-xs text-gray-500">※車でお越しの方：専用駐車場はございません。<br class="md:hidden">近隣のコインパーキングをご利用ください。</span>
+              </dd>
+            </div>
+          </dl>
+
+          <!-- SNS Links -->
+          <div class="flex flex-col space-y-4 mt-auto text-center md:text-left">
+            <a href="jump01.html" target="_blank"
+              class="w-full bg-[#06C755] text-white px-6 py-3 font-bold text-center hover:opacity-90 transition flex justify-center items-center shadow-sm">
+              <i class="fab fa-line mr-2 text-xl"></i> LINE公式アカウント
+            </a>
+            <a href="jump02.html" target="_blank"
+              class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-6 py-3 font-bold text-center hover:opacity-90 transition flex justify-center items-center shadow-sm">
+              <i class="fab fa-instagram mr-2 text-xl"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="h-64 md:h-auto min-h-[300px]" data-aos="fade-up" data-aos-delay="200">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.6074211116667!2d135.5132205!3d34.6898492!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e737c352a229%3A0xeab50d4ff518ab56!2sVEGGIE%20ISM!5e0!3m2!1sja!2sjp!4v1715000000000!5m2!1sja!2sjp"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative bg-accent text-white py-12 pb-24 md:pb-12 text-center">
+    <!-- Animated Wave (Footer) -->
+    <div class="wave-container footer-wave">
+      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave-footer" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#gentle-wave-footer" x="48" y="0" fill="rgba(45,80,22,0.3)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="3" fill="rgba(45,80,22,0.2)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="5" fill="rgba(45,80,22,0.1)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="7" fill="#2d5016" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="container mx-auto">
+      <div class="mb-8 flex justify-center">
+        <a href="#fv" class="inline-block transform transition-transform hover:scale-105">
+          <img src="img/logo.png" alt="VEGGIE ISM" class="h-16 w-auto object-contain bg-white px-4 py-2 shadow-md">
+        </a>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 mb-8 text-white/70 text-sm">
+        <a href="#fv" class="hover:text-white transition">Top</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#service" class="hover:text-white transition">Service</a>
+        <a href="#menu" class="hover:text-white transition">Menu</a>
+        <a href="#gallery" class="hover:text-white transition">Gallery</a>
+        <a href="#voice" class="hover:text-white transition">Voice</a>
+        <a href="#message" class="hover:text-white transition">Message</a>
+        <a href="#access" class="hover:text-white transition">Access</a>
+      </nav>
+      <div class="text-xs text-white/50">&copy; 2026 VEGGIE ISM Kitahama. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA (SP only) -->
+  <div id="floating-cta" class="fixed-bottom-cta bg-white p-3 flex gap-2">
+    <a href="tel:050-5795-3531"
+      class="flex-1 bg-primary text-black py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fas fa-phone mb-1"></i> 電話する
+    </a>
+    <a href="jump04.html" target="_blank"
+      class="flex-1 bg-accent text-white py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fas fa-shopping-cart mb-1"></i> オンライン注文
+    </a>
+    <a href="jump01.html" target="_blank"
+      class="flex-1 bg-[#06C755] text-white py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fab fa-line mb-1"></i> LINEで注文
+    </a>
+  </div>
+
+  <!-- Scroll Top Button -->
+  <button id="scroll-top" class="scroll-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Custom Gallery Modal -->
+  <div id="gallery-modal" class="gallery-modal">
+    <div class="gallery-modal-content">
+      <button id="modal-close" class="modal-close">&times;</button>
+      <button id="modal-prev" class="modal-nav modal-prev"><i class="fas fa-chevron-left"></i></button>
+      <img id="gallery-modal-img" src="" alt="Enlarged view">
+      <button id="modal-next" class="modal-nav modal-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="Js/main.js"></script>
+</body>
+
+</html>

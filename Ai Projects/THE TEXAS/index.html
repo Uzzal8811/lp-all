@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ザ・テキサス | 入谷の本格アメリカンステーキ＆メキシコ料理</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="入谷駅から徒歩7分。500gの極厚ステーキと本場メキシコ料理が楽しめるアメリカンダイナー「ザ・テキサス」。深夜25時まで営業。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://the-texas.happytry.org/img/favicon.jpg" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://the-texas.happytry.org/img/favicon.jpg">
+
+    <!-- OGP Tags -->
+    <meta property="og:site_name" content="ザ・テキサス">
+    <meta property="og:title" content="ザ・テキサス | 入谷の本格アメリカンステーキ＆メキシコ料理">
+    <meta property="og:description" content="500gの極厚ステーキと本場メキシコ料理が楽しめるアメリカンダイナー「ザ・テキサス」。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://the-texas.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://the-texas.happytry.org/img/eyecatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        texasRed: '#E60012',
+                        texasGreen: '#008D36',
+                        texasWood: '#4A2B12',
+                        texasBeige: '#F9F5F0',
+                    },
+                    fontFamily: {
+                        noto: ['"Noto Sans JP"', 'sans-serif'],
+                        serif: ['"Noto Serif JP"', 'serif'],
+                        cormorant: ['"Cormorant Garamond"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-noto text-texasWood bg-texasBeige leading-[1.8] tracking-[0.05em] overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold text-texasRed tracking-tighter">
+                <a href="index.html">THE TEXAS 入谷店</a>
+            </div>
+
+            <div class="flex items-center">
+                <nav class="hidden lg:flex items-center space-x-8 font-medium mr-8">
+                    <a href="#about" class="hover:text-texasRed transition" data-i18n="nav-about">About</a>
+                    <a href="#service" class="hover:text-texasRed transition" data-i18n="nav-service">Service</a>
+                    <a href="#menu" class="hover:text-texasRed transition" data-i18n="nav-menu">Menu</a>
+                    <a href="#gallery" class="hover:text-texasRed transition" data-i18n="nav-gallery">Gallery</a>
+                    <a href="#access" class="hover:text-texasRed transition" data-i18n="nav-access">Access</a>
+                </nav>
+
+                <!-- Language Switcher (Shared) -->
+                <div class="relative group h-20 flex items-center lg:border-l lg:border-texasWood/10 lg:pl-8">
+                    <div
+                        class="flex items-center space-x-1 cursor-pointer text-[10px] font-bold tracking-tighter uppercase text-texasWood/60 group-hover:text-texasRed transition-colors">
+                        <span>Language</span>
+                        <svg class="w-3 h-3 opacity-40 group-hover:opacity-100" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <!-- Dropdown Menu -->
+                    <div
+                        class="absolute right-0 top-[60px] w-32 bg-white shadow-2xl rounded-sm py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-[60] border border-texasWood/5">
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] font-bold text-texasRed hover:bg-texasBeige transition-colors"
+                            data-lang="ja">JP / 日本語</a>
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] text-texasWood hover:bg-texasBeige transition-colors"
+                            data-lang="en">EN / English</a>
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] text-texasWood hover:bg-texasBeige transition-colors"
+                            data-lang="zh">CH / 中文</a>
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] text-texasWood hover:bg-texasBeige transition-colors"
+                            data-lang="ko">KR / 한국어</a>
+                    </div>
+                </div>
+
+                <div class="hidden lg:block ml-8">
+                    <a href="jump01.html" target="_blank"
+                        class="bg-texasRed text-white px-6 py-2 rounded-full hover:bg-red-700 transition shadow-lg text-sm font-bold">ご予約</a>
+                </div>
+
+                <button id="menu-open" class="lg:hidden flex flex-col justify-between w-8 h-6 ml-6">
+                    <span class="w-full h-0.5 bg-texasRed"></span>
+                    <span class="w-full h-0.5 bg-texasRed"></span>
+                    <span class="w-full h-0.5 bg-texasRed"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SP Menu -->
+    <div id="sp-menu" class="fixed inset-0 transform translate-x-full transition-transform duration-500 ease-in-out">
+        <div class="flex flex-col h-full">
+            <button id="menu-close" class="text-white flex items-center">
+                <span class="text-2xl">×</span>
+            </button>
+            <nav class="flex flex-col items-center justify-center flex-grow space-y-10 text-white">
+                <a href="#about" class="sp-link">About</a>
+                <a href="#service" class="sp-link">Service</a>
+                <a href="#menu" class="sp-link">Menu</a>
+                <a href="#gallery" class="sp-link">Gallery</a>
+                <a href="#access" class="sp-link">Access</a>
+
+                <div class="pt-4 w-full flex justify-center">
+                    <a href="jump01.html" target="_blank"
+                        class="bg-white text-texasRed px-14 py-4 rounded-full font-bold shadow-2xl hover:scale-105 transition-transform">
+                        RESERVATION
+                    </a>
+                </div>
+
+                <!-- Language Switcher (SP) -->
+                <div
+                    class="flex items-center space-x-8 text-white/60 text-sm mt-12 pt-8 border-t border-white/10 w-full justify-center">
+                    <a href="#" class="lang-link text-white font-bold" data-lang="ja">JP</a>
+                    <a href="#" class="lang-link hover:text-white transition" data-lang="en">EN</a>
+                    <a href="#" class="lang-link hover:text-white transition" data-lang="zh">CH</a>
+                    <a href="#" class="lang-link hover:text-white transition" data-lang="ko">KR</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero (FV) Section -->
+        <section class="hero" id="hero">
+            <!-- Fullscreen Background Layers -->
+            <div id="fs-layers"></div>
+
+            <!-- Cards Stage -->
+            <!-- PC 4枚カード -->
+            <div class="cards-stage">
+                <div class="fv-card pos0" id="card-0"><img src="img/1.jpg" alt="FV1"></div>
+                <div class="fv-card pos1" id="card-1"><img src="img/2.jpg" alt="FV2"></div>
+                <div class="fv-card pos2" id="card-2"><img src="img/3.jpg" alt="FV3"></div>
+                <div class="fv-card pos3" id="card-3"><img src="img/4.jpg" alt="FV4"></div>
+            </div>
+
+            <!-- Hero Copy -->
+            <div class="hero-copy">
+                <div class="hc-sup">AUTHENTIC DINER</div>
+                <h1 class="hc-title" data-i18n="hero-title">豪快な500g<br>ステーキと<br><em>本場メキシコ料理を<br>心ゆくまで</em></h1>
+                <p class="hc-desc" data-i18n="hero-subtitle">
+                    500gの圧倒的満足感<br>
+                    深夜25時まで営業中<br>
+                    入谷駅から徒歩7分
+                </p>
+                <div class="hc-cta">
+                    <a href="#menu" class="btn-p" data-i18n="nav-menu">Menu List</a>
+                    <a href="jump01.html" target="_blank" class="btn-g" data-i18n="nav-reserve">Reserve</a>
+                </div>
+            </div>
+
+            <!-- Bottom UI -->
+            <div class="fv-right">
+                <div class="fr-cat-en">CATEGORY</div>
+                <div class="fr-cat-bar" id="fr-cat">STEAK & MEXICAN</div>
+                <div class="fr-counter">
+                    <span class="fr-num" id="fr-num">01</span>
+                    <span class="fr-sep"></span>
+                    <span class="fr-tot">04</span>
+                </div>
+            </div>
+
+            <div class="slide-dots" id="slide-dots"></div>
+
+
+            <!-- SP Slider -->
+            <div class="sp-fv" id="spFv">
+                <div class="sp-slide active"><img src="img/1.jpg" alt="SP1">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-slide"><img src="img/2.jpg" alt="SP2">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-slide"><img src="img/3.jpg" alt="SP3">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-slide"><img src="img/4.jpg" alt="SP4">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-dots" id="sp-dots"></div>
+            </div>
+        </section>
+
+        <!-- CTA Section 01 -->
+        <section class="bg-texasRed text-white py-16">
+            <div class="container mx-auto px-4 text-center">
+                <div class="mb-10">
+                    <h3 class="text-4xl md:text-5xl font-bold mb-4">050-5448-7951</h3>
+                    <p class="text-lg opacity-90">【営業時間】11:30～翌1:00 <br class="sp-only">（料理L.O. 翌0:30 ドリンクL.O. 翌0:30）
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                    <a href="jump01.html" target="_blank"
+                        class="bg-white text-texasRed px-12 py-4 rounded-full font-bold text-xl shadow-xl hover:scale-105 transition-transform w-full md:w-72 text-center">
+                        Hotpepperで予約
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="bg-texasGreen text-white px-12 py-4 rounded-full font-bold text-xl shadow-xl hover:scale-105 transition-transform w-full md:w-72 text-center">
+                        公式サイト
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV (Introduction) Section -->
+        <section class="section- bg-plain fade-in-section overflow-hidden">
+            <div class="container mx-auto px-4 relative">
+                <div class="text-center mb-16 relative z-10">
+                    <div class="sec-lbl" data-i18n="intro-label">INTRODUCTION</div>
+                    <h2 class="styled-title" data-i18n="intro-title"><em>真のダイナー体験を</em></h2>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center relative">
+                    <!-- Image side with standardized frame -->
+                    <div class="w-full md:w-1/2 relative group">
+                        <div
+                            class="relative z-10 overflow-hidden rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                            <img src="img/10.jpg" alt="Introduction" class="w-full h-auto object-cover">
+                            <div class="absolute inset-0 bg-texasRed/5 mix-blend-overlay"></div>
+                        </div>
+                        <!-- Standardized Offset Frame -->
+                        <div
+                            class="absolute -bottom-6 -left-6 w-full h-full border border-texasRed/20 rounded-2xl -z-10 transition-all duration-500 group-hover:-bottom-4 group-hover:-left-4">
+                        </div>
+                    </div>
+
+                    <!-- Content side (Overlapping) -->
+                    <div class="w-full md:w-7/12 md:-ml-20 mt-10 md:mt-0 relative z-20">
+                        <div
+                            class="bg-white/90 backdrop-blur-xl p-8 md:p-14 rounded-2xl shadow-2xl border border-white/20">
+                            <h2 class="text-3xl md:text-5xl font-bold mb-10 text-texasWood leading-tight"
+                                data-i18n="intro-p-title">
+                                こんな方におすすめ
+                            </h2>
+                            <ul class="space-y-6">
+                                <li class="flex items-start gap-4 group/item">
+                                    <span
+                                        class="w-6 h-6 rounded-full bg-texasRed/10 text-texasRed flex items-center justify-center shrink-0 mt-1 group-hover/item:bg-texasRed group-hover/item:text-white transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-lg font-medium opacity-80" data-i18n="intro-li-1">500gの極厚ステーキを<br
+                                            class="sp-only">豪快に楽しみたい方</span>
+                                </li>
+                                <li class="flex items-start gap-4 group/item">
+                                    <span
+                                        class="w-6 h-6 rounded-full bg-texasRed/10 text-texasRed flex items-center justify-center shrink-0 mt-1 group-hover/item:bg-texasRed group-hover/item:text-white transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-lg font-medium opacity-80" data-i18n="intro-li-2">本場メキシコ料理を<br
+                                            class="sp-only">楽しみたい方</span>
+                                </li>
+                                <li class="flex items-start gap-4 group/item">
+                                    <span
+                                        class="w-6 h-6 rounded-full bg-texasRed/10 text-texasRed flex items-center justify-center shrink-0 mt-1 group-hover/item:bg-texasRed group-hover/item:text-white transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-lg font-medium opacity-80" data-i18n="intro-li-3">深夜まで本格的な<br
+                                            class="sp-only">料理を求める方</span>
+                                </li>
+                                <li class="flex items-start gap-4 group/item">
+                                    <span
+                                        class="w-6 h-6 rounded-full bg-texasRed/10 text-texasRed flex items-center justify-center shrink-0 mt-1 group-hover/item:bg-texasRed group-hover/item:text-white transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-lg font-medium opacity-80" data-i18n="intro-li-4">アメリカ西部の雰囲気の中で<br
+                                            class="sp-only">食事を楽しみたい方</span>
+                                </li>
+                                <li class="flex items-start gap-4 group/item">
+                                    <span
+                                        class="w-6 h-6 rounded-full bg-texasRed/10 text-texasRed flex items-center justify-center shrink-0 mt-1 group-hover/item:bg-texasRed group-hover/item:text-white transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-lg font-medium opacity-80"
+                                        data-i18n="intro-li-5">ご家族や友人と笑顔あふれる食卓を囲みたい方</span>
+                                </li>
+                            </ul>
+                            <div class="mt-12 pt-8 border-t border-texasWood/10">
+                                <p class="font-bold text-2xl text-texasWood/90 leading-relaxed italic"
+                                    data-i18n="intro-text">
+                                    肉の旨みと異国のスパイスが織りなす、<br class="pc-only">
+                                    とっておきの時間をぜひ当店でお過ごしください。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section- bg-wood-light overflow-hidden">
+            <div class="container mx-auto px-4 relative">
+                <div class="text-center mb-20 relative z-10 reveal-up">
+                    <div class="sec-lbl" data-i18n="about-label">ABOUT US</div>
+                    <h2 class="styled-title" data-i18n="about-title"><em>ザ・テキサスのこだわり</em></h2>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-stretch">
+                    <!-- Text side -->
+                    <div class="w-full md:w-1/2 flex flex-col justify-center pr-0 md:pr-16 relative z-20 reveal-left">
+                        <div class="relative">
+                            <div class="absolute -left-8 top-0 w-1 h-full bg-texasRed/30"></div>
+                            <h2 class="text-3xl md:text-5xl font-bold mb-10 leading-[1.3] text-texasWood"
+                                data-i18n="about-sub">
+                                入谷駅から徒歩7分、<br>
+                                <span class="text-texasRed italic serif">アメリカ西部の風</span>を<br class="sp-only">感じるダイナー
+                            </h2>
+                            <div class="space-y-6 text-lg leading-relaxed opacity-90" data-i18n="about-text">
+                                <p>扉を開けた瞬間、ウッディで温かみのあるアメリカンな空間が広がります。</p>
+                                <p>まるで現地のダイナーに迷い込んだかのような臨場感の中で、500gの極厚ステーキや本場さながらのメキシコ料理をお楽しみいただけます。</p>
+                                <p>深夜25時まで営業しており、日常の「ちょっと特別な肉の日」を彩る、地域に愛されるお店です。</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Image side (Standardized) -->
+                    <div class="w-full md:w-1/2 mt-16 md:mt-0 relative group reveal-right delay-300">
+                        <div
+                            class="relative z-10 h-full overflow-hidden rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                            <img src="img/11.jpg" alt="About" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Standardized Offset Frame -->
+                        <div
+                            class="absolute -bottom-6 -right-6 w-full h-full border border-texasRed/20 rounded-2xl -z-10 transition-all duration-500 group-hover:-bottom-4 group-hover:-right-4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section- bg-texasBeige overflow-hidden">
+            <div class="container mx-auto px-4 relative">
+                <!-- Decorative Header -->
+                <div class="text-center mb-24 relative z-10 reveal-up">
+                    <div class="sec-lbl" data-i18n="service-label">SERVICE</div>
+                    <h2 class="styled-title" data-i18n="service-title"><em>至福のひとときを演出するサービス</em></h2>
+                </div>
+
+                <!-- Point 01: Steak -->
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20 mb-32 relative group">
+
+                    <div class="w-full md:w-3/5 order-2 md:order-1 relative z-10 reveal-left">
+                        <div class="pl-0 md:pl-10">
+                            <div class="flex items-center gap-4 mb-6">
+                                <span class="h-0.5 w-10 bg-texasRed"></span>
+                                <span class="text-[11px] font-bold tracking-[0.3em] text-texasRed uppercase">Signature
+                                    Menu</span>
+                            </div>
+                            <h3 class="text-3xl md:text-5xl font-bold mb-8 leading-tight text-texasWood"
+                                data-i18n="service-t1">
+                                肉好きを唸らせる<br><span class="text-texasRed">500gの極厚ステーキ</span>
+                            </h3>
+                            <p class="text-lg leading-relaxed text-texasWood/90 mb-0" data-i18n="service-p1">
+                                看板メニューの「テキサス・ステーキセット」は、肉本来の旨みを閉じ込めたジューシーで分厚い一皿です。<br>香ばしい香りが広がる鉄板の音とともに、豪快にかぶりつく満足感はまさに格別。<br>お好みの調味料で味付けできるウエスタンスタイルで、自分だけの“肉体験”を堪能できます。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-2/5 order-1 md:order-2 reveal-right delay-200">
+                        <div class="relative group">
+                            <div
+                                class="relative z-10 overflow-hidden rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                                <img src="img/1.jpg" alt="Service 1" class="w-full h-auto">
+                            </div>
+                            <!-- Standardized Offset Frame -->
+                            <div
+                                class="absolute -top-6 -right-6 w-full h-full border border-texasRed/20 rounded-2xl -z-10 transition-all duration-500 group-hover:-top-4 group-hover:-right-4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 02: Mexican -->
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20 mb-32 relative group">
+
+                    <div class="w-full md:w-2/5 order-1 reveal-left delay-200">
+                        <div class="relative group">
+                            <div
+                                class="relative z-10 overflow-hidden rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                                <img src="img/2.jpg" alt="Service 2" class="w-full h-auto">
+                            </div>
+                            <!-- Standardized Offset Frame -->
+                            <div
+                                class="absolute -top-6 -left-6 w-full h-full border border-texasGreen/20 rounded-2xl -z-10 transition-all duration-500 group-hover:-top-4 group-hover:-left-4">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-3/5 order-2 reveal-right">
+                        <div class="pr-0 md:pr-10 text-left md:text-right">
+                            <div class="flex items-center justify-start md:justify-end gap-4 mb-6">
+                                <span class="text-[11px] font-bold tracking-[0.3em] text-texasGreen uppercase">Authentic
+                                    Taste</span>
+                                <span class="h-0.5 w-10 bg-texasGreen"></span>
+                            </div>
+                            <h3 class="text-3xl md:text-5xl font-bold mb-8 leading-tight text-texasWood"
+                                data-i18n="service-t2">
+                                スパイスが食欲をそそる<br><span class="text-texasGreen">多彩なメキシコ料理</span>
+                            </h3>
+                            <p class="text-lg leading-relaxed text-texasWood/90" data-i18n="service-p2">
+                                手軽に食べられる「タコス」や、挽き肉と金時豆をじっくり煮込んだ「チリコンカン」など、アメリカ南部・メキシコ風のメニューも充実。<br>パリッとした食感の「チョリソ」や、辛党の方におすすめの「メキシカンスープ」など、ステーキだけではない多彩な味わいが揃っています。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 03: Atmosphere -->
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20 relative group">
+
+                    <div class="w-full md:w-3/5 order-2 md:order-1 relative z-10 reveal-left">
+                        <div class="pl-0 md:pl-10">
+                            <div class="flex items-center gap-4 mb-6">
+                                <span class="h-0.5 w-10 bg-texasWood"></span>
+                                <span class="text-[11px] font-bold tracking-[0.3em] text-texasWood uppercase">Relaxing
+                                    Space</span>
+                            </div>
+                            <h3 class="text-3xl md:text-5xl font-bold mb-8 leading-tight text-texasWood"
+                                data-i18n="service-t3">
+                                開放的でお洒落な<br><span class="opacity-40 italic serif">全80席</span>の寛ぎ空間
+                            </h3>
+                            <p class="text-lg leading-relaxed text-texasWood/90" data-i18n="service-p3">
+                                鮮やかなグリーンと印象的な赤いテーブルが映える店内には、広々としたテーブル席からお一人様用のカウンター席まで全80席を完備。<br>温かなペンダントライトに照らされた空間は、ご同僚との一杯や女子会、特別な日のディナーなど、あらゆるシーンを魅力的に演出します。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-2/5 order-1 md:order-2">
+                        <div class="relative group">
+                            <div
+                                class="relative z-10 overflow-hidden rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                                <img src="img/7.jpg" alt="Service 3" class="w-full h-auto">
+                            </div>
+                            <!-- Standardized Offset Frame -->
+                            <div
+                                class="absolute -bottom-6 -left-6 w-full h-full border border-texasWood/20 rounded-2xl -z-10 transition-all duration-500 group-hover:-bottom-4 group-hover:-left-4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CTA Section 02 -->
+        <section class="bg-texasRed text-white py-16">
+            <div class="container mx-auto px-4 text-center">
+                <div class="mb-10">
+                    <h3 class="text-4xl md:text-5xl font-bold mb-4">050-5448-7951</h3>
+                    <p class="text-lg opacity-90">【営業時間】11:30～翌1:00 <br class="sp-only">（料理L.O. 翌0:30 ドリンクL.O. 翌0:30）
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                    <a href="jump01.html" target="_blank"
+                        class="bg-white text-texasRed px-12 py-4 rounded-full font-bold text-xl shadow-xl hover:scale-105 transition-transform w-full md:w-72 text-center">
+                        Hotpepperで予約
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="bg-texasGreen text-white px-12 py-4 rounded-full font-bold text-xl shadow-xl hover:scale-105 transition-transform w-full md:w-72 text-center">
+                        公式サイト
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend Section -->
+        <section id="menu" class="relative py-24 bg-fixed bg-center bg-cover"
+            style="background-image: url('img/9.jpg');">
+            <div class="absolute inset-0 bg-black/70"></div>
+            <div class="container mx-auto px-4 relative z-10 text-white">
+                <div class="text-center mb-16 reveal-up">
+                    <div class="sec-lbl text-texasRed" data-i18n="recommend-label">RECOMMEND</div>
+                    <h2 class="styled-title text-white" data-i18n="menu-recommend"><em>極上の逸品、お薦めメニュー</em></h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <div class="text-center reveal-up delay-100">
+                        <img src="img/1.jpg" alt="Menu 1" class="w-full h-64 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-bold mb-2" data-i18n="menu-steak">テキサス・ステーキセット</h3>
+                        <p class="text-texasRed font-bold mb-4" data-i18n="menu-steak-p">5,930円(税込)</p>
+                        <p class="text-sm" data-i18n="menu-steak-d">500gのボリュームで大満足！<br>豪快に焼き上げる肉の旨味が凝縮された一皿です。</p>
+                    </div>
+                    <div class="text-center reveal-up delay-300">
+                        <img src="img/2.jpg" alt="Menu 2" class="w-full h-64 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-bold mb-2" data-i18n="menu-chorizo">チョリソ</h3>
+                        <p class="text-texasRed font-bold mb-4" data-i18n="menu-chorizo-p">900円(税込)</p>
+                        <p class="text-sm" data-i18n="menu-chorizo-d">パリッと心地よい食感。<br>ビールとの相性も抜群な本格ソーセージです。</p>
+                    </div>
+                    <div class="text-center reveal-up delay-500">
+                        <img src="img/3.jpg" alt="Menu 3" class="w-full h-64 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-bold mb-2" data-i18n="menu-tacos">タコス</h3>
+                        <p class="text-texasRed font-bold mb-4" data-i18n="menu-tacos-p">1,100円(税込)</p>
+                        <p class="text-sm" data-i18n="menu-tacos-d">トルティーヤにお肉や野菜がたっぷり。<br>スパイシーで豊かな味わいです。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price Section -->
+        <section class="section- bg-red-soft fade-in-section">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 reveal-up">
+                    <div class="sec-lbl" data-i18n="menu-list-label">MENU LIST</div>
+                    <h2 class="styled-title" data-i18n="menu-list-title"><em>自慢の料理ラインナップ</em></h2>
+                </div>
+                <div class="flex flex-col md:flex-row gap-16 items-center">
+                    <div class="w-full md:w-1/2 reveal-left">
+                        <img src="img/4.jpg" alt="Menu List"
+                            class="w-full h-auto rounded-3xl shadow-2xl transform hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="w-full md:w-1/2 text-center md:text-left reveal-right delay-200">
+                        <h3 class="text-3xl font-bold mb-8 inline-block border-b-4 border-texasRed pb-2"
+                            data-i18n="menu-set-title">
+                            セット・メニュー</h3>
+                        <ul class="space-y-6 mb-12">
+                            <li
+                                class="flex flex-col md:flex-row md:justify-between items-center border-b border-texasWood/10 pb-4">
+                                <span class="text-lg font-medium">ビッグ・ハンバーグ 500g</span>
+                                <b class="text-texasRed text-xl">1,870円</b>
+                            </li>
+                            <li
+                                class="flex flex-col md:flex-row md:justify-between items-center border-b border-texasWood/10 pb-4">
+                                <span class="text-lg font-medium">ビースト・ステーキ 300g</span>
+                                <b class="text-texasRed text-xl">3,950円</b>
+                            </li>
+                            <li
+                                class="flex flex-col md:flex-row md:justify-between items-center border-b border-texasWood/10 pb-4">
+                                <span class="text-lg font-medium">インディオ 225g</span>
+                                <b class="text-texasRed text-xl">1,870円</b>
+                            </li>
+                            <li
+                                class="flex flex-col md:flex-row md:justify-between items-center border-b border-texasWood/10 pb-4">
+                                <span class="text-lg font-medium">テキサス・ステーキ 400g</span>
+                                <b class="text-texasRed text-xl">4,650円</b>
+                            </li>
+                        </ul>
+
+                        <h3 class="text-3xl font-bold mb-8 inline-block border-b-4 border-texasRed pb-2"
+                            data-i18n="menu-single-title">
+                            単品メニュー</h3>
+                        <ul class="space-y-4 text-lg">
+                            <li class="border-b border-texasWood/5 pb-2" data-i18n="menu-single-1">デンバーハンバーグ: 1,000円
+                            </li>
+                            <li class="border-b border-texasWood/5 pb-2" data-i18n="menu-single-2">チリコンカン: 680円</li>
+                            <li class="border-b border-texasWood/5 pb-2" data-i18n="menu-single-3">メキシカンサラダ: 330円</li>
+                            <li class="border-b border-texasWood/5 pb-2" data-i18n="menu-single-4">メキシカンスープ: 800円</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery (Marquee) Section -->
+        <section id="gallery" class="py-20 bg-warm">
+            <div class="text-center mb-16">
+                <div class="sec-lbl">GALLERY</div>
+                <h2 class="styled-title"><em>フォトギャラリー</em></h2>
+            </div>
+            <div class="marquee-wrapper">
+                <div class="marquee-content">
+                    <div class="marquee-item"><a href="img/13.jpg" class="gallery-link"><img src="img/13.jpg"
+                                alt="G1"></a></div>
+                    <div class="marquee-item"><a href="img/14.jpg" class="gallery-link"><img src="img/14.jpg"
+                                alt="G2"></a></div>
+                    <div class="marquee-item"><a href="img/15.jpg" class="gallery-link"><img src="img/15.jpg"
+                                alt="G3"></a></div>
+                    <div class="marquee-item"><a href="img/1.jpg" class="gallery-link"><img src="img/1.jpg"
+                                alt="G4"></a></div>
+                    <div class="marquee-item"><a href="img/2.jpg" class="gallery-link"><img src="img/2.jpg"
+                                alt="G5"></a></div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="marquee-item"><a href="img/13.jpg" class="gallery-link"><img src="img/13.jpg"
+                                alt="G1"></a></div>
+                    <div class="marquee-item"><a href="img/14.jpg" class="gallery-link"><img src="img/14.jpg"
+                                alt="G2"></a></div>
+                    <div class="marquee-item"><a href="img/15.jpg" class="gallery-link"><img src="img/15.jpg"
+                                alt="G3"></a></div>
+                    <div class="marquee-item"><a href="img/1.jpg" class="gallery-link"><img src="img/1.jpg"
+                                alt="G4"></a></div>
+                    <div class="marquee-item"><a href="img/2.jpg" class="gallery-link"><img src="img/2.jpg"
+                                alt="G5"></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section class="section- relative overflow-hidden bg-fixed bg-cover bg-center"
+            style="background-image: url('img/15.jpg');">
+            <!-- Dark Overlay -->
+            <div class="absolute inset-0 bg-texasWood/80 backdrop-blur-sm z-0"></div>
+
+            <div class="container mx-auto px-4 relative z-10 py-20">
+                <div class="text-center mb-16">
+                    <div class="sec-lbl text-texasRed" data-i18n="voice-label">VOICE</div>
+                    <h2 class="styled-title text-white" data-i18n="voice-title"><em>お客様からの温かいお声</em></h2>
+                </div>
+
+                <div class="max-w-6xl mx-auto relative group">
+                    <div class="swiper voice-swiper pb-12 px-4">
+                        <div class="swiper-wrapper">
+                            <!-- Card 1 -->
+                            <div class="swiper-slide h-auto">
+                                <div class="bg-white p-6 rounded-md shadow-2xl h-full flex flex-col">
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-texasRed text-white flex items-center justify-center font-bold text-lg">
+                                                K
+                                            </div>
+                                            <div>
+                                                <div class="font-bold text-sm">koo</div>
+                                                <div class="text-[10px] text-gray-400">5 件のクチコミ · 3 件の評価
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.48 10.92v3.28h4.74c-.2 1.22-.97 2.22-2.02 2.92v2.42h3.27c1.91-1.75 3.01-4.33 3.01-7.42 0-.62-.05-1.22-.16-1.79H12.48z"
+                                                fill="#4285F4" />
+                                            <path
+                                                d="M12 21c2.43 0 4.47-.8 5.96-2.18l-3.27-2.42c-.9.6-2.05.96-3.32.96-2.55 0-4.72-1.73-5.5-4.07H2.49v2.51C3.98 18.73 7.74 21 12 21z"
+                                                fill="#34A853" />
+                                            <path
+                                                d="M6.5 13.29a5.39 5.39 0 0 1 0-3.58V7.2H2.49a8.98 8.98 0 0 0 0 9.6l4.01-3.51z"
+                                                fill="#FBBC05" />
+                                            <path
+                                                d="M12 5.38c1.32 0 2.5.45 3.44 1.35l2.58-2.58C16.47 2.53 14.43 1.5 12 1.5c-4.26 0-8.02 2.27-9.51 5.7L6.5 9.71c.78-2.34 2.95-4.07 5.5-4.07z"
+                                                fill="#EA4335" />
+                                        </svg>
+                                    </div>
+                                    <div class="flex text-yellow-400 text-xs mb-3 space-x-0.5">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed text-gray-700 flex-grow" data-i18n="voice-1">
+                                        2回訪問しました。近所ということもありすぐ行けて、本格的なステーキやハンバーグが食べられるのはありがたいです！オープンしたてであまり混んでおらず、すぐ食べられるのも最高。食後のセットコーヒーは好みが分かれるかもしれませんが、メインのお肉がとても美味しいので大満足です。これからも通わせてもらいます！
+                                    </p>
+
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="swiper-slide h-auto">
+                                <div class="bg-white p-6 rounded-md shadow-2xl h-full flex flex-col">
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-texasGreen text-white flex items-center justify-center font-bold text-lg">
+                                                N
+                                            </div>
+                                            <div>
+                                                <div class="font-bold text-sm">nabe samrai</div>
+                                                <div class="text-[10px] text-gray-400">ローカルガイド·20 件のクチコミ·5 枚の写真</div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.48 10.92v3.28h4.74c-.2 1.22-.97 2.22-2.02 2.92v2.42h3.27c1.91-1.75 3.01-4.33 3.01-7.42 0-.62-.05-1.22-.16-1.79H12.48z"
+                                                fill="#4285F4" />
+                                            <path
+                                                d="M12 21c2.43 0 4.47-.8 5.96-2.18l-3.27-2.42c-.9.6-2.05.96-3.32.96-2.55 0-4.72-1.73-5.5-4.07H2.49v2.51C3.98 18.73 7.74 21 12 21z"
+                                                fill="#34A853" />
+                                            <path
+                                                d="M6.5 13.29a5.39 5.39 0 0 1 0-3.58V7.2H2.49a8.98 8.98 0 0 0 0 9.6l4.01-3.51z"
+                                                fill="#FBBC05" />
+                                            <path
+                                                d="M12 5.38c1.32 0 2.5.45 3.44 1.35l2.58-2.58C16.47 2.53 14.43 1.5 12 1.5c-4.26 0-8.02 2.27-9.51 5.7L6.5 9.71c.78-2.34 2.95-4.07 5.5-4.07z"
+                                                fill="#EA4335" />
+                                        </svg>
+                                    </div>
+                                    <div class="flex text-yellow-400 text-xs mb-3 space-x-0.5">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed text-gray-700 flex-grow" data-i18n="voice-2">
+                                        下町っ子のみならず日本を代表する都内有数のステーキハウス「ビリーザキッド」の名前を戴くことはできなかった名店です。関係者様各位失礼かと存じますが私見を述べさせて頂ければ、「うまい！安い！早い！多い！」と四拍子揃った唯一無二の店だと思います。
+                                    </p>
+
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="swiper-slide h-auto">
+                                <div class="bg-white p-6 rounded-md shadow-2xl h-full flex flex-col">
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-texasWood text-white flex items-center justify-center font-bold text-lg">
+                                                叶
+                                            </div>
+                                            <div>
+                                                <div class="font-bold text-sm">叶馨 </div>
+                                                <div class="text-[10px] text-gray-400">3 件のクチコミ · 1 件の評価</div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.48 10.92v3.28h4.74c-.2 1.22-.97 2.22-2.02 2.92v2.42h3.27c1.91-1.75 3.01-4.33 3.01-7.42 0-.62-.05-1.22-.16-1.79H12.48z"
+                                                fill="#4285F4" />
+                                            <path
+                                                d="M12 21c2.43 0 4.47-.8 5.96-2.18l-3.27-2.42c-.9.6-2.05.96-3.32.96-2.55 0-4.72-1.73-5.5-4.07H2.49v2.51C3.98 18.73 7.74 21 12 21z"
+                                                fill="#34A853" />
+                                            <path
+                                                d="M6.5 13.29a5.39 5.39 0 0 1 0-3.58V7.2H2.49a8.98 8.98 0 0 0 0 9.6l4.01-3.51z"
+                                                fill="#FBBC05" />
+                                            <path
+                                                d="M12 5.38c1.32 0 2.5.45 3.44 1.35l2.58-2.58C16.47 2.53 14.43 1.5 12 1.5c-4.26 0-8.02 2.27-9.51 5.7L6.5 9.71c.78-2.34 2.95-4.07 5.5-4.07z"
+                                                fill="#EA4335" />
+                                        </svg>
+                                    </div>
+                                    <div class="flex text-yellow-400 text-xs mb-3 space-x-0.5">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed text-gray-700 flex-grow" data-i18n="voice-3">
+                                        何回も行っています！どれも本当に美味しいです。今日の写真は焼肉定食。タレは店主秘伝のもので、お肉の旨味がそのまま肉汁になったような、とても深い味わいです💖
+                                        お肉が新鮮でご飯との相性も抜群😋 500gの定食もありボリューム満点！お肉の質が最高です！！！
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Swiper Pagination -->
+                        <div class="swiper-pagination !bottom-0"></div>
+                    </div>
+
+                    <!-- Swiper Navigation -->
+                    <div class="hidden md:block">
+                        <div
+                            class="swiper-button-next !text-white after:!text-2xl transition-transform hover:scale-110">
+                        </div>
+                        <div
+                            class="swiper-button-prev !text-white after:!text-2xl transition-transform hover:scale-110">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Voice CTA -->
+                <div class="mt-20 text-center relative z-10">
+                    <a href="jump03.html" target="_blank" class="inline-flex items-center gap-4 group">
+                        <span
+                            class="text-lg font-bold border-b-2 border-texasRed pb-1 text-white group-hover:text-texasRed transition-colors">すべての口コミを見る</span>
+                        <span
+                            class="w-10 h-10 rounded-full bg-texasRed text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section- bg-dark-message overflow-hidden relative">
+            <!-- Ghost Text Decoration -->
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[15vw] font-bold text-white/5 pointer-events-none uppercase tracking-[0.2em] whitespace-nowrap z-0 reveal-scale">
+                Message
+            </div>
+
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="text-center mb-24 reveal-up">
+                    <div class="sec-lbl text-texasRed" data-i18n="message-label">MESSAGE</div>
+                    <h2 class="styled-title text-white" data-i18n="message-title"><em>オーナーからのご挨拶</em></h2>
+                </div>
+
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+                    <!-- Image side with overlapping frame -->
+                    <div class="w-full lg:w-5/12 relative group order-1 lg:order-1 reveal-left delay-300">
+                        <div
+                            class="relative z-10 overflow-hidden rounded-2xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                            <img src="img/14.jpg" alt="Owner Message" class="w-full h-auto object-cover aspect-[4/5]">
+                            <div class="absolute inset-0 bg-texasRed/10 mix-blend-overlay"></div>
+                        </div>
+                        <!-- Standardized Offset Frame -->
+                        <div
+                            class="absolute -top-8 -left-8 w-full h-full border border-white/10 rounded-2xl -z-10 transition-all duration-500 group-hover:-top-6 group-hover:-left-6">
+                        </div>
+                    </div>
+
+                    <!-- Content side -->
+                    <div class="w-full lg:w-7/12 order-2 lg:order-2 reveal-right">
+                        <div class="relative">
+                            <h2 class="text-3xl md:text-5xl font-bold mb-10 leading-[1.3] text-white"
+                                data-i18n="message-sub">
+                                肉の旨味とスパイスの魅力を<br>
+                                <span class="text-texasRed italic serif">存分にお伝えします</span>
+                            </h2>
+                            <div class="space-y-8 text-lg leading-relaxed text-white/80" data-i18n="message-text">
+                                <p>分厚く大きなステーキを心ゆくまで堪能していただきたい。<br>そんな想いで、当店では500gという圧倒的なボリュームのメニューをご用意しております。</p>
+                                <p>厳選した素材の旨味を最大限に引き出す焼き加減と、異国の風を感じる本場メキシコのスパイス。それらが織りなす「ザ・テキサス」ならではの味わいを、ウッディで温かみのある空間でお楽しみください。
+                                </p>
+                                <p>ご家族やご友人と、大切なひとときを笑顔で過ごしていただけるよう、スタッフ一同、真心込めたサービスでお迎えいたします。</p>
+                            </div>
+                            <div class="mt-16 pt-10 border-t border-white/10 flex items-end justify-between">
+                                <div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section id="access" class="section- bg-warm fade-in-section">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <div class="sec-lbl" data-i18n="access-label">ACCESS</div>
+                    <h2 class="styled-title" data-i18n="access-title"><em>店舗へのアクセス</em></h2>
+                </div>
+                <div class="flex flex-col md:flex-row gap-10">
+                    <div class="w-full md:w-1/2">
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-bold text-texasRed" data-i18n="shop-name-label">店舗名</h4>
+                                <p class="text-xl font-bold" data-i18n="shop-name">ザ・テキサス</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-texasRed" data-i18n="shop-address-label">住所</h4>
+                                <p data-i18n="shop-address">〒110-0004 <br>東京都台東区下谷３丁目１０−１１ ＮＹビル</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-texasRed" data-i18n="shop-hours-label">営業時間</h4>
+                                <p data-i18n="shop-hours">【営業時間】11:30～翌1:00<br class="sp-only">（料理L.O. 翌0:30 ドリンクL.O.
+                                    翌0:30）</p>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                                <a href="jump01.html" target="_blank"
+                                    class="bg-texasRed text-white px-10 py-4 rounded-full font-bold shadow-xl hover:scale-105 transition-transform text-center flex-1">Hotpepper予約</a>
+                                <a href="jump02.html" target="_blank"
+                                    class="bg-texasGreen text-white px-10 py-4 rounded-full font-bold shadow-xl hover:scale-105 transition-transform text-center flex-1">公式サイト</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 h-80 rounded-xl overflow-hidden shadow-lg">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.0811503261325!2d139.7869958!3d35.7242227!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188f0051a9f7d5%3A0x72259f1d31088d3d!2z44K244O744OG44Kt44K144K5!5e0!3m2!1sja!2sjp!4v1778118843438!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+
+            </div>
+            </div>
+            </div>
+        </section>
+
+
+
+        <!-- Footer -->
+        <footer class="bg-texasWood text-white py-12">
+            <div class="container mx-auto px-4 text-center">
+                <div class="text-2xl font-bold mb-8" data-i18n="footer-company">THE TEXAS 入谷店</div>
+                <nav class="flex justify-center gap-6 text-sm mb-10">
+                    <a href="#about"
+                        class="text-texasBeige/70 hover:text-texasRed transition-colors duration-300">About</a>
+                    <a href="#service"
+                        class="text-texasBeige/70 hover:text-texasRed transition-colors duration-300">Service</a>
+                    <a href="#menu"
+                        class="text-texasBeige/70 hover:text-texasRed transition-colors duration-300">Menu</a>
+                    <a href="#gallery"
+                        class="text-texasBeige/70 hover:text-texasRed transition-colors duration-300">Gallery</a>
+                    <a href="#access"
+                        class="text-texasBeige/70 hover:text-texasRed transition-colors duration-300">Access</a>
+                </nav>
+                <div class="text-xs opacity-50">&copy; 2026 Sanyu Co., Ltd. / THE TEXAS. All Rights Reserved.</div>
+            </div>
+        </footer>
+
+        <!-- Fixed Bottom CTA (SP) -->
+        <div id="sp-fixed-cta"
+            class="lg:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md z-50 sp-fixed-cta">
+            <div class="bg-black/80 backdrop-blur-lg rounded-full shadow-2xl flex p-1.5 gap-1.5 border border-white/10">
+                <a href="tel:050-5448-7951"
+                    class="flex-1 bg-white/10 text-white flex flex-col items-center justify-center py-2.5 rounded-full">
+                    <span class="text-[10px] font-bold opacity-70 uppercase tracking-tighter"
+                        data-i18n="cta-tel-label">Tel</span>
+                    <span class="text-sm font-bold" data-i18n="cta-tel">050-5448-7951</span>
+                </a>
+                <a href="jump01.html"
+                    class="flex-1 bg-texasRed text-white flex flex-col items-center justify-center py-2.5 rounded-full shadow-lg">
+                    <span class="text-[10px] font-bold uppercase tracking-widest"
+                        data-i18n="cta-reserve-label">Reserve</span>
+                    <span class="text-sm font-bold" data-i18n="cta-reserve-btn">Hotpepper</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll to Top -->
+        <button id="scroll-top"
+            class="fixed bottom-24 right-6 z-40 bg-texasWood text-white w-12 h-12 rounded-full shadow-2xl opacity-0 translate-y-10 transition-all duration-300 flex items-center justify-center">
+            <span class="block transform rotate-180">▼</span>
+        </button>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+        <script src="Js/main.js"></script>
+</body>
+
+</html>

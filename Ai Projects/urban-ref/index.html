@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>アーバンリフォーム | 町田市を中心に住まいのリフォームを行う地域密着の会社</title>
+    <meta name="description" content="町田市で住まいのことなら、小さな修繕からリフォームまで。設立26年目の地域密着リフォーム会社が、暮らしに合わせた快適な住まいづくりをお手伝いします。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <!-- OGP Settings -->
+    <meta property="og:title" content="アーバンリフォーム | 町田市を中心に住まいのリフォームを行う地域密着の会社">
+    <meta property="og:description"
+        content="町田市で住まいのことなら、小さな修繕からリフォームまで。設立26年目の地域密着リフォーム会社が、暮らしに合わせた快適な住まいづくりをお手伝いします。">
+    <meta property="og:url" content="https://urban-ref.happytry.fun/">
+    <meta property="og:image" content="https://urban-ref.happytry.fun/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="アーバンリフォーム">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sosinDark: '#333333',     /* やわらかいチャコールグレー */
+                        sosinBeige: '#FFFFFF',    /* 背景色（手作り感のある温かい白） */
+                        sosinGreen: '#0077DD',    /* 淡めの中間エメラルドグリーン */
+                        sosinLight: '#EAF4FF',    /* さらに薄いグリーン */
+                        sosinOrange: '#0B5CAD',   /* 視認性の高いアクセントオレンジ */
+                        sosinYellow: '#0077DD',   /* やさしいイエロー */
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                        serif: ['Noto Serif JP', 'serif'],
+                    },
+                    fontSize: {
+                        'xs': '12px',
+                        'sm': '14px',
+                        'base': '16px',
+                        'lg': '18px',
+                        'xl': '20px',
+                        '2xl': '20px',
+                        '3xl': '30px',
+                        '4xl': '36px',
+                        '5xl': '48px',
+                        '6xl': '60px',
+                        '7xl': '72px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper.js (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Fancybox CSS & JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+
+    <!-- 統合したCSS -->
+    <link rel="stylesheet" href="CSS/style.css?v=1.2">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJQQQJJ1EJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-NJQQQJJ1EJ');
+    </script>
+
+    <!-- サイト保護設定（テキスト選択・画像保存・ドラッグの禁止） -->
+    <style>
+        body {
+            -webkit-user-select: none;
+            /* Safari */
+            -moz-user-select: none;
+            /* Firefox */
+            -ms-user-select: none;
+            /* IE10+/Edge */
+            user-select: none;
+            /* Standard */
+            -webkit-touch-callout: none;
+            /* iOS Safariの長押しメニュー禁止 */
+        }
+
+        img {
+            -webkit-user-drag: none;
+            /* PCでの画像ドラッグ禁止 */
+        }
+    </style>
+</head>
+
+<body class="bg-sosinBeige text-sosinDark" oncontextmenu="return false;">
+
+    <!-- HEADER -->
+    <!-- HEADER -->
+    <header
+        class="site-header fixed top-0 left-0 right-0 bg-white shadow-sm flex items-stretch justify-between z-[200] h-[90px]">
+        <!-- Left Logo -->
+        <div class="flex items-center pl-4 md:pl-8 h-full">
+            <a href="#" class="flex items-center hover:opacity-80 transition">
+
+                <div class="flex items-center gap-3 shrink-0">
+
+                    <div
+                        class="flex items-center justify-center w-[40px] h-[26px] md:w-[48px] md:h-[32px] rounded-[50%] border-[2px] border-[#0B5CAD] text-[#0B5CAD] font-black shrink-0 tracking-tighter bg-white shadow-sm">
+                        <span class="text-[16px] md:text-[20px] leading-none font-sans"
+                            style="margin-left: 1px;">UR</span>
+                    </div>
+
+                    <div class="flex flex-col justify-center">
+                        <span
+                            class="text-[9px] md:text-[10px] text-sosinGreen font-bold tracking-[0.2em] leading-none mb-1 uppercase">Urban
+                            Reform</span>
+                        <span
+                            class="text-lg md:text-xl lg:text-2xl font-sans font-black text-sosinDark tracking-wider leading-none">アーバンリフォーム</span>
+                    </div>
+                </div>
+
+            </a>
+        </div>
+
+        <!-- Nav Links (Desktop) -->
+        <ul
+            class="hidden lg:flex items-center justify-end space-x-6 xl:space-x-8 pr-8 font-serif font-bold text-sosinDark text-[13px] xl:text-[15px] tracking-widest flex-grow">
+            <li><a href="#about" class="hover:opacity-70 transition">について</a></li>
+            <li><a href="#features" class="hover:opacity-70 transition">特徴</a></li>
+            <li><a href="#works" class="hover:opacity-70 transition">施工事例</a></li>
+            <li><a href="#price" class="hover:opacity-70 transition">お見積り</a></li>
+            <li><a href="#gallery" class="hover:opacity-70 transition">ギャラリー</a></li>
+            <li><a href="#faq" class="hover:opacity-70 transition">よくある質問</a></li>
+            <li><a href="#access" class="hover:opacity-70 transition">アクセス</a></li>
+        </ul>
+
+        <!-- Right Brown Button -->
+        <a href="jump01.html" target="_blank"
+            class="hidden lg:flex items-center justify-center bg-sosinOrange text-white font-serif font-bold px-6 xl:px-10 h-full hover:bg-sosinGreen transition whitespace-nowrap tracking-wider text-sm xl:text-base">
+            お問い合わせ
+        </a>
+
+        <!-- Mobile Burger -->
+        <div id="burger" class="lg:hidden flex items-center px-6 cursor-pointer">
+            <div class="space-y-1.5">
+                <span class="block w-6 h-1 rounded bg-sosinDark"></span>
+                <span class="block w-6 h-1 rounded bg-sosinDark"></span>
+                <span class="block w-6 h-1 rounded bg-sosinDark"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hamburger Overlay -->
+    <div id="drawer"
+        class="fixed inset-0 z-[1000] translate-x-full transition-transform duration-500 flex flex-col items-center justify-center space-y-10">
+        <button id="close-drawer" class="absolute top-8 right-8 text-3xl font-bold text-sosinDark">×</button>
+        <nav>
+            <ul class="flex flex-col items-center space-y-6">
+                <li><a href="#about" class="hover:text-sosinGreen transition">About</a></li>
+                <li><a href="#service" class="hover:text-sosinGreen transition">Service</a></li>
+                <li><a href="#features" class="hover:text-sosinGreen transition">Features</a></li>
+                <li><a href="#works" class="hover:text-sosinGreen transition">Works</a></li>
+                <li><a href="#price" class="hover:text-sosinGreen transition">Price</a></li>
+                <li><a href="#gallery" class="hover:text-sosinGreen transition">Gallery</a></li>
+                <li><a href="#faq" class="hover:text-sosinGreen transition">FAQ</a></li>
+                <li><a href="#access" class="hover:text-sosinGreen transition">Access</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- FV (ファーストビュー) -->
+    <section class="fv">
+        <div class="fv-stage">
+            <div class="fv-stage-inner">
+                <div class="swiper fv-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="img/fv1.jpeg" alt="メインビジュアル" class="object-cover w-full h-full">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="img/fv2.jpg" alt="メインビジュアル" class="object-cover w-full h-full">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="img/fv3.jpeg" alt="メインビジュアル"
+                                class="object-cover object-[40%_50%] md:object-center w-full h-full">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- FV Copy Text -->
+        <div class="fv-copy-box">
+            <h2 class="text-left flex flex-col gap-2 md:gap-3">
+                <span
+                    class="text-[14px] xs:text-[15px] sm:text-base md:text-lg lg:text-[24px] text-sosinDark font-serif font-bold tracking-[0.12em] md:tracking-[0.15em] leading-[1.5] md:leading-[1.7]">
+                    <span class="text-sosinGreen">町田市</span>で住まいのことなら、<br>
+                    小さな修繕から<span class="text-sosinGreen">リフォーム</span>まで。
+                </span>
+                <span
+                    class="text-[11px] md:text-xs lg:text-sm font-sans font-medium leading-[1.8] md:leading-[2] text-sosinDark opacity-90 tracking-wider">
+                    設立26年目の地域密着リフォーム会社が、<br class="hidden md:block">
+                    暮らしに合わせた快適な住まいづくりをお手伝いします。
+                </span>
+            </h2>
+        </div>
+
+        <!-- Logo Box Overlapping -->
+        <div class="fv-logo-box hidden md:flex reveal reveal-up delay-500">
+
+            <div class="flex items-center gap-3 shrink-0">
+
+                <div
+                    class="flex items-center justify-center w-[40px] h-[26px] md:w-[48px] md:h-[32px] rounded-[50%] border-[2px] border-[#0B5CAD] text-[#0B5CAD] font-black shrink-0 tracking-tighter bg-white shadow-sm">
+                    <span class="text-[16px] md:text-[20px] leading-none font-sans" style="margin-left: 1px;">UR</span>
+                </div>
+
+                <div class="flex flex-col justify-center">
+                    <span
+                        class="text-[9px] md:text-[10px] text-sosinGreen font-bold tracking-[0.2em] leading-none mb-1 uppercase">Urban
+                        Reform</span>
+                    <span
+                        class="text-lg md:text-xl lg:text-2xl font-sans font-black text-sosinDark tracking-wider leading-none">アーバンリフォーム</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FLOATING RIGHT BUTTONS (PCのみ) -->
+    <div class="float-right hidden lg:flex">
+        <a href="tel:050-5448-5153" class="float-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path
+                    d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+            </svg>
+            <span class="float-btn-text">お電話</span>
+        </a>
+        <a href="jump01.html" target="_blank" class="float-btn !bg-sosinOrange !border-white hover:!bg-sosinYellow">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+            <span class="float-btn-text">無料相談・お問い合わせ</span>
+        </a>
+    </div>
+
+    <main>
+        <!-- TV (お悩みセクション) -->
+        <section class="container mx-auto px-6 max-w-5xl overflow-hidden">
+            <div class="flex flex-col gap-10">
+                <div class="reveal reveal-left delay-200 w-full">
+                    <img src="img/worrypic.jpg" alt="お悩みイメージ"
+                        class="w-full h-[220px] md:h-[320px] object-cover rounded-2xl shadow-lg border border-sosinGreen/20">
+                </div>
+                <div
+                    class="w-full flex flex-col justify-center space-y-6 reveal reveal-right delay-400 bg-sosinLight p-4 md:p-10 rounded-2xl border-2 border-white shadow-lg">
+                    <h2
+                        class="text-2xl md:text-3xl text-sosinGreen font-bold flex items-center gap-2 border-b-2 border-sosinGreen/30 pb-3">
+                        こんなお悩みありませんか
+                    </h2>
+
+                    <p class="text-sosinDark text-sm md:text-base leading-relaxed font-bold">
+                        住まいのことで「どこに頼めばいいか分からない」と感じた時も、まずはお気軽にご相談ください。
+                    </p>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm md:text-base font-bold text-sosinDark">
+                        <li
+                            class="flex items-center gap-3 bg-white p-[0.4rem] md:p-3 rounded-lg md:rounded-2xl shadow-sm">
+                            <div class="p-1.5 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path class="animate-check" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span>水回りを使いやすくリフォームしたい</span>
+                        </li>
+                        <li
+                            class="flex items-center gap-3 bg-white p-[0.4rem] md:p-3 rounded-lg md:rounded-2xl shadow-sm">
+                            <div class="p-1.5 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path class="animate-check" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span>壁紙や床など内装をきれいにしたい</span>
+                        </li>
+                        <li
+                            class="flex items-center gap-3 bg-white p-[0.4rem] md:p-3 rounded-lg md:rounded-2xl shadow-sm">
+                            <div class="p-1.5 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path class="animate-check" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span>外壁や屋根の傷みが気になっている</span>
+                        </li>
+                        <li
+                            class="flex items-center gap-3 bg-white p-[0.4rem] md:p-3 rounded-lg md:rounded-2xl shadow-sm">
+                            <div class="p-1.5 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path class="animate-check" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span>小さな修繕をどこに頼めばいいか<br class="md:hidden">分からない</span>
+                        </li>
+                        <li
+                            class="flex items-center gap-3 bg-white p-[0.4rem] md:p-3 rounded-lg md:rounded-2xl shadow-sm">
+                            <div class="p-1.5 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path class="animate-check" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span>耐震や防音など住まいの不安を相談したい</span>
+                        </li>
+                        <li
+                            class="flex items-center gap-3 bg-white p-[0.4rem] md:p-3 rounded-lg md:rounded-2xl shadow-sm">
+                            <div class="p-1.5 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path class="animate-check" stroke-linecap="round" stroke-linejoin="round"
+                                        stroke-width="3" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span>まずは費用の目安を知りたい</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="py-24 px-6 relative bg-cover bg-fixed"
+            style="background-image: url('img/price-bg.jpg');">
+            <div class="absolute inset-0 bg-white/85"></div>
+
+            <div class="container mx-auto max-w-6xl relative z-10 overflow-hidden">
+                <div class="flex flex-col lg:flex-row justify-between items-center lg:items-stretch gap-12 lg:gap-4">
+
+                    <!-- Left: Description Text -->
+                    <div
+                        class="w-full lg:w-[30%] xl:w-1/3 flex flex-col justify-center text-sosinDark text-sm md:text-[15px] leading-[2.4] font-medium tracking-wide reveal reveal-left delay-300 order-3 lg:order-1">
+                        <p>
+                            アーバンリフォームは、町田市を中心に住まいのリフォームを行う地域密着の会社です。<br><br>
+                            小さな修繕から水回り、内装、外壁、屋根、エクステリア、増改築まで、住まいに関する幅広いご相談に対応しています。<br><br>
+                            お住まいのことで「どこに頼めばいいか分からない」と感じた時も、まずはお気軽にご相談ください。
+                        </p>
+                    </div>
+
+                    <!-- Middle: Image Collage -->
+                    <div class="w-full lg:w-[50%] xl:w-[55%] reveal reveal-zoom delay-100 order-1 lg:order-2">
+                        <div class="grid grid-cols-3 gap-2 md:gap-4">
+                            <!-- Vertical Left Image -->
+                            <div class="col-span-1 row-span-2">
+                                <img src="img/about3.jpg" alt="" class="w-full h-full object-cover shadow-sm">
+                            </div>
+                            <!-- Top Wide Image -->
+                            <div class="col-span-2 row-span-1">
+                                <img src="img/about1.jpg" alt="" class="w-full h-32 md:h-56 object-cover shadow-sm">
+                            </div>
+                            <!-- Bottom Small Left -->
+                            <div class="col-span-1 row-span-1">
+                                <img src="img/about2.jpg" alt="" class="w-full h-24 md:h-36 object-cover shadow-sm">
+                            </div>
+                            <!-- Bottom Small Right -->
+                            <div class="col-span-1 row-span-1">
+                                <img src="img/about4.jpeg" alt="" class="w-full h-24 md:h-36 object-cover shadow-sm">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Vertical Title -->
+                    <div
+                        class="w-full lg:w-auto flex justify-center lg:justify-end reveal reveal-right delay-500 order-2 lg:order-3">
+                        <h2
+                            class="text-2xl md:text-3xl lg:text-[2rem] xl:text-[2.5rem] leading-relaxed lg:leading-[1.6] font-serif font-bold text-sosinDark tracking-[0.2em] lg:[writing-mode:vertical-rl]">
+                            町田市に根ざした<br class="hidden lg:block"><br class="md:hidden">
+                            リフォーム会社
+                        </h2>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Service Area Links -->
+        <section id="service" class="py-16 px-6 max-w-5xl mx-auto overflow-hidden">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+                <!-- Item 1 -->
+                <div class="flex flex-col items-center text-center group cursor-pointer reveal reveal-left delay-100">
+                    <div class="w-full aspect-video md:aspect-square overflow-hidden mb-4 rounded-sm shadow-sm">
+                        <img src="img/workpic01.jpg"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-sosinDark border-b border-sosinDark pb-1 text-sm tracking-widest">小工事・修繕
+                    </h4>
+                </div>
+                <!-- Item 2 -->
+                <div class="flex flex-col items-center text-center group cursor-pointer reveal reveal-up delay-200">
+                    <div class="w-full aspect-video md:aspect-square overflow-hidden mb-4 rounded-sm shadow-sm">
+                        <img src="img/workpic02.jpg"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-sosinDark border-b border-sosinDark pb-1 text-sm tracking-widest">水回りリフォーム
+                    </h4>
+                </div>
+                <!-- Item 3 -->
+                <div class="flex flex-col items-center text-center group cursor-pointer reveal reveal-down delay-300">
+                    <div class="w-full aspect-video md:aspect-square overflow-hidden mb-4 rounded-sm shadow-sm">
+                        <img src="img/workpic03.jpg"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-sosinDark border-b border-sosinDark pb-1 text-sm tracking-widest">内装・外装
+                    </h4>
+                </div>
+                <!-- Item 4 -->
+                <div class="flex flex-col items-center text-center group cursor-pointer reveal reveal-right delay-400">
+                    <div class="w-full aspect-video md:aspect-square overflow-hidden mb-4 rounded-sm shadow-sm">
+                        <img src="img/workpic05.jpg"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-sosinDark border-b border-sosinDark pb-1 text-sm tracking-widest">エクステリア
+                    </h4>
+                </div>
+            </div>
+
+            <!-- CTA Box -->
+            <div
+                class="bg-sosinBeige border border-sosinGreen/30 p-6 md:p-10 flex flex-col md:flex-row items-center gap-8 relative overflow-hidden shadow-sm reveal reveal-zoom delay-500">
+                <div class="w-full md:w-3/5 text-center relative z-10">
+                    <p class="text-sm md:text-base font-bold text-sosinDark mb-2 tracking-widest">お気軽にご相談ください</p>
+                    <h3
+                        class="text-3xl md:text-5xl font-serif font-bold text-sosinDark flex items-center justify-center gap-2 mb-4">
+                        <svg class="w-6 h-6 md:w-10 md:h-10" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                        </svg>
+                        050-5448-5153
+                    </h3>
+                    <p class="text-xs md:text-sm text-sosinDark mb-6 font-medium tracking-wide">営業時間 9:00〜18:00（日曜・祝日定休）
+                    </p>
+                    <a href="jump01.html" target="_blank"
+                        class="inline-block bg-sosinOrange text-white font-serif font-bold px-8 md:px-10 py-4 hover:bg-sosinGreen transition w-full md:w-auto tracking-widest text-sm md:text-base">
+                        無料相談・お問い合わせ
+                    </a>
+                </div>
+                <div class="hidden md:block w-full md:w-2/5 absolute inset-y-0 right-0 z-0">
+                    <img src="img/cta02.png" alt="" class="w-full h-full object-cover object-right">
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#f8f5ee] to-transparent"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="py-24 px-6 bg-sosinLight overflow-hidden">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </svg>
+                        特徴
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">FEATURES</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-[#ebdcc8] flex flex-col h-full reveal reveal-left delay-100 shadow-sm border border-sosinGreen/30">
+                        <div class="h-48 md:h-56 w-full p-4 pb-0">
+                            <img src="img/serpic01.jpg"
+                                class="w-full h-full object-cover shadow-sm border border-white/50">
+                        </div>
+                        <div class="flex-grow p-4 flex flex-col items-center text-center">
+                            <h4 class="text-lg font-serif font-bold text-sosinDark mb-6 tracking-widest">
+                                小さな工事から<br>大きな工事まで対応</h4>
+                            <p
+                                class="text-sosinDark text-[13px] md:text-base leading-[2.5] md:leading-[1.5] flex-grow text-left tracking-widest">
+                                トイレや洗面所、浴室などの水回りリフォームから、内装・外装・屋根・エクステリアまで幅広く対応しています。<br>日常の小さな修繕もお任せください。
+                            </p>
+                            <a href="jump04.html" target="_blank"
+                                class="mt-8 bg-sosinOrange text-white font-serif font-bold px-8 py-3 w-full hover:bg-sosinGreen transition text-sm tracking-widest">当社についてを見る</a>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-[#ebdcc8] flex flex-col h-full reveal reveal-zoom delay-200 shadow-sm border border-sosinGreen/30">
+                        <div class="h-48 md:h-56 w-full p-4 pb-0">
+                            <img src="img/serpic02.jpg"
+                                class="w-full h-full object-cover shadow-sm border border-white/50">
+                        </div>
+                        <div class="flex-grow p-4 flex flex-col items-center text-center">
+                            <h4 class="text-lg font-serif font-bold text-sosinDark mb-6 tracking-widest">
+                                丁寧でスピーディーな<br>安心の対応</h4>
+                            <p
+                                class="text-sosinDark text-[13px] md:text-base leading-[2.5] md:leading-[1.5] flex-grow text-left tracking-widest">
+                                ご相談から施工完了まで、お客様のご要望やお悩みをしっかり伺いながら進めます。<br>不安を減らせるよう、分かりやすい説明を心がけています。
+                            </p>
+                            <a href="jump05.html" target="_blank"
+                                class="mt-8 bg-sosinOrange text-white font-serif font-bold px-8 py-3 w-full hover:bg-sosinGreen transition text-sm tracking-widest">初めての方はこちら</a>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-[#ebdcc8] flex flex-col h-full reveal reveal-right delay-300 shadow-sm border border-sosinGreen/30">
+                        <div class="h-48 md:h-56 w-full p-4 pb-0">
+                            <img src="img/serpic03.jpg"
+                                class="w-full h-full object-cover shadow-sm border border-white/50">
+                        </div>
+                        <div class="flex-grow p-4 flex flex-col items-center text-center">
+                            <h4 class="text-lg font-serif font-bold text-sosinDark mb-6 tracking-widest">
+                                予算に合わせた<br>納得のご提案</h4>
+                            <p
+                                class="text-sosinDark text-[13px] md:text-base leading-[2.5] md:leading-[1.5] flex-grow text-left tracking-widest">
+                                「良いものをより安く」という考えを大切にし、価格だけでなく仕上がりや長く使える安心感にも配慮したベストな方法をご提案します。
+                            </p>
+                            <a href="jump02.html" target="_blank"
+                                class="mt-8 bg-sosinOrange text-white font-serif font-bold px-8 py-3 w-full hover:bg-sosinGreen transition text-sm tracking-widest">サービス内容を見る</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12 reveal reveal-up">
+                    <a href="jump06.html" target="_blank"
+                        class="inline-block bg-white border border-sosinDark text-sosinDark font-serif font-bold px-12 py-4 hover:bg-sosinOrange hover:text-white transition tracking-widest text-sm shadow-sm">
+                        お取り扱いメーカーはこちら
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works -->
+        <section id="works" class="py-24 px-6 bg-white relative bg-fixed"
+            style="background-image: url('img/price-bg.jpg');">
+            <div class="absolute inset-0 bg-white/80"></div>
+            <div class="container mx-auto max-w-6xl relative z-10">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </svg>
+                        施工事例
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">WORKS</p>
+                </div>
+
+                <!-- Category 1 -->
+                <div class="mb-16">
+                    <h3
+                        class="text-xl font-serif font-bold text-sosinDark mb-8 border-b-2 border-sosinGreen/30 pb-3 text-center md:text-left tracking-widest">
+                        水回りリフォーム</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="block reveal reveal-left delay-100">
+                            <div class="overflow-hidden mb-4 relative aspect-video border border-sosinGreen/30">
+                                <img src="img/workpic06.jpg" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="text-base font-bold text-sosinDark mb-2">キッチン改修工事</h4>
+                            <p class="text-sm text-sosinDark mb-3 leading-relaxed opacity-80">
+                                使い勝手の良いシステムキッチンへの入れ替えを行いました。</p>
+                        </div>
+                        <div class="block reveal reveal-zoom delay-200">
+                            <div class="overflow-hidden mb-4 relative aspect-video border border-sosinGreen/30">
+                                <img src="img/workpic07.jpg" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="text-base font-bold text-sosinDark mb-2">浴室・洗面リフォーム</h4>
+                            <p class="text-sm text-sosinDark mb-3 leading-relaxed opacity-80">お手入れが簡単で温かいユニットバスに変更しました。
+                            </p>
+                        </div>
+                        <div class="block reveal reveal-right delay-300">
+                            <div class="overflow-hidden mb-4 relative aspect-video border border-sosinGreen/30">
+                                <img src="img/workpic08.jpg" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="text-base font-bold text-sosinDark mb-2">トイレリフォーム</h4>
+                            <p class="text-sm text-sosinDark mb-3 leading-relaxed opacity-80">節水型トイレへの交換とクロス・床の張り替えを実施。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12 reveal reveal-up">
+                    <a href="jump10.html" target="_blank"
+                        class="inline-block bg-white border border-sosinDark text-sosinDark font-serif font-bold px-12 py-4 hover:bg-sosinOrange hover:text-white transition tracking-widest text-sm shadow-sm">
+                        施工事例をもっと見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Box (Repeated) -->
+        <section class="py-16 px-6 max-w-5xl mx-auto overflow-hidden">
+            <div
+                class="bg-sosinBeige border border-sosinGreen/30 p-6 md:p-10 flex flex-col md:flex-row items-center gap-8 relative overflow-hidden shadow-sm reveal reveal-zoom delay-200">
+                <div class="w-full md:w-3/5 text-center relative z-10">
+                    <p class="text-sm md:text-base font-bold text-sosinDark mb-2 tracking-widest">お気軽にご相談ください</p>
+                    <h3
+                        class="text-3xl md:text-5xl font-serif font-bold text-sosinDark flex items-center justify-center gap-2 mb-4">
+                        <svg class="w-6 h-6 md:w-10 md:h-10" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                        </svg>
+                        050-5448-5153
+                    </h3>
+                    <p class="text-xs md:text-sm text-sosinDark mb-6 font-medium tracking-wide">営業時間 9:00〜18:00（日曜・祝日定休）
+                    </p>
+                    <a href="jump01.html" target="_blank"
+                        class="inline-block bg-sosinOrange text-white font-serif font-bold px-8 md:px-10 py-4 hover:bg-sosinGreen transition w-full md:w-auto tracking-widest text-sm md:text-base">
+                        無料相談・お問い合わせ
+                    </a>
+                </div>
+                <div class="hidden md:block w-full md:w-2/5 absolute inset-y-0 right-0 z-0">
+                    <img src="img/cta01.jpg" alt="" class="w-full h-full object-cover object-right">
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#f8f5ee] to-transparent"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price Section -->
+        <section id="price" class="py-24 px-6 bg-sosinLight relative">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </svg>
+                        お見積り
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">PRICE</p>
+                </div>
+
+                <!-- Price Info Box -->
+                <div class="reveal reveal-zoom delay-200">
+                    <div
+                        class="bg-white p-8 md:p-14 shadow-lg border border-sosinGreen/30 rounded-sm relative max-w-4xl mx-auto">
+                        <!-- Decorative Header -->
+                        <div
+                            class="absolute -top-6 left-1/2 -translate-x-1/2 bg-sosinOrange text-white px-8 py-3 font-serif font-bold tracking-widest text-sm md:text-base shadow-md whitespace-nowrap">
+                            お見積もりは無料です
+                        </div>
+
+                        <div class="mt-6 text-center">
+                            <p
+                                class="text-[14px] md:text-[16px] text-sosinDark leading-loose mb-10 font-medium tracking-wide">
+                                リフォームの費用は、工事内容や住まいの状態、<br class="md:hidden">ご希望の商品によって異なります。<br>
+                                アーバンリフォームでは、<br class="md:hidden">正確なお見積もりをご案内するために、<br>必要な箇所を確認したうえでご提案しています。
+                            </p>
+                        </div>
+
+                        <!-- Check List Box -->
+                        <div class="bg-white p-6 md:p-8 rounded-sm border border-sosinGreen/30 mb-10 shadow-sm relative overflow-hidden"
+                            style="padding-left: 1.85rem !important; padding-right: 1.25rem !important; padding-top: 1.5rem !important; padding-bottom: 1.5rem !important;">
+                            <div class="absolute top-0 left-0 w-2 h-full bg-sosinGreen"></div>
+                            <ul
+                                class="flex flex-col md:flex-row justify-center items-start md:items-center gap-6 md:gap-10 text-[14px] md:text-sm font-bold text-sosinDark">
+                                <li class="flex items-center gap-3">
+                                    <div
+                                        class="flex items-center justify-center w-6 h-6 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    いくらくらいかかる？
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <div
+                                        class="flex items-center justify-center w-6 h-6 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    予算内でできる方法を知りたい
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <div
+                                        class="flex items-center justify-center w-6 h-6 bg-sosinOrange text-white rounded-full shrink-0 shadow-sm">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                                d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    他社と比較したい
+                                </li>
+                            </ul>
+                        </div>
+
+                        <p
+                            class="text-[14px] md:text-base text-sosinDark text-center leading-loose font-medium tracking-wide border-t border-sosinGreen/30 pt-8 mb-8">
+                            そんなご相談も歓迎です。<br>
+                            小さな工事から大きなリフォームまで、<br class="md:hidden">まずはお気軽にお問い合わせください。
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-2xl mx-auto">
+                            <a href="tel:050-5448-5153"
+                                class="flex-1 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-sosinGreen text-white font-serif font-bold px-6 md:px-8 py-4 hover:opacity-90 transition tracking-widest text-sm md:text-base shadow-md rounded-sm whitespace-nowrap">
+                                <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                                </svg>
+                                お電話相談
+                            </a>
+                            <a href="jump01.html" target="_blank"
+                                class="flex-1 w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-sosinOrange text-white font-serif font-bold px-6 md:px-8 py-4 hover:bg-sosinGreen transition tracking-widest text-sm md:text-base shadow-md rounded-sm whitespace-nowrap">
+                                <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                </svg>
+                                無料相談・お問い合わせ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-24 px-6 bg-white relative">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
+                        </svg>
+                        ギャラリー
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">GALLERY</p>
+                </div>
+
+                <!-- 3 Image Slider Gallery -->
+                <div class="w-full reveal reveal-up delay-100 overflow-hidden">
+                    <div class="swiper price-swiper pb-4">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="img/workpic04.jpg" alt="ギャラリー"
+                                    class="w-full h-[250px] md:h-[320px] object-cover shadow-md rounded-sm border-4 border-white transition-transform hover:scale-105 duration-300 cursor-zoom-in">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/workpic06.jpg" alt="ギャラリー"
+                                    class="w-full h-[250px] md:h-[320px] object-cover shadow-md rounded-sm border-4 border-white transition-transform hover:scale-105 duration-300 cursor-zoom-in">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/workpic09.jpg" alt="ギャラリー"
+                                    class="w-full h-[250px] md:h-[320px] object-cover shadow-md rounded-sm border-4 border-white transition-transform hover:scale-105 duration-300 cursor-zoom-in">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/workpic07.jpg" alt="ギャラリー"
+                                    class="w-full h-[250px] md:h-[320px] object-cover shadow-md rounded-sm border-4 border-white transition-transform hover:scale-105 duration-300 cursor-zoom-in">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/workpic08.jpg" alt="ギャラリー"
+                                    class="w-full h-[250px] md:h-[320px] object-cover shadow-md rounded-sm border-4 border-white transition-transform hover:scale-105 duration-300 cursor-zoom-in">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ (replaced with Voice style) -->
+        <section id="faq" class="py-24 px-6 bg-sosinLight">
+            <div class="container mx-auto max-w-4xl">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </svg>
+                        よくある質問
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">FAQ</p>
+                </div>
+                <div class="space-y-6">
+                    <!-- Q1 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-left  flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/aboutpic.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>お見積もりは無料ですか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        お見積もりは無料で承っております。まずは、お電話やメールでご連絡ください。<br>その上でどのようなリフォームをお考えか担当スタッフにご相談くださいませ。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q2 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-right delay-100 flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/worrypic.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>支払いをローンで行いたいのですが、おすすめのローン会社はありますか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        リフォーム費用をローンでお考えのお客様に、低金利なリフォームローンをご用意しております。お気軽にご相談くださいませ。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q3 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-left  flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/about3.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>現場調査は必要ですか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        正確なお見積もりをお出しするために、事前に工事箇所の状況を見させていただきます。<br>着工後に事前に予測できない箇所や施工内容が著しく変わってしまう事態を避けるためです。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q4 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-right delay-100 flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/about4.jpeg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>現場調査の時は、家の中全てを調査しますか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        工事に必要な部分のみを見させていただきます。<br>出来る限り工事中の追加費用がかからないように努めております。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q5 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-left  flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/about1.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>現場調査のときは部屋を片付けた方がいいですか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        普段通りの状態で大丈夫です。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q6 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-right delay-100 flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/workpic02.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>工事中は家にいてもいいですか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        もちろん大丈夫です。工事中は音や振動が発生する場合がありますので、できるだけ速やかに正確に工事を行うように努めております。<br>また、着工前に工事担当者が近隣挨拶をしてまわりますので、お客様にご迷惑のかからないように工事を行います。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q7 -->
+                    <div
+                        class="bg-white rounded-sm shadow-md border border-sosinGreen/20 reveal reveal-left  flex flex-col md:flex-row overflow-hidden">
+                        <div class="w-full md:w-1/4 shrink-0 relative">
+                            <img src="img/workpic04.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+                            <!-- Spacer to ensure image has minimum height on mobile -->
+                            <div class="w-full h-32 md:h-full faq-spacer"></div>
+                        </div>
+                        <div class="w-full md:w-3/4 flex flex-col bg-white">
+                            <div
+                                class="p-6 md:p-8 cursor-pointer faq-toggle flex justify-between items-center group hover:bg-sosinLight/50 transition">
+                                <h4 class="text-lg font-bold text-sosinDark flex items-start gap-3 w-[90%]">
+                                    <span class="text-xl font-serif text-[#e76f51] shrink-0">Q.</span>
+                                    <span>リフォーム工事期間はどのくらいかかりますか？</span>
+                                </h4>
+                                <div
+                                    class="w-6 h-6 rounded-full border border-sosinGreen text-sosinGreen flex items-center justify-center shrink-0 transition-transform duration-300 icon-plus">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 4v16m8-8H4"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div
+                                class="faq-content hidden px-6 md:px-8 pb-6 md:pb-8 border-t border-sosinGreen/20 pt-4">
+                                <div class="text-sosinDark flex items-start gap-3">
+                                    <span class="text-xl font-serif text-sosinDark shrink-0 opacity-50">A.</span>
+                                    <div class="text-sm md:text-base leading-loose font-medium">
+                                        工事内容や工事箇所などを見させていただき、事前に工事スケジュールをご提出させていただきます。<br>天候や工事の進捗状況でスケジュールに変更が生じた場合は、お客様へご説明・ご相談をさせていただきます。
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12 reveal reveal-up">
+                    <a href="jump11.html" target="_blank"
+                        class="inline-block bg-white border border-sosinDark text-sosinDark font-serif font-bold px-12 py-4 hover:bg-sosinOrange hover:text-white transition tracking-widest text-sm shadow-sm">
+                        よくあるご質問はこちら
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="py-24 px-6 bg-white">
+            <div class="container mx-auto max-w-5xl">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M20 2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z" />
+                        </svg>
+                        お客様の声
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">VOICE</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Review 1 -->
+                    <div
+                        class="bg-white p-8 shadow-sm border border-sosinGreen/30 rounded-sm reveal reveal-left delay-100 flex flex-col relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sosinOrange to-sosinYellow">
+                        </div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[#ebdcc8] flex items-center justify-center text-sosinDark font-bold text-xl shrink-0">
+                                <svg class="w-6 h-6 text-sosinDark opacity-70" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="flex items-center text-xs text-sosinDark opacity-80">
+                                    <span class="text-[#fbbf24] mr-1 text-sm">★★★★★</span>
+                                    <span>8 件のクチコミ · 2 枚の写真</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-sosinDark opacity-60 mb-4">3 年前</p>
+                        <p class="text-[13px] md:text-[14px] text-sosinDark leading-loose font-medium flex-grow">
+                            築19年中古マンションのキッチントイレのリフォームを依頼。タカラスタンダードのキッチンは他の業者よりリーズナブルな金額で引き受けて頂き、途中電気の配線等問題も発生したようですが追加料金もなく、仕上がりも大変満足しました。<br>
+                            TOTOのレストパルF型は、タンク付き型なのにタンクが棚で隠れ素敵なトイレに変身しました。ありがとうございました。
+                        </p>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div
+                        class="bg-white p-8 shadow-sm border border-sosinGreen/30 rounded-sm reveal reveal-right delay-200 flex flex-col relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sosinOrange to-sosinYellow">
+                        </div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[#ebdcc8] flex items-center justify-center text-sosinDark font-bold text-xl shrink-0">
+                                <svg class="w-6 h-6 text-sosinDark opacity-70" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="flex items-center text-xs text-sosinDark opacity-80">
+                                    <span class="text-[#fbbf24] mr-1 text-sm">★★★★★</span>
+                                    <span>3 件のクチコミ</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-sosinDark opacity-60 mb-4">2 年前</p>
+                        <p class="text-[13px] md:text-[14px] text-sosinDark leading-loose font-medium flex-grow">
+                            いつも親切に対応いただきありがとうございます。<br>
+                            またなにかありましたらぜひアーバンリフォームさんにお願いしたいです。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12 reveal reveal-up delay-300">
+                    <a href="jump03.html" target="_blank"
+                        class="inline-block bg-sosinOrange text-white font-serif font-bold px-12 py-4 hover:bg-sosinGreen transition tracking-widest text-sm shadow-md">
+                        Googleマップで他の口コミも見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message / Greeting -->
+        <section class="py-12 md:py-16 bg-white overflow-hidden">
+            <div class="text-center mb-8 reveal reveal-up px-6">
+                <h2 class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                    <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                    </svg>
+                    ご挨拶
+                </h2>
+                <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">GREETING</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-stretch w-full">
+                <!-- Left Image Full Bleed -->
+                <div class="w-full md:w-1/2 reveal reveal-left">
+                    <img src="img/messagepic.jpeg"
+                        class="w-full h-full min-h-[250px] md:min-h-[300px] lg:min-h-[350px] object-cover object-center shadow-sm">
+                </div>
+                <!-- Right Text -->
+                <div
+                    class="w-full md:w-1/2 px-8 md:px-12 lg:pl-4 lg:pr-20 xl:pl-4 xl:pr-28 py-8 md:py-8 flex flex-col justify-center reveal reveal-right text-left bg-sosinLight relative overflow-hidden">
+                    <!-- Decorative Quote -->
+                    <span
+                        class="absolute -top-4 left-4 md:left-8 text-[120px] font-serif text-sosinGreen opacity-10 leading-none select-none">“</span>
+
+                    <h3
+                        class="text-xl md:text-[24px] font-serif font-bold text-sosinDark mb-5 leading-relaxed tracking-widest relative z-10">
+                        住まいの困ったを、<br>気軽に相談できる存在へ。</h3>
+                    <p
+                        class="text-sm md:text-[14px] text-sosinDark leading-[2.2] mb-6 font-medium tracking-wide opacity-90 relative z-10">
+                        住まいの不具合やリフォームの悩みは、毎日の暮らしに関わる大切なことです。<br>
+                        アーバンリフォームでは、町田市を中心に地域の皆さまの住まいに寄り添い、設立26年目の経験を活かして一件一件丁寧に対応しています。<br>
+                        「これくらいで相談していいのかな」<br>
+                        そんな小さなお悩みも大歓迎です。<br><br>
+                        快適で安心できる住まいづくりを、私たちがお手伝いします。
+                    </p>
+
+                    <div class="relative z-10 mt-2 flex flex-wrap gap-4">
+                        <a href="jump12.html" target="_blank"
+                            class="inline-block bg-white border border-sosinDark text-sosinDark font-serif font-bold px-6 py-3 hover:bg-sosinOrange hover:border-sosinOrange hover:text-white transition tracking-widest text-sm shadow-sm">
+                            採用情報はこちら
+                        </a>
+                        <a href="jump13.html" target="_blank"
+                            class="inline-block bg-white border border-sosinDark text-sosinDark font-serif font-bold px-6 py-3 hover:bg-sosinOrange hover:border-sosinOrange hover:text-white transition tracking-widest text-sm shadow-sm">
+                            お知らせはこちら
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access -->
+        <section id="access" class="py-24 px-6 relative bg-cover bg-center bg-fixed"
+            style="background-image: url('img/fv01.jpg');">
+            <div class="absolute inset-0 bg-sosinLight/85 backdrop-blur-[2px]"></div>
+            <div class="container mx-auto max-w-6xl relative z-10">
+                <div class="text-center mb-16 reveal reveal-up">
+                    <h2
+                        class="text-2xl md:text-3xl font-serif font-bold text-sosinDark flex flex-col items-center gap-3">
+                        <svg class="w-8 h-8 text-sosinDark" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </svg>
+                        店舗情報
+                    </h2>
+                    <p class="text-xs font-serif text-sosinDark mt-2 tracking-[0.2em] opacity-60">ACCESS</p>
+                </div>
+
+                <div
+                    class="flex flex-col-reverse md:flex-row bg-white/95 shadow-xl border border-sosinGreen/30 max-w-5xl mx-auto overflow-hidden reveal reveal-zoom">
+                    <div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center reveal reveal-left delay-200">
+                        <div class="mb-8">
+                            <div class="flex items-center gap-3 shrink-0">
+
+                                <div
+                                    class="flex items-center justify-center w-[40px] h-[26px] md:w-[48px] md:h-[32px] rounded-[50%] border-[2px] border-[#0B5CAD] text-[#0B5CAD] font-black shrink-0 tracking-tighter bg-white shadow-sm">
+                                    <span class="text-[16px] md:text-[20px] leading-none font-sans"
+                                        style="margin-left: 1px;">UR</span>
+                                </div>
+
+                                <div class="flex flex-col justify-center">
+                                    <span
+                                        class="text-[9px] md:text-[10px] text-sosinGreen font-bold tracking-[0.2em] leading-none mb-1 uppercase">Urban
+                                        Reform</span>
+                                    <span
+                                        class="text-lg md:text-xl lg:text-2xl font-sans font-black text-sosinDark tracking-wider leading-none">アーバンリフォーム</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-serif font-bold text-sosinDark mb-6 tracking-widest">アーバンリフォーム</h3>
+                        <p class="text-sosinDark text-sm md:text-[15px] leading-loose font-medium mb-8 tracking-wide">
+                            〒195-0053<br>
+                            東京都町田市能ヶ谷4-4-23<br>
+                            鶴川地所Aビル 1F<br><br>
+                            <span class="font-bold text-lg font-serif">TEL. 050-5448-5153</span><br>
+                            営業時間: 9:00~18:00<br>
+                            定休日: 日曜・祝日
+                        </p>
+                    </div>
+                    <div
+                        class="w-full md:w-1/2 h-[300px] md:h-auto md:min-h-[450px] border-l border-sosinGreen/30 bg-sosinLight flex items-center justify-center relative group">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12978.578242540263!2d139.4811564!3d35.5871639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018fbc9743686d5%3A0xee96ca95075adbe0!2z44Ki44O844OQ44Oz44Oq44OV44Kp44O844Og!5e0!3m2!1sja!2sjp!4v1783840209572!5m2!1sja!2sjp"
+                            class="absolute inset-0 w-full h-full z-0" style="border:0;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center items-center gap-4 mt-12 reveal reveal-up">
+                    <a href="jump01.html" target="_blank"
+                        class="inline-block bg-sosinOrange text-white font-serif font-bold px-10 py-4 hover:bg-sosinGreen transition tracking-widest text-sm shadow-md rounded-sm">
+                        お問い合わせはこちら
+                    </a>
+                    <a href="jump04.html" target="_blank"
+                        class="inline-block bg-white border-2 border-sosinOrange text-sosinOrange font-serif font-bold px-10 py-4 hover:bg-sosinOrange hover:text-white transition tracking-widest text-sm shadow-md rounded-sm">
+                        当社についてを見る
+                    </a>
+                    <a href="jump05.html" target="_blank"
+                        class="inline-block bg-sosinOrange text-white font-serif font-bold px-10 py-4 hover:bg-sosinGreen transition tracking-widest text-sm shadow-md rounded-sm">
+                        初めての方はこちら
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-16 px-6 bg-white border-t-4 border-sosinGreen text-sosinDark">
+        <div class="container mx-auto max-w-7xl flex flex-col items-center gap-10">
+            <a href="#" class="hover:scale-105 transition flex items-center justify-center">
+
+                <div class="flex items-center gap-4 shrink-0">
+
+                    <div
+                        class="flex items-center justify-center w-[60px] h-[40px] md:w-[72px] md:h-[48px] rounded-[50%] border-[3px] border-[#0B5CAD] text-[#0B5CAD] font-black shrink-0 tracking-tighter bg-white shadow-sm">
+                        <span class="text-[24px] md:text-[30px] leading-none font-sans"
+                            style="margin-left: 2px;">UR</span>
+                    </div>
+
+                    <div class="flex flex-col justify-center">
+                        <span
+                            class="text-[11px] md:text-xs text-sosinGreen font-bold tracking-[0.2em] leading-none mb-1 uppercase">Urban
+                            Reform</span>
+                        <span
+                            class="text-2xl md:text-3xl font-sans font-black text-sosinDark tracking-wider leading-none">アーバンリフォーム</span>
+                    </div>
+                </div>
+
+            </a>
+
+            <nav>
+                <ul class="flex flex-wrap justify-center gap-10 text-xs font-bold">
+                    <li><a href="#about" class="hover:text-sosinGreen transition">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-sosinGreen transition">SERVICE</a></li>
+                    <li><a href="#features" class="hover:text-sosinGreen transition">FEATURES</a></li>
+                    <li><a href="#works" class="hover:text-sosinGreen transition">WORKS</a></li>
+                    <li><a href="#price" class="hover:text-sosinGreen transition">PRICE</a></li>
+                    <li><a href="#gallery" class="hover:text-sosinGreen transition">GALLERY</a></li>
+                    <li><a href="#faq" class="hover:text-sosinGreen transition">FAQ</a></li>
+                    <li><a href="#access" class="hover:text-sosinGreen transition">ACCESS</a></li>
+                    <li><a href="jump13.html" target="_blank" class="hover:text-sosinGreen transition">NEWS</a></li>
+                    <li><a href="jump12.html" target="_blank" class="hover:text-sosinGreen transition">RECRUIT</a></li>
+                </ul>
+            </nav>
+
+            <div class="flex gap-6 mt-4">
+                <!-- Instagram -->
+                <a href="jump02.html" target="_blank" class="text-sosinDark hover:text-sosinOrange transition"
+                    aria-label="Instagram">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd"
+                            d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+                <!-- HP -->
+                <a href="jump02.html" target="_blank" class="text-sosinDark hover:text-sosinOrange transition"
+                    aria-label="Official Website">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                    </svg>
+                </a>
+            </div>
+
+            <p class="text-[11px] opacity-70 tracking-widest uppercase font-bold">&copy; 2026 アーバンリフォーム. All Rights
+                Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <div id="scrollTop"
+        class="fixed right-6 bottom-24 w-12 h-12 flex items-center justify-center text-white cursor-pointer opacity-0 invisible transition-all z-[999]">
+        ↑
+    </div>
+
+    <!-- Mobile Bottom CTA -->
+    <div class="bottom-cta lg:hidden">
+        <a href="tel:050-5448-5153" class="cta-tel">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                    d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+            </svg>
+            電話相談
+        </a>
+        <a href="jump01.html" target="_blank" class="cta-web">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+            お問い合わせ
+        </a>
+    </div>
+
+    <!-- 外部JavaScript -->
+    <script src="Js/script.js"></script>
+
+    <!-- FAQ Accordion Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.faq-toggle').forEach(toggle => {
+                toggle.addEventListener('click', () => {
+                    const content = toggle.nextElementSibling;
+                    const icon = toggle.querySelector('.icon-plus');
+
+                    if (content.classList.contains('hidden')) {
+                        content.classList.remove('hidden');
+                        icon.style.transform = 'rotate(45deg)';
+                        icon.classList.add('bg-sosinGreen', 'text-white');
+                    } else {
+                        content.classList.add('hidden');
+                        icon.style.transform = 'rotate(0deg)';
+                        icon.classList.remove('bg-sosinGreen', 'text-white');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

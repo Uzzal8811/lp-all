@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゆうえん整骨院 | 姶良市にある女性院長の整骨院</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="姶良市にある女性柔道整復師院長の整骨院です。一人一人の悩みにしっかり向き合い、痛みの根本的な原因解決を目指します。">
+
+    <!-- Favicon & Apple Touch Icon -->
+    <link rel="icon" href="img/favicon.jpg" type="image/png">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <!-- OGP (Open Graph Protocol) -->
+    <meta property="og:site_name" content="ゆうえん整骨院">
+    <meta property="og:title" content="ゆうえん整骨院 | 姶良市にある女性院長の整骨院">
+    <meta property="og:description" content="姶良市にある女性柔道整復師院長の整骨院です。一人一人の悩みにしっかり向き合い、痛みの根本的な原因解決を目指します。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yuuen-seikotsuin.happytry.org/">
+    <meta property="og:image" content="https://yuuen-seikotsuin.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ゆうえん整骨院 | 姶良市にある女性院長の整骨院">
+    <meta name="twitter:description" content="姶良市にある女性柔道整復師院長の整骨院です。一人一人の悩みにしっかり向き合い、痛みの根本的な原因解決を目指します。">
+    <meta name="twitter:image" content="https://yuuen-seikotsuin.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#1C3B2B',
+                        gold: '#E6B830',
+                        waterblue: '#76AEC9',
+                        leafgreen: '#88C49E',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="antialiased">
+
+    <!-- Header -->
+    <header id="header" class="fixed w-full top-0 z-50 transition-all duration-300 header-transparent">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold font-serif header-text tracking-wider">ゆうえん整骨院</a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-6 items-center">
+                <a href="#about" class="font-bold header-text hover:text-gold transition">当院について</a>
+                <a href="#service" class="font-bold header-text hover:text-gold transition">施術内容</a>
+                <a href="#menu" class="font-bold header-text hover:text-gold transition">料金・メニュー</a>
+                <a href="#gallery" class="font-bold header-text hover:text-gold transition">院内の様子</a>
+                <a href="#staff" class="font-bold header-text hover:text-gold transition">院長紹介</a>
+                <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                    class="btn-gold !py-2 !px-4 text-sm font-bold flex items-center justify-center">ネット予約はこちら</a>
+                <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                    class="bg-white text-navy font-bold py-2 px-4 rounded-full border border-gray-200 shadow text-sm hover:bg-gray-100 transition flex items-center justify-center">Instagramを見る</a>
+            </nav>
+
+            <!-- Mobile Hamburger -->
+            <div id="hamburger" class="md:hidden hamburger">
+                <span class="hamburger-line line1"></span>
+                <span class="hamburger-line line2"></span>
+                <span class="hamburger-line line3"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <!-- Close button (x) -->
+        <button id="mobile-menu-close"
+            class="absolute top-4 right-4 text-white hover:text-gold text-4xl focus:outline-none transition-colors p-2"
+            aria-label="メニューを閉じる">&times;</button>
+
+        <a href="#about">当院について</a>
+        <a href="#service">施術内容</a>
+        <a href="#menu">料金・メニュー</a>
+        <a href="#voice">お客様の声</a>
+        <a href="#gallery">院内の様子</a>
+        <a href="#staff">院長紹介</a>
+        <a href="#contact">アクセス</a>
+        <div class="px-6 mt-6 flex flex-col gap-4 w-full">
+            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                class="btn-gold flex items-center justify-center text-sm py-3 w-full shadow-lg">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                    </path>
+                </svg>
+                ネット予約はこちら
+            </a>
+            <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                class="bg-white text-navy font-bold py-3 px-6 rounded-full shadow hover:bg-gray-100 transition flex items-center justify-center text-sm w-full">
+                Instagramを見る
+            </a>
+        </div>
+    </div>
+
+    <section id="fv" class="fv-section">
+        <!-- Background decorative soft circle -->
+        <div class="fv-bg-circle" aria-hidden="true"></div>
+
+        <!-- Dot grid decorations -->
+        <div class="fv-dot-grid fv-dot-grid-1" aria-hidden="true"></div>
+        <div class="fv-dot-grid fv-dot-grid-2" aria-hidden="true"></div>
+
+        <!-- Side indicator dots -->
+        <div class="fv-side-dots" aria-hidden="true">
+            <span class="fv-side-dot"></span>
+            <span class="fv-side-dot active"></span>
+            <span class="fv-side-dot"></span>
+        </div>
+
+        <!-- Left Large Blob Image -->
+        <div class="fv-blob fv-blob-left">
+            <img class="fv-slide-left transition-opacity duration-1000 absolute inset-0 w-full h-full object-cover opacity-100"
+                src="img/16.jpg" alt="カウンセリング">
+            <img class="fv-slide-left transition-opacity duration-1000 absolute inset-0 w-full h-full object-cover opacity-0"
+                src="img/17.jpg" alt="施術風景">
+            <img class="fv-slide-left transition-opacity duration-1000 absolute inset-0 w-full h-full object-cover opacity-0"
+                src="img/18.jpg" alt="姿勢説明">
+        </div>
+
+        <!-- Right Blob Image -->
+        <div class="fv-blob fv-blob-right">
+            <img class="fv-slide-right transition-opacity duration-1000 absolute inset-0 w-full h-full object-cover opacity-100"
+                src="img/27.jpg" alt="外観">
+            <img class="fv-slide-right transition-opacity duration-1000 absolute inset-0 w-full h-full object-cover opacity-0"
+                src="img/25.jpg" alt="内観">
+            <img class="fv-slide-right transition-opacity duration-1000 absolute inset-0 w-full h-full object-cover opacity-0"
+                src="img/29.jpg" alt="受付">
+        </div>
+
+        <!-- Center Text Content -->
+        <div class="fv-center-content">
+            <h1 class="fv-heading">
+                <span class="fv-tagline">一人一人の痛みに丁寧に身体をサポートする整骨院</span>
+                <span class="fv-clinic-name">
+                    <span class="fv-char">ゆ</span>
+                    <span class="fv-char">う</span>
+                    <span class="fv-char">え</span>
+                    <span class="fv-char">ん</span>
+                    <span class="fv-char">整</span>
+                    <span class="fv-char">骨</span>
+                    <span class="fv-char">院</span>
+                </span>
+            </h1>
+            <div class="fv-badges-row">
+                <div class="fv-badge-item">
+                    <svg class="fv-badge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>美・整顔術<br>2,500円</span>
+                </div>
+                <div class="fv-badge-item">
+                    <svg class="fv-badge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>10年間の<br>確かな修行実績</span>
+                </div>
+                <div class="fv-badge-item">
+                    <svg class="fv-badge-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>子連れでの<br>来院大歓迎</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-12 scroll-fade" style="background-color: #1C3B2B;">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold mb-6 text-gold">お問い合わせ・ご予約</h2>
+            <p class="mb-8 text-lg text-white opacity-90">※ご予約・お問い合わせはお電話、<br class="md:hidden">ネット、またはDMにて承っております。</p>
+
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <div class="bg-white text-navy p-6 rounded-lg shadow-lg w-full md:w-auto">
+                    <p class="text-sm font-bold mb-2">お電話でのご予約・お問い合わせ</p>
+                    <a href="tel:05054489398"
+                        class="text-3xl font-serif font-bold text-gold hover:opacity-80 transition">050-5448-9398</a>
+                </div>
+
+                <div class="flex flex-col gap-4 w-full md:w-auto">
+                    <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                        class="btn-gold flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                        ネット予約はこちら
+                    </a>
+                    <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                        class="bg-white text-navy font-bold py-3 px-6 rounded-full shadow hover:bg-gray-100 transition flex items-center justify-center">
+                        Instagramを見る
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TV (こんな方におすすめ) -->
+    <section id="tv" class="relative py-20 bg-cover bg-center bg-no-repeat"
+        style="background-image: url('img/bg.png'); background-attachment: fixed;">
+        <div class="container mx-auto px-4 max-w-5xl relative z-10 scroll-fade">
+            <div class="text-center mb-12">
+                <h2 class="section-title">このような方におすすめです</h2>
+            </div>
+
+            <div class="bg-[#FAF8F5] px-4 py-8 md:p-12 rounded-xl shadow-lg border-t-4 border-gold">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                    <!-- Image Column (Left on Desktop) -->
+                    <div class="md:col-span-5 flex justify-center mb-6 md:mb-0">
+                        <div
+                            class="relative overflow-hidden rounded-xl shadow-md hover:shadow-lg transition duration-300 w-full max-w-[360px] md:max-w-none">
+                            <img src="img/31.jpg" alt="キッズスペース"
+                                class="w-full h-auto object-cover transform hover:scale-105 transition duration-500">
+                        </div>
+                    </div>
+
+                    <!-- Checklist Column (Right on Desktop) -->
+                    <div class="md:col-span-7">
+                        <ul class="space-y-4 text-lg md:text-xl font-medium text-navy">
+                            <li class="flex items-start"><svg class="w-6 h-6 text-gold mr-3 flex-shrink-0 mt-1"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 3v18M12 3c-4.5 0-9 4.5-9 9 0 3 2.5 5.5 5.5 5.5.5 0 1-.5 1-1V12M12 3c4.5 0 9 4.5 9 9 0 3-2.5 5.5-5.5 5.5-.5 0-1-.5-1-1V12">
+                                    </path>
+                                </svg>子育て中で自分のケアが<br class="md:hidden">後回しになっている方</li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-gold mr-3 flex-shrink-0 mt-1"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 3v18M12 3c-4.5 0-9 4.5-9 9 0 3 2.5 5.5 5.5 5.5.5 0 1-.5 1-1V12M12 3c4.5 0 9 4.5 9 9 0 3-2.5 5.5-5.5 5.5-.5 0-1-.5-1-1V12">
+                                    </path>
+                                </svg>同性の先生に身体の痛みを<br class="md:hidden">気軽に相談したい方</li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-gold mr-3 flex-shrink-0 mt-1"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 3v18M12 3c-4.5 0-9 4.5-9 9 0 3 2.5 5.5 5.5 5.5.5 0 1-.5 1-1V12M12 3c4.5 0 9 4.5 9 9 0 3-2.5 5.5-5.5 5.5-.5 0-1-.5-1-1V12">
+                                    </path>
+                                </svg>スポーツでの怪我に対応してほしい方</li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-gold mr-3 flex-shrink-0 mt-1"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 3v18M12 3c-4.5 0-9 4.5-9 9 0 3 2.5 5.5 5.5 5.5.5 0 1-.5 1-1V12M12 3c4.5 0 9 4.5 9 9 0 3-2.5 5.5-5.5 5.5-.5 0-1-.5-1-1V12">
+                                    </path>
+                                </svg>その日の身体の調子に<br class="md:hidden">合わせた施術を受けたい方</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-center font-bold text-xl md:text-2xl text-gold mt-10">悩みを持つ方々に寄り添い、<br
+                        class="md:hidden">ゆったりとした時間の中で<br class="md:hidden">丁寧に向き合います。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-12 scroll-fade relative overflow-hidden" style="background-color: #EBF5F0;">
+        <!-- Floating Leaf Decoration -->
+        <svg class="botanical-leaf left-2 md:left-8 top-10 transform -rotate-12 hidden md:block" fill="currentColor"
+            viewBox="0 0 24 24">
+            <path
+                d="M17 8C17 12 14.5 16 11 18C10.5 18 10 17.5 10 17C10 16.5 10.5 16 11 15C13.5 13.5 15 10.5 15 8C15 6 13.5 5 12 5C9 5 6 9 6 13C6 16.5 9 19.5 12 19.5C15.5 19.5 18.5 16.5 18.5 13C18.5 11 18 9 17 8Z" />
+        </svg>
+        <div class="container mx-auto px-4 max-w-5xl text-center mb-12">
+            <span class="text-gold font-bold tracking-wider block mb-2">ABOUT</span>
+            <h2 class="section-title">当院について</h2>
+        </div>
+        <div class="layout-2col">
+            <div class="col-text moving-gradient-light">
+                <h3 class="text-2xl font-serif font-bold text-navy mb-6">姶良市にある<br>女性院長の整骨院</h3>
+                <div class="text-gray-700 leading-loose space-y-4">
+                    <p>姶良市にある女性柔道整復師院長の整骨院です。</p>
+                    <p>相談しづらい体の痛み、どこに行ってもなかなか変わらない症状にも丁寧に診察をして根本的な原因の解決を目指します。</p>
+                    <p>患者様一人一人の悩みにしっかり向き合い、ゆったりとした時間を過ごしていただける空間をご用意しております。</p>
+                </div>
+            </div>
+            <div class="col-image">
+                <img src="img/27.jpg" alt="ゆうえん整骨院について">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE & POINT -->
+    <section id="service" class="relative py-12 bg-cover bg-center bg-no-repeat overflow-hidden"
+        style="background-image: url('img/bg.png'); background-attachment: fixed;">
+        <!-- Floating Leaf Decoration -->
+        <svg class="botanical-leaf right-2 md:right-8 top-20 transform rotate-45 hidden md:block z-10"
+            fill="currentColor" viewBox="0 0 24 24">
+            <path
+                d="M17 8C17 12 14.5 16 11 18C10.5 18 10 17.5 10 17C10 16.5 10.5 16 11 15C13.5 13.5 15 10.5 15 8C15 6 13.5 5 12 5C9 5 6 9 6 13C6 16.5 9 19.5 12 19.5C15.5 19.5 18.5 16.5 18.5 13C18.5 11 18 9 17 8Z" />
+        </svg>
+        <div class="container mx-auto px-4 mb-12 text-center relative z-10 scroll-fade">
+            <h2 class="section-title inline-block border-b-4 border-gold pb-2">ゆうえん整骨院の施術と特徴</h2>
+        </div>
+
+
+        <div class="layout-2col relative z-10 scroll-fade">
+            <div class="col-image">
+                <img src="img/16.jpg" alt="女性の視点で寄り添う落ち着いた空間">
+            </div>
+            <div class="col-text moving-gradient-light">
+                <h3 class="text-2xl font-serif font-bold text-navy mb-4">女性の視点で寄り添う<br>落ち着いた空間</h3>
+                <p class="text-gray-700 leading-loose">
+                    女性ならではの視点で施術をさせていただきます。<br>
+                    院内はゆったりと過ごせる落ち着いた雰囲気です。<br>
+                    いつも同じ施術を繰り返すのではなく、その日の身体の調子に合わせて細やかに内容を調整しながら施術を行います。<br>
+                    当日の予約でも、お電話やDMで直接お問い合わせいただければ柔軟に対応いたします。
+                </p>
+            </div>
+        </div>
+
+        <div class="layout-2col reverse relative z-10 scroll-fade">
+            <div class="col-image">
+                <img src="img/17.jpg" alt="神経・筋整体法による治療">
+            </div>
+            <div class="col-text moving-gradient-light">
+                <h3 class="text-2xl font-serif font-bold text-navy mb-4">神経・筋整体法による<br>ゆったりした治療</h3>
+                <p class="text-gray-700 leading-loose">
+                    当院では、神経の反射ポイントを利用する「神経・筋整体法」を導入しています。<br>
+                    身体を強く揉みほぐすのではなく、ゆったりとした動きで行う治療が特徴です。<br>
+                    バキバキしない優しいアプローチで、身体のバランスを丁寧に整えていきます。
+                </p>
+            </div>
+        </div>
+
+        <div class="layout-2col relative z-10 scroll-fade">
+            <div class="col-image">
+                <img src="img/19.jpg" alt="腰痛からスポーツ外傷まで幅広く対応">
+            </div>
+            <div class="col-text moving-gradient-light">
+                <h3 class="text-2xl font-serif font-bold text-navy mb-4">腰痛からスポーツ外傷まで<br>幅広く対応</h3>
+                <p class="text-gray-700 leading-loose">
+                    日常的な慢性痛から突発的な怪我まで、確かな技術でサポートします。<br>
+                    特に腰痛をはじめ、肩や首の痛み、膝・足首の痛みへの施術を得意としています。<br>
+                    さらに、専門的な知識が必要となるスポーツ外傷のケアにも高い専門性を持って対応しております。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA2 Section -->
+    <section id="cta2" class="py-12 scroll-fade"
+        style="background-color: #EBF5F0; border-top: 1px solid #D5EADF; border-bottom: 1px solid #D5EADF;">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold mb-6 text-navy">お問い合わせ・ご予約</h2>
+            <p class="mb-8 text-lg text-navy">※ご予約・お問い合わせはお電話、<br class="md:hidden">ネット、またはDMにて承っております。</p>
+
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <div class="bg-white text-navy p-6 rounded-lg shadow-lg w-full md:w-auto">
+                    <p class="text-sm font-bold mb-2">お電話でのご予約・お問い合わせ</p>
+                    <a href="tel:05054489398"
+                        class="text-3xl font-serif font-bold text-gold hover:opacity-80 transition">050-5448-9398</a>
+                </div>
+
+                <div class="flex flex-col gap-4 w-full md:w-auto">
+                    <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                        class="btn-gold flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                        ネット予約はこちら
+                    </a>
+                    <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                        class="bg-white text-navy font-bold py-3 px-6 rounded-full border border-gray-200 shadow hover:bg-gray-100 transition flex items-center justify-center">
+                        Instagramを見る
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="py-20 scroll-fade" style="background-color: #1C3B2B;">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="text-center mb-8">
+                <span class="text-gold font-bold tracking-wider block mb-2">MENU</span>
+                <h2 class="section-title text-gold mb-4">おすすめメニュー</h2>
+                <h3 class="text-xl md:text-2xl font-bold text-white mb-4">保険負担金に合わせた<br>自費治療のご案内</h3>
+                <p class="text-white max-w-2xl mx-auto leading-relaxed text-sm md:text-base opacity-90">
+                    健康保険を使った保険治療や、<br class="md:hidden">より質の高い自費治療をご用意しております。<br>
+                    当日のご予約でも、お電話やDMで<br class="md:hidden">直接お問い合わせいただければ対応いたします。
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4 mt-8 mb-12">
+                    <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                        class="btn-gold flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                        ネット予約はこちら
+                    </a>
+                    <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                        class="bg-white text-navy font-bold py-3 px-6 rounded-full shadow hover:bg-gray-100 transition flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2 text-[#E1306C]" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                        Instagramはこちら
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Column 1: 腰の自費治療 -->
+                <div
+                    class="bg-white rounded-xl shadow-2xl px-6 py-8 border-t-8 border-gold text-navy transform hover:scale-[1.02] transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="border-b pb-4 mb-4 text-center">
+                            <h3 class="text-xl font-bold mb-2">腰の自費治療</h3>
+                            <p class="text-2xl font-bold text-gold">保険負担金 ＋ 3,300<span
+                                    class="text-sm text-gray-600">円</span></p>
+                        </div>
+                        <p class="text-sm leading-relaxed text-gray-700 text-center">
+                            腰痛の根本的な原因へアプローチし、<br>動きやすさと軽さを取り戻します。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Column 2: 首肩の自費治療 -->
+                <div
+                    class="bg-white rounded-xl shadow-2xl px-6 py-8 border-t-8 border-gold text-navy transform hover:scale-[1.02] transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="border-b pb-4 mb-4 text-center">
+                            <h3 class="text-xl font-bold mb-2">首肩の自費治療</h3>
+                            <p class="text-2xl font-bold text-gold">保険負担金 ＋ 2,200<span
+                                    class="text-sm text-gray-600">円</span></p>
+                        </div>
+                        <p class="text-sm leading-relaxed text-gray-700 text-center">
+                            首や肩のこり、痛みを和らげ、<br>全身のバランスを整えます。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Column 3: 膝の自費治療 -->
+                <div
+                    class="bg-white rounded-xl shadow-2xl px-6 py-8 border-t-8 border-gold text-navy transform hover:scale-[1.02] transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="border-b pb-4 mb-4 text-center">
+                            <h3 class="text-xl font-bold mb-2">膝の自費治療</h3>
+                            <p class="text-2xl font-bold text-gold">保険負担金 ＋ 2,200<span
+                                    class="text-sm text-gray-600">円</span></p>
+                        </div>
+                        <p class="text-sm leading-relaxed text-gray-700 text-center">
+                            膝の痛みや違和感を緩和し、<br>スムーズな歩行をサポートします。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-white text-center text-sm mb-16 max-w-2xl mx-auto opacity-90">
+                ※患者様の保険負担金に<br class="md:hidden">よって料金が変わってしまうため、<br class="md:hidden">保険負担金と合わせてという形になります。
+            </p>
+
+            <div class="text-center mb-12">
+                <h2 class="text-2xl font-serif font-bold text-white mb-8 border-b inline-block pb-2">その他メニュー</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow text-navy">
+                    <div class="flex justify-between items-baseline mb-2 border-b pb-2">
+                        <h4 class="text-lg font-bold">美・整顔術ゆがみケアコース</h4>
+                        <span class="font-bold text-xl text-gold">2,500円</span>
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">お顔のゆがみや左右のバランスを丁寧に<br class="md:hidden">整えるコースです。</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow text-navy">
+                    <div class="flex justify-between items-baseline mb-2 border-b pb-2">
+                        <h4 class="text-lg font-bold">美・整顔術リフトアップコース</h4>
+                        <span class="font-bold text-xl text-gold">2,700円</span>
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">お顔の引き締めやリフトアップを目指すコースです。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice (お客様の声) -->
+
+
+    <!-- GALLERY (院内の様子) -->
+    <section id="gallery" class="py-20 bg-[#FAF8F5] scroll-fade">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-12">
+                <span class="text-gold font-bold tracking-wider block mb-2">GALLERY</span>
+                <h2 class="section-title">ギャラリー</h2>
+            </div>
+
+            <div id="gallery-slider-container"
+                class="flex md:grid md:grid-cols-3 gap-6 overflow-x-auto md:overflow-x-visible pb-6 md:pb-0 snap-x snap-mandatory scrollbar-none">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item group relative overflow-hidden rounded-xl shadow-md cursor-pointer aspect-[4/3] bg-gray-100 flex-shrink-0 w-[85%] sm:w-[45%] md:w-auto snap-center"
+                    data-image="img/25.jpg" data-alt="外観・駐車場">
+                    <img src="img/25.jpg" alt="外観・駐車場"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-navy bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span
+                            class="text-white border border-white rounded-full p-3 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item group relative overflow-hidden rounded-xl shadow-md cursor-pointer aspect-[4/3] bg-gray-100 flex-shrink-0 w-[85%] sm:w-[45%] md:w-auto snap-center"
+                    data-image="img/26.jpg" data-alt="エントランス">
+                    <img src="img/26.jpg" alt="エントランス"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-navy bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span
+                            class="text-white border border-white rounded-full p-3 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item group relative overflow-hidden rounded-xl shadow-md cursor-pointer aspect-[4/3] bg-gray-100 flex-shrink-0 w-[85%] sm:w-[45%] md:w-auto snap-center"
+                    data-image="img/27.jpg" data-alt="施術スペース">
+                    <img src="img/27.jpg" alt="施術スペース"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-navy bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span
+                            class="text-white border border-white rounded-full p-3 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item group relative overflow-hidden rounded-xl shadow-md cursor-pointer aspect-[4/3] bg-gray-100 flex-shrink-0 w-[85%] sm:w-[45%] md:w-auto snap-center"
+                    data-image="img/29.jpg" data-alt="受付・待合室">
+                    <img src="img/29.jpg" alt="受付・待合室"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-navy bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span
+                            class="text-white border border-white rounded-full p-3 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item group relative overflow-hidden rounded-xl shadow-md cursor-pointer aspect-[4/3] bg-gray-100 flex-shrink-0 w-[85%] sm:w-[45%] md:w-auto snap-center"
+                    data-image="img/30.jpg" data-alt="内観エントランス">
+                    <img src="img/30.jpg" alt="内観エントランス"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-navy bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span
+                            class="text-white border border-white rounded-full p-3 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item group relative overflow-hidden rounded-xl shadow-md cursor-pointer aspect-[4/3] bg-gray-100 flex-shrink-0 w-[85%] sm:w-[45%] md:w-auto snap-center"
+                    data-image="img/28.jpg" data-alt="ウォーターベッド">
+                    <img src="img/28.jpg" alt="ウォーターベッド"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-navy bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span
+                            class="text-white border border-white rounded-full p-3 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[100] bg-black bg-opacity-95 hidden flex-col items-center justify-center p-4 transition-all duration-300 opacity-0">
+        <!-- Close button (x) -->
+        <button id="lightbox-close"
+            class="absolute top-4 right-4 text-white hover:text-gold text-5xl focus:outline-none transition-colors p-2 z-10">&times;</button>
+
+        <!-- Left Arrow -->
+        <button id="lightbox-prev"
+            class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gold text-5xl focus:outline-none transition-colors p-2 z-10 hidden md:block">&lt;</button>
+
+        <!-- Image Container -->
+        <div class="max-w-5xl max-h-[80vh] flex items-center justify-center relative select-none">
+            <img id="lightbox-img" src="" alt=""
+                class="max-w-full max-h-[85vh] object-contain rounded-md shadow-2xl transition-all duration-300">
+        </div>
+
+        <!-- Right Arrow -->
+        <button id="lightbox-next"
+            class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gold text-5xl focus:outline-none transition-colors p-2 z-10 hidden md:block">&gt;</button>
+    </div>
+
+    <!-- MESSAGE -->
+    <section id="message" class="relative py-12 bg-cover bg-center bg-no-repeat overflow-hidden"
+        style="background-image: url('img/bg.png'); background-attachment: fixed;">
+        <div class="container mx-auto px-4 max-w-5xl mb-12 text-center relative z-10 scroll-fade">
+            <span class="text-gold font-bold tracking-wider block mb-2">MESSAGE</span>
+            <h2 class="section-title">メッセージ</h2>
+        </div>
+        <div class="layout-2col relative z-10 scroll-fade">
+            <div class="col-image">
+                <img src="img/message.jpg" alt="院長からのメッセージ">
+            </div>
+            <div class="col-text moving-gradient-gold">
+                <h3 class="text-2xl font-serif font-bold mb-6 !text-navy">気軽に痛みを相談できる<br>院を目指して</h3>
+                <div class="text-navy font-medium leading-loose space-y-4">
+                    <p>私自身「この痛みはどこに行ったらいいんだろう」と悩み、色々な治療を受けた経験があります。<br>当時は緊張してうまく説明できなかったり、あまり良くなっていなくても「大丈夫です」と言ってしまったりして、治療院選びの難しさを痛感していました。<br>だからこそ、緊張せず気軽に身体の痛みを相談できる整骨院を作りたいという思いで開院しました。
+                    </p>
+                    <p>また、私自身も3児の母です。<br>子供がいると自分のことは後回しになり、家のことや仕事に追われて自分のケアがなかなかできない方も多いと思います。<br>そんな方々にも、ぜひお気軽に頼っていただきたいなという気持ちで日々患者様に向き合っています。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STAFF -->
+    <section id="staff" class="py-12 bg-[#FAF8F5] scroll-fade">
+        <div class="container mx-auto px-4 max-w-5xl mb-12 text-center">
+            <span class="text-gold font-bold tracking-wider block mb-2">STAFF</span>
+            <h2 class="section-title">院長紹介</h2>
+        </div>
+        <div class="layout-2col reverse">
+            <div class="col-image">
+                <img src="img/18.jpg" alt="院長 吉牟田未祐">
+            </div>
+            <div class="col-text moving-gradient-light">
+                <p class="text-gold font-bold mb-2 text-center md:text-left">院長 / 柔道整復師</p>
+                <h3 class="text-3xl font-serif font-bold mb-6 text-navy">吉牟田 未祐<span
+                        class="text-lg font-normal text-gray-500 block md:inline md:ml-3">（よしむた みゆう）</span></h2>
+                    <div class="text-gray-700 leading-loose space-y-4">
+                        <p class="font-bold text-navy">出身：薩摩川内市</p>
+                        <p class="font-bold text-navy">経歴：</p>
+                        <p>鹿児島市・阿久根市で30年以上続いている歴史ある整骨院にて、2016年から約10年間学び、修業を積んしてきました。</p>
+                        <p>これまでに本当にたくさんの患者様に施術をさせていただいた確かな経験があります。</p>
+                        <p>一人一人の悩みにしっかり向き合い、安心の技術を提供いたします。</p>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <footer id="contact" class="bg-navy text-white pt-16 pb-8">
+        <div class="container mx-auto px-4 max-w-5xl text-center mb-12">
+            <span class="text-gold font-bold tracking-wider block mb-2">CONTACT</span>
+            <h2 class="section-title text-white">アクセス・お問い合わせ</h2>
+        </div>
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6 text-gold">ゆうえん整骨院</h3>
+                    <p class="mb-2">〒899-5652</p>
+                    <p class="mb-6">鹿児島県姶良市平松３６９３−２７</p>
+
+                    <div class="mb-6 w-full max-w-[360px] flex flex-col gap-4">
+                        <!-- Phone Card (Exactly like CTA Section) -->
+                        <div class="bg-white text-navy p-6 rounded-lg shadow-lg w-full text-center">
+                            <p class="text-sm font-bold mb-2 text-navy">お電話でのご予約・お問い合わせ</p>
+                            <a href="tel:05054489398"
+                                class="text-3xl font-serif font-bold text-gold hover:opacity-80 transition block">050-5448-9398</a>
+                        </div>
+
+                        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                            class="btn-gold flex items-center justify-center w-full">
+                            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            ネット予約はこちら
+                        </a>
+                        <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                            class="bg-white text-navy font-bold py-3 px-6 rounded-full shadow hover:bg-gray-100 transition flex items-center justify-center w-full">
+                            Instagramを見る
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-600 pb-2">営業時間</h4>
+                    <table class="w-full text-left border-collapse mb-8 text-sm">
+                        <thead>
+                            <tr class="border-b border-gray-700">
+                                <th class="py-2">受付時間</th>
+                                <th class="py-2">月</th>
+                                <th class="py-2">火</th>
+                                <th class="py-2">水</th>
+                                <th class="py-2">木</th>
+                                <th class="py-2">金</th>
+                                <th class="py-2">土</th>
+                                <th class="py-2 text-red-400">日祝</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-700">
+                                <td class="py-2">9:00〜12:00<br><span class="text-[10px] text-gray-400">(受付11:30)</span>
+                                </td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td class="text-red-400">休</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2">13:30〜17:00<br><span class="text-[10px] text-gray-400">(受付16:30)</span>
+                                </td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td>◯</td>
+                                <td class="text-red-400">休</td>
+                                <td class="text-red-400">休</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-sm text-gray-400 mb-6">【定休日】日曜、祝日</p>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="map-container w-full mb-8">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3393.943464791165!2d130.6012844!3d31.7174393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x353e5906f1e9328b%3A0xa24d3f696ae6f9db!2z44KG44GG44GI44KT5pW06aqo6Zmi!5e0!3m2!1sja!2sjp!4v1780300868296!5m2!1sja!2sjp"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="text-center text-sm text-gray-400 pt-4">
+                &copy; 2026 ゆうえん整骨院. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="ページトップへ戻る">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18">
+            </path>
+        </svg>
+    </button>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

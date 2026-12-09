@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>富沢歯科クリニック | 春日駅徒歩5分・文京区小石川の家族で通える歯医者さん</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="富沢歯科クリニック">
+    <meta property="og:title" content="富沢歯科クリニック | 春日駅徒歩5分・文京区小石川の家族で通える歯医者さん">
+    <meta property="og:description" content="春日駅徒歩5分・文京区小石川の家族で通える歯医者さん、富沢歯科クリニックの公式ページです。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://tomizawa-dental.happytry.fun/img/icatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://tomizawa-dental.happytry.fun/img/icatch.png">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NJQQQJJ1EJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-NJQQQJJ1EJ');
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        theme: {
+                            main: '#0693e3',       // メインカラー：Vivid cyan blue (清潔感・信頼感)
+                            light: '#f0f9ff',      // メインの極薄背景：Pale cyan blue
+                            pink: '#ff6900',       // アクセントカラー：Luminous vivid orange (親しみやすさ・温かみ)
+                            pinkLight: '#fff7ed',  // アクセントの極薄背景：Pale orange
+                            green: '#00d084',      // サブカラー：Vivid green cyan (安心感・健康)
+                            greenLight: '#f0fdf4', // サブの極薄背景：Pale green
+                            blue: '#0693e3',       // 青：Vivid cyan blue
+                            blueLight: '#f0f9ff',  // 薄青：Pale cyan blue
+                            text: '#2d3748',       // テキスト基本色 (視認性の高いダークグレー)
+                            dark: '#000000'        // タイトルや強調色 (黒)
+                        },
+                        gutenberg: {
+                            black: '#000000',
+                            gray: '#abb8c3',
+                            white: '#ffffff',
+                            red: '#cf2e2e',
+                            orange: '#ff6900',
+                            yellow: '#fcb900',
+                            lightGreen: '#7bdcb5',
+                            green: '#00d084',
+                            lightBlue: '#8ed1fc',
+                            blue: '#0693e3',
+                            purple: '#9b51e0'
+                        },
+                        line: '#06C755'            // LINEカラー
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', '"Hiragino Maru Gothic ProN"', '"Rounded Mplus 1c"', 'sans-serif'],
+                        en: ['"Quicksand"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Quicksand:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #2d3748;
+            background-color: #ffffff;
+        }
+
+        .font-en {
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        /* ハンバーガーアイコン */
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 3px;
+            background-color: #0693e3;
+            margin: 5px 0;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+
+        /* セクション見出し */
+        .section-title {
+            display: inline-block;
+            position: relative;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+            color: #000000;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 6px;
+            background-color: #0693e3;
+            border-radius: 10px;
+        }
+
+        .section-title-left::after {
+            left: 0;
+            transform: none;
+        }
+
+        .img-cover {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* ふわふわアニメーション */
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        /* チェックマークリスト */
+        .check-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1.25rem;
+        }
+
+        @media (min-width: 768px) {
+            .check-list li {
+                padding-left: 2.5rem;
+            }
+        }
+
+        .check-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: -2px;
+            background-color: #00d084;
+            color: white;
+            width: 1.5rem;
+            height: 1.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 0.9rem;
+        }
+
+        /* ヘッダースクロール */
+        .header-scrolled {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 10px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        /* FVスライダー */
+        .slide-img {
+            opacity: 0;
+            animation: fv-slider 18s infinite ease-in-out;
+        }
+
+        .slide-1 {
+            animation-delay: 0s;
+        }
+
+        .slide-2 {
+            animation-delay: 6s;
+        }
+
+        .slide-3 {
+            animation-delay: 12s;
+        }
+
+        @keyframes fv-slider {
+            0% {
+                opacity: 0;
+                transform: scale(1.0);
+            }
+
+            5% {
+                opacity: 1;
+            }
+
+            33% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+
+            38% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        /* ギャラリー無限スライダー */
+        @keyframes scroll-gallery {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                /* gap-4 (1rem) を使用する場合、50%に0.5remを足して完全にループさせる */
+                transform: translateX(calc(-50% - 0.5rem));
+            }
+        }
+
+        .gallery-track {
+            display: flex;
+            width: max-content;
+            animation: scroll-gallery 40s linear infinite;
+        }
+
+        .gallery-track:hover {
+            animation-play-state: paused;
+        }
+
+        .gallery-track img {
+            cursor: pointer;
+        }
+
+        /* ゆっくりとしたフェードアニメーション用 */
+        .wow {
+            animation-duration: 1.5s !important;
+        }
+    </style>
+</head>
+
+<body class="antialiased overflow-x-hidden select-none" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed w-full top-0 z-50 transition-all duration-300 py-3 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <!-- ロゴ/医院名 -->
+            <a href="#" class="flex items-center z-50 h-6 md:h-8">
+                <img src="img/logo.png" alt="富沢歯科クリニック" class="h-full w-auto object-contain" />
+            </a>
+
+            <!-- PC Nav -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-bold text-theme-text">
+                <a href="#about" class="hover:text-theme-main transition">当院について</a>
+                <a href="#feature" class="hover:text-theme-main transition">特徴</a>
+                <a href="#service" class="hover:text-theme-main transition">診療案内</a>
+                <a href="#staff" class="hover:text-theme-main transition">院長紹介</a>
+                <a href="#access" class="hover:text-theme-main transition">アクセス</a>
+
+                <div class="flex items-center gap-3 ml-4">
+                    <a href="https://tomizawa-dental.happytry.fun/jump01.html" target="_blank"
+                        class="bg-line text-white px-6 py-2.5 rounded-full shadow-md transition flex items-center justify-center font-bold transform hover:-translate-y-0.5 hover:shadow-lg">
+                        LINEで予約
+                    </a>
+                </div>
+            </nav>
+
+            <!-- SP Hamburger -->
+            <button id="menu-btn" class="lg:hidden hamburger focus:outline-none z-50">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- SP Menu -->
+        <div id="mobile-menu"
+            class="fixed inset-0 h-[100dvh] bg-theme-light z-40 hidden flex-col items-center justify-start space-y-6 pt-28 pb-24 overflow-y-auto">
+            <a href="#about" class="text-xl font-bold text-theme-dark mobile-link">当院について</a>
+            <a href="#feature" class="text-xl font-bold text-theme-dark mobile-link">特徴</a>
+            <a href="#service" class="text-xl font-bold text-theme-dark mobile-link">診療案内</a>
+            <a href="#staff" class="text-xl font-bold text-theme-dark mobile-link">院長紹介</a>
+            <a href="#access" class="text-xl font-bold text-theme-dark mobile-link">アクセス</a>
+
+            <div class="mt-8 flex flex-col gap-4 w-full px-8">
+                <a href="tel:0338134063"
+                    class="bg-white text-theme-main border-2 border-theme-main font-bold py-4 rounded-full text-center shadow-sm text-lg flex justify-center items-center gap-2">
+                    📞 03-3813-4063
+                </a>
+                <a href="https://tomizawa-dental.happytry.fun/jump01.html" target="_blank"
+                    class="bg-line text-white font-bold py-4 rounded-full text-center shadow-md text-lg flex justify-center items-center gap-2">
+                    LINEで予約する
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- FV (First View) -->
+    <section
+        class="relative pt-[64px] md:pt-[72px] w-full min-h-[85vh] md:min-h-[95vh] flex items-center justify-center overflow-hidden">
+        <!-- フルワイド背景画像 (スライダー) -->
+        <div class="absolute inset-0 z-0 bg-theme-light">
+            <img src="img/fv1.png" alt="背景画像1"
+                class="absolute inset-0 w-full h-full object-cover object-center slide-img slide-1" />
+            <img src="img/fv2.png" alt="背景画像2"
+                class="absolute inset-0 w-full h-full object-cover object-center slide-img slide-2" />
+            <img src="img/fv3.png" alt="背景画像3"
+                class="absolute inset-0 w-full h-full object-cover object-center slide-img slide-3" />
+            <!-- 全体の可読性を保つためのごく薄いオーバーレイ -->
+            <div class="absolute inset-0 bg-white/30 backdrop-blur-[1px] z-10"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 relative z-10 w-full animate__animated animate__fadeInUp py-12 md:py-20">
+            <div class="flex flex-col md:flex-row">
+                <!-- テキストコンテナ (背景透明化) -->
+                <div class="w-full max-w-2xl bg-transparent p-4 md:p-8 relative">
+                    <h2
+                        class="text-2xl md:text-5xl lg:text-6xl font-black text-theme-dark leading-tight mb-6 drop-shadow-md">
+                        春日駅徒歩5分。<br>
+                        <span class="text-theme-main drop-shadow-md">家族で通える、<br
+                                class="md:hidden">やさしい歯医者さん。<br></span><br>
+                    </h2>
+
+                    <p
+                        class="bg-white/80 backdrop-blur-sm p-4 md:p-6 rounded-2xl text-theme-text text-base md:text-lg leading-relaxed font-bold mb-8 drop-shadow-sm inline-block">
+                        虫歯治療から小児歯科、予防、ホワイトニングまで。<br>
+                        文京区小石川で、お口の健康ときれいな笑顔をサポートします。<br>
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-8 px-4 bg-theme-light border-b border-theme-main/10 relative z-20">
+        <div class="max-w-3xl mx-auto flex flex-col md:flex-row gap-4 justify-center">
+            <a href="tel:0338134063"
+                class="w-full md:w-1/2 bg-white text-theme-main border-2 border-theme-main font-bold py-4 rounded-full text-center shadow-sm text-lg flex justify-center items-center gap-2 hover:bg-theme-light transition">
+                📞 03-3813-4063
+            </a>
+            <a href="https://tomizawa-dental.happytry.fun/jump01.html" target="_blank"
+                class="w-full md:w-1/2 bg-line text-white font-bold py-4 rounded-full text-center shadow-md text-lg flex justify-center items-center gap-2 hover:shadow-lg transition transform hover:-translate-y-0.5">
+                LINEで予約する
+            </a>
+        </div>
+    </section>
+
+    <!-- WORRIES (こんなお悩みありませんか) -->
+    <section class="py-24 px-4 bg-white relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-12 wow animate__fadeInUp">
+                <!-- 左画像 -->
+                <div class="w-full lg:w-[40%]">
+                    <div class="relative h-[300px] md:h-[400px]">
+                        <img src="img/fv2.png" alt="お悩み"
+                            class="img-cover rounded-full shadow-lg relative z-10 border-8 border-theme-light" />
+                    </div>
+                </div>
+
+                <!-- 右テキスト -->
+                <div class="w-full lg:w-[60%]">
+                    <h3
+                        class="text-xl md:text-3xl font-black text-theme-dark mb-8 border-b-4 border-theme-pink pb-3 inline-block">
+                        こんなお悩みありませんか？<br>
+                    </h3>
+
+                    <ul
+                        class="check-list text-theme-dark font-bold text-base md:text-lg space-y-4 bg-theme-pinkLight px-4 py-6 md:p-8 rounded-[2rem] border border-theme-pink/20">
+                        <li>虫歯や歯の痛みが気になる<br></li>
+                        <li>子どもが安心して通える歯医者を探している<br></li>
+                        <li>歯ぐきの出血や口臭が気になる<br></li>
+                        <li>定期検診やクリーニングを受けたい<br></li>
+                        <li>歯の黄ばみや色味が気になる<br></li>
+                        <li>春日駅、後楽園駅周辺で通いやすい歯医者を探している<br></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT (どんなお店か) -->
+    <section id="about" class="py-24 px-4 bg-theme-light relative overflow-hidden">
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-20 wow animate__fadeInUp">
+
+                <div class="w-full md:w-1/2 h-[350px] md:h-[450px]">
+                    <div class="relative w-full h-full">
+                        <div
+                            class="absolute inset-0 bg-theme-green rounded-[3rem] transform translate-x-4 translate-y-4 opacity-30">
+                        </div>
+                        <img src="img/about.jpg" alt="優しい歯科診療"
+                            class="img-cover rounded-[3rem] shadow-xl relative z-10" />
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2">
+                    <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">ABOUT
+                        CLINIC</span>
+                    <h2
+                        class="text-xl md:text-4xl font-black mb-8 leading-tight text-theme-dark section-title section-title-left">
+                        小石川で家族みんなが<br>通いやすい歯科医院<br>
+                    </h2>
+                    <div class="space-y-6 text-theme-text leading-relaxed text-lg font-medium">
+                        <p>
+                            富沢歯科は、東京都文京区小石川にある地域密着の歯科医院です。<br>
+                        </p>
+                        <p>
+                            一般歯科・小児歯科を中心に、予防治療、歯周病治療、ホワイトニングまで幅広く対応。<br>
+                            小さなお子様からご年配の方まで、安心して通える歯科医院を目指しています。<br>
+                        </p>
+                        <div class="bg-white p-6 rounded-3xl border-2 border-theme-main/20 mt-6 shadow-sm">
+                            <p class="font-bold text-theme-main flex items-start gap-2">
+                                <svg class="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                    </path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                                春日駅から徒歩5分、後楽園駅からも通いやすく、土曜午前も診療しています。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURE (特徴) -->
+    <section id="feature" class="py-24 px-4 bg-white relative">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-16">
+                <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">FEATURES</span>
+                <h2 class="text-2xl md:text-4xl font-black text-theme-dark section-title">富沢歯科の特徴</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 01 -->
+                <div
+                    class="bg-theme-pinkLight p-8 rounded-[2.5rem] shadow-sm border border-theme-pink/10 text-center flex flex-col items-center transform transition hover:-translate-y-2 hover:shadow-md">
+                    <div
+                        class="w-full h-48 md:h-56 bg-white rounded-3xl mb-6 shadow-sm border-4 border-theme-pink/20 overflow-hidden">
+                        <img src="img/featur1.png" alt="特徴1" class="img-cover" />
+                    </div>
+                    <div class="text-theme-pink font-en font-black text-xl mb-2">01</div>
+                    <h3 class="text-lg md:text-xl font-black text-theme-dark mb-4">家族で通いやすい<br>地域の歯医者<br></h3>
+                    <p class="text-theme-text font-medium leading-relaxed text-sm text-left">
+                        一般歯科から小児歯科まで対応しているため、お子様から大人の方まで通いやすい歯科医院です。<br>
+                        地域の皆さまのお口の健康を、長くサポートできる存在を目指しています。<br>
+                    </p>
+                </div>
+
+                <!-- 02 -->
+                <div
+                    class="bg-theme-greenLight p-8 rounded-[2.5rem] shadow-sm border border-theme-green/10 text-center flex flex-col items-center transform transition hover:-translate-y-2 hover:shadow-md">
+                    <div
+                        class="w-full h-48 md:h-56 bg-white rounded-3xl mb-6 shadow-sm border-4 border-theme-green/20 overflow-hidden">
+                        <img src="img/featur2.jpg" alt="特徴2" class="img-cover" />
+                    </div>
+                    <div class="text-theme-green font-en font-black text-xl mb-2">02</div>
+                    <h3 class="text-lg md:text-xl font-black text-theme-dark mb-4">予防から見た目のケアまで<br>相談できる<br></h3>
+                    <p class="text-theme-text font-medium leading-relaxed text-sm text-left">
+                        虫歯や歯周病の治療だけでなく、定期検診やクリーニング、ホワイトニングにも対応。<br>
+                        健康な歯を守りながら、清潔感のある口元づくりもサポートします。<br>
+                    </p>
+                </div>
+
+                <!-- 03 -->
+                <div
+                    class="bg-theme-blueLight p-8 rounded-[2.5rem] shadow-sm border border-theme-blue/10 text-center flex flex-col items-center transform transition hover:-translate-y-2 hover:shadow-md">
+                    <div
+                        class="w-full h-48 md:h-56 bg-white rounded-3xl mb-6 shadow-sm border-4 border-theme-blue/20 overflow-hidden">
+                        <img src="img/featur3.jpg" alt="特徴3" class="img-cover" />
+                    </div>
+                    <div class="text-theme-blue font-en font-black text-xl mb-2">03</div>
+                    <h3 class="text-lg md:text-xl font-black text-theme-dark mb-4">通いやすさと<br>丁寧な対応を大切に<br></h3>
+                    <p class="text-theme-text font-medium leading-relaxed text-sm text-left">
+                        春日駅から徒歩5分、土曜午前も診療しているため、平日忙しい方も通いやすい環境です。<br>
+                        清潔で落ち着いた院内で、スタッフが笑顔で丁寧に対応いたします。<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE (診療案内) -->
+    <section id="service" class="py-24 px-4 bg-white relative">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-16">
+                <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">SERVICES</span>
+                <h2 class="text-2xl md:text-4xl font-black text-theme-dark section-title">診療案内</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- 一般歯科 -->
+                <div
+                    class="flex flex-col sm:flex-row gap-6 p-6 rounded-3xl border border-gray-100 hover:shadow-lg transition bg-white group">
+                    <div
+                        class="w-full sm:w-32 md:w-40 h-48 sm:h-32 md:h-40 flex-shrink-0 rounded-2xl overflow-hidden shadow-sm">
+                        <img src="img/service1.png" alt="一般歯科"
+                            class="img-cover group-hover:scale-110 transition duration-500" />
+                    </div>
+                    <div>
+                        <h3 class="text-lg md:text-xl font-black text-theme-main mb-3">一般歯科<br></h3>
+                        <p class="text-theme-text text-sm font-medium leading-relaxed">
+                            虫歯や歯の痛み、詰め物・被せ物の不具合など、日常的なお口のトラブルに対応しています。<br>
+                            患者様のお悩みを伺いながら、分かりやすい説明と丁寧な診療を心がけています。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 小児歯科 -->
+                <div
+                    class="flex flex-col sm:flex-row gap-6 p-6 rounded-3xl border border-gray-100 hover:shadow-lg transition bg-white group">
+                    <div
+                        class="w-full sm:w-32 md:w-40 h-48 sm:h-32 md:h-40 flex-shrink-0 rounded-2xl overflow-hidden shadow-sm">
+                        <img src="img/service2.png" alt="小児歯科"
+                            class="img-cover group-hover:scale-110 transition duration-500" />
+                    </div>
+                    <div>
+                        <h3 class="text-lg md:text-xl font-black text-theme-pink mb-3">小児歯科<br></h3>
+                        <p class="text-theme-text text-sm font-medium leading-relaxed">
+                            お子様が歯医者に慣れることを大切にしながら、虫歯予防やお口の健康管理をサポートします。<br>
+                            怖がらずに通えるよう、やさしい声かけと落ち着いた対応を大切にしています。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 予防治療 -->
+                <div
+                    class="flex flex-col sm:flex-row gap-6 p-6 rounded-3xl border border-gray-100 hover:shadow-lg transition bg-white group">
+                    <div
+                        class="w-full sm:w-32 md:w-40 h-48 sm:h-32 md:h-40 flex-shrink-0 rounded-2xl overflow-hidden shadow-sm">
+                        <img src="img/service3.png" alt="予防治療"
+                            class="img-cover group-hover:scale-110 transition duration-500" />
+                    </div>
+                    <div>
+                        <h3 class="text-lg md:text-xl font-black text-theme-green mb-3">予防治療<br></h3>
+                        <p class="text-theme-text text-sm font-medium leading-relaxed">
+                            虫歯や歯周病を防ぐためには、定期的な検診やクリーニングが大切です。<br>
+                            お口の状態を確認しながら、健康な歯を長く保つためのケアをご案内します。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 歯周病治療 -->
+                <div
+                    class="flex flex-col sm:flex-row gap-6 p-6 rounded-3xl border border-gray-100 hover:shadow-lg transition bg-white group">
+                    <div
+                        class="w-full sm:w-32 md:w-40 h-48 sm:h-32 md:h-40 flex-shrink-0 rounded-2xl overflow-hidden shadow-sm">
+                        <img src="img/service4.png" alt="歯周病治療"
+                            class="img-cover group-hover:scale-110 transition duration-500" />
+                    </div>
+                    <div>
+                        <h3 class="text-lg md:text-xl font-black text-theme-blue mb-3">歯周病治療<br></h3>
+                        <p class="text-theme-text text-sm font-medium leading-relaxed">
+                            歯ぐきの出血、口臭、歯のぐらつきなどが気になる方はご相談ください。<br>
+                            お口の状態に合わせて、必要な処置やご自宅でのケア方法を分かりやすくお伝えします。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ホワイトニング補足 -->
+            <div class="bg-gray-50 p-6 rounded-3xl text-center mb-10 border border-gray-100">
+                <p class="font-bold text-theme-dark mb-2">※ホワイトニング。<br></p>
+                <p class="text-sm text-theme-text">歯の色味が気になる方、笑顔の印象を明るくしたい方に向けて、
+                    ホワイトニングのご相談にも対応しています。<br>
+                    自然で清潔感のある口元を目指したい方は、お気軽にご相談ください。<br></p>
+            </div>
+
+            <div class="text-center">
+                <a href="https://tomizawa-dental.happytry.fun/jump02.html" target="_blank"
+                    class="inline-flex items-center justify-center gap-2 bg-white border-2 border-theme-main text-theme-main font-bold text-lg px-10 py-4 rounded-full shadow-sm transition hover:bg-theme-main hover:text-white">
+                    診療案内をさらに詳しく見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECOMMEND (一番オススメ) -->
+    <section class="py-24 px-4 bg-theme-main/5 relative overflow-hidden border-y border-theme-main/10">
+        <div class="absolute right-0 bottom-0 w-64 h-64 bg-theme-main/10 rounded-full blur-3xl"></div>
+        <div class="max-w-5xl mx-auto wow animate__fadeInUp relative z-10">
+
+            <div class="text-center mb-12">
+                <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">RECOMMEND</span>
+                <h2 class="text-2xl md:text-4xl font-black text-theme-dark section-title">おすすめメニュー</h2>
+            </div>
+
+            <div
+                class="bg-white rounded-[3rem] shadow-xl border border-gray-100 overflow-hidden flex flex-col md:flex-row">
+                <div class="w-full md:w-1/2 h-[300px] md:h-auto relative">
+                    <img src="img/recommend.png" alt="ホワイトニング" class="img-cover" />
+                    <div
+                        class="absolute top-4 left-4 bg-theme-pink text-white font-black px-4 py-2 rounded-full text-sm shadow-md">
+                        人気のケア
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
+                    <h3 class="text-2xl md:text-3xl font-black text-theme-main mb-2">ホワイトニング<br></h3>
+                    <p class="text-lg font-bold text-theme-dark mb-6 border-b border-gray-200 pb-4">歯の色味が気になる方へ<br></p>
+
+                    <p class="text-theme-text font-medium leading-relaxed mb-6">
+                        特許成分である炭酸水素塩を配合した薬剤を使用し、自然で清潔感のある白い歯を目指します。<br>
+                        薬剤の効果を高める光照射器は、薬事認証ClassⅡを取得した機器を使用しています。<br>
+                    </p>
+
+                    <div class="bg-theme-light p-6 rounded-2xl border border-theme-main/20 text-center mt-auto">
+                        <p class="text-sm font-bold text-theme-text mb-1">ホワイトニング 1回</p>
+                        <p class="text-3xl md:text-4xl font-black text-theme-dark">15,000<span
+                                class="text-base md:text-lg font-normal">円</span>
+                        </p>
+                        <p class="text-xs text-theme-text mt-1">(税込 16,500円)</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Other Menu / Message -->
+    <section id="staff" class="py-24 px-4 bg-white relative border-t border-theme-main/10">
+        <div class="max-w-6xl mx-auto">
+
+            <!-- Other Menu / Message -->
+            <div
+                class="bg-theme-main/5 rounded-[3rem] px-5 py-8 md:p-12 shadow-sm border border-gray-100 mb-20 wow animate__fadeInUp">
+                <div class="text-center mb-8">
+                    <h2
+                        class="text-xl md:text-3xl font-black text-theme-dark text-center inline-block border-b-4 border-theme-main pb-2">
+                        お口のお悩みはお気軽にご相談ください<br>
+                    </h2>
+                </div>
+                <div class="max-w-3xl mx-auto text-theme-text font-medium text-left leading-relaxed space-y-4">
+                    <p>
+                        虫歯や歯の痛み、歯ぐきのお悩み、お子様の歯のこと、予防ケアなど、お口に関するお悩みは人それぞれです。<br>
+                    </p>
+                    <p>
+                        富沢歯科では、患者様のお口の状態を確認しながら、必要な治療やケアについて分かりやすくご案内いたします。<br>
+                    </p>
+                    <div
+                        class="bg-theme-light px-4 py-6 md:p-6 rounded-2xl mt-6 text-left md:text-center text-theme-dark font-bold">
+                        「この症状は相談していいのかな」<br>
+                        「まずは診てもらいたい」<br>
+                        そんな小さなお悩みも、ぜひお気軽にお問い合わせください。<br>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY (院内ギャラリー) -->
+    <section id="gallery" class="py-24 bg-theme-main/5 relative overflow-hidden border-t border-b border-theme-main/10">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp px-4">
+            <div class="text-center mb-16">
+                <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">GALLERY</span>
+                <h2 class="text-2xl md:text-4xl font-black text-theme-dark section-title">院内ギャラリー</h2>
+            </div>
+        </div>
+
+        <div class="w-full relative wow animate__fadeIn">
+            <div class="gallery-track gap-4 px-2">
+                <!-- 1周目 -->
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery1.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery2.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery3.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery4.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery5.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery6.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery7.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery8.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery9.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery10.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+
+                <!-- 2周目 (無限ループ用) -->
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery1.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery2.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery3.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery4.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery5.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery6.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery7.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery8.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery9.png" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+                <div
+                    class="w-[220px] md:w-[300px] flex-shrink-0 rounded-2xl overflow-hidden shadow-sm aspect-square bg-white">
+                    <img src="img/gallery10.jpg" alt="院内風景"
+                        class="w-full h-full object-cover transition transform hover:scale-110 duration-500" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-4 bg-gray-50 relative">
+        <div class="max-w-6xl mx-auto">
+            <!-- Staff -->
+            <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-16 wow animate__fadeInUp">
+                <!-- 写真プレースホルダー -->
+                <div class="w-full md:w-2/5 h-[400px]">
+                    <div
+                        class="w-full h-full bg-gray-200 rounded-[3rem] overflow-hidden shadow-lg border-8 border-white relative flex items-center justify-center">
+                        <!-- 実際の院長写真の代わりに歯科医イメージ -->
+                        <img src="img/message.png" alt="歯科医師" class="img-cover opacity-90" />
+                        <div
+                            class="absolute bottom-4 right-4 bg-white px-4 py-2 rounded-full shadow-md font-bold text-theme-main text-sm">
+                            院長 富澤 一浩
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-3/5">
+                    <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">GREETING</span>
+                    <h2 class="text-xl md:text-3xl font-black text-theme-dark mb-6 leading-tight">
+                        健康な歯と、<br>明るい笑顔を守るために。<br>
+                    </h2>
+
+                    <div class="space-y-5 text-theme-text leading-relaxed font-medium mb-8">
+                        <p>
+                            お口のお悩みは、虫歯や歯ぐきのことだけではありません。<br>
+                            歯の色味や見た目、予防のことなど、気になる内容は人それぞれです。<br>
+                        </p>
+                        <p>
+                            富沢歯科では、患者様のお話をしっかり伺いながら、分かりやすい説明と丁寧な診療を大切にしています。<br>
+                        </p>
+                        <p
+                            class="font-bold text-theme-dark bg-white p-4 rounded-xl border-l-4 border-theme-main shadow-sm">
+                            「これくらいで相談していいのかな」<br>
+                            そんな小さなお悩みも、まずはお気軽にご相談ください。<br>
+                        </p>
+                    </div>
+
+                    <div class="border-t border-gray-200 pt-6">
+                        <p class="text-sm text-theme-text mb-1">富沢歯科クリニック 院長</p>
+                        <p class="text-2xl font-black text-theme-dark tracking-widest">富澤 一浩</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & ACCESS (店舗情報・アクセス) -->
+    <section id="access" class="py-24 px-4 bg-theme-light border-t border-theme-main/10">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-12">
+                <span class="font-en text-theme-main font-black tracking-widest mb-2 block text-sm">ACCESS</span>
+                <h2 class="text-2xl md:text-3xl font-black text-theme-dark section-title">医院情報・アクセス</h2>
+            </div>
+
+            <div
+                class="flex flex-col lg:flex-row gap-8 bg-white rounded-[3rem] shadow-md border border-white overflow-hidden p-2">
+                <!-- Info -->
+                <div class="w-full lg:w-1/2 p-6 md:p-10 flex flex-col justify-between">
+                    <div>
+                        <div class="mb-6 flex items-center h-6 md:h-8">
+                            <img src="img/logo.png" alt="富沢歯科クリニック" class="h-full w-auto object-contain" />
+                        </div>
+
+                        <table
+                            class="w-full text-left text-sm md:text-base border-collapse text-theme-text font-medium mb-6">
+                            <tbody>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-theme-main w-24 align-top font-bold">住所</th>
+                                    <td class="py-4 leading-relaxed">
+                                        〒112-0002<br>
+                                        東京都文京区小石川１丁目１３−１１ 岩井ビル3階
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-theme-main align-top font-bold">電話番号</th>
+                                    <td class="py-4">
+                                        <a href="tel:0338134063"
+                                            class="font-black hover:text-theme-main transition text-xl tracking-wider text-theme-dark">03-3813-4063</a>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-theme-main align-top font-bold">診療時間</th>
+                                    <td class="py-4 leading-relaxed text-sm">
+                                        9:30～12:30 / 14:30～18:00<br>
+                                        <span class="text-theme-pink font-bold text-xs">※土曜は午前のみ診療</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th class="py-4 text-theme-main align-top font-bold">休診日</th>
+                                    <td class="py-4 font-bold text-theme-dark">日曜・祝日</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                        <a href="https://tomizawa-dental.happytry.fun/jump01.html" target="_blank"
+                            class="bg-line text-white font-bold text-center py-4 rounded-full shadow-md hover:shadow-lg transition flex justify-center items-center gap-2 transform hover:-translate-y-1">
+                            LINEで診療予約する
+                        </a>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="tel:0338134063"
+                                class="bg-white border-2 border-theme-main text-theme-main font-bold text-center py-3 rounded-full hover:bg-theme-light transition shadow-sm text-sm">
+                                電話をかける
+                            </a>
+                            <a href="https://tomizawa-dental.happytry.fun/jump03.html" target="_blank"
+                                class="bg-gray-100 border border-gray-200 text-theme-dark font-bold text-center py-3 rounded-full hover:bg-gray-200 transition shadow-sm text-sm">
+                                公式ホームページ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Map -->
+                <div class="w-full lg:w-1/2 h-[350px] lg:h-auto rounded-[2.5rem] overflow-hidden bg-gray-200">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.5413762089183!2d139.75213!3d35.712902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c4b557e7813%3A0xbb71bab621b7be2d!2z5a-M5rKi5q2v56eR44Kv44Oq44OL44OD44Kv!5e0!3m2!1sja!2sjp!4v1782879558347!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-theme-main text-white text-center py-12">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col items-center">
+            <div class="h-8 md:h-10 mb-4 bg-white px-4 py-2 rounded-xl inline-flex justify-center items-center">
+                <img src="img/logo.png" alt="富沢歯科クリニック" class="h-full w-auto object-contain" />
+            </div>
+            <p class="text-sm font-en opacity-80">&copy; Tomizawa Dental Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Floating CTA (SP Only) -->
+    <div
+        class="lg:hidden fixed bottom-0 w-full z-50 flex gap-2 shadow-[0_-10px_20px_-10px_rgba(0,0,0,0.15)] bg-white p-2 border-t border-gray-100">
+        <a href="tel:0338134063"
+            class="w-1/2 bg-white border-2 border-theme-main text-theme-main text-center font-bold py-2.5 text-sm flex items-center justify-center gap-1 rounded-full shadow-sm transition hover:bg-theme-light">
+            <span class="text-base">📞</span>
+            <span>電話予約</span>
+        </a>
+        <a href="https://tomizawa-dental.happytry.fun/jump01.html" target="_blank"
+            class="w-1/2 bg-line text-white text-center font-bold py-2.5 text-sm flex items-center justify-center gap-1 rounded-full shadow-sm">
+            <span class="text-base">💬</span>
+            <span>LINE予約</span>
+        </a>
+    </div>
+
+    <!-- Go To Top Button -->
+    <button id="go-top"
+        class="fixed bottom-24 right-4 lg:bottom-12 lg:right-12 w-14 h-14 bg-theme-main/90 backdrop-blur-sm text-white rounded-full shadow-xl border-2 border-white flex items-center justify-center z-40 transition-all duration-300 opacity-0 translate-y-10 pointer-events-none hover:bg-theme-dark hover:scale-105">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+
+    <!-- Image Modal -->
+    <div id="image-modal"
+        class="fixed inset-0 z-[100] hidden bg-black/90 flex justify-center items-center opacity-0 transition-opacity duration-300">
+        <button id="close-modal"
+            class="absolute top-4 right-4 text-white text-4xl font-bold cursor-pointer hover:text-gray-300 transition z-50">&times;</button>
+        <img id="modal-img" src="" alt="拡大画像"
+            class="max-w-[90%] max-h-[90%] object-contain rounded-xl shadow-2xl transform scale-95 transition-transform duration-300" />
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script>
+        // WOW.js Initialization
+        new WOW().init();
+
+        // Hamburger Menu Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            menuBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+            if (mobileMenu.classList.contains('flex')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 20) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+
+        // Go To Top Logic
+        const goTopBtn = document.getElementById('go-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                goTopBtn.classList.remove('opacity-0', 'translate-y-10', 'pointer-events-none');
+                goTopBtn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                goTopBtn.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
+                goTopBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        });
+
+        goTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Image Modal Logic
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-img');
+        const closeBtn = document.getElementById('close-modal');
+        const galleryImages = document.querySelectorAll('.gallery-track img');
+
+        function openModal(src) {
+            modalImg.src = src;
+            modal.classList.remove('hidden');
+            // setTimeout to allow display:flex to apply before animating opacity
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalImg.classList.remove('scale-95');
+                modalImg.classList.add('scale-100');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modalImg.classList.remove('scale-100');
+            modalImg.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modalImg.src = '';
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        galleryImages.forEach(img => {
+            img.addEventListener('click', (e) => {
+                openModal(e.target.src);
+            });
+        });
+
+        closeBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+
+</html>

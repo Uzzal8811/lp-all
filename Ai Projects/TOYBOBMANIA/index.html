@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOYBOBMANIA | 大阪府枚方市の猫カフェ・トイボブ・猫販売</title>
+    <meta name="description" content="大阪府枚方市くずはの猫カフェTOYBOBMANIA。世界一小さい猫トイボブに会える、ほっこり癒やしの空間です。ブリーダー活動も行っています。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/Favicon.png" sizes="any">
+    <link rel="icon" href="https://toybobmania.happytry.website/img/Favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://toybobmania.happytry.website/img/Favicon.png">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="TOYBOBMANIA">
+    <meta property="og:title" content="TOYBOBMANIA | 大阪府枚方市の猫カフェ・トイボブ・猫販売">
+    <meta property="og:description" content="大阪府枚方市くずはの猫カフェTOYBOBMANIA。世界一小さい猫トイボブに会える、ほっこり癒やしの空間です。ブリーダー活動も行っています。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://toybobmania.com/">
+    <meta property="og:image" content="https://toybobmania.happytry.website/img/Eye.png">
+    <meta property="og:locale" content="ja_JP">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TOYBOBMANIA | 大阪府枚方市の猫カフェ・トイボブ・猫販売">
+    <meta name="twitter:description" content="大阪府枚方市くずはの猫カフェTOYBOBMANIA。世界一小さい猫トイボブに会える、ほっこり癒やしの空間です。">
+    <meta name="twitter:image" content="img/ogp-eyecatch.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#F4A261', // ほっこり系オレンジ
+                            white: '#FFFFFF',
+                            beige: '#FAF7F2', // 背景用ニュアンスカラー
+                            text: '#4A4A4A',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                        serif: ['Noto Serif JP', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- GLightbox (Lightbox) CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-brand-white text-brand-text font-sans antialiased">
+
+    <!-- Header -->
+    <header
+        class="main-header fixed top-0 left-0 w-full z-50 border-b border-brand-orange/10 h-20 transition-all duration-300 overflow-visible">
+        <div class="container mx-auto px-4 h-full flex items-center justify-between">
+            <h1 class="flex items-center">
+                <a href="#" class="logo-container">
+                    <div class="logo-text-group">
+                        <span class="logo-brand-name">TOYBOBMANIA</span>
+                        <span class="logo-brand-sub">CAT CAFE & BREEDER</span>
+                    </div>
+                </a>
+            </h1>
+
+            <!-- PC Nav -->
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8 text-sm font-medium tracking-widest">
+                    <li><a href="#about" class="hover:text-brand-orange transition">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-brand-orange transition">SERVICE</a></li>
+                    <li><a href="#menu" class="hover:text-brand-orange transition">MENU</a></li>
+                    <li><a href="#gallery" class="hover:text-brand-orange transition">GALLERY</a></li>
+                    <li><a href="#access" class="hover:text-brand-orange transition">ACCESS</a></li>
+                </ul>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="tel:05054487103"
+                    class="bg-brand-orange text-white px-6 py-2.5 rounded-[5px] text-sm font-bold hover:opacity-90 transition shadow-lg shadow-brand-orange/20">
+                    ご予約・お問い合わせ
+                </a>
+            </div>
+
+            <!-- Hamburger Button (SP) -->
+            <button id="js-hamburger"
+                class="md:hidden flex-shrink-0 relative w-12 h-12 flex flex-col justify-center items-center focus:outline-none z-[80] bg-white shadow-lg rounded-full border border-brand-orange/10 transform transition-transform active:scale-95">
+                <div class="hamburger-lines w-6 h-4 flex flex-col justify-between relative">
+                    <span
+                        class="block w-full h-0.5 bg-brand-orange rounded-full transition-all duration-300 origin-center"></span>
+                    <span class="block w-full h-0.5 bg-brand-orange rounded-full transition-all duration-300"></span>
+                    <span
+                        class="block w-full h-0.5 bg-brand-orange rounded-full transition-all duration-300 origin-center"></span>
+                </div>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Menu Overlay -->
+    <div id="js-sp-menu"
+        class="fixed inset-0 z-[100] flex flex-col items-center justify-center translate-x-full transition-transform duration-500 overflow-y-auto py-20 pointer-events-none"
+        style="background-color: #F4A261;">
+
+        <!-- Close Button -->
+        <button id="js-sp-close"
+            class="absolute top-6 right-6 z-[110] w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white hover:bg-white/30 transition pointer-events-auto">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <!-- Decorative Background Element -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none overflow-hidden">
+            <svg class="absolute -top-10 -left-10 w-64 h-64 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M12,2L9,5H7L4,2L2,4L5,7V11C5,13.2 6.8,15 9,15H15C17.2,15 19,13.2 19,11V7L22,4L20,2L17,5H15L12,2M12,4C13.1,4 14,4.9 14,6V9H10V6C10,4.9 10.9,4 12,4Z" />
+            </svg>
+            <svg class="absolute -bottom-20 -right-20 w-80 h-80 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M12,2L9,5H7L4,2L2,4L5,7V11C5,13.2 6.8,15 9,15H15C17.2,15 19,13.2 19,11V7L22,4L20,2L17,5H15L12,2M12,4C13.1,4 14,4.9 14,6V9H10V6C10,4.9 10.9,4 12,4Z" />
+            </svg>
+        </div>
+
+        <nav class="relative z-10 w-full px-8">
+            <ul class="flex flex-col items-center space-y-6 text-white text-2xl font-serif tracking-widest">
+                <li class="w-full text-center border-b border-white/20 pb-4"><a href="#about"
+                        class="js-sp-link block hover:scale-110 transition">ABOUT</a></li>
+                <li class="w-full text-center border-b border-white/20 pb-4"><a href="#service"
+                        class="js-sp-link block hover:scale-110 transition">SERVICE</a></li>
+                <li class="w-full text-center border-b border-white/20 pb-4"><a href="#menu"
+                        class="js-sp-link block hover:scale-110 transition">MENU</a></li>
+                <li class="w-full text-center border-b border-white/20 pb-4"><a href="#gallery"
+                        class="js-sp-link block hover:scale-110 transition">GALLERY</a></li>
+                <li class="w-full text-center border-b border-white/20 pb-4"><a href="#access"
+                        class="js-sp-link block hover:scale-110 transition">ACCESS</a></li>
+            </ul>
+        </nav>
+        <div class="mt-16 relative z-10 flex flex-col items-center gap-4">
+            <a href="tel:05054487103"
+                class="bg-white text-brand-orange px-10 py-4 rounded-full font-bold shadow-2xl flex items-center gap-3 active:scale-95 transition">
+                <i class="fa-solid fa-phone"></i> 050-5448-7103
+            </a>
+        </div>
+    </div>
+
+    <main>
+        <!-- FV (First View) -->
+        <section id="fv" class="relative w-full overflow-hidden">
+            <div class="swiper fv-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Slide 01 -->
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv01.png">
+                            <img src="img/pcfv01.png" alt="TOYBOBMANIA FV 1" class="w-full h-auto vertical-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 02 -->
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv02.png">
+                            <img src="img/pcfv02.png" alt="TOYBOBMANIA FV 2" class="w-full h-auto vertical-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 03 -->
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv03.png">
+                            <img src="img/pcfv03.png" alt="TOYBOBMANIA FV 3" class="w-full h-auto vertical-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+            <div class="scroll-down">
+                <span class="text-white text-xs tracking-[0.3em] font-light">SCROLL</span>
+            </div>
+        </section>
+
+        <!-- CTA Floating (SP Only Logic later) -->
+        <section class="cta-section">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12">
+                <a href="http://instagram.com/toybobmania" target="_blank" class="btn-cta-insta">
+                    Instagram
+                </a>
+                <a href="tel:05054487103" class="btn-cta-tel">
+                    <span class="tel-label"><i class="fa-solid fa-phone"></i></span>
+                    050-5448-7103
+                </a>
+            </div>
+        </section>
+
+        <!-- TV (Third View) -->
+        <section id="tv" class="section-margin">
+            <!-- Section Title -->
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Recommend</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">おすすめ</h2>
+            </header>
+
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20">
+                    <div class="w-full md:w-1/2 relative">
+                        <div class="relative z-10 rounded-2xl overflow-hidden border-4 border-brand-orange shadow-2xl">
+                            <img src="img/tv_main.jpg" alt="Recommend"
+                                class="w-full h-auto object-cover hover:scale-105 transition duration-500">
+                        </div>
+                        <!-- Decorative background element -->
+                        <div class="absolute -bottom-4 -left-4 w-full h-full bg-brand-orange/20 rounded-2xl z-0"></div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-2xl md:text-3xl font-serif font-bold mb-8 leading-snug">こんな方におすすめ</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="text-brand-orange mr-3">●</span>
+                                <p>猫を飼いたい方</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-brand-orange mr-3">●</span>
+                                <p>猫種ごとの特徴を深く知りたい</p>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-brand-orange mr-3">●</span>
+                                <p>猫の気持ちを理解したい</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About (Broken Grid) -->
+        <section id="about" class="section-margin bg-brand-beige">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">About</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">TOYBOBMANIAについて</h2>
+            </header>
+
+            <div class="container mx-auto px-4 relative">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div
+                        class="w-full md:w-[55%] z-20 bg-white/90 p-8 md:p-12 md:-mr-10 rounded-2xl shadow-xl border-l-8 border-brand-orange">
+                        <h3 class="text-xl md:text-2xl font-serif font-bold mb-6 text-brand-orange">猫カフェ TOYBOBMANIA
+                        </h3>
+                        <p class="mb-4">大阪府枚方市くずはで猫カフェを運営しているTOYBOBMANIAです。</p>
+                        <p>猫と触れ合って癒されたい方はもちろん、ブリーダーとしても活動しているため、猫を家族に迎えたいとお考えの方にもお越しいただける場所です。</p>
+                    </div>
+                    <div class="w-full md:w-[50%] mt-8 md:mt-0 relative group">
+                        <div class="relative z-10 rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
+                            <img src="img/about_main.jpg" alt="About Shop"
+                                class="w-full h-auto object-cover hover:scale-105 transition duration-500">
+                        </div>
+                        <!-- Decorative background element -->
+                        <div
+                            class="absolute -top-4 -right-4 w-full h-full bg-white/10 rounded-2xl z-0 group-hover:bg-white/20 transition duration-500">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service -->
+        <section id="service" class="section-margin">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Service</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">当店のサービス</h2>
+            </header>
+
+            <div class="container mx-auto px-4 space-y-20 md:space-y-32">
+                <!-- Service 1 -->
+                <div class="service-item flex flex-col md:flex-row items-stretch">
+                    <div class="service-img-wrapper w-full md:w-[50%]">
+                        <img src="img/service_01.jpg" alt="Service 1"
+                            class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="service-content w-full md:w-[50%]">
+                        <h3 class="text-xl md:text-2xl font-serif font-bold mb-6 border-b border-brand-orange/30 pb-4">
+                            人懐こいキャスト</h3>
+                        <p class="leading-loose text-brand-text/90">
+                            キャスト（猫）はみな人懐こく、元気に遊んでくれます。<br>トイボブ、ラグドール、ブリティッシュロングヘアー、ベンガルなど様々な猫種がキャストとして在籍しています。</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-item service-item-reverse flex flex-col md:flex-row-reverse items-stretch">
+                    <div class="service-img-wrapper w-full md:w-[50%]">
+                        <img src="img/service_02.jpg" alt="Service 2"
+                            class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="service-content w-full md:w-[50%]">
+                        <h3 class="text-xl md:text-2xl font-serif font-bold mb-6 border-b border-brand-orange/30 pb-4">
+                            トイボブに会える</h3>
+                        <p class="leading-loose text-brand-text/90">
+                            珍しい世界一小さい猫、トイボブに会うことができます。<br>当カフェのトイボブは人懐こく癒されること間違いなし。<br>本国ロシアではセラピーキャットとしても活躍しています。</p>
+                    </div>
+                </div>
+
+                <!-- Promo -->
+                <div
+                    class="service-promo-card bg-white/90 backdrop-blur-sm p-8 md:p-12 border-t-8 border-brand-orange shadow-xl rounded-xl">
+                    <h3 class="text-lg md:text-2xl font-serif font-bold mb-6 text-brand-orange text-center">長時間利用特典
+                    </h3>
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <p class="text-lg md:text-xl font-medium text-center md:text-left flex-1">
+                            1時間以上のご利用で猫アイスの<br class="block md:hidden">引き換え券（人数分）を<br
+                                class="block md:hidden">プレゼントいたします。</p>
+                        <ul
+                            class="text-sm space-y-2 opacity-80 border-t md:border-t-0 md:border-l border-brand-orange/20 pt-6 md:pt-0 md:pl-8">
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 bg-brand-orange rounded-full"></span>次回入店時より利用可能</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 bg-brand-orange rounded-full"></span>有効期限あり</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 bg-brand-orange rounded-full"></span>アイス引換or200円引きとして利用可</li>
+                            <li class="flex items-center gap-2"><span
+                                    class="w-1.5 h-1.5 bg-brand-orange rounded-full"></span>アイスは品切れの場合がございます</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Middle -->
+        <section class="cta-section">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12">
+                <a href="http://instagram.com/toybobmania" target="_blank" class="btn-cta-insta">
+                    Instagram
+                </a>
+                <a href="tel:05054487103" class="btn-cta-tel">
+                    <span class="tel-label"><i class="fa-solid fa-phone"></i></span>
+                    050-5448-7103
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend (Parallax) -->
+        <section id="menu-rec" class="relative section-margin">
+            <div class="parallax-bg absolute inset-0 z-0 bg-fixed bg-cover bg-center"
+                style="background-image: url('img/ServiceBg.png');">
+                <div class="absolute inset-0 bg-black/40"></div>
+            </div>
+
+            <div class="container mx-auto px-4 relative z-10">
+                <header class="section-header">
+                    <div class="en-bg-container">
+                        <span class="en-bg">Menu</span>
+                        <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                            <path
+                                d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                        </svg>
+                    </div>
+                    <h2 class="jp-text" style="color: #fff;">おすすめメニュー</h2>
+                </header>
+
+                <div class="flex flex-col md:flex-row items-center gap-10 bg-white/75 p-8 md:p-12 shadow-2xl">
+                    <div class="w-full md:w-[40%] relative">
+                        <div class="relative z-10 rounded-2xl overflow-hidden border-4 border-brand-orange shadow-2xl">
+                            <img src="img/menu_rec_img.jpg" alt="Mote Mote Ice"
+                                class="w-full h-auto object-cover hover:scale-105 transition duration-500">
+                        </div>
+                        <!-- Decorative background element -->
+                        <div class="absolute -bottom-4 -left-4 w-full h-full bg-brand-orange/20 rounded-2xl z-0"></div>
+                    </div>
+                    <div class="w-full md:w-[60%] space-y-8">
+                        <div class="border-b border-brand-orange/20 pb-4">
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h4 class="text-lg md:text-xl font-bold">猫の親密度があがる<br class="block md:hidden">モッテモテアイス
+                                </h4>
+                                <span class="text-xl font-serif text-brand-orange">400円</span>
+                            </div>
+                            <p class="text-sm opacity-80">猫ちゃんたちが大好きなひんやりおやつ。魔法のように猫が集まります。</p>
+                        </div>
+                        <div class="border-b border-brand-orange/20 pb-4">
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h4 class="text-lg md:text-xl font-bold">猫を夢中にさせる<br class="block md:hidden">ケアピューレ（3本）
+                                </h4>
+                                <span class="text-xl font-serif text-brand-orange">400円</span>
+                            </div>
+                            <p class="text-sm opacity-80">夢中になって食べてくれる一番人気のおやつセットです。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price -->
+        <section id="menu" class="section-margin">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Menu</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">料金紹介</h2>
+            </header>
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-stretch gap-10">
+                    <div class="w-full md:w-[45%]">
+                        <img src="img/priceimg.png" alt="Price" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full md:w-[55%] flex flex-col justify-center text-center">
+                        <h3 class="text-2xl md:text-3xl font-serif font-bold mb-10 text-brand-orange tracking-widest">
+                            PRICE LIST</h3>
+
+                        <div class="grid grid-cols-2 gap-8 mb-12">
+                            <div class="bg-brand-beige p-6">
+                                <h4 class="font-bold mb-4 border-b border-brand-orange pb-2">平日</h4>
+                                <ul class="space-y-2 text-sm">
+                                    <li>初回30分 800円</li>
+                                    <li>(フリードリンク付き)</li>
+                                    <li class="pt-4 border-t border-dotted border-brand-orange">以降10分ごとに 200円</li>
+                                    <li>2時間で追加料金ストップ</li>
+                                </ul>
+                            </div>
+                            <div class="bg-brand-orange/10 p-6">
+                                <h4 class="font-bold mb-4 border-b border-brand-orange pb-2">土日祝</h4>
+                                <ul class="space-y-2 text-sm">
+                                    <li>初回30分 1000円</li>
+                                    <li>(フリードリンク付き)</li>
+                                    <li class="pt-4 border-t border-dotted border-brand-orange">以降10分ごとに 250円</li>
+                                    <li>2時間で追加料金ストップ</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-center border-collapse">
+                                <thead>
+                                    <tr class="bg-brand-orange text-white">
+                                        <th class="py-2 px-4 border">時間</th>
+                                        <th class="py-2 px-4 border">平日</th>
+                                        <th class="py-2 px-4 border">土日祝</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="hover:bg-brand-beige transition">
+                                        <td class="py-3 px-4 border">30分</td>
+                                        <td class="py-3 px-4 border font-serif">800円</td>
+                                        <td class="py-3 px-4 border font-serif">1000円</td>
+                                    </tr>
+                                    <tr class="hover:bg-brand-beige transition">
+                                        <td class="py-3 px-4 border">1時間</td>
+                                        <td class="py-3 px-4 border font-serif">1400円</td>
+                                        <td class="py-3 px-4 border font-serif">1750円</td>
+                                    </tr>
+                                    <tr class="hover:bg-brand-beige transition">
+                                        <td class="py-3 px-4 border">1時間30分</td>
+                                        <td class="py-3 px-4 border font-serif">2000円</td>
+                                        <td class="py-3 px-4 border font-serif">2500円</td>
+                                    </tr>
+                                    <tr class="hover:bg-brand-beige transition">
+                                        <td class="py-3 px-4 border">2時間</td>
+                                        <td class="py-3 px-4 border font-serif">2600円</td>
+                                        <td class="py-3 px-4 border font-serif">3250円</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="mt-12 text-left bg-gray-50 p-6 border-l-2 border-gray-300">
+                            <h4 class="font-bold mb-4 text-brand-orange">■ システム</h4>
+                            <p class="text-sm leading-relaxed">
+                                ・当店は「FreeWi-fi」「フリードリンク」「持ち込みフリー」「無料駐車場あり」です。猫のいる空間でご自由にお過ごしください。※猫の食べ物やおもちゃは持ち込み不可<br>
+                                ・料金システムは時間制の後払いです。（入店時にタイムカードを発券いたします）
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notice / Rules -->
+        <section id="notice" class="section-margin bg-gradient-to-br from-brand-beige to-white">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Notice</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">注意事項</h2>
+            </header>
+
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto">
+                    <!-- Main Title -->
+                    <div class="text-center mb-12">
+                        <h3 class="text-2xl md:text-3xl font-serif font-bold text-brand-orange mb-4">
+                            CAT FIRST ! ! !
+                        </h3>
+                        <p class="text-lg text-brand-text/80">猫ちゃんファーストでのご利用をお願いいたします</p>
+                    </div>
+
+                    <!-- Notice Card -->
+                    <div class="bg-white p-8 md:p-12 rounded-2xl shadow-lg border-l-8 border-brand-orange">
+                        <!-- General Rules -->
+                        <div class="mb-10">
+                            <h4 class="text-xl font-bold mb-6 text-brand-orange flex items-center gap-3">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                                基本ルール
+                            </h4>
+                            <ul class="space-y-3 text-brand-text/90">
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">※</span>
+                                    <span>猫第一の行動をお願いいたします。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">※</span>
+                                    <span>16歳未満は保護者同伴での入店とさせていただきます。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">※</span>
+                                    <span>お子様も料金は同様にいただいております。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">※</span>
+                                    <span>貴重品はお客様ご自身で管理お願いいたします。</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Children's Rules -->
+                        <div class="border-t border-brand-orange/20 pt-8">
+                            <h4 class="text-xl font-bold mb-6 text-brand-orange flex items-center gap-3">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z" />
+                                </svg>
+                                お子様の注意点
+                            </h4>
+                            <ul class="space-y-3 text-brand-text/90 mb-6">
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">・</span>
+                                    <span>暴れたり走ったりしないようにお願いいたします。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">・</span>
+                                    <span>大声や奇声を上げないようお願いいたします。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">・</span>
+                                    <span>猫に触れる際は優しく乱暴に扱わないようお願いいたします。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">・</span>
+                                    <span>猫の尻尾は触らないようお願いいたします。</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-orange mt-1">・</span>
+                                    <span>どれも猫に恐怖心を与えないための事です。</span>
+                                </li>
+                            </ul>
+
+                            <!-- Important Note -->
+                            <div class="bg-brand-orange/10 p-6 rounded-xl border-l-4 border-brand-orange">
+                                <p class="text-sm leading-relaxed text-brand-text">
+                                    <span class="font-bold text-brand-orange">※</span>
+                                    当店は猫第一の精神をもっており、そのための注意点である事をご理解の上、ご利用いただけますようお願いいたします。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section-margin">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Gallery</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">ギャラリー</h2>
+            </header>
+
+            <div class="swiper gallery-swiper container mx-auto px-4">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="img/gallery_01.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_01.jpg" alt="Gallery 1"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_02.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_02.jpg" alt="Gallery 2"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_03.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_03.jpg" alt="Gallery 3"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_04.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_04.jpg" alt="Gallery 4"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_05.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_05.jpg" alt="Gallery 5"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_06.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_06.jpg" alt="Gallery 6"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="img/gallery_09.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_09.jpg" alt="Gallery 6"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="img/gallery_07.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_07.jpg" alt="Gallery 6"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="img/gallery_08.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_08.jpg" alt="Gallery 6"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="img/gallery_010.jpg" class="glightbox" data-gallery="gallery">
+                            <img src="img/gallery_010.jpg" alt="Gallery 6"
+                                class="w-full h-auto aspect-square object-cover">
+                        </a>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination !relative !bottom-0 !mt-10"></div>
+            </div>
+        </section>
+
+        <!-- Voice -->
+        <section id="voice" class="section-margin bg-brand-beige py-20 overflow-hidden">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Voice</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">お客様の声</h2>
+            </header>
+
+            <div class="swiper voice-swiper container mx-auto px-4 max-w-5xl">
+                <div class="swiper-wrapper">
+                    <!-- Voice 1 -->
+                    <div class="swiper-slide">
+                        <div class="bg-white p-8 md:p-10 shadow-sm border-t-4 border-brand-orange text-center mx-2">
+                            <div class="text-brand-orange text-3xl mb-4">★★★★★</div>
+                            <p class="mb-6 leading-relaxed italic">
+                                ここの猫ちゃんたちは、人懐っこくて膝の上に乗るのが好きな子もたくさんいます。
+                                良い意味で野生味がない子が多いです🐱
+                                ブリーダーさんの猫に対する愛が伝わりますね🐱
+                                トイボブなどの子猫の販売もしていて、小さくて可愛かったです。</p>
+                            <div class="flex items-center justify-center">
+                                <span class="font-bold text-brand-text">なめきち</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice 2 -->
+                    <div class="swiper-slide">
+                        <div
+                            class="bg-white p-8 md:p-10 shadow-sm border-t-4 border-brand-orange text-center mx-2 h-full">
+                            <div class="text-brand-orange text-3xl mb-4">★★★★★</div>
+                            <p class="mb-6 leading-relaxed italic">
+                                今までの猫カフェで猫ちゃん達からこんな高待遇を受けたことはありませんでした。同室に猫トイレがあり若干匂いは気になりましたが、慣れたら最高です。おもちゃにも食いつき良く、床に座っていたら膝に乗って寝てくれるし、撫でても逃げない子がほとんど。気づいたら囲まれて帰れなくなりました。店主さんも猫ちゃんについてたくさんお話ししてくださって楽しかったです。また行きます。
+                            </p>
+                            <div class="flex items-center justify-center">
+                                <span class="font-bold text-brand-text">田中かなえ</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice 3 -->
+                    <div class="swiper-slide">
+                        <div class="bg-white p-8 md:p-10 shadow-sm border-t-4 border-brand-orange text-center mx-2">
+                            <div class="text-brand-orange text-3xl mb-4">★★★★★</div>
+                            <p class="mb-6 leading-relaxed italic">
+                                平日だったからか全然、人がおらず
+                                猫ちゃんを独り占めできました
+
+                                人懐こい子が多く、たくさん触れ合えました
+                                あまり日本で取り扱っていない品種が多くいるようです」</p>
+                            <div class="flex items-center justify-center">
+                                <span class="font-bold text-brand-text">もぐもぐみよちゃん</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice 4 -->
+
+                </div>
+                <div class="swiper-pagination !relative !bottom-0 !mt-10"></div>
+            </div>
+
+            <!-- Google Review Button -->
+            <div class="text-center mt-12">
+                <a href="https://www.google.com/search?q=%E7%8C%AB%E3%82%AB%E3%83%95%E3%82%A7+%E7%8C%AB%E8%B2%A9%E5%A3%B2+TOYBOBMANIA+%E3%82%AF%E3%83%81%E3%82%B3%E3%83%9F"
+                    target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-3 bg-white text-brand-orange px-8 py-4 rounded-full font-bold shadow-xl border-2 border-brand-orange hover:bg-brand-orange hover:text-white transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                            fill="#4285F4" />
+                        <path
+                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                            fill="#34A853" />
+                        <path
+                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                            fill="#FBBC05" />
+                        <path
+                            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                            fill="#EA4335" />
+                    </svg>
+                    Googleの口コミをもっと見る
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Staff -->
+        <section id="staff" class="section-margin">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Stuff</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">キャスト紹介</h2>
+            </header>
+
+            <div class="swiper staff-swiper container mx-auto px-4 max-w-6xl">
+                <div class="swiper-wrapper">
+                    <!-- Staff 1 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_01.webp" alt="チップ" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">チップ</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 2 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_02.webp" alt="ウイスキー" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">ウイスキー</h4>
+                            <p class="text-xs text-brand-orange mb-2">クリリアンボブテイル</p>
+                        </div>
+                    </div>
+                    <!-- Staff 3 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_03.webp" alt="リー" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">リー</h4>
+                            <p class="text-xs text-brand-orange mb-2">ラグドール</p>
+                        </div>
+                    </div>
+                    <!-- Staff 4 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_04.webp" alt="日輪" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">日輪</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 5 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_05.webp" alt="しげる" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">しげる</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 6 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_06.webp" alt="ボブ" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">ボブ</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 7 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_07.webp" alt="亀子" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">亀子</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 8 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_08.webp" alt="小春" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">小春</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 9 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_09.webp" alt="ナタリア" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">ナタリア</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 10 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_10.webp" alt="さくら" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">さくら</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 11 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_11.webp" alt="ダイアナ" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">ダイアナ</h4>
+                            <p class="text-xs text-brand-orange mb-2">トイボブ</p>
+                        </div>
+                    </div>
+                    <!-- Staff 12 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_12.webp" alt="チェン" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">チェン</h4>
+                            <p class="text-xs text-brand-orange mb-2">ブリティッシュロングヘア</p>
+                        </div>
+                    </div>
+                    <!-- Staff 13 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_13.webp" alt="すみ子" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">すみ子</h4>
+                            <p class="text-xs text-brand-orange mb-2">ブリティッシュロングヘア</p>
+                        </div>
+                    </div>
+                    <!-- Staff 14 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_14.webp" alt="ルンルン" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">ルンルン</h4>
+                            <p class="text-xs text-brand-orange mb-2">ラグドール</p>
+                        </div>
+                    </div>
+                    <!-- Staff 15 -->
+                    <div class="swiper-slide">
+                        <div class="text-center group">
+                            <div
+                                class="relative mb-4 aspect-square overflow-hidden rounded-full border-4 border-transparent group-hover:border-brand-orange transition-all duration-300">
+                                <img src="img/staff_15.webp" alt="ノア" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg">ノア</h4>
+                            <p class="text-xs text-brand-orange mb-2">ベンガル</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination !relative !bottom-0 !mt-10"></div>
+            </div>
+
+            </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Access / Contact -->
+        <section id="access" class="section-margin">
+            <header class="section-header">
+                <div class="en-bg-container">
+                    <span class="en-bg">Access</span>
+                    <svg class="leaf-icon" viewBox="0 0 24 24" fill="#81C784">
+                        <path
+                            d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                    </svg>
+                </div>
+                <h2 class="jp-text">店舗情報</h2>
+            </header>
+
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col gap-12">
+                    <div class="w-full max-w-4xl mx-auto relative group">
+                        <!-- Decorative background element -->
+                        <div
+                            class="absolute -top-6 -left-6 w-24 h-24 bg-brand-orange/10 rounded-full blur-xl group-hover:bg-brand-orange/20 transition duration-700">
+                        </div>
+                        <div
+                            class="absolute -bottom-6 -right-6 w-32 h-32 bg-brand-orange/10 rounded-full blur-xl group-hover:bg-brand-orange/20 transition duration-700">
+                        </div>
+
+                        <h3
+                            class="text-xl md:text-2xl font-serif font-bold mb-8 text-brand-orange text-center relative z-10">
+                            店舗情報</h3>
+
+                        <div
+                            class="bg-white/80 backdrop-blur-md p-8 md:p-12 rounded-3xl shadow-xl border border-white/60 relative z-10 hover:shadow-2xl hover:-translate-y-1 transition duration-500">
+                            <dl class="grid grid-cols-1 md:grid-cols-2 gap-y-8 gap-x-16">
+                                <div class="flex flex-col border-b border-brand-orange/10 pb-4 md:border-none md:pb-0">
+                                    <dt
+                                        class="text-xs font-bold text-brand-orange mb-2 flex items-center gap-2 uppercase tracking-wider">
+                                        <span
+                                            class="w-6 h-6 rounded-full bg-brand-orange/10 flex items-center justify-center"><i
+                                                class="fa-solid fa-store text-brand-orange text-xs"></i></span>
+                                        Shop Name
+                                    </dt>
+                                    <dd class="text-lg font-medium pl-8">猫カフェ 猫販売 TOYBOBMANIA</dd>
+                                </div>
+                                <div class="flex flex-col border-b border-brand-orange/10 pb-4 md:border-none md:pb-0">
+                                    <dt
+                                        class="text-xs font-bold text-brand-orange mb-2 flex items-center gap-2 uppercase tracking-wider">
+                                        <span
+                                            class="w-6 h-6 rounded-full bg-brand-orange/10 flex items-center justify-center"><i
+                                                class="fa-solid fa-phone text-brand-orange text-xs"></i></span>
+                                        Phone
+                                    </dt>
+                                    <dd class="text-xl font-serif text-brand-text font-bold pl-8">050-5448-7103</dd>
+                                </div>
+                                <div
+                                    class="flex flex-col border-b border-brand-orange/10 pb-4 md:border-none md:pb-0 md:col-span-2">
+                                    <dt
+                                        class="text-xs font-bold text-brand-orange mb-2 flex items-center gap-2 uppercase tracking-wider">
+                                        <span
+                                            class="w-6 h-6 rounded-full bg-brand-orange/10 flex items-center justify-center"><i
+                                                class="fa-solid fa-location-dot text-brand-orange text-xs"></i></span>
+                                        Address
+                                    </dt>
+                                    <dd class="text-base pl-8 leading-loose">〒573-1105<br>大阪府枚方市南楠葉１丁目６−８ プレザントハウス 106
+                                    </dd>
+                                </div>
+                                <div class="flex flex-col border-b border-brand-orange/10 pb-4 md:border-none md:pb-0">
+                                    <dt
+                                        class="text-xs font-bold text-brand-orange mb-2 flex items-center gap-2 uppercase tracking-wider">
+                                        <span
+                                            class="w-6 h-6 rounded-full bg-brand-orange/10 flex items-center justify-center"><i
+                                                class="fa-regular fa-clock text-brand-orange text-xs"></i></span>
+                                        Open
+                                    </dt>
+                                    <dd class="text-base pl-8">11:00〜20:00</dd>
+                                </div>
+                                <div class="flex flex-col md:pb-0">
+                                    <dt
+                                        class="text-xs font-bold text-brand-orange mb-2 flex items-center gap-2 uppercase tracking-wider">
+                                        <span
+                                            class="w-6 h-6 rounded-full bg-brand-orange/10 flex items-center justify-center"><i
+                                                class="fa-regular fa-calendar-xmark text-brand-orange text-xs"></i></span>
+                                        Closed
+                                    </dt>
+                                    <dd class="text-base pl-8">不定休（Instagramにて告知）</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <div class="mt-10 flex flex-wrap justify-center gap-4">
+                            <a href="https://www.instagram.com/toybobmania/"
+                                class="bg-brand-orange text-white px-8 py-3 rounded-full font-bold flex items-center hover:opacity-80 transition group">
+                                <span class="invert brightness-0 mr-2 group-hover:scale-110 transition">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c.796 0 1.441.645 1.441 1.44s-.645 1.44-1.441 1.44c-.795 0-1.44-.645-1.44-1.44s.645-1.44 1.44-1.44z" />
+                                    </svg>
+                                </span>
+                                Instagram
+                            </a>
+                            <a href="https://www.tiktok.com/@toybobmania"
+                                class="bg-black text-white px-8 py-3 rounded-full font-bold flex items-center hover:opacity-80 transition group">
+                                <span class="mr-2 group-hover:scale-110 transition">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                                    </svg>
+                                </span>
+                                TikTok
+                            </a>
+                            <a href="http://toybobmania.com/"
+                                class="bg-white border-2 border-brand-orange text-brand-orange px-8 py-3 rounded-full font-bold flex items-center hover:bg-brand-orange hover:text-white transition group">
+                                <span class="mr-2 group-hover:rotate-12 transition">🏠</span>
+                                ホームページへ
+                            </a>
+                        </div>
+                    </div>
+                    <div class="w-full h-[320px] rounded-2xl overflow-hidden shadow-lg border-4 border-white">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3273.842237937295!2d135.68330369999998!3d34.860191199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60011bdf6772ae17%3A0x153b43196d7b3067!2z54yr44Kr44OV44KnIOeMq-iyqeWjsiBUT1lCT0JNQU5JQQ!5e0!3m2!1sja!2sjp!4v1770608658850!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-orange text-white py-[70px]">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between border-b border-white/20 pb-12 mb-8">
+                <div class="mb-10 md:mb-0">
+                    <a href="#" class="logo-container is-light mb-6">
+                        <div class="logo-text-group">
+                            <span class="logo-brand-name">TOYBOBMANIA</span>
+                            <span class="logo-brand-sub">CAT CAFE & BREEDER</span>
+                        </div>
+                    </a>
+                    <p class="text-sm opacity-80 max-w-xs">
+                        大阪府枚方市くずはの猫カフェ。<br>
+                        世界一小さい猫トイボブとの出会いや、<br>
+                        癒やしのひとときをプロデュースします。
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-10 text-sm font-medium tracking-widest">
+                    <ul class="space-y-4">
+                        <li><a href="#about" class="hover:opacity-70 transition">ABOUT</a></li>
+                        <li><a href="#service" class="hover:opacity-70 transition">SERVICE</a></li>
+                        <li><a href="#menu" class="hover:opacity-70 transition">MENU</a></li>
+                    </ul>
+                    <ul class="space-y-4">
+                        <li><a href="#gallery" class="hover:opacity-70 transition">GALLERY</a></li>
+                        <li><a href="#voice" class="hover:opacity-70 transition">VOICE</a></li>
+                        <li><a href="#staff" class="hover:opacity-70 transition">STAFF</a></li>
+                    </ul>
+                    <ul class="space-y-4">
+                        <li><a href="#access" class="hover:opacity-70 transition">ACCESS</a></li>
+                        <li><a href="http://toybobmania.com/" class="hover:opacity-70 transition">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center text-xs opacity-60">
+                &copy; 2026 TOYBOBMANIA. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- TOP Back Button -->
+    <a href="#" id="js-pagetop"
+        class="fixed right-6 bottom-24 md:bottom-10 bg-white/80 backdrop-blur text-brand-orange w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-transform translate-y-24 opacity-0 z-50 hover:bg-brand-orange hover:text-white">
+        <span class="text-2xl">↑</span>
+    </a>
+
+    <!-- Fixed CTA (SP) -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-[45] flex shadow-[0_-5px_20px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054487103"
+            class="w-1/2 bg-brand-orange text-white py-4 font-bold flex items-center justify-center">
+            <span class="mr-2 text-xl">📞</span> 電話予約
+        </a>
+        <a href="https://www.instagram.com/toybobmania"
+            class="w-1/2 bg-white text-brand-orange py-4 font-bold flex items-center justify-center border-l border-brand-orange/10">
+            Instagram
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>
