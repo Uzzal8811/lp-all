@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鴨とSOUL.｜水・金・土曜限定のこだわり鴨だし拉麺専門店｜大分県別府市</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="大分県別府市の「鴨とSOUL.」は、水・金・土曜日限定で営業する鴨だし拉麺専門店です。五条だしをベースにした深みのあるスープと、ジューシーな鴨ローストが自慢の一杯を、1日40食限定でご提供しています。">
+
+    <link rel="icon" href="https://kamotosoul.happytry.org/img/logo_new.jpg">
+    <link rel="apple-touch-icon" href="https://kamotosoul.happytry.org/img/logo_new.jpg">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="鴨とSOUL.">
+    <meta property="og:title" content="鴨とSOUL.｜水・金・土曜限定のこだわり鴨だし拉麺専門店｜大分県別府市">
+    <meta property="og:description"
+        content="大分県別府市の「鴨とSOUL.」は、水・金・土曜日限定で営業する鴨だし拉麺専門店です。五条だしをベースにした深みのあるスープと、ジューシーな鴨ローストが自慢の一杯を。">
+    <meta property="og:image" content="https://kamotosoul.happytry.org/img/eyecatch.png">
+    <meta property="og:url" content="https://kamo-to-soul.example.com">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://kamotosoul.happytry.org/img/eyecatch.png">
+    <meta name="twitter:title" content="鴨とSOUL.｜水・金・土曜限定のこだわり鴨だし拉麺専門店">
+    <meta name="twitter:description" content="別府市の鴨だし拉麺専門店。1日40食限定の特別な一杯をお楽しみください。">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pink: '#FDF2F4',
+                        brown: '#2A1A10',
+                        rose: '#9A5E58',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-brown selection:bg-rose selection:text-white">
+
+    <!-- Header -->
+    <header
+        class="fixed top-0 left-0 w-full z-[100] bg-white/90 backdrop-blur-sm shadow-sm transition-all duration-300">
+        <div class="container-wide flex justify-between items-center py-4 lg:py-6">
+            <div class="logo">
+                <a href="#" class="flex items-center gap-3">
+                    <img src="img/logo_new.jpg" alt="鴨とSOUL." class="h-10 lg:h-16 w-auto">
+                    <span
+                        class="text-xl lg:text-3xl font-bold tracking-widest text-brown hidden sm:inline">鴨とSOUL.</span>
+                </a>
+            </div>
+
+            <nav class="hidden lg:block">
+                <ul class="flex gap-10 font-medium text-sm tracking-widest">
+                    <li><a href="#intro" class="hover:text-rose transition-colors">当店の想い</a></li>
+                    <li><a href="#about" class="hover:text-rose transition-colors">店舗紹介</a></li>
+                    <li><a href="#service" class="hover:text-rose transition-colors">こだわり</a></li>
+                    <li><a href="#menu" class="hover:text-rose transition-colors">お品書き</a></li>
+                    <li><a href="#voice" class="hover:text-rose transition-colors">お客様の声</a></li>
+                    <li><a href="#access" class="hover:text-rose transition-colors">アクセス</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-btns hidden lg:flex gap-4">
+                <a href="https://kamotosoul.happytry.org/jumpo.html" target="_blank"
+                    class="w-[200px] py-2 bg-rose text-white text-sm font-bold tracking-widest text-center flex items-center justify-center">Instagram</a>
+                <a href="tel: 050-5448-9582"
+                    class="w-[200px] py-2 border-2 border-brown text-brown text-sm font-bold tracking-widest text-center flex items-center justify-center">
+                    050-5448-9582</a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <button id="hamburger-btn" class="lg:hidden p-2 focus:outline-none">
+                <div class="w-6 h-0.5 bg-brown mb-1.5 transition-all"></div>
+                <div class="w-6 h-0.5 bg-brown mb-1.5 transition-all"></div>
+                <div class="w-6 h-0.5 bg-brown transition-all"></div>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Nav Overlay -->
+    <div id="sp-nav">
+        <div id="close-btn">&times;</div>
+        <ul class="text-center space-y-8 text-lg font-bold tracking-widest">
+            <li><a href="#intro" class="sp-nav-link">当店の想い</a></li>
+            <li><a href="#about" class="sp-nav-link">店舗紹介</a></li>
+            <li><a href="#service" class="sp-nav-link">こだわり</a></li>
+            <li><a href="#menu" class="sp-nav-link">お品書き</a></li>
+            <li><a href="#voice" class="sp-nav-link">お客様の声</a></li>
+            <li><a href="#access" class="sp-nav-link">アクセス</a></li>
+        </ul>
+        <div class="mt-12 flex flex-col gap-4 w-full px-10">
+            <a href="https://kamotosoul.happytry.org/jumpo.html" target="_blank" class="btn-primary">Instagram</a>
+            <a href="tel: 050-5448-9582" class="btn-primary bg-brown">お電話で問い合わせ</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- FV Section -->
+        <section id="fv" class="pt-[72px] lg:pt-[84px]">
+            <div class="fv-split-container">
+                <!-- Slider Part -->
+                <div class="fv-slider-part">
+                    <div class="swiper fv-swiper h-full">
+                        <div class="swiper-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="swiper-slide">
+                                <img src="img/B2.png" alt="鴨とSOUL. 鴨だし拉麺">
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="swiper-slide">
+                                <img src="img/about_table_spread.jpg" alt="特選 鴨ロースト">
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="swiper-slide">
+                                <img src="img/A2.png" alt="別府市 鴨だし拉麺専門店">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stylized Text Overlay -->
+            <div class="fv-content-overlay">
+                <div class="fv-banner animate-up">
+                    <p class="fv-catchphrase">自慢のだしとカモの旨み、<br>そば処が贈る魂の一杯！</p>
+                    <div class="fv-main">
+                        <h2 class="fv-title">鴨とSOUL.</h2>
+                        <span class="fv-days font-bold">(水・金・土曜限定)</span>
+                    </div>
+                    <div class="fv-info">
+                        <p class="fv-brand">鴨だし拉麺 数量限定</p>
+                        <div class="fv-hours">
+                            <span class="label">OPEN</span>
+                            <span class="time">11:00 〜 18:00</span>
+                            <p class="close-note">※麺売り切れ次第終了</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Bar -->
+        <section class="bg-pink section-">
+            <div class="container-wide flex flex-col justify-center items-center gap-8 text-center reveal-up">
+                <p class="text-xl lg:text-2xl font-bold tracking-[0.2em] text-brown">こだわりの一杯は<br class="lg:hidden">こちらから
+                </p>
+                <div class="subtitle">水曜日：11:00 ～ 15:00<br>
+                    金曜日：18:00 ～ 20:30<br>
+                    土曜日：18:00 ～ 20:30
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
+                    <a href="https://kamotosoul.happytry.org/jumpo.html" target="_blank"
+                        class="btn-primary w-full sm:w-[320px]">Instagram</a>
+                    <a href="tel: 050-5448-9582" class="btn-primary bg-brown w-full sm:w-[320px]">お電話: 050-5448-9582</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intro Section (TV) -->
+        <section id="intro" class="section- bg-white overflow-hidden">
+            <div class="container-wide reveal-up">
+                <div class="section-header">
+                    <div class="title-overlay">こんなお悩み<br class="lg:hidden">ありませんか？</div>
+                    <div class="subtitle">当店の想い</div>
+                </div>
+            </div>
+
+            <div class="asymmetric-layout img-left">
+                <div class="img-box overflow-hidden reveal-left">
+                    <img src="img/concept_noodles.jpg" alt="鴨だし拉麺" class="w-full h-full object-cover">
+                </div>
+                <div class="text-box flex flex-col justify-center reveal-right delay-200">
+                    <h2 class="text-2xl lg:text-4xl mb-6 leading-relaxed"><br><span
+                            class="text-rose">特別な一杯が食べたいお客様へ</span></h2>
+                    <ul class="space-y-4 text-base lg:text-lg mb-8">
+                        <li>・いつもとは違う、<br class="lg:hidden">特別感のある拉麺を味わいたい</li>
+                        <li>・鴨の旨味をしっかり感じられる<br class="lg:hidden">一杯を食べたい</li>
+                        <li>・だしにこだわった上品な拉麺を楽しみたい</li>
+                        <li>・限定営業のお店で、<br class="lg:hidden">ここだけの味に出会いたい</li>
+                        <li>・別府市で特別感のあるランチを探している</li>
+                    </ul>
+                    <p class="text-xl font-bold border-l-4 border-rose pl-4 py-2">そんな方は「鴨とSOUL.」へ</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section- parallax-section"
+            style="background-image: url('img/about_table_spread.jpg');">
+            <!-- Background Tint -->
+            <div class="absolute inset-0 bg-[#F8F7F2]/85 z-0"></div>
+
+            <div class="container-wide relative z-10">
+                <div class="section-header reveal-up">
+                    <div class="title-overlay">ABOUT US</div>
+                    <div class="subtitle">店舗紹介</div>
+                </div>
+
+                <div class="editorial-layout">
+                    <!-- Vertical Label -->
+                    <div class="abs-vertical-label">THE STORY</div>
+
+                    <div class="editorial-grid">
+                        <div class="editorial-img-box reveal-left">
+                            <img src="img/A.png" alt="店舗外観" class="w-full h-full object-cover">
+                        </div>
+                        <div class="editorial-text-box reveal-right delay-200">
+                            <h2 class="text-3xl lg:text-5xl mb-10 text-rose leading-tight font-serif italic">
+                                鴨の旨味を丁寧に<br class="lg:hidden">引き出した、<br>最高の一杯を。
+                            </h2>
+                            <div class="story-content space-y-6">
+                                <p class="text-base lg:text-lg leading-loose">
+                                    大分県別府市にある「鴨とSOUL.」は、
+                                    「そば処五条」さんが水・金・土曜日限定で営業する鴨だし拉麺専門店です。
+                                </p>
+                                <div class="accent-line w-20 h-px bg-rose opacity-50 my-8"></div>
+                                <p class="text-base lg:text-lg leading-loose">
+                                    鴨の旨味を丁寧に引き出したこだわりのスープと、
+                                    上品で奥深い味わいの拉麺をお楽しみいただけます。<br>
+                                    別府市で、特別感のある一杯を味わいたい方におすすめのお店です。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section- bg-white">
+            <div class="container-wide">
+                <div class="section-header reveal-up">
+                    <div class="title-overlay">COMMITMENT</div>
+                    <div class="subtitle">こだわり</div>
+                </div>
+
+                <h2
+                    class="text-3xl lg:text-5xl text-center mb-16 lg:mb-24 tracking-[0.2em] font-serif reveal-up delay-100">
+                    3つのこだわり</h2>
+
+                <div class="commitment-wrap">
+                    <!-- 01 -->
+                    <div class="commitment-split items-center">
+                        <div class="split-image-box reveal-left">
+                            <img src="img/menu_shell_ramen.jpg" alt="こだわり01" class="w-full h-full object-cover">
+                        </div>
+                        <div class="split-text-box lg:pl-20 reveal-right delay-200">
+                            <span class="split-number font-serif">01</span>
+                            <h3 class="text-2xl lg:text-4xl mb-6 font-serif">五条だしをベースに仕上げた、<br>深みのある鴨だしスープ</h3>
+                            <p class="text-base lg:text-lg leading-loose text-brown">
+                                カツオや昆布、キノコ、シイタケから丁寧にとった「五条だし」をベースに、長い年月をかけて鴨だし拉麺のスープを完成させました。やさしさと奥深さをあわせ持つ、こだわりの一杯です。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 02 -->
+                    <div class="commitment-split items-center lg:flex-row-reverse fade-in">
+                        <div class="split-image-box">
+                            <img src="img/B.png" alt="こだわり02" class="w-full h-full object-cover">
+                        </div>
+                        <div class="split-text-box lg:pr-20">
+                            <span class="split-number font-serif">02</span>
+                            <h3 class="text-2xl lg:text-4xl mb-6 font-serif">旨みをしっかり味わえる、<br>こだわりの鴨ロースト</h3>
+                            <p class="text-base lg:text-lg leading-loose text-brown">
+                                トッピングの鴨ローストは、鴨の旨みを最大限に引き出せるよう丁寧に調理。ジューシーでやわらかな食感と、噛むほどに広がる美味しさをお楽しみいただけます。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 03 -->
+                    <div class="commitment-split items-center fade-in">
+                        <div class="split-image-box">
+                            <img src="img/about_table_spread.jpg" alt="こだわり03" class="w-full h-full object-cover">
+                        </div>
+                        <div class="split-text-box lg:pl-20">
+                            <span class="split-number font-serif">03</span>
+                            <h3 class="text-2xl lg:text-4xl mb-6 font-serif">毎週水・金・土曜限定・<br>1日40食限定の特別な一杯</h3>
+                            <p class="text-base lg:text-lg leading-loose text-brown">
+                                「鴨とSOUL.」は、水・金・土曜日のみ営業する限定の鴨だし拉麺専門店です。1日40食限定で、なくなり次第終了となるため、ここでしか出会えない特別感も魅力のひとつです。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Bar2 -->
+        <section class="bg-pink section- soft-fade">
+            <div class="container-wide flex flex-col justify-center items-center gap-8 text-center">
+                <p class="text-xl lg:text-2xl font-bold tracking-[0.2em] text-brown">こだわりの一杯は<br class="lg:hidden">こちらから
+                </p>
+                <div class="subtitle">水曜日：11:00 ～ 15:00<br>
+                    金曜日：18:00 ～ 20:30<br>
+                    土曜日：18:00 ～ 20:30
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
+                    <a href="https://kamotosoul.happytry.org/jumpo.html" target="_blank"
+                        class="btn-primary w-full sm:w-[320px]">Instagram</a>
+                    <a href="tel: 050-5448-9582" class="btn-primary bg-brown w-full sm:w-[320px]">お電話: 050-5448-9582</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section (Parallax) -->
+        <section id="menu" class="parallax-section section- bg-cover"
+            style="background-image: url('img/menu_zaru_ramen.jpg');">
+            <div class="absolute inset-0 bg-black/60 z-0"></div>
+            <div class="container-wide relative z-10 text-white">
+                <div class="section-header !border-white/30">
+                    <div class="title-overlay !text-white">RECOMMEND</div>
+                    <div class="subtitle !text-white/60">お品書き</div>
+                </div>
+
+                <div class="flex justify-center mb-16 lg:mb-24">
+                    <h2
+                        class="text-center text-xl lg:text-3xl leading-loose tracking-[0.3em] bg-brown/60 backdrop-blur-md p-8 lg:p-12 border border-white/10 max-w-4xl">
+                        五法五行で鴨を<br class="lg:hidden">丁寧に手合わせ<br>
+                        旨味を引きだし<br>
+                        拘りぬいた自慢の<br class="lg:hidden">スープに仕上げました。
+                    </h2>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-24">
+                    <!-- Item 1 -->
+                    <div
+                        class="flex flex-col md:flex-row gap-8 items-center bg-white/10 backdrop-blur-md p-6 border border-white/20">
+                        <div class="w-full md:w-1/2 aspect-square">
+                            <img src="img/menu_kamo_ramen_new.jpg" alt="鴨だし拉麺" class="w-full h-full object-cover">
+                        </div>
+                        <div class="w-full md:w-1/2">
+                            <h3 class="text-2xl mb-2">鴨だし拉麺</h3>
+                            <p class="text-right text-3xl font-bold mb-4">950 <span class="text-sm">yen</span></p>
+                            <p class="text-sm opacity-80">じっくり煮出した鴨だしの深いコク。<br>当店自慢の逸品です。</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div
+                        class="flex flex-col md:flex-row gap-8 items-center bg-white/10 backdrop-blur-md p-6 border border-white/20">
+                        <div class="w-full md:w-1/2 aspect-square">
+                            <img src="img/menu_kamo_tsukemen.jpg" alt="鴨だしつけ麺" class="w-full h-full object-cover">
+                        </div>
+                        <div class="w-full md:w-1/2 text-right md:text-left">
+                            <h3 class="text-2xl mb-2">鴨だしつけ麺</h3>
+                            <p class="text-right text-3xl font-bold mb-4">920 <span class="text-sm">yen</span></p>
+                            <p class="text-sm opacity-80 text-left">麺コンシェフの味小麦。<br>同時に小麦も味わう贅沢。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-20 flex flex-col sm:flex-row justify-center items-center gap-6 lg:gap-12">
+                    <div
+                        class="bg-white/10 backdrop-blur-md border border-white/20 px-8 py-4 flex items-center justify-between min-w-[300px] lg:min-w-[400px]">
+                        <span class="text-sm lg:text-base tracking-[0.2em]">替玉・大盛り</span>
+                        <span class="text-xl lg:text-2xl font-bold ml-8">各150 <span
+                                class="text-xs font-normal">yen</span></span>
+                    </div>
+                    <div
+                        class="bg-white/10 backdrop-blur-md border border-white/20 px-8 py-4 flex items-center justify-between min-w-[300px] lg:min-w-[400px]">
+                        <span class="text-sm lg:text-base tracking-[0.2em]">本日のアイスクリーム</span>
+                        <span class="text-xl lg:text-2xl font-bold ml-8">250 <span
+                                class="text-xs font-normal">yen</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Side Menu Cover -->
+        <!-- <section class="parallax-section section- bg-cover relative h-[60vh] flex items-center"
+            style="background-image: url('img/side_stamina_don.jpg');">
+            <div class="absolute inset-0 bg-black/40 z-0"></div>
+            <div class="container-wide relative z-10">
+                <div class="flex justify-center lg:justify-start">
+                    <div class="bg-black/60 backdrop-blur-md p-8 lg:p-12 border-l-4 border-gold max-w-2xl">
+                        <p class="text-gold text-sm lg:text-base tracking-[0.3em] mb-4 font-bold">SIDE MENU STORY</p>
+                        <h2 class="text-white text-3xl lg:text-5xl leading-tight font-serif italic">
+                            拉麺の相棒、<br>自慢のめし料理。
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Side Menu Section (Gourmet Split) -->
+        <section id="side-menu" class="bg-[#FDFBF7] overflow-hidden">
+            <div class="flex flex-col lg:flex-row min-h-[600px]">
+                <!-- Left: Full Image Fader -->
+                <div class="lg:w-1/2 relative bg-brown min-h-[400px] lg:min-h-full overflow-hidden reveal-left">
+                    <div class="swiper side-menu-swiper h-full w-full">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="img/D.jpg" alt="サイドメニュー チャーハン" class="w-full h-full object-cover">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/side_momiji_don.jpg" alt="サイドメニュー もみじ丼"
+                                    class="w-full h-full object-cover">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/C.jpg" alt="サイドメニュー スタミナ丼" class="w-full h-full object-cover">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/concept_noodles.jpg" alt="こだわり麺" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Menu Content -->
+                <div class="lg:w-1/2 flex flex-col justify-center p-8 lg:p-24 reveal-right delay-200">
+                    <div class="section-header !text-left !ml-0 mb-12">
+                        <div class="title-overlay !text-left !ml-0 font-serif">SIDE MENU</div>
+                        <div class="subtitle text-rose font-serif">めしメニュー</div>
+                    </div>
+
+                    <div class="space-y-10 max-w-lg">
+                        <div class="flex justify-between items-end border-b border-rose/20 pb-4">
+                            <div>
+                                <h3 class="text-xl lg:text-2xl font-serif">五条めしチャーハン</h3>
+                            </div>
+                            <p class="text-xl lg:text-3xl font-bold font-serif text-rose">400 <span
+                                    class="text-sm font-normal text-gray-500">yen</span></p>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-rose/20 pb-4">
+                            <div>
+                                <h3 class="text-xl lg:text-2xl font-serif">鴨チャーシューチャーハン</h3>
+                            </div>
+                            <p class="text-xl lg:text-3xl font-bold font-serif text-rose">450 <span
+                                    class="text-sm font-normal text-gray-500">yen</span></p>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-rose/20 pb-4">
+                            <div>
+                                <h3 class="text-xl lg:text-2xl font-serif">白ごはん</h3>
+                            </div>
+                            <p class="text-xl lg:text-3xl font-bold font-serif text-rose">200 <span
+                                    class="text-sm font-normal text-gray-500">yen</span></p>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-rose/20 pb-4">
+                            <div>
+                                <h3 class="text-xl lg:text-2xl font-serif">塩おにぎり</h3>
+                            </div>
+                            <p class="text-xl lg:text-3xl font-bold font-serif text-rose">200 <span
+                                    class="text-sm font-normal text-gray-500">yen</span></p>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-xl lg:text-2xl font-serif mb-1">五条おにぎり</h3>
+                                <p class="text-xs text-gray-500 tracking-wider font-sans">おかか×葱×大葉入り</p>
+                            </div>
+                            <p class="text-xl lg:text-3xl font-bold font-serif text-rose">250 <span
+                                    class="text-sm font-normal text-gray-500">yen</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Cover -->
+        <section class="parallax-section section- bg-cover relative h-[60vh] flex items-center"
+            style="background-image: url('img/kamonegi.png');">
+            <div class="absolute inset-0 bg-black/50 z-0"></div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section- bg-[#FDFBF7]">
+            <div class="container-wide">
+                <div class="section-header reveal-up">
+                    <div class="title-overlay">GALLERY</div>
+                    <div class="subtitle">ギャラリー</div>
+                </div>
+
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <div class="marquee-item"><a href="img/menu_hormon_ramen.jpg" class="glightbox"><img
+                                    src="img/menu_hormon_ramen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/menu_shellfish_tsukemen.jpg" class="glightbox"><img
+                                    src="img/menu_shellfish_tsukemen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/menu_zaru_ramen.jpg" class="glightbox"><img
+                                    src="img/menu_zaru_ramen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/menu_shell_ramen.jpg" class="glightbox"><img
+                                    src="img/menu_shell_ramen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/gallery_tsukemen_dip.jpg" class="glightbox"><img
+                                    src="img/gallery_tsukemen_dip.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/about_table_spread.jpg" class="glightbox"><img
+                                    src="img/about_table_spread.jpg" alt="Gallery"></a></div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="marquee-item"><a href="img/menu_hormon_ramen.jpg" class="glightbox"><img
+                                    src="img/menu_hormon_ramen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/menu_shellfish_tsukemen.jpg" class="glightbox"><img
+                                    src="img/menu_shellfish_tsukemen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/menu_zaru_ramen.jpg" class="glightbox"><img
+                                    src="img/menu_zaru_ramen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/menu_shell_ramen.jpg" class="glightbox"><img
+                                    src="img/menu_shell_ramen.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/gallery_tsukemen_dip.jpg" class="glightbox"><img
+                                    src="img/gallery_tsukemen_dip.jpg" alt="Gallery"></a></div>
+                        <div class="marquee-item"><a href="img/about_table_spread.jpg" class="glightbox"><img
+                                    src="img/about_table_spread.jpg" alt="Gallery"></a></div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="section- bg-zen-green text-white">
+            <div class="container-wide">
+                <div class="section-header !border-white/20 reveal-up">
+                    <div class="title-overlay !text-white">VOICE</div>
+                    <div class="subtitle !text-gold">お客様の声</div>
+                </div>
+
+                <div class="swiper voice-swiper pb-12 reveal-up delay-200">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div
+                                class="bg-white/5 p-8 lg:p-12 h-full flex flex-col items-start text-left border border-white/10 backdrop-blur-sm">
+                                <div
+                                    class="w-20 h-20 mb-6 bg-white overflow-hidden rounded-full border-2 border-gold/50">
+                                    <img src="img/voice_01.png" alt="User" class="w-full h-full object-cover">
+                                </div>
+                                <h4 class="font-bold mb-2 text-xl tracking-widest text-white">バーチャルBARアニたま 様</h4>
+                                <div class="text-gold mb-4 tracking-[0.3em]">
+                                    ★★★★★
+                                </div>
+                                <p
+                                    class="text-sm lg:text-base leading-relaxed opacity-80 font-serif italic line-height-2">
+                                    「味わい深い甘めのスープ、ちぢれ麺が絡んで凄く美味い。大盛りと替え玉どちらも対応してくれてるし、時間の経ったスープは温め直してくれるホスピタリティーも満点です。いつもの豚骨に飽きた人、必食です。」
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="bg-white/5 p-8 lg:p-12 h-full flex flex-col items-start text-left border border-white/10 backdrop-blur-sm">
+                                <div
+                                    class="w-20 h-20 mb-6 bg-white overflow-hidden rounded-full border-2 border-gold/50">
+                                    <img src="img/voice_02.png" alt="User" class="w-full h-full object-cover">
+                                </div>
+                                <h4 class="font-bold mb-2 text-xl tracking-widest text-white">_あ 様</h4>
+                                <div class="text-gold mb-4 tracking-[0.3em]">
+                                    ★★★★★
+                                </div>
+                                <p
+                                    class="text-sm lg:text-base leading-relaxed opacity-80 font-serif italic line-height-2">
+                                    「さっぱりとしながらも鴨の旨味たっぷりのスープは最高でした！大盛りにすればよかったと思うほど。また行きたいと思います！」
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div
+                                class="bg-white/5 p-8 lg:p-12 h-full flex flex-col items-start text-left border border-white/10 backdrop-blur-sm">
+                                <div
+                                    class="w-20 h-20 mb-6 bg-white overflow-hidden rounded-full border-2 border-gold/50">
+                                    <img src="img/voice_03.png" alt="User" class="w-full h-full object-cover">
+                                </div>
+                                <h4 class="font-bold mb-2 text-xl tracking-widest text-white">ひろきん 様</h4>
+                                <div class="text-gold mb-4 tracking-[0.3em]">
+                                    ★★★★★
+                                </div>
+                                <p
+                                    class="text-sm lg:text-base leading-relaxed opacity-80 font-serif italic line-height-2">
+                                    「初めて訪れた時、その透き通った鴨だしスープに驚きました。麺はしっかりとしたコシがあり、職人のこだわりを感じます。ただのラーメン店以上の魅力があります。」
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination !bottom-0"></div>
+                </div>
+
+                <!-- Google Reviews Button -->
+                <div class="mt-16 flex justify-center reveal-up delay-400">
+                    <a href="https://www.google.com/search?sca_esv=febc7701353fe46c&rlz=1C1VDKB_jaJP1161JP1162&sxsrf=ANbL-n4hFZXkiLohJ-LJkZTrbIlNBCr_eA:1776315789390&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOWVxW2IXcXBo4IP1nTiQY2n3Nhm7mAMhdhyd4fjz_fJx94OgBgh38m82Csmz5UXdmhTaHpf7DbYr9dzCGUPKz-u2zo0EJ2WCpGwkvuUKqrzPUWs3EQ%3D%3D&q=%E9%B4%A8%E3%81%A8SOUL.+%E3%82%AF%E3%83%81%E3%82%B3%E3%83%9F&sa=X&ved=2ahUKEwifsIr9y_GTAxUVqVYBHVsPN_wQ0bkNegQIQBAF&biw=1920&bih=911&dpr=1"
+                        target="_blank"
+                        class="px-8 py-4 border border-gold text-gold font-bold tracking-[0.2em] hover:bg-gold hover:text-zen-green transition-all duration-300 flex items-center gap-3">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12.48 10.92v3.28h7.84c-.24 1.84-2.21 5.39-7.84 5.39-4.84 0-8.74-4.01-8.74-9.05s3.9-9.05 8.74-9.05c2.75 0 4.6 1.17 5.66 2.17l2.58-2.58c-1.66-1.55-3.82-2.49-8.24-2.49-6.63 0-12 5.37-12 12s5.37 12 12 12c6.91 0 11.49-4.85 11.49-11.7 0-.79-.08-1.39-.21-1.99h-11.28z" />
+                        </svg>
+                        Googleのクチコミをもっと見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section- bg-[#FDFBF7] overflow-hidden">
+            <div class="container-wide relative">
+                <!-- Vertical Label -->
+                <div class="abs-vertical-label !text-gold/20">GREETING</div>
+
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-0 relative">
+                    <!-- Image Part -->
+                    <div class="lg:w-3/5 relative reveal-right mx-auto img-box">
+                        <div class="overflow-hidden shadow-2xl relative z-0">
+                            <img src="img/E.png" alt="代表メッセージ" class="w-full h-auto block object-contain">
+                        </div>
+                        <!-- Decorative Frame -->
+                        <div class="absolute -bottom-6 -right-6 w-1/2 h-1/2 border-r-2 border-b-2 border-gold/40 -z-10">
+                        </div>
+                    </div>
+
+                    <!-- Text Part (Floating overlap) -->
+                    <div
+                        class="lg:w-1/2 lg:-mr-24 bg-white p-10 lg:p-20 shadow-xl relative z-10 border-t-4 border-gold reveal-left delay-200">
+                        <div class="mb-8">
+                            <span class="text-rose font-bold tracking-[0.3em] text-xs block mb-4 uppercase">Message from
+                                Owner</span>
+                            <h2 class="text-3xl lg:text-4xl font-serif leading-tight">店主よりご挨拶</h2>
+                        </div>
+                        <div class="space-y-6 text-base lg:text-lg leading-loose text-gray-700 font-sans">
+                            <p>
+                                鴨の旨味をしっかり感じていただける一杯を目指し、だしや食材一つひとつにこだわってご用意しております。
+                            </p>
+                            <p>
+                                水・金・土曜限定、1日40食のみという限られた数ではございますが、その分、魂を込めた特別な鴨だし拉麺をゆっくりと味わっていただければ幸いです。
+                            </p>
+                            <p>
+                                皆さまのご来店を心よりお待ちしております。
+                            </p>
+                        </div>
+                        <!-- Signature Style Text -->
+                        <div class="mt-12 text-right">
+                            <p class="font-serif text-2xl italic tracking-widest text-brown">鴨とSOUL. 店主</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Staff Section -->
+        <section id="staff" class="section- bg-[#FDF2F4] overflow-hidden">
+            <div class="container-wide reveal-up">
+                <div class="max-w-4xl mx-auto text-center">
+                    <div class="section-header mb-12">
+                        <div class="title-overlay !opacity-10">STAFF</div>
+                        <div class="subtitle !text-rose">スタッフ紹介</div>
+                    </div>
+
+                    <div class="mb-10">
+                        <h3 class="text-3xl lg:text-5xl font-serif mb-6 leading-tight">
+                            3代目女性蕎麦打ち職人<br>
+                            <span class="text-rose border-b-2 border-gold/30 pb-2">牧 あやこ</span>
+                        </h3>
+                        <p class="text-brown/60 tracking-[0.2em] font-bold text-sm lg:text-base">創業44年「そば処 五条」の魂を継ぐ</p>
+                    </div>
+
+                    <div class="space-y-6 text-base lg:text-lg leading-loose font-sans text-gray-700">
+                        <p>
+                            代々受け継がれてきた味と技を大切に守りながら、日々丁寧に麺と向き合っています。そば屋ならではの「だしの技術」を昇華させ、新たに挑んだのがこの鴨だし拉麺。
+                        </p>
+                        <div class="w-16 h-1 bg-gold mx-auto my-8"></div>
+                        <p>
+                            伝統と革新を一杯に込め、お客様の心に響く味をお届けします。水・金・土の限られた時間ですが、精一杯のおもてなしでお迎えいたします。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access/Contact Section -->
+        <section id="access" class="section- bg-brown text-white">
+            <div class="container-wide">
+                <div class="section-header !border-white/30 reveal-up">
+                    <div class="title-overlay !text-white">ACCESS</div>
+                    <div class="subtitle !text-white/60">アクセス</div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12 lg:gap-24">
+                    <div class="w-full lg:w-1/2 space-y-8 reveal-left">
+                        <div>
+                            <h3 class="text-2xl lg:text-3xl font-bold mb-6 tracking-widest text-rose">鴨とSOUL.</h3>
+                            <p class="text-sm opacity-80 mb-8 leading-loose">
+                                〒874-0823 <br>大分県別府市願海寺１組<br>
+                                お電話でのお問い合わせも承っております。
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 gap-y-12">
+                            <div>
+                                <h4 class="text-rose font-bold text-sm mb-2 uppercase tracking-widest">Business Hours
+                                </h4>
+                                <ul class="text-sm space-y-1 opacity-90">
+                                    <li>水曜日：11:00 ～ 15:00</li>
+                                    <li>金曜日：18:00 ～ 20:30</li>
+                                    <li>土曜日：18:00 ～ 20:30</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-rose font-bold text-sm mb-2 uppercase tracking-widest">Holiday</h4>
+                                <p class="text-sm opacity-90 mb-8">日・月・火・木曜日</p>
+
+                                <h4 class="text-rose font-bold text-sm mb-2 uppercase tracking-widest">TEL</h4>
+                                <p class="text-xl font-bold opacity-90 tracking-wider">
+                                    <a href="tel:050-5448-9582"
+                                        class="hover:text-rose transition-colors">050-5448-9582</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pt-8 border-t border-white/20">
+                            <h4
+                                class="text-rose font-bold text-sm mb-6 uppercase tracking-widest text-center md:text-left">
+                                Connect with us</h4>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                                <a href="https://kamotosoul.happytry.org/jumpo.html" target="_blank"
+                                    class="flex items-center justify-center gap-3 px-8 py-4 bg-white text-brown rounded-none font-bold hover:bg-rose hover:text-white transition-all w-full sm:w-auto">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                    </svg>
+                                    Instagram
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="w-full lg:w-1/2 h-[300px] lg:h-auto lg:min-h-[450px] border-4 border-white/10 grayscale-[0.5] hover:grayscale-0 transition-all duration-500 reveal-right delay-200">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3335.3844892845545!2d131.47637029999999!3d33.2826028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3546a70029cb94af%3A0x320d6d2a6943b831!2z6bSo44GoU09VTC4!5e0!3m2!1sja!2sjp!4v1776242187615!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 text-center border-t border-gray-100">
+        <div class="container-wide">
+            <div class="flex justify-center mb-8">
+                <img src="img/logo_new.jpg" alt="鴨とSOUL." class="h-16 lg:h-24 w-auto">
+            </div>
+            <nav class="mb-12">
+                <ul
+                    class="flex flex-wrap justify-center gap-x-8 gap-y-4 text-xs font-bold tracking-widest text-gray-500 uppercase">
+                    <li><a href="#intro" class="hover:text-rose transition-colors">Concept</a></li>
+                    <li><a href="#about" class="hover:text-rose transition-colors">About</a></li>
+                    <li><a href="#service" class="hover:text-rose transition-colors">Service</a></li>
+                    <li><a href="#menu" class="hover:text-rose transition-colors">Menu</a></li>
+                    <li><a href="#voice" class="hover:text-rose transition-colors">Voice</a></li>
+                    <li><a href="#access" class="hover:text-rose transition-colors">Access</a></li>
+                </ul>
+            </nav>
+            <p class="text-[10px] text-gray-400 tracking-widest">&copy; 2024 KAMO TO SOUL. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top-btn" title="Go to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
+            class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+        </svg>
+    </button>
+
+    <!-- Sticky CTA Mobile -->
+    <div id="cta-sticky">
+        <a href="tel: 050-5448-9582" class="tel">電話問い合わせ</a>
+        <a href="https://kamotosoul.happytry.org/jumpo.html" target="_blank" class="web">Instagram予約</a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

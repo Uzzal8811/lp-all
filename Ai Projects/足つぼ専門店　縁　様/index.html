@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="藤枝市の蓮華寺池公園近くに佇む、完全プライベートな隠れ家サロン「足つぼ専門店 縁（えん）」。極上の癒しをご提供いたします。">
+    <title>足つぼ専門店 縁（えん） | 藤枝市のリラクゼーション・足つぼマッサージ</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Favicon & Touch Icon -->
+    <link rel="icon" type="image/jpeg" href="https://ashitsuboen.happytry.org/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://ashitsuboen.happytry.org/img/favicon.jpg">
+
+    <!-- OGP & Twitter Card -->
+    <meta property="og:site_name" content="足つぼ専門店 縁（えん）">
+    <meta property="og:title" content="足つぼ専門店 縁（えん） | 藤枝市のリラクゼーション・足つぼマッサージ">
+    <meta property="og:description" content="藤枝市の完全プライベートな隠れ家サロン。極上の癒し空間で足つぼやボディケアをご体験ください。">
+    <meta property="og:url" content="https://example.com/"><!-- 実際のURLに変更してください -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:image" content="https://ashitsuboen.happytry.org/img/eyecatch.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="足つぼ専門店 縁（えん） | 藤枝市のリラクゼーション・足つぼマッサージ">
+    <meta name="twitter:description" content="藤枝市の完全プライベートな隠れ家サロン。極上の癒し空間で足つぼやボディケアをご体験ください。">
+    <meta name="twitter:image" content="https://ashitsuboen.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8A5A4A',
+                        secondary: '#D6C5B3',
+                        accent: '#B37A66',
+                        textmain: '#4A3D39',
+                        bgmain: '#ffffff',
+                        /* Background colors mapped for sections */
+                        bgcta: '#FAF4F0',
+                        bgabout: '#FDFBF9',
+                        bgservice: '#F7EFEA',
+                        bgmenu: '#FAF4EF',
+                        bggallery: '#FDFCFB',
+                        bgvoice: '#F6EFEA',
+                        bgmessage: '#FBFCFC',
+                        bgstaff: '#FDFBF9',
+                        bgcontact: '#F8F2EC'
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        en: ['"Outfit"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-bgmain text-textmain font-sans tracking-wider antialiased select-none relative">
+
+    <!-- Header : Sticky -->
+    <header id="header"
+        class="sticky top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-sm shadow-sm transition-all duration-300">
+        <div class="px-[10px] md:px-8 py-3 md:py-4 flex justify-between items-center max-w-7xl mx-auto">
+            <div class="logo font-bold text-xl md:text-2xl text-primary tracking-widest z-[60] flex items-center">
+                足つぼ専門店 縁
+            </div>
+
+            <!-- PC Navigation -->
+            <nav class="hidden md:flex items-center space-x-10">
+                <a href="#about" class="group flex flex-col items-center hover:text-primary transition-colors">
+                    <span class="text-sm font-medium tracking-tight">About</span>
+                    <span
+                        class="text-[9px] text-textmain/60 mt-0.5 tracking-tighter transition-colors group-hover:text-primary">縁について</span>
+                </a>
+                <a href="#service" class="group flex flex-col items-center hover:text-primary transition-colors">
+                    <span class="text-sm font-medium tracking-tight">Service</span>
+                    <span
+                        class="text-[9px] text-textmain/60 mt-0.5 tracking-tighter transition-colors group-hover:text-primary">特徴</span>
+                </a>
+                <a href="#menu" class="group flex flex-col items-center hover:text-primary transition-colors">
+                    <span class="text-sm font-medium tracking-tight">Menu</span>
+                    <span
+                        class="text-[9px] text-textmain/60 mt-0.5 tracking-tighter transition-colors group-hover:text-primary">メニュー・料金</span>
+                </a>
+                <a href="#gallery" class="group flex flex-col items-center hover:text-primary transition-colors">
+                    <span class="text-sm font-medium tracking-tight">Gallery</span>
+                    <span
+                        class="text-[9px] text-textmain/60 mt-0.5 tracking-tighter transition-colors group-hover:text-primary">ギャラリー</span>
+                </a>
+                <a href="#contact" class="group flex flex-col items-center hover:text-primary transition-colors">
+                    <span class="text-sm font-medium tracking-tight">Access</span>
+                    <span
+                        class="text-[9px] text-textmain/60 mt-0.5 tracking-tighter transition-colors group-hover:text-primary">アクセス</span>
+                </a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="https://ashitsuboen.happytry.org/jumpo.html" target="_blank"
+                    class="bg-primary text-white px-6 py-2 rounded-full shadow-md hover:bg-accent transition-colors text-sm font-medium">予約する</a>
+            </div>
+
+            <!-- SP Hamburger Icon -->
+            <button id="hamburger" class="md:hidden block z-[110] focus:outline-none relative w-8 h-5 ml-auto">
+                <span class="hamburger-line top-0"></span>
+                <span class="hamburger-line top-1/2 -translate-y-1/2"></span>
+                <span class="hamburger-line bottom-0"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Fullscreen Menu -->
+    <div id="sp-menu"
+        class="fixed top-0 left-0 w-full h-[100dvh] bg-white z-[9999] flex flex-col items-center justify-start translate-x-full transition-transform duration-500 overflow-y-auto pt-28 pb-20">
+        <div class="absolute top-4 right-[10px] text-textmain text-sm font-medium tracking-widest uppercase flex items-center space-x-2 z-[205]"
+            id="close-menu-btn">
+            <span class="text-xs">閉じる</span>
+            <div class="w-8 h-8 relative border border-textmain rounded-full flex items-center justify-center">
+                <span class="w-4 h-[1px] bg-textmain rotate-45 absolute"></span>
+                <span class="w-4 h-[1px] bg-textmain -rotate-45 absolute"></span>
+            </div>
+        </div>
+        <nav class="flex flex-col items-center space-y-8 text-lg font-medium w-full">
+            <a href="#about" class="sp-nav-link text-primary inline-block">About<span
+                    class="block text-[10px] text-textmain text-center mt-1">縁について</span></a>
+            <a href="#service" class="sp-nav-link text-primary inline-block">Service<span
+                    class="block text-[10px] text-textmain text-center mt-1">特徴</span></a>
+            <a href="#menu" class="sp-nav-link text-primary inline-block">Menu<span
+                    class="block text-[10px] text-textmain text-center mt-1">メニュー・料金</span></a>
+            <a href="#gallery" class="sp-nav-link text-primary inline-block">Gallery<span
+                    class="block text-[10px] text-textmain text-center mt-1">ギャラリー</span></a>
+            <a href="#contact" class="sp-nav-link text-primary inline-block">Access<span
+                    class="block text-[10px] text-textmain text-center mt-1">アクセス</span></a>
+        </nav>
+        <div class="mt-12 flex flex-col space-y-4 w-4/5 max-w-[300px]">
+            <a href="https://ashitsuboen.happytry.org/jumpo.html" target="_blank"
+                class="w-full bg-primary text-white py-4 rounded-full text-center shadow-md text-sm font-bold">HOT
+                PEPPER Beauty</a>
+            <a href="#"
+                class="w-full bg-[#06C755] text-white py-4 rounded-full text-center shadow-md text-sm font-bold">LINE</a>
+            <a href="tel:050-5448-5004"
+                class="w-full bg-white text-textmain border border-gray-200 py-4 rounded-full text-center shadow-sm text-sm font-bold">TEL:
+                050-5448-5004</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- First View -->
+        <section class="w-full relative overflow-hidden bg-[linear-gradient(135deg,#ffffff_50%,#8A5A4A_50%)]" id="fv"
+            style="min-height: calc(100svh - 60px);">
+            <div class="w-full relative z-10 h-full">
+                <div class="flex flex-col lg:flex-row items-stretch gap-6 lg:gap-0 h-full py-6 lg:py-0"
+                    style="min-height: calc(100svh - 60px);">
+                    <!-- Brand Message Column -->
+                    <div
+                        class="w-full lg:w-[38%] text-center lg:text-left order-2 lg:order-1 lg:pr-6 relative z-20 lg:-mr-28 flex items-center px-4 lg:pl-6 xl:pl-10 pb-8 lg:pb-0">
+                        <div
+                            class="bg-white/70 backdrop-blur-md border border-white/40 shadow-2xl rounded-3xl p-5 md:p-10 w-full">
+                            <p
+                                class="fv-subtitle text-primary font-medium tracking-[0.3em] mb-4 md:mb-8 text-[11px] md:text-sm uppercase opacity-0 translate-y-4 transition-all duration-1000">
+                                藤枝市の隠れ家サロン</p>
+                            <h1
+                                class="fv-title text-3xl md:text-6xl lg:text-7xl font-bold text-textmain tracking-[0.05em] mb-8 md:mb-16 opacity-0 translate-y-8 transition-all duration-1000 delay-300 leading-[1.3]">
+                                一人一人に丁寧な<br>施術をご提供。</h1>
+                            <div
+                                class="fv-badge-container opacity-0 translate-y-4 transition-all duration-1000 delay-700 flex flex-wrap gap-2 md:gap-3 justify-center lg:justify-start">
+                                <span
+                                    class="inline-block bg-white/40 backdrop-blur-sm text-primary border border-primary/20 px-5 py-2 md:py-3 rounded-full text-[10px] md:text-xs font-bold tracking-widest shadow-sm">
+                                    新規限定割引あり
+                                </span>
+                                <span
+                                    class="inline-block bg-white/40 backdrop-blur-sm text-primary border border-primary/20 px-5 py-2 md:py-3 rounded-full text-[10px] md:text-xs font-bold tracking-widest shadow-sm">
+                                    口コミ特典あり
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image Collage Column -->
+                    <div class="w-full lg:w-[68%] order-1 lg:order-2 relative z-10 flex items-stretch">
+                        <div
+                            class="grid grid-cols-12 grid-rows-12 gap-2 md:gap-4 w-full h-[45vw] min-h-[220px] max-h-[400px] lg:h-full lg:max-h-none collage-container">
+                            <div
+                                class="col-span-8 row-span-12 relative overflow-hidden collage-item opacity-0 translate-y-8 transition-all duration-1000 delay-200 shadow-xl">
+                                <img src="img/fv1.jpg" alt="縁の店内"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0 active">
+                                <img src="img/fv2.jpg" alt="縁の店内 雰囲気"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0">
+                                <img src="img/fv3.jpg" alt="店内の様子"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0">
+                                <div class="absolute inset-0 border border-black/5 pointer-events-none"></div>
+                            </div>
+                            <div
+                                class="col-span-4 row-span-6 relative overflow-hidden collage-item opacity-0 translate-y-8 transition-all duration-1000 delay-400 shadow-lg">
+                                <img src="img/fv2.jpg" alt="施術素材"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0 active">
+                                <img src="img/fv3.jpg" alt="癒しのエッセンス"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0">
+                                <img src="img/fv1.jpg" alt="こだわりの道具"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0">
+                                <div class="absolute inset-0 border border-black/5 pointer-events-none"></div>
+                            </div>
+                            <div
+                                class="col-span-4 row-span-6 relative overflow-hidden collage-item opacity-0 translate-y-8 transition-all duration-1000 delay-600 shadow-lg">
+                                <img src="img/fv3.jpg" alt="店内雰囲気"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0 active">
+                                <img src="img/fv1.jpg" alt="ウェルカムスペース"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0">
+                                <img src="img/fv2.jpg" alt="心地よい時間"
+                                    class="absolute inset-0 w-full h-full object-cover transition-opacity duration-[1500ms] opacity-0">
+                                <div class="absolute inset-0 border border-black/5 pointer-events-none"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top CTA -->
+        <section class="w-full bg-bgcta py-12 section-padding px-[10px] md:px-8 fade-in">
+            <div class="max-w-4xl mx-auto text-center mb-10">
+                <h2 class="text-2xl text-primary font-medium mb-4">ご予約・お問い合わせ</h2>
+                <p class="text-sm">お気軽にご連絡ください。<br>皆様のご来店を心よりお待ちしております。<br></p>
+            </div>
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-center items-center gap-4">
+                <a href="https://ashitsuboen.happytry.org/jumpo.html" target="_blank"
+                    class="w-full md:w-auto min-w-[280px] bg-primary text-white py-4 px-8 rounded-full text-center hover:bg-accent transition shadow-sm font-medium">HOT
+                    PEPPER</a>
+
+                <a href="tel:050-5448-5004"
+                    class="w-full md:w-auto min-w-[280px] bg-white text-primary border border-primary py-4 px-8 rounded-full text-center hover:bg-primary hover:text-white transition shadow-sm font-medium">
+                    TEL: 050-5448-5004
+                </a>
+            </div>
+        </section>
+
+        <!-- Parallax Divider Image -->
+        <section class="w-full h-[250px] md:h-[400px] bg-fixed bg-center bg-cover border-y border-[#FAF4F0]/30"
+            style="background-image: url('img/3.jpg');">
+        </section>
+
+        <!-- Worries Section -->
+        <section class="section-padding bg-bgmain px-[10px] md:px-8 relative">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10 lg:mb-14 reveal-up">
+                    <h2 class="stylish-title">Worries<span class="sub">お悩み</span></h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                    <div class="w-full md:w-1/2 reveal-left">
+                        <div class="relative w-full pt-[100%] overflow-hidden">
+                            <img src="img/11-1.jpg" alt="悩む女性"
+                                class="absolute inset-0 w-full h-full object-cover styled-img">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h3
+                            class="reveal-up delay-100 text-xl md:text-2xl font-medium bg-primary text-white px-6 py-4 rounded-xl mb-8 leading-snug w-full text-center shadow-sm">
+                            こんなお悩みありませんか？
+                        </h3>
+                        <ul class="space-y-4">
+                            <li
+                                class="reveal-right delay-200 flex items-start px-6 py-4 md:py-5 rounded-2xl shadow-sm border border-secondary/20 hover:shadow-md hover-bg-slide-right">
+                                <svg class="w-6 h-6 text-accent shrink-0 mr-4 mt-0.5 transition-transform duration-300 group-hover:scale-110"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span
+                                    class="text-base md:text-lg leading-relaxed font-medium z-10 relative">慢性的な肩こりや首の<br
+                                        class="md:hidden">コリに悩んでいる。<br></span>
+                            </li>
+                            <li
+                                class="reveal-right delay-300 flex items-start px-6 py-4 md:py-5 rounded-2xl shadow-sm border border-secondary/20 hover:shadow-md hover-bg-slide-right">
+                                <svg class="w-6 h-6 text-accent shrink-0 mr-4 mt-0.5 transition-transform duration-300 group-hover:scale-110"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-base md:text-lg leading-relaxed font-medium z-10 relative">足のむくみや、<br
+                                        class="md:hidden">重だるさがなかなか取れない。<br></span>
+                            </li>
+                            <li
+                                class="reveal-right delay-400 flex items-start px-6 py-4 md:py-5 rounded-2xl shadow-sm border border-secondary/20 hover:shadow-md hover-bg-slide-right">
+                                <svg class="w-6 h-6 text-accent shrink-0 mr-4 mt-0.5 transition-transform duration-300 group-hover:scale-110"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span
+                                    class="text-base md:text-lg leading-relaxed font-medium z-10 relative">手足の冷え性が気になっている。<br></span>
+                            </li>
+                            <li
+                                class="reveal-right delay-500 flex items-start px-6 py-4 md:py-5 rounded-2xl shadow-sm border border-secondary/20 hover:shadow-md hover-bg-slide-right">
+                                <svg class="w-6 h-6 text-accent shrink-0 mr-4 mt-0.5 transition-transform duration-300 group-hover:scale-110"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span
+                                    class="text-base md:text-lg leading-relaxed font-medium z-10 relative">日常的な腰痛を和らげたい。<br></span>
+                            </li>
+                            <li
+                                class="reveal-right delay-600 flex items-start px-6 py-4 md:py-5 rounded-2xl shadow-sm border border-secondary/20 hover:shadow-md hover-bg-slide-right">
+                                <svg class="w-6 h-6 text-accent shrink-0 mr-4 mt-0.5 transition-transform duration-300 group-hover:scale-110"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span
+                                    class="text-base md:text-lg leading-relaxed font-medium z-10 relative">日々の忙しさを忘れて、<br>静かな空間でリフレッシュしたい。<br></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding px-[10px] md:px-8 relative bg-fixed bg-center bg-cover"
+            style="background-image: url('img/11.jpg');">
+            <div class="absolute inset-0 bg-white/20"></div>
+            <div
+                class="reveal-up max-w-6xl mx-auto relative z-10 bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_rgba(0,0,0,0.1)] rounded-[40px] p-8 md:p-16">
+                <div class="text-center mb-10 lg:mb-14 reveal-up delay-100">
+                    <h2 class="stylish-title">About<span class="sub">縁について</span></h2>
+                </div>
+                <div class="relative w-full max-w-5xl mx-auto md:py-8">
+                    <div class="flex flex-col md:flex-row relative z-10 gap-10 md:gap-0 items-center">
+                        <div
+                            class="w-full md:w-[55%] md:pr-10 lg:pr-16 flex flex-col justify-center reveal-left delay-200">
+                            <h3
+                                class="text-xl md:text-2xl text-primary font-medium mb-6 leading-relaxed border-l-2 border-primary pl-4">
+                                藤枝市の<br class="hidden md:block">完全プライベートな<br class="md:hidden">隠れ家サロン
+                            </h3>
+                            <p class="text-base leading-[2] tracking-wide text-textmain">
+                                藤枝市の蓮華寺池公園近くに佇む、完全プライベートな隠れ家サロン「足つぼ専門店 縁（えん）」です。<br><br>
+                                専門である足つぼをはじめ、全身もみほぐしやオイルケアなど、その日のお身体の状態に合わせた多彩なメニューをご用意し、極上の癒しをご提供いたします。<br>
+                            </p>
+                        </div>
+                        <div class="w-full md:w-[45%] md:-mt-8 reveal-right delay-300">
+                            <div class="relative w-full pt-[120%] overflow-hidden">
+                                <img src="img/12-1.jpg" alt="店内風景"
+                                    class="absolute inset-0 w-full h-full object-cover styled-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section-padding bg-bgservice px-[10px] md:px-8 relative overflow-hidden"
+            style="background-image: radial-gradient(rgba(138, 90, 74, 0.15) 1.5px, transparent 1.5px); background-size: 30px 30px;">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12 lg:mb-20 reveal-up">
+                    <h2 class="stylish-title">Service<span class="sub">特徴とこだわり</span></h2>
+                </div>
+
+                <div class="flex flex-col-reverse md:flex-row-reverse items-center gap-8 md:gap-16 mb-20 lg:mb-28">
+                    <div
+                        class="reveal-right delay-200 w-full md:w-[55%] bg-white/60 backdrop-blur-xl p-8 md:p-12 rounded-[2rem] shadow-[0_8px_32_rgba(0,0,0,0.08)] border border-white/60">
+                        <span class="font-en text-primary text-sm tracking-widest block mb-2 opacity-70">01</span>
+                        <h3 class="text-xl md:text-2xl font-medium mb-6 leading-relaxed text-textmain">
+                            完全貸切の隠れ家サロンで、<br class="md:hidden">心からリラックス
+                        </h3>
+                        <p class="text-base leading-[2]">
+                            藤枝駅から車で約15分、蓮華寺池公園近くのアパートの一室で営業している隠れ家サロンです。<br><br>
+                            施術中は他のお客様の受付を行わず、お一人様だけの完全貸切空間をご用意。<br>
+                            周りを気にせず、日常の忙しさを忘れてゆったりとお過ごしいただけます。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[45%] reveal-left">
+                        <div class="relative w-full pt-[100%] overflow-hidden">
+                            <img src="img/13.jpg" alt="完全貸切の隠れ家サロン"
+                                class="absolute inset-0 w-full h-full object-cover styled-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col-reverse md:flex-row items-center gap-8 md:gap-16 mb-20 lg:mb-28">
+                    <div
+                        class="reveal-left delay-200 w-full md:w-[55%] bg-white/60 backdrop-blur-xl p-8 md:p-12 rounded-[2rem] shadow-[0_8px_32_rgba(0,0,0,0.08)] border border-white/60">
+                        <span class="font-en text-primary text-sm tracking-widest block mb-2 opacity-70">02</span>
+                        <h3 class="text-xl md:text-2xl font-medium mb-6 leading-relaxed text-textmain">
+                            歴19年のセラピストによる<br class="md:hidden">オーダーメイド施術
+                        </h3>
+                        <p class="text-base leading-[2]">
+                            リラクゼーション歴19年の経験を活かし、お客様一人ひとりのお身体の状態に合わせた丁寧な施術をご提供いたします。<br><br>
+                            特に足つぼを得意としており、足と全身の疲れが気になる方にはセットコースがおすすめです。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[45%] reveal-right">
+                        <div class="relative w-full pt-[100%] overflow-hidden">
+                            <img src="img/14.jpg" alt="オーダーメイド施術"
+                                class="absolute inset-0 w-full h-full object-cover styled-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col-reverse md:flex-row-reverse items-center gap-8 md:gap-16">
+                    <div
+                        class="reveal-right delay-200 w-full md:w-[55%] bg-white/60 backdrop-blur-xl p-8 md:p-12 rounded-[2rem] shadow-[0_8px_32_rgba(0,0,0,0.08)] border border-white/60">
+                        <span class="font-en text-primary text-sm tracking-widest block mb-2 opacity-70">03</span>
+                        <h3 class="text-xl md:text-2xl font-medium mb-6 leading-relaxed text-textmain">
+                            手ぶらでOK、<br class="md:hidden">通いやすい安心のサービス
+                        </h3>
+                        <p class="text-base leading-[2]">
+                            お着替えやアメニティを完備しているため、事前の準備は不要で手ぶらでご来店いただけます。<br><br>
+                            お仕事帰りやお出かけの前後にも気軽に立ち寄れる環境を整えており、施術後にはお身体が軽くなり、心まで癒されるような時間をご提供いたします。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[45%] reveal-left">
+                        <div class="relative w-full pt-[100%] overflow-hidden">
+                            <img src="img/20.jpg" alt="手ぶらでOK"
+                                class="absolute inset-0 w-full h-full object-cover styled-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Middle CTA -->
+        <section class="w-full bg-bgcta py-12 section-padding px-[10px] md:px-8">
+            <div class="max-w-4xl mx-auto text-center mb-10 reveal-up">
+                <h2 class="text-2xl text-primary font-medium mb-4">ご予約・お問い合わせ</h2>
+                <p class="text-sm">お気軽にご連絡ください。<br>皆様のご来店を心よりお待ちしております。<br></p>
+            </div>
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-center items-center gap-4">
+                <a href="https://ashitsuboen.happytry.org/jumpo.html" target="_blank"
+                    class="reveal-up delay-100 w-full md:w-auto min-w-[280px] bg-primary text-white py-4 px-8 rounded-full text-center hover:bg-accent transition shadow-sm font-medium">HOT
+                    PEPPER</a>
+
+                <a href="tel:050-5448-5004"
+                    class="reveal-up delay-300 w-full md:w-auto min-w-[280px] bg-white text-primary border border-primary py-4 px-8 rounded-full text-center hover:bg-primary hover:text-white transition shadow-sm font-medium">
+                    TEL: 050-5448-5004
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu / Recommend Section -->
+        <section id="menu" class="section-padding relative px-[10px] md:px-8 bg-bgmenu overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center bg-fixed opacity-10"
+                style="background-image: url('img/6.jpg');"></div>
+            <div class="relative z-10 max-w-6xl mx-auto">
+                <div class="text-center mb-12 reveal-up">
+                    <h2 class="stylish-title">Recommend<span class="sub">おすすめメニュー</span></h2>
+                </div>
+                <div
+                    class="reveal-up delay-100 bg-white/80 backdrop-blur-md p-6 md:p-12 styled-img flex flex-col md:flex-row items-center gap-8 md:gap-12 w-full mx-auto">
+                    <div class="w-full md:w-[45%] shrink-0">
+                        <div class="relative w-full pt-[100%] overflow-hidden">
+                            <img src="img/15.jpg" alt="おすすめメニュー画像"
+                                class="absolute inset-0 w-full h-full object-cover styled-img aspect-square">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[55%] reveal-right delay-200">
+                        <h3
+                            class="text-xl md:text-2xl font-medium text-primary mb-6 leading-relaxed border-b border-primary/20 pb-4">
+                            【ご新規様限定】足つぼ 30分
+                        </h3>
+                        <div class="text-right mb-6">
+                            <p class="text-sm text-textmain mb-1">通常 3,800円 →</p>
+                            <p class="text-2xl text-accent font-medium">特別価格 3,000円<span
+                                    class="text-sm ml-1">（税込）</span></p>
+                        </div>
+                        <div>
+                            <p class="text-sm md:text-base leading-[2]">
+                                当店自慢の足つぼを気軽にご体験いただける、初回限定のお得なコースです。<br>足裏からしっかりアプローチし、全身の血流を促します。<br>
+                            </p>
+                        </div>
+                        <div class="mt-8 text-right">
+                            <a href="https://ashitsuboen.happytry.org/jumpo.html" target="_blank"
+                                class="inline-block bg-primary text-white px-8 py-3 rounded-full text-sm hover:opacity-90 transition-opacity font-medium">予約画面へ進む</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu / Price Section -->
+        <section class="section-padding bg-bgabout px-[10px] md:px-8">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12 reveal-up">
+                    <h2 class="stylish-title">Other Menu<span class="sub">その他メニュー</span></h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                    <div class="w-full md:w-[45%] reveal-left">
+                        <div class="relative w-full pt-[100%] overflow-hidden">
+                            <img src="img/16.jpg" alt="その他のメニュー"
+                                class="absolute inset-0 w-full h-full object-cover styled-img">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[55%] text-center reveal-right delay-200">
+                        <ul class="space-y-6 text-center mb-10 w-full max-w-md mx-auto">
+                            <li class="flex flex-row justify-between items-baseline border-b border-gray-200 pb-2">
+                                <span class="text-[15px] md:text-lg font-medium text-left">足つぼ 60分</span>
+                                <span
+                                    class="text-lg md:text-xl text-accent font-medium ml-4 whitespace-nowrap shrink-0 text-right">6,500円<span
+                                        class="text-xs text-textmain font-normal">（税込）</span></span>
+                            </li>
+                            <li class="flex flex-row justify-between items-baseline border-b border-gray-200 pb-2">
+                                <span class="text-[15px] md:text-lg font-medium text-left">全身揉みほぐし 30分</span>
+                                <span
+                                    class="text-lg md:text-xl text-accent font-medium ml-4 whitespace-nowrap shrink-0 text-right">3,800円<span
+                                        class="text-xs text-textmain font-normal">（税込）</span></span>
+                            </li>
+                        </ul>
+                        <p class="text-sm leading-relaxed opacity-80">
+                            ※その他、足と身体を組み合わせたセットコースや<br class="hidden sm:block">オイルコースなど、豊富なメニューがございます。
+                        </p>
+                        <div class="mt-8">
+                            <a href="https://beauty.hotpepper.jp/kr/slnH000802866/coupon/" target="_blank"
+                                class="inline-block border border-primary text-primary px-8 py-3 rounded-full text-sm hover:bg-primary hover:text-white transition-colors duration-300">すべてのメニューを見る</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery"
+            class="section-padding bg-[linear-gradient(135deg,#8A5A4A_50%,#ffffff_50%)] relative overflow-hidden py-16">
+            <div class="text-center mb-12 px-[10px] md:px-8 reveal-up">
+                <h2 class="stylish-title">Gallery<span class="sub">ギャラリー</span></h2>
+            </div>
+            <div class="marquee-wrapper w-full">
+                <div class="marquee-content flex items-center">
+                    <!-- Group 1 -->
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/13.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/14.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/15.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/16.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/17.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/18.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/19.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/20.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/13.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/14.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/15.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/16.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <!-- Group 2 (Cloned) -->
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/13.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/14.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/15.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/16.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/17.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/18.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/19.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/20.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/13.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/14.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/15.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                    <div class="marquee-item cursor-zoom-in shrink-0 relative px-2 md:px-3">
+                        <img src="img/16.jpg" alt="Gallery"
+                            class="w-72 md:w-96 h-auto object-cover aspect-square styled-img gallery-img pointer-events-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section class="section-padding bg-bgvoice fade-in">
+            <div class="text-center mb-12 px-[10px]">
+                <h2 class="stylish-title">Voice<span class="sub">お客様の感想</span></h2>
+            </div>
+            <div class="w-full px-[10px] md:px-8 max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-white/80 backdrop-blur-sm p-6 md:p-8 styled-img w-full md:w-1/3 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-4 mb-4 border-b border-primary/10 pb-4">
+                                <div
+                                    class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-white text-xs font-en">たけ</span>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm">たけたけ様</p>
+                                    <div class="flex text-accent mt-1 gap-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm leading-relaxed tracking-wide">
+                            最高の施術です。<br>
+                            体がバキバキの時によく施術していただいてますが、施術後は体スッキリです。<br></p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-white/80 backdrop-blur-sm p-6 md:p-8 styled-img w-full md:w-1/3 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-4 mb-4 border-b border-primary/10 pb-4">
+                                <div
+                                    class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-white text-xs font-en">V</span>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-sm">s k様</p>
+                                    <div class="flex text-accent mt-1 gap-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm leading-relaxed tracking-wide">
+                            育児での反り腰に加えて立ち仕事でガチガチの身体がほぐされました✨<br>仰向けで浮いてた腰も施術後は手のひらが腰とベッドの隙間に入らなかったです！<br>ありがとうございました💛🩷。<br>
+                        </p>
+                    </div>
+
+
+                </div>
+            </div>
+            <!-- Link Button Wrapper with 70px bottom padding (margin) -->
+            <div class="mt-12 mb-[70px] text-center reveal-up delay-400">
+                <a href="https://www.google.com/search?sca_esv=a7ab1f079d2ce5f0&rlz=1C1TMBY_jaJP1190JP1190&sxsrf=ANbL-n6g8pg0ZAkx0sfhBHHXyulx9uRTXQ:1776217767997&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOcQaBukZoS6cDfVFKnH_-SjdDgSRNx2zA9XKA0jYfYy0eyQJL0G8Y2eBZ8dZBgM4BTw4GxZ2dVawwbm-C-QrqXgAX3Q-0Xo8fAxVH_9VME2WTW5CEY26FPyIQ7Hu2kd_Xk7dVXIaJMoJ1Hp-6XIi7FHDOsZI1EzLlaeYx7WhGrZNuFtzYQ%3D%3D&q=%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B5%E3%83%AD%E3%83%B3%E8%B6%B3%E3%81%A4%E3%81%BC%E5%B0%82%E9%96%80%E5%BA%97+%E7%B8%81+%EF%BC%88%E3%81%88%E3%82%93%EF%BC%89+%E3%82%AF%E3%83%81%E3%82%B3%E3%83%9F&sa=X&ved=2ahUKEwjUlevo3u6TAxVBr1YBHafAOL0Q0bkNegQIHRAH&biw=1920&bih=911&dpr=1"
+                    target="_blank"
+                    class="inline-block bg-white text-primary border border-primary px-8 py-4 rounded-full text-sm font-medium hover:bg-primary hover:text-white transition-all shadow-sm">
+                    Googleでもっとクチコミを見る
+                </a>
+            </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section class="section-padding bg-bgmessage px-[10px] md:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12 reveal-up">
+                    <h2 class="stylish-title">Message<span class="sub">ご挨拶</span></h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                    <div
+                        class="w-full md:w-[60%] flex flex-col justify-center order-2 md:order-1 reveal-left delay-100">
+                        <h3 class="text-2xl text-primary font-medium mb-6 leading-relaxed">
+                            癒しの時間を、<br class="md:hidden">ぜひご体験ください。<br>
+                        </h3>
+                        <p class="text-base leading-[2] tracking-wide">
+                            リラクゼーション業界で19年の経験を活かし、特にお客様からご好評いただいている「足つぼ」をはじめ、お一人おひとりのお身体に合った最適な施術を心がけております。<br><br>
+                            当サロンは一人で営業しているプライベート空間ですので、周りを気にすることなく心身ともにリラックスしていただけます。<br>施術後にお身体がすっと楽になる「癒しの時間」を、ぜひご体験ください。<br>
+                        </p>
+                    </div>
+                    <div
+                        class="w-full md:w-[40%] order-1 md:order-2 flex justify-center items-center reveal-zoom delay-200">
+                        <div
+                            class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden ring-4 ring-primary/30 ring-offset-4 shadow-2xl">
+                            <img src="img/8-1.jpg" alt="代表挨拶" class="absolute inset-0 w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Staff Section -->
+        <section class="section-padding px-[10px] md:px-8 pt-16"
+            style="background: repeating-linear-gradient(90deg, #ffffff, #ffffff 50px, rgba(138, 90, 74, 0.2) 50px, rgba(138, 90, 74, 0.2) 100px);">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12 reveal-up">
+                    <h2 class="stylish-title">Staff<span class="sub">スタッフ</span></h2>
+                </div>
+                <div class="flex justify-center reveal-up delay-100">
+                    <div
+                        class="bg-white/40 backdrop-blur-md p-8 md:p-10 styled-img w-full md:w-2/3 flex flex-col md:flex-row items-center gap-8 md:gap-10 border border-white/40 shadow-2xl relative z-10">
+                        <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shrink-0 border-2 border-secondary relative styled-img reveal-zoom delay-300"
+                            style="border-radius: 50% !important;">
+                            <img src="img/9-1.jpg" alt="スタッフ紹介" class="absolute inset-0 w-full h-full object-cover">
+                        </div>
+                        <div class="text-left reveal-right delay-200">
+                            <p class="text-[11px] text-primary font-en tracking-widest mb-1">OWNER THERAPIST</p>
+                            <h4 class="text-2xl font-medium mb-4 text-textmain">内記 和美 <span
+                                    class="text-sm font-normal text-primary ml-2">ナイキ カズミ</span></h4>
+                            <p class="text-sm leading-relaxed text-gray-700">
+                                お客様に寄り添い、お一人おひとりに合わせた施術を提供いたします。<br>お疲れの際はぜひ足つぼ専門店 縁へ<br class="md:hidden">お越しください。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section id="contact" class="section-padding bg-bgcontact px-[10px] md:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="stylish-title">Access<span class="sub">アクセス</span></h2>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-10 lg:gap-16 items-start">
+                    <div class="w-full lg:w-[45%] reveal-left delay-100">
+                        <h3
+                            class="text-2xl font-medium text-primary border-b border-primary/20 pb-4 mb-8 leading-relaxed">
+                            リラクゼーションサロン<br>足つぼ専門店 縁 （えん）
+                        </h3>
+                        <div class="space-y-4 text-[15px]">
+                            <div class="flex items-start gap-4 border-b border-secondary/20 pb-4">
+                                <div class="w-20 shrink-0 font-medium text-primary">所在地</div>
+                                <div class="leading-relaxed">〒426-0204<br>静岡県藤枝市時ケ谷４０３−７<br>グリーンビレッジD 棟</div>
+                            </div>
+                            <div class="flex items-start gap-4 border-b border-secondary/20 pb-4">
+                                <div class="w-20 shrink-0 font-medium text-primary">電話番号</div>
+                                <div><a href="tel:05054485004"
+                                        class="hover:text-primary transition-colors">050-5448-5004</a></div>
+                            </div>
+                            <div class="flex items-start gap-4 border-b border-secondary/20 pb-4">
+                                <div class="w-20 shrink-0 font-medium text-primary">営業時間</div>
+                                <div>10時30分〜19時30分</div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-20 shrink-0 font-medium text-primary">定休日</div>
+                                <div>木曜日</div>
+                            </div>
+                        </div>
+                        <div class="mt-8 flex flex-col md:flex-row gap-4">
+                            <a href="https://ashitsuboen.happytry.org/jumpo.html" target="_blank"
+                                class="w-full inline-flex items-center justify-center gap-2 border border-primary text-primary px-6 py-4 bg-white/50 rounded-full font-medium hover:bg-primary hover:text-white transition-colors text-sm tracking-wider shadow-sm">
+                                HOT PEPPER
+                            </a>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[55%] reveal-right delay-200">
+                        <div class="w-full pt-[75%] lg:pt-0 lg:h-[420px] relative styled-img">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3273.030803307621!2d138.25764669999998!3d34.880572799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601a4f3aae4d2709%3A0xe48c4cccd0ad6f50!2z44Oq44Op44Kv44K844O844K344On44Oz44K144Ot44Oz6Laz44Gk44G85bCC6ZaA5bqXIOe4gSDvvIjjgYjjgpPvvIk!5e0!3m2!1sja!2sjp!4v1776072225341!5m2!1sja!2sjp"
+                                class="absolute top-0 left-0 w-full h-full border-0 rounded-[inherit]"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary py-12 px-[10px] md:px-8 text-center">
+        <div class="max-w-6xl mx-auto">
+            <nav class="flex flex-wrap justify-center gap-6 mb-8 text-sm font-en">
+                <a href="#about" class="footer-link text-[#FDFBF7] hover:text-white transition-colors">About</a>
+                <a href="#service" class="footer-link text-[#FDFBF7] hover:text-white transition-colors">Service</a>
+                <a href="#menu" class="footer-link text-[#FDFBF7] hover:text-white transition-colors">Menu</a>
+                <a href="#gallery" class="footer-link text-[#FDFBF7] hover:text-white transition-colors">Gallery</a>
+                <a href="#contact" class="footer-link text-[#FDFBF7] hover:text-white transition-colors">Access</a>
+            </nav>
+            <p class="text-[10px] text-[#FDFBF7]/80 tracking-widest uppercase font-sans">&copy; 2026 足つぼ専門店 縁 All Rights
+                Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollToTop"
+        class="fixed right-6 bottom-6 w-12 h-12 bg-white/90 border border-secondary text-primary rounded-full shadow-lg flex items-center justify-center z-40 opacity-0 invisible transition-all duration-300 hover:bg-primary hover:text-white"
+        aria-label="ページトップへ戻る">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- SP Sticky Bottom CTA -->
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white shadow-[0_-4px_15px_rgba(0,0,0,0.05)] z-40 md:hidden flex h-[60px]">
+        <a href="https://ashitsuboen.happytry.org/jumpo.html"
+            class="flex-1 bg-primary text-white text-center flex flex-col justify-center items-center">
+            <span class="text-xs font-bold leading-tight">HOT PEPPER</span>
+            <span class="text-[10px] mt-0.5 opacity-90">予約画面へ</span>
+        </a>
+        <a href="tel:050-5448-5004"
+            class="flex-1 bg-[#FDFBF9] text-primary text-center flex flex-col justify-center items-center border-t border-primary/10">
+            <span class="text-xs font-bold leading-tight">050-5448-5004</span>
+            <span class="font-normal text-[9px] mt-0.5 opacity-80">電話をかける</span>
+        </a>
+    </div>
+
+    <!-- Custom Image Lightbox -->
+    <div id="custom-lightbox"
+        class="fixed inset-0 bg-black/80 z-[120] hidden items-center justify-center opacity-0 transition-opacity duration-300 backdrop-blur-sm px-[10px]">
+        <div class="relative w-full h-full flex items-center justify-center pointer-events-none">
+            <button id="lightbox-close-btn"
+                class="absolute top-6 right-6 lg:top-8 lg:right-10 text-white flex items-center justify-center p-2 z-[130] pointer-events-auto hover:opacity-70 transition-opacity">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+            <button id="lightbox-prev"
+                class="absolute left-2 lg:left-10 text-white z-[130] pointer-events-auto hover:opacity-70 transition-opacity p-2">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"></path>
+                </svg>
+            </button>
+            <img id="custom-lightbox-img" src="" alt="拡大画像"
+                class="max-w-full max-h-[85vh] object-contain styled-img pointer-events-auto shadow-2xl relative z-[125] mx-auto select-none">
+            <button id="lightbox-next"
+                class="absolute right-2 lg:right-10 text-white z-[130] pointer-events-auto hover:opacity-70 transition-opacity p-2">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

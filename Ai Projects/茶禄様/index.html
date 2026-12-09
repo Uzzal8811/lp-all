@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>茶禄 | 台湾茶専門店</title>
+    
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    
+    <meta name="description" content="本格とカジュアルを融合させながら、台湾茶の奥深い魅力を、誰もが気軽に楽しめる形でお届けしています。">
+
+    <!-- Open Graph (OGP) Meta Tags -->
+    <meta property="og:site_name" content="茶禄 | 台湾茶専門店">
+    <meta property="og:title" content="茶禄 | 台湾茶専門店">
+    <meta property="og:description" content="本格とカジュアルを融合させながら、台湾茶の奥深い魅力を、誰もが気軽に楽しめる形でお届けしています。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/eyecatch.png">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="茶禄 | 台湾茶専門店">
+    <meta name="twitter:description" content="本格とカジュアルを融合させながら、台湾茶の奥深い魅力を、誰もが気軽に楽しめる形でお届けしています。">
+    <meta name="twitter:image" content="img/eyecatch.png">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        themeRed: '#ff7475',
+                        themeBlack: '#1a1a1a',
+                        themeGray: '#4a4a4a',
+                        themeLightBg: '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper & Lightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-themeLightBg text-themeGray tracking-widest relative no-js">
+    <script>document.body.classList.remove('no-js');</script>
+
+    <!-- HEADER -->
+    <header id="header"
+        class="sticky top-0 left-0 w-full z-50 py-4 px-4 md:px-8 flex justify-between items-center text-themeBlack shadow-sm">
+        <h1 class="text-xl md:text-2xl font-bold tracking-widest"><a href="#"
+                class="hover:text-themeRed transition">茶禄</a></h1>
+
+        <!-- PC Nav -->
+        <nav class="hidden pc-nav md:flex items-center space-x-8 text-sm">
+            <a href="#about" class="hover:text-themeRed transition font-bold">ABOUT</a>
+            <a href="#service" class="hover:text-themeRed transition font-bold">SERVICE</a>
+            <a href="#features" class="hover:text-themeRed transition font-bold">FEATURES</a>
+            <a href="#menu-recommend" class="hover:text-themeRed transition font-bold">MENU</a>
+            <a href="#gallery" class="hover:text-themeRed transition font-bold">GALLERY</a>
+            <a href="#voice" class="hover:text-themeRed transition font-bold">VOICE</a>
+            <a href="https://charoku-story.happytry.org/jumpo.html" target="_blank"
+                class="px-6 py-3 bg-themeRed text-white hover:opacity-80 transition tracking-widest font-bold">INSTAGRAM</a>
+        </nav>
+
+        <!-- SP Nav Toggle -->
+        <button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 w-8 items-end justify-center h-8 z-50">
+            <span class="w-full h-[1px] bg-themeBlack block"></span>
+            <span class="w-full h-[1px] bg-themeBlack block"></span>
+            <span class="w-3/4 h-[1px] bg-themeBlack block"></span>
+        </button>
+    </header>
+
+    <!-- SP Mobile Menu Modal -->
+    <div id="mobile-menu"
+        class="hidden fixed inset-0 z-[60] bg-white opacity-0 transition-opacity duration-300 flex flex-col justify-center items-center">
+        <button id="close-btn" class="absolute top-6 right-6 text-3xl font-light text-themeBlack hover:text-themeRed">✕
+            閉じる</button>
+        <ul class="flex flex-col space-y-6 text-center text-xl tracking-widest text-themeBlack">
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#service">SERVICE</a></li>
+            <li><a href="#features">FEATURES</a></li>
+            <li><a href="#menu-recommend">MENU</a></li>
+            <li><a href="#gallery">GALLERY</a></li>
+            <li><a href="#voice">VOICE</a></li>
+            <li><a href="#contact">ACCESS</a></li>
+            <li class="pt-8">
+                <div class="flex flex-col space-y-4 items-center">
+                    <a href="https://charoku-story.happytry.org/jumpo.html" target="_blank"
+                        class="w-48 py-3 border border-themeBlack text-themeBlack block hover:bg-themeBlack hover:text-white transition">INSTAGRAM</a>
+                    <a href="tel:050-5448-9224" class="w-48 py-3 bg-themeRed text-white block">TEL 050-5448-9224</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- First View (FV) -->
+        <section id="fv" class="relative overflow-hidden bg-themeBlack">
+            <div id="fv-video-container" class="relative w-full h-[80svh] overflow-hidden">
+                <!-- Fallback Background Image if video is missing -->
+                <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-60 z-0" style="background-image: url('img/eyecatch.png');"></div>
+                
+                <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover z-10" poster="img/eyecatch.png">
+                    <source src="video.mp4" type="video/mp4">
+                </video>
+                
+                <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center px-4 z-20">
+                    <h2 class="text-white text-3xl md:text-6xl font-bold tracking-[0.2em] mb-4 drop-shadow-lg">
+                        本格台湾茶を、日常の中で体験する
+                    </h2>
+                    <p class="text-white text-sm md:text-xl tracking-[0.4em] uppercase opacity-90 drop-shadow-md">
+                        Traditional Taste in Modern Life
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV Section -->
+        <section id="tv" class="section-padding bg-section-1 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">こんなお悩みありませんか</h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <div class="w-full md:w-1/2 img-style-1">
+                        <img src="img/1.jpg" alt="お悩み" class="w-full h-auto">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <ul class="space-y-4 text-base leading-relaxed text-themeGray font-medium">
+                            <li class="flex items-start">
+                                <span class="text-themeRed mr-2">●</span>お茶選びに迷っている方。<br>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-themeRed mr-2">●</span>美味しい淹れ方を知りたい方。<br>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-themeRed mr-2">●</span>自分に合う楽しみ方を見つけたい方。<br>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-themeRed mr-2">●</span>本格台湾茶を気軽に体験したい方。<br>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding bg-section-2 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">茶禄について</h2>
+                </div>
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                    <div class="w-full md:w-1/2 img-style-2">
+                        <img src="img/2.jpg" alt="茶禄の体験" class="w-full h-auto">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 text-themeRed">一杯のお茶を、「体験する」という贅沢</h3>
+                        <p class="mb-4">東京都にある台湾茶専門店「TEA CLASSIC / 茶禄」。<br></p>
+                        <p class="mb-4">ここでは、お茶を“飲むもの”としてではなく、香り・味わい・時間を通して“体験するもの”としてご提供しています。<br></p>
+                        <p class="mb-4">確かな品質と本物の味わいを届けています。<br></p>
+                        <p>本格とカジュアルを融合させながら、台湾茶の奥深い魅力を、誰もが気軽に楽しめる形でお届けしています。<br></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section-padding bg-section-3 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">サービス</h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2 img-style-3">
+                        <img src="img/3.jpg" alt="台湾茶の提供" class="w-full h-auto">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <ul class="space-y-6 text-lg text-themeBlack">
+                            <li class="border-b border-themeRed pb-2">● 台湾茶の提供（凍頂烏龍茶など）<br></li>
+                            <li class="border-b border-themeRed pb-2">● お茶に合わせたペアリング提案。<br></li>
+                            <li class="border-b border-themeRed pb-2">● 茶器や淹れ方を体験できるサービス。<br></li>
+                            <li class="border-b border-themeRed pb-2">● お茶会・茶道レッスンの開催。<br></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section-padding bg-section-4 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-16">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">特徴</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center img-style-4">
+                        <img src="img/4.jpg" alt="品質" class="mb-6 w-full h-64 object-cover">
+                        <h4 class="text-xl font-bold mb-4">確かな品質</h4>
+                        <p class="text-sm">本場台湾にルーツを持つ、確かな品質の茶葉を厳選。<br></p>
+                    </div>
+                    <div class="text-center img-style-4">
+                        <img src="img/5.jpg" alt="身近" class="mb-6 w-full h-64 object-cover">
+                        <h4 class="text-xl font-bold mb-4">身近な本格</h4>
+                        <p class="text-sm">本格的な台湾茶を、もっと身近に、カジュアルに。<br></p>
+                    </div>
+                    <div class="text-center img-style-4">
+                        <img src="img/6.jpg" alt="時間" class="mb-6 w-full h-64 object-cover">
+                        <h4 class="text-xl font-bold mb-4">お茶の時間</h4>
+                        <p class="text-sm">お茶を楽しむ「時間」そのものをデザインします。<br></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Upper -->
+        <section class="section-padding bg-themeRed text-white text-center fade-in-section">
+            <div class="container mx-auto px-4">
+                <h3 class="text-2xl md:text-4xl font-bold mb-8">最新情報はInstagramでチェック</h3>
+                <a href="https://charoku-story.happytry.org/jumpo.html" target="_blank"
+                    class="inline-block px-10 py-4 border-2 border-white text-white font-bold hover:bg-white hover:text-themeRed transition text-lg">
+                    FOLLOW US
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu-recommend" class="section-padding bg-section-5 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">おすすめコース</h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2 img-style-5">
+                        <img src="img/7.jpg" alt="基礎茶友クラス" class="w-full h-auto">
+                    </div>
+                    <div class="w-full md:w-1/2 text-center md:text-left">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-4">基礎茶友クラス</h3>
+                        <p class="text-themeRed text-xl font-bold mb-6">全6回コース｜￥6,500／回</p>
+                        <p class="mb-8">台湾茶の基本から淹れ方・作法まで、本格的に学べる少人数制クラスです。<br></p>
+                        <a href="tel:050-5448-9224"
+                            class="inline-block px-8 py-3 bg-themeRed text-white font-bold rounded-full shadow-lg hover:opacity-90 transition">
+                            予約する
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section-padding bg-white fade-in-section">
+            <div class="container mx-auto px-4 text-center mb-12">
+                <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">ギャラリー</h2>
+            </div>
+            <div class="marquee-container">
+                <div class="marquee-content flex gap-4">
+                    <!-- Images 8-15 repeated for loop -->
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/8.jpg" class="luminous"><img src="img/8.jpg" alt="Gallery 1" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/9.jpg" class="luminous"><img src="img/9.jpg" alt="Gallery 2" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/10.jpg" class="luminous"><img src="img/10.jpg" alt="Gallery 3" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/11.jpg" class="luminous"><img src="img/11.jpg" alt="Gallery 4" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/12.jpg" class="luminous"><img src="img/12.jpg" alt="Gallery 5" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/13.jpg" class="luminous"><img src="img/13.jpg" alt="Gallery 6" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/14.jpg" class="luminous"><img src="img/14.jpg" alt="Gallery 7" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/15.jpg" class="luminous"><img src="img/15.jpg" alt="Gallery 8" class="w-full h-64 object-cover"></a></div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/8.jpg" class="luminous"><img src="img/8.jpg" alt="Gallery 1" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/9.jpg" class="luminous"><img src="img/9.jpg" alt="Gallery 2" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/10.jpg" class="luminous"><img src="img/10.jpg" alt="Gallery 3" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/11.jpg" class="luminous"><img src="img/11.jpg" alt="Gallery 4" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/12.jpg" class="luminous"><img src="img/12.jpg" alt="Gallery 5" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/13.jpg" class="luminous"><img src="img/13.jpg" alt="Gallery 6" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/14.jpg" class="luminous"><img src="img/14.jpg" alt="Gallery 7" class="w-full h-64 object-cover"></a></div>
+                    <div class="flex-shrink-0 w-64 md:w-80"><a href="img/15.jpg" class="luminous"><img src="img/15.jpg" alt="Gallery 8" class="w-full h-64 object-cover"></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice -->
+        <section id="voice" class="section-padding bg-section-1 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">お客様の声</h2>
+                </div>
+                <div class="swiper voice-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide bg-white p-6 shadow-md rounded-lg">
+                            <p class="font-bold mb-2">田辺幸雄様</p>
+                            <p class="text-sm">各種台湾茶が飲めます。<br>美味しかったです。<br></p>
+                        </div>
+                        <div class="swiper-slide bg-white p-6 shadow-md rounded-lg">
+                            <p class="font-bold mb-2">S O 様</p>
+                            <p class="text-sm">台湾茶をカジュアルに楽しめます。<br>店主さんの人柄もよく非常に良い場所です。<br></p>
+                        </div>
+                        <div class="swiper-slide bg-white p-6 shadow-md rounded-lg">
+                            <p class="font-bold mb-2">大阪太郎様</p>
+                            <p class="text-sm">店員さんがすごく丁寧でした。<br>新大久保に行く時には必ず利用したいと思います。<br></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding bg-section-2 fade-in-section">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="text-center mb-12">
+                    <h2 class="stylish-title text-2xl md:text-4xl text-themeBlack">店舗情報</h2>
+                </div>
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="w-full md:w-1/2">
+                        <h4 class="text-xl font-bold mb-6">台湾茶専門店 茶禄</h4>
+                        <p class="mb-2">〒169-0073<br>東京都新宿区百人町１丁目１０−１５ 3F<br></p>
+                        <p class="mb-2">TEL: <a href="tel:050-5448-9224" class="text-themeRed">050-5448-9224</a><br></p>
+                        <p>定休日: 月・日・祝日<br></p>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.0122687018425!2d139.7001378!3d35.7013157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ddd371d4ccd%3A0x5613f1181ed6d76e!2z5Y-w5rm-6Iy25bCC6ZaA5bqXIOiMtuemhA!5e0!3m2!1sja!2sjp!4v1774925036680!5m2!1sja!2sjp"
+                            class="w-full h-64 border-0 rounded-lg shadow-sm" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-themeBlack text-white py-12 text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-6">茶禄</h2>
+            <p class="text-xs opacity-50">&copy; TEA CLASSIC / 茶禄 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>
+f1181ed6d76e!2z5Y-w5rm-6Iy25bCC6ZaA5bqXIOiMtuemhA!5e0!3m2!1sja!2sjp!4v1774925036680!5m2!1sja!2sjp"
+                                class="absolute top-0 left-0 w-full h-full border-0 opacity-100 transition duration-500"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+        class="bg-black text-white py-16 text-center text-sm md:text-base pb-24 md:pb-10 border-t-4 border-themeRed">
+        <div class="container mx-auto px-4 mb-8">
+            <h2 class="text-3xl tracking-[0.2em] font-bold mb-6 text-white">茶禄</h2>
+            <ul
+                class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 tracking-widest text-white/80">
+                <li><a href="#about" class="hover:text-white transition">ABOUT</a></li>
+                <li><a href="#service" class="hover:text-white transition">SERVICE</a></li>
+                <li><a href="#features" class="hover:text-white transition">FEATURES</a></li>
+                <li><a href="#menu-recommend" class="hover:text-white transition">MENU</a></li>
+                <li><a href="#gallery" class="hover:text-white transition">GALLERY</a></li>
+                <li><a href="#voice" class="hover:text-white transition">VOICE</a></li>
+                <li><a href="#contact" class="hover:text-white transition">ACCESS</a></li>
+            </ul>
+        </div>
+        <p class="text-xs text-white/50 tracking-widest">&copy; TEA CLASSIC / 茶禄 All Rights Reserved.</p>
+    </footer>
+
+    <!-- Fixed Bottom CTA (SP only) -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-40 bg-themeBlack flex border-t border-white/10">
+        <a href="https://charoku-story.happytry.org/jumpo.html" target="_blank"
+            class="w-1/2 flex justify-center items-center py-4 bg-themeBlack text-white border-r border-white/10 text-sm tracking-wide cta-hover-effect cta-hover-red">
+            Instagram
+        </a>
+        <a href="tel:050-5448-9224"
+            class="w-1/2 flex justify-center items-center py-4 bg-themeRed text-white font-bold text-sm tracking-wide cta-hover-effect cta-hover-black">
+            電話問い合わせ
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="pagetop-btn"
+        class="fixed bottom-24 md:bottom-8 right-4 md:right-8 w-12 h-12 bg-white border border-themeBorder text-themeGray flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 z-40 hover:bg-themeLight bg shadow-lg">
+        <span class="block border-t border-r border-themeBlack w-3 h-3 transform -rotate-45 mt-1"></span>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" onload="this.media='all'"></script>
+    <!-- just fallback -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+    <script src="Js/script.js"></script>
+
+    <!-- Scroll Reveal Activation Script -->
+    <script>
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+
+</html>

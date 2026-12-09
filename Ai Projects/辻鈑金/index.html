@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>辻鈑金 | 京都市伏見区の車のキズ・へこみ修理・カスタマイズ</title>
+    <meta name="description"
+        content="京都市伏見区の辻鈑金（ツジバンキン）。愛車のキズ・へこみ修理から、全塗装、カスタマイズまで幅広く対応。AIを活用した提案や中古パーツを使用したリーズナブルな修理も可能です。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://car-grit.happytry.website/img/Favicon.jpg">
+    <link rel="apple-touch-icon" href="https://car-grit.happytry.website/img/Favicon.jpg">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="辻鈑金">
+    <meta property="og:title" content="辻鈑金 | 京都市伏見区の車のキズ・へこみ修理・カスタマイズ">
+    <meta property="og:description"
+        content="京都市伏見区の辻鈑金（ツジバンキン）。愛車のキズ・へこみ修理から、全塗装、カスタマイズまで幅広く対応。AIを活用した提案や中古パーツを使用したリーズナブルな修理も可能です。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://car-grit.com/">
+    <meta property="og:image" content="https://car-grit.happytry.website/img/EyeCatch.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="辻鈑金 | 京都市伏見区の車のキズ・へこみ修理・カスタマイズ">
+    <meta name="twitter:description"
+        content="京都市伏見区の辻鈑金（ツジバンキン）。愛車のキズ・へこみ修理から、全塗装、カスタマイズまで幅広く対応。AIを活用した提案や中古パーツを使用したリーズナブルな修理も可能です。">
+    <meta name="twitter:image" content="https://car-grit.happytry.website/img/EyeCatch.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'white': '#f5f5f5',
+                        'theme-base': '#f5f5f5', /* whitesmoke */
+                        'theme-accent': '#f0f8ff', /* aliceblue */
+                        'theme-sub': '#e0ffff', /* lightcyan */
+                        'text-primary': '#333333',
+                        'text-secondary': '#666666',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                    spacing: {
+                        'section-sp': '80px',
+                        'section-pc': '70px',
+                    },
+                    screens: {
+                        'xs': '480px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- GLightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="font-sans text-text-primary bg-theme-base antialiased selection:bg-theme-sub selection:text-text-primary">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 h-16 md:h-20 flex items-center justify-between">
+            <h1 class="flex items-center">
+                <a href="#" class="block hover:opacity-70 transition-opacity">
+                    <img src="img/car-grit.webp" alt="辻鈑金" class="h-8 md:h-10 w-auto object-contain">
+                </a>
+            </h1>
+
+            <!-- PC Navigation -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#tv" class="text-sm font-medium hover:text-gray-500 transition-colors">お悩み</a>
+                <a href="#about" class="text-sm font-medium hover:text-gray-500 transition-colors">当店の特徴</a>
+                <a href="#service" class="text-sm font-medium hover:text-gray-500 transition-colors">サービス</a>
+                <a href="#menu" class="text-sm font-medium hover:text-gray-500 transition-colors">メニュー・料金</a>
+                <a href="#gallery" class="text-sm font-medium hover:text-gray-500 transition-colors">施工事例</a>
+                <a href="#access" class="text-sm font-medium hover:text-gray-500 transition-colors">店舗情報</a>
+            </nav>
+
+            <!-- PC CTA Button -->
+            <div class="hidden md:block">
+                <a href="https://car-grit.com/contact/" target="_blank"
+                    class="bg-red-500 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg hover:bg-red-600 transition-all transform hover:-translate-y-0.5"
+                    style="box-shadow: 0 4px 14px 0 #4682b4;">
+                    Web予約・お問合せ
+                </a>
+            </div>
+
+            <!-- Hamburger Button (SP) -->
+            <button id="menu-btn"
+                class="md:hidden z-50 flex flex-col justify-center items-center w-10 h-10 space-y-1.5 focus:outline-none">
+                <span class="block w-6 h-0.5 bg-gray-800 transition-all duration-300 transform origin-center"></span>
+                <span class="block w-6 h-0.5 bg-gray-800 transition-all duration-300 transform origin-center"></span>
+                <span class="block w-6 h-0.5 bg-gray-800 transition-all duration-300 transform origin-center"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Full Screen Menu (SP) -->
+    <div id="sp-menu"
+        class="fixed inset-0 z-40 bg-white/95 backdrop-blur-xl flex flex-col justify-center items-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <button id="menu-close-btn" class="absolute top-6 right-6 text-gray-800 flex items-center gap-2 font-medium">
+            <span class="text-2xl">×</span> 閉じる
+        </button>
+        <nav class="flex flex-col items-center space-y-6 text-lg font-medium">
+            <a href="#tv" class="sp-link hover:text-gray-500">お悩み</a>
+            <a href="#about" class="sp-link hover:text-gray-500">当店の特徴</a>
+            <a href="#service" class="sp-link hover:text-gray-500">サービス</a>
+            <a href="#menu" class="sp-link hover:text-gray-500">メニュー・料金</a>
+            <a href="#gallery" class="sp-link hover:text-gray-500">施工事例</a>
+            <a href="#access" class="sp-link hover:text-gray-500">店舗情報</a>
+            <div class="pt-8 flex flex-col gap-4 w-full px-10">
+                <a href="https://car-grit.com/contact/" target="_blank"
+                    class="block w-full text-center bg-red-500 text-white px-8 py-4 rounded-full font-bold shadow-lg">Web予約</a>
+                <a href="https://line.me/R/ti/p/@279zvweh" target="_blank"
+                    class="block w-full text-center bg-[#06C755] text-white px-8 py-4 rounded-full font-bold shadow-lg">LINE問い合わせ</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- First View (FV) -->
+    <section id="fv" class="relative w-full overflow-hidden bg-white pt-16 md:pt-20">
+        <!-- Swiper -->
+        <div class="swiper fv-swiper w-full">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide cursor-grab active:cursor-grabbing w-full">
+                    <picture>
+                        <source media="(min-width: 768px)" srcset="img/pcfv_01.jpg">
+                        <img src="img/spfv_01.jpg" alt="FV Image 1"
+                            class="w-full h-full object-cover object-center align-bottom select-none pointer-events-none">
+                    </picture>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide cursor-grab active:cursor-grabbing w-full">
+                    <picture>
+                        <source media="(min-width: 768px)" srcset="img/pcfv_02.jpg">
+                        <img src="img/spfv_02.jpg" alt="FV Image 2"
+                            class="w-full h-full object-cover object-center align-bottom select-none pointer-events-none">
+                    </picture>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide cursor-grab active:cursor-grabbing w-full">
+                    <picture>
+                        <source media="(min-width: 768px)" srcset="img/pcfv_03.jpg">
+                        <img src="img/spfv_03.jpg" alt="FV Image 3"
+                            class="w-full h-full object-cover object-center align-bottom select-none pointer-events-none">
+                    </picture>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Top CTA -->
+    <section class="w-full py-12 md:py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <a href="tel:050-5448-5249"
+                    class="group flex items-center justify-center gap-3 bg-white border border-gray-200 py-6 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300">
+                    <span class="text-2xl">📞</span>
+                    <div class="text-left">
+                        <span class="block text-xs text-gray-500">お電話でのお問合せ</span>
+                        <span
+                            class="block text-xl font-bold text-gray-800 group-hover:text-red-500 transition-colors">050-5448-5249</span>
+                    </div>
+                </a>
+                <a href="https://car-grit.com/contact/" target="_blank"
+                    class="group flex items-center justify-center gap-3 bg-red-500 text-white py-6 rounded-xl shadow-md hover:bg-red-600 hover:shadow-lg transition-all duration-300">
+                    <span class="text-xl font-bold">Web予約</span>
+                </a>
+                <a href="https://line.me/R/ti/p/@279zvweh" target="_blank"
+                    class="group flex items-center justify-center gap-3 bg-[#06C755] text-white py-6 rounded-xl shadow-md hover:opacity-90 hover:shadow-lg transition-all duration-300">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                        class="w-8 h-8">
+                    <span class="text-xl font-bold">公式LINE登録</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TV (お悩み) -->
+    <section id="tv" class="py-section-sp md:py-section-pc bg-white">
+        <!-- Section Header -->
+        <div class="section-title-container mb-12 md:mb-20">
+            <span class="section-title-en">Trouble</span>
+            <h2 class="section-title-jp">お悩み</h2>
+        </div>
+
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div
+                class="flex flex-col md:flex-row items-center gap-10 md:gap-16 bg-white shadow-2xl p-8 md:p-12 rounded-2xl border border-gray-100">
+                <!-- Image Mosaic (Left) 40% -->
+                <div class="w-full md:w-[45%] fade-in-up relative min-h-[350px] md:min-h-[500px]">
+                    <!-- Background Accent Shape -->
+                    <div
+                        class="absolute top-0 right-0 md:-top-4 md:-right-4 w-3/4 h-3/4 bg-[#f0f8ff] -z-10 rounded-tr-[5rem] rounded-bl-[5rem]">
+                    </div>
+
+                    <!-- Main Image (Trouble) -->
+                    <div
+                        class="absolute top-0 left-0 w-[85%] h-[85%] shadow-2xl overflow-hidden rounded-tr-[6rem] rounded-bl-[3rem]">
+                        <img src="img/tv_img.png" alt="お悩みメイン"
+                            class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                    </div>
+
+                    <!-- Sub Image 1 (Detail) -->
+                    <div
+                        class="absolute bottom-4 right-0 w-[45%] h-[40%] shadow-xl border-4 border-white overflow-hidden rounded-tl-[3rem] rounded-br-[3rem] z-10">
+                        <img src="img/gallery_02.jpg" alt="ディテール1" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Sub Image 2 (Detail) -->
+                    <div
+                        class="absolute top-1/4 -right-10 w-[30%] h-[25%] shadow-lg border-2 border-white/50 overflow-hidden rounded-full hidden lg:block z-10">
+                        <img src="img/gallery_03.jpg" alt="ディテール2" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <!-- Text (Right) 60% -->
+                <div class="w-full md:w-[60%] fade-in-up delay-100">
+                    <h3
+                        class="text-2xl md:text-3xl font-bold mb-8 text-text-primary border-l-4 border-theme-sub pl-4 leading-relaxed">
+                        こんなお悩み<br>ありませんか？
+                    </h3>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">愛車にうっかり傷をつけてしまった</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">車のへこみをなんとかしたい</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">ディーラーの見積額が高すぎる</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">修理内容の妥当性に不安がある</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">他店で事故修理を断られてしまった</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">車の色剥げやツヤの無さに悩んでいる</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-theme-sub mt-1">●</span>
+                            <p class="text-base md:text-lg leading-loose text-text-secondary">全塗装やカスタムで愛車の<br
+                                    class="md:hidden">イメージを変えたい</p>
+                        </li>
+                    </ul>
+                    <p class="text-lg md:text-xl font-medium leading-loose">
+                        お客様のカーライフをサポートするのは、京都市伏見区の<span
+                            class="bg-gradient-to-r from-theme-sub to-transparent px-1">辻鈑金（ツジバンキン）</span>です。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-section-sp md:py-section-pc bg-theme-alice relative overflow-hidden">
+        <!-- Section Header -->
+        <div class="section-title-container mb-12 md:mb-20">
+            <span class="section-title-en">About</span>
+            <h2 class="section-title-jp">当店の特徴</h2>
+        </div>
+
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="relative flex flex-col md:flex-row items-center">
+
+                <!-- Image Mosaic (Left/Back) -->
+                <div class="w-full md:w-[60%] z-0 fade-in-up relative min-h-[450px] md:min-h-[550px] flex items-center">
+                    <!-- Background Decoration -->
+                    <div
+                        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] border-2 border-[#4682b420] rounded-full -z-10">
+                    </div>
+
+                    <!-- Main Image (Workshop) -->
+                    <div
+                        class="relative w-full h-[85%] shadow-2xl overflow-hidden rounded-tr-[5rem] rounded-bl-[10rem]">
+                        <img src="img/about_img.png" alt="店舗の様子メイン"
+                            class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                    </div>
+
+                    <!-- Sub Image 1 (Craftsmanship) -->
+                    <div
+                        class="absolute -top-4 left-10 w-[40%] h-[35%] shadow-xl border-4 border-white/80 overflow-hidden rounded-tr-[3rem] rounded-bl-[3rem] z-10">
+                        <img src="img/price_01.png" alt="職人の技術" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Sub Image 2 (Sample) -->
+                    <div
+                        class="absolute -bottom-6 right-10 w-[35%] h-[30%] shadow-lg border-2 border-white/50 overflow-hidden rounded-full z-10 hidden md:block">
+                        <img src="img/gallery_07.png" alt="施工事例サンプル" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Text (Right/Overlap) -->
+                <div class="w-full md:w-1/2 z-10 md:-ml-20 mt-8 md:mt-0 fade-in-up delay-100">
+                    <div class="p-8 md:p-12 rounded-2xl shadow-2xl"
+                        style="background-color: rgb(255 255 255 / 60%); backdrop-filter: blur(10px);">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 text-text-primary leading-snug">
+                            町工場のスタンスで<br>
+                            アットホームな安心感を。
+                        </h3>
+                        <p class="mb-6 leading-loose text-gray-700">
+                            京都市伏見区に店舗を構え、自動車外装修理（鈑金塗装）とカスタマイズ全般を承っております。
+                        </p>
+                        <p class="mb-6 leading-loose text-gray-700">
+                            事務所兼待合室はございますが、ディーラーの様な雰囲気ではなく、作業場がメインの「町工場」といったスタンスです。
+                            平均年齢40歳のアットホームな会社が、お客様のお車をサポートいたします。
+                        </p>
+                        <p class="leading-loose text-gray-700">
+                            骨格修正、社外部品（エアロやホイール、足廻り部品など）の取り付け、中古車販売、買取、一般見積り、保険見積り、オイル交換バッテリー交換などの軽整備まで、幅広く対応しております。
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="py-section-sp md:py-section-pc bg-white">
+        <!-- Section Header -->
+        <div class="section-title-container mb-12 md:mb-20">
+            <span class="section-title-en">Service</span>
+            <h2 class="section-title-jp">サービス</h2>
+        </div>
+
+        <div class="container mx-auto px-6 max-w-6xl space-y-20 md:space-y-32">
+
+            <!-- Service 1: Left Text, Right Image -->
+            <div
+                class="flex flex-col md:flex-row items-center gap-10 md:gap-16 bg-white shadow-2xl p-8 md:p-12 rounded-2xl border border-gray-100">
+                <div class="w-full md:w-1/2 fade-in-up">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 text-text-primary flex items-center gap-3">
+                        <span class="block w-2 h-8 bg-theme-sub"></span>
+                        部品費用を抑えた修理と提案力
+                    </h3>
+                    <p class="leading-loose text-gray-700 mb-6">
+                        ディーラーや他事業所様などでは交換の見積りをされる様なパネルやバンパーなどを、修正・補修・再成形したり、部品にかかる費用を抑えた中古パーツを使う修理にも対応可能です。
+                    </p>
+                    <p class="leading-loose text-gray-700">
+                        経験を活かして、あらゆる修理方法の提案・対応が可能です。
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 fade-in-up delay-100 relative">
+                    <!-- Service Label -->
+                    <div
+                        class="absolute top-0 left-0 md:-top-4 md:-left-4 z-20 bg-[#4682b4] text-white px-6 py-2 rounded-tl-2xl rounded-br-2xl font-bold shadow-lg transform -skew-x-12">
+                        Service1
+                    </div>
+                    <img src="img/Service1.png" alt="修理提案"
+                        class="w-full h-auto object-cover aspect-video rounded-tl-[4rem] shadow-lg">
+                </div>
+            </div>
+
+            <!-- Service 2: Left Image, Right Text -->
+            <div
+                class="flex flex-col md:flex-row-reverse items-center gap-10 md:gap-16 bg-white shadow-2xl p-8 md:p-12 rounded-2xl border border-gray-100">
+                <div class="w-full md:w-1/2 fade-in-up">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 text-text-primary flex items-center gap-3">
+                        <span class="block w-2 h-8 bg-theme-sub"></span>
+                        高難度修理と幅広い車種対応
+                    </h3>
+                    <p class="leading-loose text-gray-700 mb-6">
+                        ディーラー・他店様では断られたり納期が長くなりがちで、職人の経験量や技術が大きく関係する修理内容<span
+                            class="text-xs text-gray-500">※</span>についても豊富な経験があります。
+                    </p>
+                    <p class="leading-loose text-gray-700 mb-4">
+                        国産車全般、旧車、欧州車全般、アメリカ車、トラックなど、様々な内容・車種に対応可能です。
+                    </p>
+                    <p class="text-sm text-gray-500 leading-relaxed bg-gray-50 p-4">
+                        ※高額になるケースが多い事、全損扱いで修理を断念する事も多い内容ではあります
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 fade-in-up delay-100 relative">
+                    <!-- Service Label -->
+                    <div
+                        class="absolute top-0 left-0 md:-top-4 md:-left-4 z-20 bg-[#4682b4] text-white px-6 py-2 rounded-tl-2xl rounded-br-2xl font-bold shadow-lg transform -skew-x-12">
+                        Service2
+                    </div>
+                    <img src="img/Service2.png" alt="高難度修理"
+                        class="w-full h-auto object-cover aspect-video rounded-tl-[4rem] shadow-lg">
+                </div>
+            </div>
+
+            <!-- Service 3: Left Text, Right Image -->
+            <div
+                class="flex flex-col md:flex-row items-center gap-10 md:gap-16 bg-white shadow-2xl p-8 md:p-12 rounded-2xl border border-gray-100">
+                <div class="w-full md:w-1/2 fade-in-up">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 text-text-primary flex items-center gap-3">
+                        <span class="block w-2 h-8 bg-theme-sub"></span>
+                        AI活用と多素材へのカスタム塗装
+                    </h3>
+                    <p class="leading-loose text-gray-700 mb-6">
+                        ボディ色とは別のカラーを入れるツートーンカラー化・スリートーンカラー化、色を変える全塗装など、自分好みのカスタマイズに対応可能。<br>
+                        AIを活用して完成イメージを出すなど、お客様の希望要望に応えます。
+                    </p>
+                    <p class="leading-loose text-gray-700 mb-4">
+                        また、自動車のみならず、オートバイ、自転車、家具、金属・樹脂パーツ、木材の塗装も対応可能<span class="text-xs text-gray-500">※</span>です。
+                    </p>
+                    <p class="text-sm text-gray-500 bg-gray-50 p-4">
+                        ※一部素材や状態によっては塗装が密着しない為不可となります
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 fade-in-up delay-100 relative">
+                    <!-- Service Label -->
+                    <div
+                        class="absolute top-0 left-0 md:-top-4 md:-left-4 z-20 bg-[#4682b4] text-white px-6 py-2 rounded-tl-2xl rounded-br-2xl font-bold shadow-lg transform -skew-x-12">
+                        Service3
+                    </div>
+                    <img src="img/Service3.png" alt="カスタム塗装"
+                        class="w-full h-auto object-cover aspect-video rounded-tl-[4rem] shadow-lg">
+                </div>
+            </div>
+
+            <!-- Service 4: Left Image, Right Text -->
+            <div
+                class="flex flex-col md:flex-row-reverse items-center gap-10 md:gap-16 bg-white shadow-2xl p-8 md:p-12 rounded-2xl border border-gray-100">
+                <div class="w-full md:w-1/2 fade-in-up">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 text-text-primary flex items-center gap-3">
+                        <span class="block w-2 h-8 bg-theme-sub"></span>
+                        パーツ取り付け・足廻り交換と構造変更
+                    </h3>
+                    <p class="leading-loose text-gray-700 mb-6">
+                        外装のパーツ（エアロ、スポイラー、オーバーフェンダー、ホイールなど）の取り付け・塗装も対応可能です。
+                    </p>
+                    <p class="leading-loose text-gray-700">
+                        車高を変えるなどの足廻り部品の交換、外観の見た目の部分の変更も可能で、それに伴う車検証の記載変更（構造変更など）の対応も可能です。
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 fade-in-up delay-100 relative">
+                    <!-- Service Label -->
+                    <div
+                        class="absolute top-0 left-0 md:-top-4 md:-left-4 z-20 bg-[#4682b4] text-white px-6 py-2 rounded-tl-2xl rounded-br-2xl font-bold shadow-lg transform -skew-x-12">
+                        Service4
+                    </div>
+                    <img src="img/Service4.png" alt="パーツ取り付け"
+                        class="w-full h-auto object-cover aspect-video rounded-tl-[4rem] shadow-lg">
+                </div>
+            </div>
+
+            <!-- Service 5 (LINE): Left Text, Right Image -->
+            <div
+                class="flex flex-col md:flex-row items-center gap-10 md:gap-16 bg-white shadow-2xl p-8 md:p-12 rounded-2xl border border-gray-100">
+                <div class="w-full md:w-1/2 fade-in-up">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 text-[#06C755] flex items-center gap-3">
+                        <span class="block w-2 h-8 bg-[#06C755]"></span>
+                        LINE＠による非対面見積り（準備中）
+                    </h3>
+                    <p class="leading-loose text-gray-700 mb-6">
+                        LINE＠を活用し直接店舗にお越し頂かずに、お客様から送って頂いた車種情報、写真、損傷箇所を確認し、お見積りの作成も対応可能です。
+                    </p>
+                    <p class="text-sm text-gray-500 bg-gray-50 p-4">
+                        ※損傷具合、お車などによって対応が変わります。
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2 fade-in-up delay-100 relative">
+                    <!-- Service Label -->
+                    <div
+                        class="absolute top-0 left-0 md:-top-4 md:-left-4 z-20 bg-[#06C755] text-white px-6 py-2 rounded-tl-2xl rounded-br-2xl font-bold shadow-lg transform -skew-x-12">
+                        Service5
+                    </div>
+                    <img src="img/Service5.png" alt="LINE見積もり"
+                        class="w-full h-auto object-cover aspect-video rounded-tl-[4rem] shadow-lg">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Mid CTA -->
+    <section class="w-full bg-theme-cyan py-12 md:py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <a href="tel:050-5448-5249"
+                    class="group flex items-center justify-center gap-3 bg-white border border-gray-200 py-6 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300">
+                    <span class="text-2xl">📞</span>
+                    <div class="text-left">
+                        <span class="block text-xs text-gray-500">お電話でのお問合せ</span>
+                        <span
+                            class="block text-xl font-bold text-gray-800 group-hover:text-red-500 transition-colors">050-5448-5249</span>
+                    </div>
+                </a>
+                <a href="https://car-grit.com/contact/" target="_blank"
+                    class="group flex items-center justify-center gap-3 bg-red-500 text-white py-6 rounded-xl shadow-md hover:bg-red-600 hover:shadow-lg transition-all duration-300">
+                    <span class="text-xl font-bold">Web予約</span>
+                </a>
+                <a href="https://line.me/R/ti/p/@279zvweh" target="_blank"
+                    class="group flex items-center justify-center gap-3 bg-[#06C755] text-white py-6 rounded-xl shadow-md hover:opacity-90 hover:shadow-lg transition-all duration-300">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                        class="w-8 h-8">
+                    <span class="text-xl font-bold">公式LINE登録</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Recommend -->
+    <section id="menu" class="py-section-sp md:py-section-pc bg-gray-50">
+
+        <div class="container mx-auto px-6 max-w-4xl">
+            <!-- Section Header -->
+            <div class="section-title-container mb-12">
+                <span class="section-title-en">Recommend</span>
+                <h2 class="section-title-jp">おすすめ</h2>
+            </div>
+
+            <!-- Card -->
+            <div
+                class="bg-white p-8 md:p-16 shadow-xl rounded-3xl fade-in-up border border-gray-100 flex flex-col items-center text-center">
+                <!-- Visual Mosaic -->
+                <div class="w-full max-w-2xl mb-12 relative flex gap-4 h-[300px] md:h-[400px]">
+                    <!-- Large Image (Main) -->
+                    <div class="w-2/3 h-full relative overflow-hidden rounded-[2.5rem] shadow-2xl">
+                        <img src="img/recommend_01.jpg" alt="お試し補修 メイン"
+                            class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <!-- Small Images Stacked -->
+                    <div class="w-1/3 flex flex-col gap-4">
+                        <div class="h-1/2 overflow-hidden rounded-[1.5rem] shadow-xl">
+                            <img src="img/gallery_04.png" alt="補修事例1"
+                                class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div
+                            class="h-1/2 overflow-hidden rounded-br-[4rem] rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-bl-[1.5rem] shadow-xl">
+                            <img src="img/gallery_06.png" alt="補修事例2"
+                                class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <!-- Decorative Floating Element -->
+                    <div
+                        class="absolute -bottom-4 -left-4 w-24 h-24 bg-[#4682b4] opacity-20 rounded-full blur-2xl -z-10">
+                    </div>
+                </div>
+
+                <h3 class="text-2xl md:text-3xl font-bold mb-4 text-text-primary">お試し補修</h3>
+                <p class="text-sm text-gray-500 mb-8 font-medium">（小さなキズ、小さな凹みのみの補修）</p>
+
+                <div
+                    class="space-y-4 text-gray-700 leading-loose text-left w-full max-w-lg mx-auto bg-gray-50 p-6 rounded-xl">
+                    <p class="flex items-start gap-2"><span class="text-yellow-400">●</span>
+                        一部分のみや、ちょっとしたキズや凹みなどの見た目が気になる方。</p>
+                    <p class="flex items-start gap-2"><span class="text-yellow-400">●</span> ディーラーの修理見積りが高く感じた方。</p>
+                    <p class="font-bold text-text-primary mt-4 text-center border-t border-gray-200 pt-4">
+                        値段を重視したお試しコースを<br class="md:hidden">提案しております。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Price -->
+    <section class="py-section-sp md:py-section-pc bg-theme-smoke">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <!-- Section Header -->
+            <div class="section-title-container mb-12">
+                <span class="section-title-en">Price</span>
+                <h2 class="section-title-jp">料金表</h2>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row items-stretch gap-12 md:gap-20">
+                <!-- Image Container -->
+                <div class="w-full md:w-[45%] fade-in-up relative">
+                    <!-- Background Decoration -->
+                    <div
+                        class="absolute -top-6 -left-6 w-full h-full bg-[#4683b420] -z-10 rounded-tl-[5rem] rounded-br-[5rem]">
+                    </div>
+                    <!-- The Long Image -->
+                    <img src="img/price_01.png" alt="作業風景"
+                        class="w-full h-full min-h-[400px] md:min-h-[600px] object-cover shadow-2xl rounded-tl-[5rem] rounded-br-[5rem]">
+                </div>
+
+                <!-- Price List Content -->
+                <div class="w-full md:w-[55%] flex flex-col justify-center space-y-8 fade-in-up delay-100">
+                    <div class="grid grid-cols-1 gap-6">
+                        <!-- Item -->
+                        <div
+                            class="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border-l-4 border-[#4683b4] shadow-sm transform hover:scale-[1.02] transition-all duration-300">
+                            <h4 class="text-lg font-bold mb-2">ホイール・タイヤ交換(脱着)</h4>
+                            <p class="text-2xl font-bold text-gray-800">1本あたり 550円〜<span
+                                    class="text-sm font-normal text-gray-500">(税込)</span></p>
+                        </div>
+
+                        <div
+                            class="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border-l-4 border-[#4683b4] shadow-sm transform hover:scale-[1.02] transition-all duration-300">
+                            <h4 class="text-lg font-bold mb-2">サイドウィンカー・テールランプ交換</h4>
+                            <p class="text-2xl font-bold text-gray-800">片側料金 2,200円〜<span
+                                    class="text-sm font-normal text-gray-500">(税込)</span></p>
+                        </div>
+
+                        <div
+                            class="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border-l-4 border-[#4683b4] shadow-sm transform hover:scale-[1.02] transition-all duration-300">
+                            <h4 class="text-lg font-bold mb-2">オイル交換</h4>
+                            <p class="text-2xl font-bold text-gray-800">1,100円〜<span
+                                    class="text-sm font-normal text-gray-500">(税込)</span></p>
+                        </div>
+
+                        <div
+                            class="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border-l-4 border-[#4683b4] shadow-sm transform hover:scale-[1.02] transition-all duration-300">
+                            <h4 class="text-lg font-bold mb-2">ドラレコ取付</h4>
+                            <p class="text-2xl font-bold text-gray-800">5,500円〜<span
+                                    class="text-sm font-normal text-gray-500">(税込)</span></p>
+                            <p class="text-xs text-gray-500 mt-1">※前方カメラ(フロント)用ドラレコの取付料金</p>
+                        </div>
+
+                        <div
+                            class="bg-white/40 backdrop-blur-sm p-6 rounded-2xl border-l-4 border-[#4683b4] shadow-sm transform hover:scale-[1.02] transition-all duration-300">
+                            <h4 class="text-lg font-bold mb-2">シートカバー取付</h4>
+                            <p class="text-2xl font-bold text-gray-800">27,500円〜<span
+                                    class="text-sm font-normal text-gray-500">(税込)</span></p>
+                            <p class="text-xs text-gray-500 mt-1">※2列シート車のシートカバー取付</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start mt-8">
+                        <a href="https://car-grit.com/price/" target="_blank"
+                            class="inline-flex items-center gap-3 bg-[#4682b4] text-white px-10 py-5 rounded-full font-bold shadow-lg hover:bg-[#36648b] hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                            全てのメニューを見る <span class="text-lg">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-section-sp md:py-section-pc bg-white">
+        <!-- Section Header -->
+        <div class="section-title-container mb-12">
+            <span class="section-title-en">Gallery</span>
+            <h2 class="section-title-jp">施工事例</h2>
+        </div>
+
+        <div class="px-4 md:px-0">
+            <div class="swiper gallery-swiper w-full max-w-[1200px] mx-auto pb-12">
+                <div class="swiper-wrapper">
+                    <!-- Images -->
+                    <div class="swiper-slide">
+                        <a href="img/gallery_01.png" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_01.png" alt="施工事例1"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_02.jpg" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_02.jpg" alt="施工事例2"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_03.jpg" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_03.jpg" alt="施工事例3"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_04.png" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_04.png" alt="施工事例4"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_05.png" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_05.png" alt="施工事例5"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/gallery_06.png" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_06.png" alt="施工事例6"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="img/gallery_07.png" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_07.png" alt="施工事例7"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a href="img/gallery_08.png" class="glightbox block overflow-hidden rounded-lg">
+                            <img src="img/gallery_08.png" alt="施工事例8"
+                                class="w-full aspect-video object-cover hover:scale-105 transition-transform duration-500">
+                        </a>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message -->
+    <section class="py-section-sp md:py-section-pc bg-stone-100 relative overflow-hidden">
+        <!-- DecorBG -->
+        <div class="absolute top-0 left-0 w-full h-full bg-white transform -skew-y-3 origin-top-left -z-10 scale-110">
+        </div>
+
+        <div class="container mx-auto px-6 max-w-6xl relative">
+            <div class="flex flex-col md:flex-row gap-12 md:gap-24 items-center">
+                <!-- Image (Left now for better flow) -->
+                <div class="w-full md:w-1/2 fade-in-up">
+                    <div class="relative">
+                        <img src="img/message.jpg" alt="代表挨拶"
+                            class="w-full h-auto object-cover shadow-2xl rounded-tr-[5rem] rounded-bl-[5rem]">
+                        <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-theme-sub -z-10 rounded-full opacity-50">
+                        </div>
+                        <div class="absolute -top-6 -right-6 w-20 h-20 border-4 border-gray-300 -z-10 rounded-full">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text (Right) -->
+                <div class="w-full md:w-1/2 fade-in-up delay-100">
+                    <span class="block text-gray-400 font-serif italic mb-4 tracking-widest">MESSAGE</span>
+                    <h3 class="text-2xl md:text-4xl font-bold mb-10 text-text-primary leading-tight font-serif">
+                        車は道具。<br>
+                        だからこそ、その使い方や<br>価値観は人それぞれ。
+                    </h3>
+                    <div class="space-y-6 text-gray-600 leading-loose">
+                        <p>
+                            国産車・輸入車を問わず、これまで数多くのメーカーと修理事例を経験して磨き上げてきた技術と知識を活かし、鈑金修理から塗装、カスタマイズまで幅広く対応いたします。
+                        </p>
+                        <p class="font-medium text-gray-800 border-l-4 border-theme-sub pl-6 py-4 pr-4 rounded-r-lg"
+                            style="background-color: #4683b436;">
+                            お客様一人ひとりのライフスタイルやご要望に真摯に向き合い、常に最適な解決方法を追求し、責任をもって最後までやり遂げること。<br>
+                            それが私たちの変わらぬ姿勢です。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Access -->
+    <section id="access" class="py-section-sp md:py-section-pc bg-white">
+        <!-- Section Header -->
+        <div class="section-title-container mb-12">
+            <span class="section-title-en">Access</span>
+            <h2 class="section-title-jp">店舗情報</h2>
+        </div>
+
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="flex flex-col md:flex-row gap-10">
+                <!-- Info -->
+                <div class="w-full md:w-1/2 space-y-6 fade-in-up">
+                    <h3 class="text-2xl font-bold text-gray-800">辻鈑金</h3>
+                    <dl class="space-y-4 text-gray-700">
+                        <div class="flex flex-col sm:flex-row">
+                            <dt class="w-32 font-bold mb-1 sm:mb-0">住所</dt>
+                            <dd class="flex-1">〒612-8487<br>京都府京都市伏見区羽束師菱川町３０４ １B-102</dd>
+                        </div>
+                        <div class="flex flex-col sm:flex-row">
+                            <dt class="w-32 font-bold mb-1 sm:mb-0">電話番号</dt>
+                            <dd class="flex-1 text-lg font-bold">050-5448-5249</dd>
+                        </div>
+                        <div class="flex flex-col sm:flex-row">
+                            <dt class="w-32 font-bold mb-1 sm:mb-0">営業時間</dt>
+                            <dd class="flex-1">12時〜19時 <span
+                                    class="text-xs text-gray-500 block sm:inline ml-0 sm:ml-2">※出張もある為不定</span></dd>
+                        </div>
+                        <div class="flex flex-col sm:flex-row">
+                            <dt class="w-32 font-bold mb-1 sm:mb-0">定休日</dt>
+                            <dd class="flex-1">日曜日、祝祭日、お盆、年末年始</dd>
+                        </div>
+                    </dl>
+
+                    <div class="pt-6 flex flex-col sm:flex-row gap-4">
+                        <a href="https://www.instagram.com/tsujibankin1791?igsh=N2g1NnV2NzFienVw" target="_blank"
+                            class="flex-1 text-center bg-gray-100 py-3 rounded hover:bg-gray-200 transition-colors border border-gray-300">
+                            Instagram
+                        </a>
+                        <a href="https://car-grit.com/" target="_blank"
+                            class="flex-1 text-center bg-gray-100 py-3 rounded hover:bg-gray-200 transition-colors border border-gray-300">
+                            ホームページ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="w-full md:w-1/2 h-80 md:h-auto fade-in-up delay-100">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.0346316241557!2d135.7207104!3d34.9306684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001053555446977%3A0xecc515cc4e510df7!2z6L676YiR6YeR!5e0!3m2!1sja!2sjp!4v1771298758120!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" class="rounded-lg shadow-md"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center mb-6">
+                <div class="bg-white p-3 md:p-4 rounded-xl shadow-lg inline-flex items-center justify-center">
+                    <img src="img/car-grit.webp" alt="辻鈑金" class="h-10 md:h-14 w-auto object-contain">
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400 mb-8">
+                <a href="#tv" class="hover:text-white transition-colors">お悩み</a>
+                <a href="#about" class="hover:text-white transition-colors">当店の特徴</a>
+                <a href="#service" class="hover:text-white transition-colors">サービス</a>
+                <a href="#menu" class="hover:text-white transition-colors">メニュー・料金</a>
+                <a href="#gallery" class="hover:text-white transition-colors">施工事例</a>
+                <a href="#access" class="hover:text-white transition-colors">店舗情報</a>
+            </div>
+            <p class="text-xs text-gray-500">&copy; TSUJI BANKIN. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <a href="#" id="to-top"
+        class="fixed bottom-6 right-6 z-30 bg-gray-800 text-white w-12 h-12 flex items-center justify-center rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:bg-gray-700">
+        <span class="text-xl">↑</span>
+    </a>
+
+    <!-- Sticky CTA (SP Only) -->
+    <div id="sticky-cta"
+        class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 z-50 flex shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
+        <a href="tel:050-5448-5249"
+            class="flex-1 bg-white text-gray-800 py-3 flex flex-col items-center justify-center border-r border-gray-200">
+            <span class="text-xl">📞</span>
+            <span class="text-xs font-bold">電話問合せ</span>
+        </a>
+        <a href="https://car-grit.com/contact/" target="_blank"
+            class="flex-1 bg-red-500 text-white py-3 flex flex-col items-center justify-center">
+            <span class="text-lg">✉</span>
+            <span class="text-xs font-bold">Web予約</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- GLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

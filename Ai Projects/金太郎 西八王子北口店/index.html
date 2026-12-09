@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金太郎 西八王子北口店 | 西八王子の炭火焼き鳥・居酒屋</title>
+    <meta name="description" content="西八王子駅北口から徒歩1分。炭火焼き鳥と日替わり刺身が楽しめる、働く女性やファミリーも気軽に立ち寄れる居心地の良い居酒屋「金太郎 西八王子北口店」です。">
+
+    <!-- OGP Config -->
+    <meta property="og:site_name" content="居酒屋 金太郎 西八王子北口店">
+    <meta property="og:title" content="金太郎 西八王子北口店 | 西八王子の炭火焼き鳥・居酒屋">
+    <meta property="og:description"
+        content="西八王子駅北口から徒歩1分。炭火焼き鳥と日替わり刺身が楽しめる、働く女性やファミリーも気軽に立ち寄れる居心地の良い居酒屋「金太郎 西八王子北口店」です。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:image" content="https://kintaro-hachioji.happytry.org/img/eyecatch.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://kintaro-hachioji.happytry.org/img/eyecatch.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://kintaro-hachioji.happytry.org/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://kintaro-hachioji.happytry.org/img/favicon.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Luminous (Lightbox) CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-bg': '#FDF9F3',     // 暖かい白
+                        'brand-red': '#ff0000',    // 新規レッド
+                        'brand-yellow': '#f5c51d', // 新規イエロー
+                        'brand-gold': '#ddb32a',   // 新規ゴールド
+                        'brand-dark': '#231815',   // 新規ダーク
+                        'brand-gray': '#757575'
+                    },
+                    fontFamily: {
+                        'sans': ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                    spacing: {
+                        'section-sp': '80px',
+                        'section-pc': '140px',
+                    }
+                }
+            },
+            variants: {
+                extend: {},
+            },
+            plugins: [],
+            // Add custom utility directly
+            corePlugins: {
+                preflight: true,
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="font-sans bg-[#FCEECC] text-brand-dark relative" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-black/90 backdrop-blur-md shadow-sm transition-all duration-300"
+        id="header">
+        <div class="max-w-[1400px] mx-auto px-4 sm:px-8 py-4 sm:py-5 flex justify-between items-center relative">
+
+            <!-- Logo Area -->
+            <div class="flex items-center gap-4 cursor-pointer relative z-20" onclick="window.scrollTo(0,0)">
+                <div class="flex flex-col">
+
+                    <h1 class="text-xl md:text-2xl font-bold tracking-widest text-[#ff0000]"
+                        style="font-family: 'Noto Serif JP', serif;">
+                        金太郎 西八王子北口店
+                    </h1>
+                </div>
+            </div>
+            <!-- PC Nav -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-widest text-white">
+                <a href="#about" class="hover:text-brand-red transition-colors duration-300">ABOUT</a>
+                <a href="#service" class="hover:text-brand-red transition-colors duration-300">SERVICE</a>
+                <a href="#menu" class="hover:text-brand-red transition-colors duration-300">MENU</a>
+                <a href="#gallery" class="hover:text-brand-red transition-colors duration-300">GALLERY</a>
+                <a href="#access" class="hover:text-brand-red transition-colors duration-300">ACCESS</a>
+                <a href="https://kintaro-hachioji.happytry.org/jumpo.html" target="_blank" rel="noopener noreferrer"
+                    class="bg-brand-red text-white px-8 py-3 hover:bg-red-800 transition-colors duration-300">
+                    WEB予約
+                </a>
+            </nav>
+
+            <!-- SP Hamburger Button -->
+            <button id="hamburger-btn"
+                class="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5 z-[60]">
+                <span
+                    class="w-6 h-[2px] bg-white transition-all duration-300 block line-1 shadow-[0_0_2px_#000]"></span>
+                <span
+                    class="w-6 h-[2px] bg-white transition-all duration-300 block line-2 shadow-[0_0_2px_#000]"></span>
+                <span
+                    class="w-6 h-[2px] bg-white transition-all duration-300 block line-3 shadow-[0_0_2px_#000]"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Fullscreen Menu -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-black/95 z-[55] flex flex-col justify-center items-center opacity-0 pointer-events-none transition-opacity duration-300 pt-20">
+        <button id="sp-close-btn"
+            class="absolute top-6 right-6 text-white flex items-center gap-2 text-lg font-medium tracking-widest">
+            <span class="text-2xl mt-[-2px]">&times;</span> 閉じる
+        </button>
+        <nav class="flex flex-col items-center gap-8 text-lg font-medium tracking-widest w-full px-6">
+            <a href="#about" class="menu-link w-full text-center border-b border-brand-dark pb-4 text-white">ABOUT</a>
+            <a href="#service"
+                class="menu-link w-full text-center border-b border-brand-dark pb-4 text-white">SERVICE</a>
+            <a href="#menu" class="menu-link w-full text-center border-b border-brand-dark pb-4 text-white">MENU</a>
+            <a href="#gallery"
+                class="menu-link w-full text-center border-b border-brand-dark pb-4 text-white">GALLERY</a>
+            <a href="#access" class="menu-link w-full text-center border-b border-brand-dark pb-4 text-white">ACCESS</a>
+            <a href="https://kintaro-hachioji.happytry.org/jumpo.html"
+                class="bg-brand-red text-white px-10 py-4 mt-4 text-center w-full max-w-sm">
+                WEBで予約する
+            </a>
+            <a href="tel:050-5385-5279" class="bg-brand-dark text-white px-10 py-4 text-center w-full max-w-sm">
+                電話で問い合わせる
+            </a>
+        </nav>
+    </div>
+
+    <!-- MAIN -->
+    <main class="w-full overflow-hidden">
+
+        <!-- FV Section (Slider Layout) -->
+        <section
+            class="fv-section w-full min-h-[100svh] relative mt-0 pt-20 sm:pt-0 flex flex-col items-center justify-center overflow-hidden z-10"
+            style="background-color: #231815; background-image: linear-gradient(to bottom, rgba(35, 24, 21, 0.4), rgba(35, 24, 21, 0.4)), url('img/FV-backgroup.jpg'); background-size: cover; background-position: center;">
+
+            <!-- Static Text Overlay (Always on Top) -->
+            <div
+                class="absolute inset-0 flex flex-col items-center justify-center text-center p-4 z-30 pointer-events-none mt-[-5vh]">
+                <h2 class="text-brand-dark text-2xl md:text-3xl lg:text-[3rem] font-bold tracking-widest leading-none drop-shadow-md pb-1"
+                    style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 15px rgba(255,255,255,1), 0 0 5px rgba(255,255,255,0.8);">
+                    炭火やきとり
+                </h2>
+                <h1 class="text-6xl md:text-7xl lg:text-[6.5rem] font-black mt-2 mb-3 tracking-widest leading-tight"
+                    style="font-family: 'Noto Serif JP', serif; background: #f5c51d; background-clip: text; -webkit-background-clip: text; color: transparent; filter: drop-shadow(0px 4px 6px rgba(255, 255, 255, 1)) drop-shadow(0px 10px 10px rgb(255, 255, 255));">
+                    金太郎
+                </h1>
+                <div class="border-t-[3px] border-white/80 pt-2 px-6 mb-6">
+                    <p class="text-brand-dark text-lg md:text-xl lg:text-[1.3rem] font-bold tracking-widest drop-shadow-md"
+                        style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 15px rgba(255,255,255,1), 0 0 5px rgba(255,255,255,0.8);">
+                        西八王子北口店
+                    </p>
+                </div>
+
+                <p class="text-brand-dark text-[15px] md:text-[18px] font-bold tracking-widest leading-[1.8] font-sans mt-8"
+                    style="text-shadow: 0 0 15px rgba(255,255,255,1), 0 0 5px rgba(255,255,255,0.8);">
+                    サク飲みも、しっかり飯も。<br>
+                    駅近の「ちょうどいい」居酒屋
+                </p>
+            </div>
+
+            <!-- Slider Wrapper -->
+            <div
+                class="w-full absolute inset-0 z-20 flex items-center justify-center pt-20 pb-20 overflow-hidden perspective-container">
+                <div class="swiper neon-swiper w-full !overflow-visible">
+                    <div class="swiper-wrapper flex items-center">
+
+                        <!-- Slide 1 (Wide: 866x507) -->
+                        <div
+                            class="swiper-slide slide-wide w-[866px] h-[507px] max-w-[85vw] max-h-[60vw] md:max-h-[500px]">
+                            <div class="slide-inner w-full h-full relative rounded overflow-hidden">
+                                <picture class="w-full h-full block">
+                                    <source media="(max-width: 767px)" srcset="img/spfv01.jpg">
+                                    <img src="img/pcfv01.jpg" alt="FV Image 1" class="w-full h-full object-cover">
+                                </picture>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 (Narrow: 507x507) -->
+                        <div
+                            class="swiper-slide slide-narrow w-[400px] h-[400px] max-w-[40vw] max-h-[40vw] md:max-h-[400px]">
+                            <div class="slide-inner w-full h-full relative rounded overflow-hidden">
+                                <picture class="w-full h-full block">
+                                    <source media="(max-width: 767px)" srcset="img/spfv02.jpg">
+                                    <img src="img/P034449430_480.jpg" alt="FV Image 2"
+                                        class="w-full h-full object-cover">
+                                </picture>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 (Wide: 866x507) -->
+                        <div
+                            class="swiper-slide slide-wide w-[866px] h-[507px] max-w-[85vw] max-h-[60vw] md:max-h-[500px]">
+                            <div class="slide-inner w-full h-full relative rounded overflow-hidden">
+                                <picture class="w-full h-full block">
+                                    <source media="(max-width: 767px)" srcset="img/spfv06.jpg">
+                                    <img src="img/23907974_m.jpg" alt="FV Image 3" class="w-full h-full object-cover">
+                                </picture>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4 (Narrow: 507x507) -->
+                        <div
+                            class="swiper-slide slide-narrow w-[400px] h-[400px] max-w-[40vw] max-h-[40vw] md:max-h-[400px]">
+                            <div class="slide-inner w-full h-full relative rounded overflow-hidden">
+                                <picture class="w-full h-full block">
+                                    <source media="(max-width: 767px)" srcset="img/pcfv04.jpg">
+                                    <img src="img/pcfv04.jpg" alt="FV Image 4" class="w-full h-full object-cover">
+                                </picture>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5 (Wide: 866x507) -->
+                        <div
+                            class="swiper-slide slide-wide w-[866px] h-[507px] max-w-[85vw] max-h-[60vw] md:max-h-[500px]">
+                            <div class="slide-inner w-full h-full relative rounded overflow-hidden">
+                                <picture class="w-full h-full block">
+                                    <source media="(max-width: 767px)" srcset="img/spfv02.jpg">
+                                    <img src="img/pcfv05.jpg" alt="FV Image 5" class="w-full h-full object-cover">
+                                </picture>
+                            </div>
+                        </div>
+
+                        <!-- Slide 6 (Narrow: 507x507) -->
+                        <div
+                            class="swiper-slide slide-narrow w-[400px] h-[400px] max-w-[40vw] max-h-[40vw] md:max-h-[400px]">
+                            <div class="slide-inner w-full h-full relative rounded overflow-hidden">
+                                <picture class="w-full h-full block">
+                                    <source media="(max-width: 767px)" srcset="img/spfv05.jpg">
+                                    <img src="img/33586527_m.jpg" alt="FV Image 6" class="w-full h-full object-cover">
+                                </picture>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Text and Scroll Indicator -->
+            <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-40 flex flex-col items-center opacity-70 cursor-pointer transition hover:opacity-100"
+                onclick="window.scrollTo({top: window.innerHeight, behavior: 'smooth'})">
+                <span class="text-brand-dark text-sm tracking-[0.2em] mb-2 font-bold select-none">SCROLL</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    class="animate-bounce text-brand-dark">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+
+        </section>
+
+        <!-- Global CTA (First) -->
+        <section
+            class="bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#ff0000]/15 via-[#231815] to-[#231815] text-white w-full section-padding px-4 border-y border-[#ff0000]/10">
+            <div class="max-w-[1000px] mx-auto flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="https://kintaro-hachioji.happytry.org/jumpo.html"
+                    class="bg-brand-red text-white py-5 px-8 w-full md:w-[45%] text-center text-lg md:text-xl font-medium hover:opacity-80 transition-opacity tracking-widest shadow-md">
+                    HOTPEPPERで予約する
+                </a>
+                <a href="tel:05053855279"
+                    class="border border-white text-white py-5 px-8 w-full md:w-[45%] text-center text-lg md:text-xl font-medium hover:bg-white hover:text-brand-dark transition-all tracking-widest shadow-md flex justify-center items-center gap-4">
+                    <span>TEL</span><span class="text-2xl">050-5385-5279</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- TV Section (Third View) -->
+        <section class="section-padding px-4 sm:px-8 max-w-[1400px] mx-auto relative">
+
+
+            <div
+                class="flex flex-col lg:flex-row gap-12 lg:gap-24 items-center max-w-[1100px] mx-auto layout-asymmetry">
+                <!-- Image Left (40%) -->
+                <div class="w-full lg:w-[40%] relative z-10 mb-8 lg:mb-0 fade-in-up delay-100">
+                    <div
+                        class="absolute inset-0 border-[3px] border-[#ff0000] shadow-[0_0_20px_rgba(255,0,0,0.6)] translate-x-4 translate-y-4 -z-10 opacity-80">
+                    </div>
+                    <div
+                        class="w-full aspect-[4/5] overflow-hidden bg-brand-dark shadow-[10px_10px_30px_rgba(0,0,0,0.8)]">
+                        <img src="img/tv_img_01.jpg" alt="こんな人におすすめ"
+                            class="w-full h-full object-cover scale-100 hover:scale-105 transition-transform duration-700">
+                    </div>
+                </div>
+                <!-- Text Right (60%) -->
+                <div class="w-full lg:w-[60%] flex flex-col justify-center fade-in-up delay-200">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-8 leading-relaxed tracking-wider">
+                        こんな人におすすめ
+                    </h2>
+                    <ul class="text-base md:text-lg space-y-4">
+                        <li
+                            class="pl-4 relative before:content-[''] before:w-1.5 before:h-1.5 before:bg-brand-red before:absolute before:left-0 before:top-[0.8em]">
+                            西八王子で「駅近でサクッと飲める店」を<br class="sm:hidden">探している</li>
+                        <li
+                            class="pl-4 relative before:content-[''] before:w-1.5 before:h-1.5 before:bg-brand-red before:absolute before:left-0 before:top-[0.8em]">
+                            焼き鳥は香ばしい炭火が好き</li>
+                        <li
+                            class="pl-4 relative before:content-[''] before:w-1.5 before:h-1.5 before:bg-brand-red before:absolute before:left-0 before:top-[0.8em]">
+                            串だけじゃなく、<br class="sm:hidden">刺身や一品料理も楽しみたい</li>
+                        <li
+                            class="pl-4 relative before:content-[''] before:w-1.5 before:h-1.5 before:bg-brand-red before:absolute before:left-0 before:top-[0.8em]">
+                            ひとり飲みできるカウンター席があると安心</li>
+                        <li
+                            class="pl-4 relative before:content-[''] before:w-1.5 before:h-1.5 before:bg-brand-red before:absolute before:left-0 before:top-[0.8em]">
+                            宴会の段取りをラクにしたい</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Broken Grid) -->
+        <section id="about"
+            class="section-padding px-0 lg:px-8 max-w-full mx-auto relative bg-brand-dark overflow-hidden">
+            <div class="absolute inset-0 bg-[#ddb32a]/[0.05] pointer-events-none"></div>
+            <div class="max-w-[1400px] mx-auto relative">
+                <div
+                    class="flex flex-col items-center justify-center text-center mb-16 lg:mb-24 px-4 lg:px-0 fade-in-up">
+                    <p class="text-brand-yellow text-sm md:text-base font-bold tracking-[0.2em] mb-2">店舗紹介</p>
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-widest text-white mb-4 uppercase"
+                        style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 15px rgba(255,0,0,0.8), 0 0 30px rgba(255,0,0,0.4);">
+                        ABOUT</h2>
+                    <div class="h-[3px] w-16 bg-[#ff0000]"></div>
+                </div>
+
+                <div class="relative max-w-[1200px] mx-auto pt-0 lg:pt-20">
+                    <!-- Text Box (Broken Grid Left) -->
+                    <div
+                        class="bg-[#231815]/85 backdrop-blur-md border border-[#ddb32a]/20 p-8 lg:p-14 z-10 relative lg:absolute lg:top-0 lg:left-0 lg:w-[50%] lg:max-w-[600px] mb-[-40px] lg:mb-0 mx-4 lg:mx-0 shadow-[20px_20px_10px_-10px_#ff0000] fade-in-up delay-100">
+                        <h3 class="text-xl md:text-2xl font-bold mb-8 text-brand-yellow leading-relaxed">
+                            駅徒歩1分、気軽に立ち寄れる<br>炭火やきとり酒場
+                        </h3>
+                        <p class="text-[15px] md:text-base text-white/90 leading-[2.2] tracking-wider">
+                            JR西八王子駅北口から徒歩約1分。<br>
+                            仕事帰りの一杯にも、待ち合わせにも使いやすい立地です。<br>
+                            炭火で焼く串を中心に、日替わり刺身など一品料理も揃うので、軽く飲みたい日も、しっかり食べたい日も対応。<br>
+                            カウンターもあり、おひとり様からグループまで過ごしやすい空間です。
+                        </p>
+                    </div>
+
+                    <!-- Image Right -->
+                    <div class="w-full lg:w-[65%] lg:ml-auto aspect-[16/10] lg:pl-10 relative fade-in-up delay-200">
+                        <div
+                            class="w-full h-full overflow-hidden rounded-tl-[80px] rounded-br-[80px] shadow-[0_0_30px_rgba(245,197,29,0.15)] border border-brand-yellow/30 relative group">
+                            <img src="img/about_img_01.jpg" alt="金太郎 西八王子北口店の雰囲気"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section-padding px-4 sm:px-8 max-w-[1200px] mx-auto relative">
+            <div
+                class="absolute inset-0 top-1/4 bottom-1/4 bg-[radial-gradient(ellipse_at_center,_rgba(245,197,29,0.03),_transparent_70%)] pointer-events-none -z-10">
+            </div>
+            <div class="flex flex-col items-center justify-center text-center mb-16 lg:mb-24 fade-in-up">
+                <p class="text-brand-yellow text-sm md:text-base font-bold tracking-[0.2em] mb-2">当店のこだわり</p>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-widest text-brand-dark mb-4 uppercase"
+                    style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 10px rgba(211,179,42,0.4), 0 0 20px rgba(211,179,42,0.2);">
+                    SERVICE</h2>
+                <div class="h-[3px] w-16 bg-[#ff0000]"></div>
+            </div>
+
+            <div class="space-y-24 lg:space-y-32">
+                <!-- Point 1: Text Left / Image Right -->
+                <div class="flex flex-col-reverse lg:flex-row gap-10 lg:gap-20 items-center justify-between">
+                    <div class="w-full lg:w-[50%] fade-in-up delay-100">
+                        <span class="block text-brand-yellow font-bold text-sm tracking-widest mb-3">POINT 1</span>
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 leading-relaxed text-brand-dark">注文ごとに焼き上げる炭火焼き鳥
+                        </h3>
+                        <p class="text-brand-dark/90 leading-[2.2] tracking-widest text-[15px]">
+                            焼き鳥は1本ずつ炭火で丁寧に焼き上げ。<br>
+                            香ばしさと旨みが立つ、居酒屋の王道をしっかり楽しめます。<br>
+                            おまかせセットもあるので、まずは盛り合わせで気軽にスタートするのもおすすめ。
+                        </p>
+                    </div>
+                    <div
+                        class="w-full lg:w-[45%] aspect-square overflow-hidden bg-brand-dark border-[6px] border-[#ff0000] shadow-[0_0_35px_rgba(255,0,0,0.7)] relative group fade-in-up delay-200">
+                        <img src="img/1-1.jpg" alt="炭火焼き鳥"
+                            class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
+                    </div>
+                </div>
+
+                <!-- Point 2: Image Left / Text Right -->
+                <div class="flex flex-col lg:flex-row gap-10 lg:gap-20 items-center justify-between">
+                    <div
+                        class="w-full lg:w-[45%] aspect-square overflow-hidden bg-brand-dark border-[6px] border-[#f5c51d] shadow-[0_0_25px_rgba(245,197,29,0.6)] relative group leading-none fade-in-up delay-100">
+                        <img src="img/service_img_02.jpg" alt="日替わり刺身と一品料理"
+                            class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 block gap-0">
+                    </div>
+                    <div class="w-full lg:w-[50%] fade-in-up delay-200">
+                        <span class="block text-brand-yellow font-bold text-sm tracking-widest mb-3">POINT 2</span>
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 leading-relaxed text-brand-dark">
+                            日替わり刺身と一品料理で飽きずに<br class="sm:hidden">楽しめる
+                        </h3>
+                        <p class="text-brand-dark/90 leading-[2.2] tracking-widest text-[15px]">
+                            串だけで終わらないのが金太郎の魅力。<br>
+                            日替わりの刺身をはじめ、宴会向けにはコースも用意し、追加料金で飲み放題付きに変更できるのも便利です。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 3: Text Left / Image Right -->
+                <div class="flex flex-col-reverse lg:flex-row gap-10 lg:gap-20 items-center justify-between">
+                    <div class="w-full lg:w-[50%] fade-in-up delay-100">
+                        <span class="block text-brand-yellow font-bold text-sm tracking-widest mb-3">POINT 3</span>
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 leading-relaxed text-brand-dark">
+                            人数やシーンに合わせて選べる<br class="sm:hidden">居心地のいい空間
+                        </h3>
+                        <p class="text-brand-dark/90 leading-[2.2] tracking-widest text-[15px]">
+                            カウンターとテーブル席があり、ひとり飲みから仲間との集まりまで使いやすい店内です。<br>
+                            人数や目的に合わせて席を選びやすいので、待ち合わせやサク飲みもスムーズ。
+                        </p>
+                    </div>
+                    <div
+                        class="w-full lg:w-[45%] aspect-square overflow-hidden bg-brand-dark border-[6px] border-[#ff0000] shadow-[0_0_35px_rgba(255,0,0,0.7)] relative group fade-in-up delay-200">
+                        <img src="img/service_img_03.jpg" alt="居心地のいい空間"
+                            class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global CTA (Second) -->
+        <section
+            class="bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#ff0000]/15 via-[#231815] to-[#231815] text-white w-full section-padding px-4 border-y border-[#ff0000]/10">
+            <div class="max-w-[1000px] mx-auto flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="https://kintaro-hachioji.happytry.org/jumpo.html"
+                    class="bg-brand-red text-white py-5 px-8 w-full md:w-[45%] text-center text-lg md:text-xl font-medium hover:opacity-80 transition-opacity tracking-widest shadow-md">
+                    HOTPEPPERで予約する
+                </a>
+                <a href="tel:05053855279"
+                    class="border border-white text-white py-5 px-8 w-full md:w-[45%] text-center text-lg md:text-xl font-medium hover:bg-white hover:text-brand-dark transition-all tracking-widest shadow-md flex justify-center items-center gap-4">
+                    <span>TEL</span><span class="text-2xl">050-5385-5279</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend Section (Parallax) -->
+        <section id="menu" class="section-padding w-full relative bg-brand-dark">
+            <div class="absolute inset-0 w-full h-full opacity-30">
+                <div class="w-full h-full bg-cover bg-center bg-no-repeat bg-fixed parallax-bg"
+                    style="background-image: url('img/menu_rec_bg.jpg');"></div>
+            </div>
+
+            <div
+                class="flex flex-col items-center justify-center text-center mb-16 relative z-10 px-4 pt-10 fade-in-up">
+                <p class="text-brand-yellow text-sm md:text-base font-bold tracking-[0.2em] mb-2">宴会・コース</p>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-widest text-white mb-4 uppercase"
+                    style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 15px rgba(255,0,0,0.8), 0 0 30px rgba(255,0,0,0.4);">
+                    MENU</h2>
+                <div class="h-[3px] w-16 bg-[#ff0000]"></div>
+            </div>
+
+            <div
+                class="relative z-10 max-w-[1100px] mx-auto px-4 sm:px-8 flex flex-col lg:flex-row gap-10 lg:gap-16 items-center">
+                <!-- Image Left (40%) -->
+                <div
+                    class="w-full lg:w-[40%] aspect-[4/5] relative rotate-2 hover:rotate-0 transition-transform duration-500 z-10 fade-in-up delay-100">
+                    <div
+                        class="absolute inset-0 bg-black/40 backdrop-blur-sm border border-[#ff0000] rounded-xl shadow-[0_0_35px_#ff0000] -z-10 transform scale-105">
+                    </div>
+                    <img src="img/menu_rec_img.jpg" alt="Recommend Menu"
+                        class="w-full h-full object-cover rounded-lg shadow-2xl opacity-90 hover:opacity-100 transition-opacity">
+                </div>
+                <!-- Text Right (60%) -->
+                <div class="w-full lg:w-[60%] flex flex-col justify-center text-white fade-in-up delay-200">
+                    <div class="mb-10 lg:mb-14 border-b border-white/30 pb-8">
+                        <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+                            <h3 class="text-xl md:text-2xl font-bold tracking-widest">ちょい呑みセット</h3>
+                            <div class="text-right ml-auto">
+                                <span class="text-xl md:text-2xl font-bold">¥1,250</span><br>
+                                <span class="text-sm opacity-80">(950円 + お通し代300円)</span>
+                            </div>
+                        </div>
+                        <p class="text-[14px] md:text-[15px] opacity-90 leading-relaxed tracking-wider">
+                            ドリンク一杯(生ビール、サワー類500円迄、ホッピーセット、ハイボール、松竹梅酒(大)、ワイン、より一品)<br>
+                            料理(お刺身・もつ煮、焼鳥2本230迄、より一品)
+                        </p>
+                    </div>
+
+                    <div class="mb-10 lg:mb-14 border-b border-white/30 pb-8">
+                        <div class="flex flex-wrap items-end justify-between gap-4">
+                            <h3 class="text-xl md:text-2xl font-bold tracking-widest">120分呑み放題</h3>
+                            <div class="text-right ml-auto">
+                                <span class="text-xl md:text-2xl font-bold">¥2,200</span><br>
+                                <span class="text-sm opacity-80">(1900円 + お通し代300円)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+                            <h3 class="text-lg md:text-xl font-bold tracking-widest">
+                                <span class="text-sm font-normal block mb-1 text-brand-yellow">【4名様より要予約】</span>
+                                スタンダードコース
+                            </h3>
+                            <div class="text-right ml-auto">
+                                <span class="text-xl md:text-2xl font-bold">¥2,500</span>
+                            </div>
+                        </div>
+                        <p class="text-[14px] md:text-[15px] opacity-90 leading-relaxed tracking-wider">
+                            ・先付 ・焼鳥盛り合わせ ・お刺身盛り合わせ ・揚げ物 ・お新香 ・ハリハリサラダ ・締めの物
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price Section -->
+        <section class="section-padding px-4 sm:px-8 max-w-[1100px] mx-auto relative">
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-[rgba(245,197,29,0.05)] to-transparent rounded-3xl pointer-events-none -z-10">
+            </div>
+            <div class="flex flex-col items-center justify-center text-center mb-16 lg:mb-24 fade-in-up">
+                <p class="text-brand-yellow text-sm md:text-base font-bold tracking-[0.2em] mb-2">お品書き</p>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-widest text-brand-dark mb-4 uppercase"
+                    style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 10px rgba(211,179,42,0.4), 0 0 20px rgba(211,179,42,0.2);">
+                    PRICE</h2>
+                <div class="h-[3px] w-16 bg-[#ff0000]"></div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 lg:gap-20 items-stretch">
+                <!-- Image Left (60%) -->
+                <div
+                    class="w-full lg:w-[60%] aspect-[3/4] lg:aspect-auto h-auto lg:h-[700px] relative z-10 mt-8 lg:mt-0 fade-in-up delay-100">
+                    <!-- Stack behind 1 -->
+                    <div
+                        class="absolute inset-0 bg-[#f5c51d] rounded-sm transform rotate-3 translate-x-3 translate-y-3 -z-20 shadow-lg opacity-80 transition-transform duration-500 hover:rotate-6">
+                    </div>
+                    <!-- Stack behind 2 -->
+                    <div
+                        class="absolute inset-0 bg-[#ff0000] rounded-sm transform -rotate-2 -translate-x-2 translate-y-2 -z-10 shadow-lg opacity-80 transition-transform duration-500 hover:-rotate-4">
+                    </div>
+
+                    <img src="img/gallery_img_06.jpg" alt="Menu Price"
+                        class="w-full h-full object-cover relative z-10 rounded-sm shadow-[0_15px_30px_rgba(0,0,0,0.8)] hover:-translate-y-2 transition-transform duration-500">
+                </div>
+                <!-- Text Right (40%) -->
+                <div
+                    class="w-full lg:w-[40%] flex flex-col justify-center text-center pb-12 lg:pb-0 fade-in-up delay-200">
+
+                    <div class="mb-12">
+                        <h4
+                            class="text-lg font-bold border-b border-brand-red w-fit mx-auto pb-2 mb-6 tracking-widest text-brand-dark">
+                            串焼き</h4>
+                        <ul class="space-y-4 tracking-widest text-[15px] text-brand-dark/90">
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">白もつ／豚ハツ</span><span>130円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">若どり（ねぎま）／せせり</span><span>170円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">手羽先</span><span>320円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">トマト肉巻（塩のみ）</span><span>240円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-12">
+                        <h4
+                            class="text-lg font-bold border-b border-brand-red w-fit mx-auto pb-2 mb-6 tracking-widest text-brand-dark">
+                            すぐ出る一品</h4>
+                        <ul class="space-y-4 tracking-widest text-[15px] text-brand-dark/90">
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">きゅうり一本漬け</span><span>380円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">冷奴</span><span>380円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">枝豆／メンマ</span><span>380円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">キムチ</span><span>450円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-12">
+                        <h4
+                            class="text-lg font-bold border-b border-brand-red w-fit mx-auto pb-2 mb-6 tracking-widest text-brand-dark">
+                            刺身・海鮮</h4>
+                        <ul class="space-y-4 tracking-widest text-[15px] text-brand-dark/90">
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">しめさば</span><span>650円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">マグロ切り落し</span><span>750円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">刺身盛り（1人前）</span><span>1,000円</span></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4
+                            class="text-lg font-bold border-b border-brand-red w-fit mx-auto pb-2 mb-6 tracking-widest text-brand-dark">
+                            一品料理</h4>
+                        <ul class="space-y-4 tracking-widest text-[15px] text-brand-dark/90">
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">もつ煮込み</span><span>500円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">じゃがバター</span><span>400円</span></li>
+                            <li class="flex justify-center items-center gap-6"><span
+                                    class="w-[200px] text-left">牛レバあぶり焼</span><span>700円</span></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-padding w-full px-0 bg-brand-dark relative overflow-hidden">
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-[#ff0000]/5 to-transparent pointer-events-none">
+            </div>
+            <div class="max-w-[1400px] mx-auto relative">
+                <div class="flex flex-col items-center justify-center text-center mb-16 lg:mb-20 px-4 fade-in-up">
+                    <p class="text-brand-yellow text-sm md:text-base font-bold tracking-[0.2em] mb-2">写真ギャラリー</p>
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-widest text-white mb-4 uppercase"
+                        style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 15px rgba(255,0,0,0.8), 0 0 30px rgba(255,0,0,0.4);">
+                        GALLERY</h2>
+                    <div class="h-[3px] w-16 bg-[#ff0000]"></div>
+                </div>
+
+                <div class="swiper gallery-swiper w-full fade-in-up delay-100">
+                    <div class="swiper-wrapper flex items-center">
+                        <!-- Gallery Slides (Dummy) -->
+                        <div class="swiper-slide w-auto max-w-[400px]">
+                            <a href="img/gallery_img_01.jpg" class="glightbox block aspect-[4/5] overflow-hidden">
+                                <img src="img/gallery_img_01.jpg" alt="Gallery 1"
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-auto max-w-[400px]">
+                            <a href="img/gallery_img_02.jpg" class="glightbox block aspect-[4/5] overflow-hidden">
+                                <img src="img/gallery_img_02.jpg" alt="Gallery 2"
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-auto max-w-[400px]">
+                            <a href="img/gallery_img_03.jpg" class="glightbox block aspect-[4/5] overflow-hidden">
+                                <img src="img/gallery_img_03.jpg" alt="Gallery 3"
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-auto max-w-[400px]">
+                            <a href="img/gallery_img_04.jpg" class="glightbox block aspect-[4/5] overflow-hidden">
+                                <img src="img/gallery_img_04.jpg" alt="Gallery 4"
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-auto max-w-[400px]">
+                            <a href="img/gallery_img_05.jpg" class="glightbox block aspect-[4/5] overflow-hidden">
+                                <img src="img/gallery_img_05.jpg" alt="Gallery 5"
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-auto max-w-[400px]">
+                            <a href="img/gallery_img_06.jpg" class="glightbox block aspect-[4/5] overflow-hidden">
+                                <img src="img/gallery_img_06.jpg" alt="Gallery 6"
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Contact / Access Section -->
+        <section id="access" class="section-padding px-4 sm:px-8 max-w-[1200px] mx-auto relative">
+            <div
+                class="absolute -inset-4 bg-[radial-gradient(ellipse_at_bottom_left,_rgba(255,0,0,0.06),_transparent_60%)] -z-10 blur-xl">
+            </div>
+            <div
+                class="flex flex-col lg:flex-row gap-12 lg:gap-20 items-stretch bg-[#231815]/90 backdrop-blur-md border border-[#f5c51d] p-8 md:p-14 shadow-[0_0_30px_rgba(245,197,29,0.3)] relative overflow-hidden rounded-xl">
+                <div class="absolute -right-20 -top-20 w-64 h-64 bg-[#ff0000]/10 rounded-full blur-3xl -z-10"></div>
+
+                <!-- Left Details (45%) -->
+                <div class="w-full lg:w-[45%] flex flex-col justify-center fade-in-up delay-100">
+                    <div class="mb-10">
+                        <p class="text-brand-yellow text-sm font-bold tracking-[0.2em] mb-1">店舗情報</p>
+                        <h2 class="text-3xl md:text-4xl font-black tracking-widest text-white mb-3 uppercase"
+                            style="font-family: 'Noto Serif JP', serif; text-shadow: 0 0 10px rgba(255,0,0,0.6);">ACCESS
+                        </h2>
+                        <div class="h-[2px] w-12 bg-[#ff0000]"></div>
+                    </div>
+                    <ul class="space-y-6 text-[15px] tracking-wider mb-10 text-gray-300">
+                        <li class="flex flex-col sm:flex-row sm:gap-4"><strong
+                                class="w-24 text-gray-400 shrink-0 font-normal">【店舗名】</strong><span
+                                class="font-medium text-white">居酒屋 金太郎 西八王子北口店</span></li>
+                        <li class="flex flex-col sm:flex-row sm:gap-4"><strong
+                                class="w-24 text-gray-400 shrink-0 font-normal">【住所】</strong><span>〒193-0835<br>東京都八王子市千人町２丁目２０−１０</span>
+                        </li>
+                        <li class="flex flex-col sm:flex-row sm:gap-4"><strong
+                                class="w-24 text-brand-gray shrink-0 font-normal">【電話番号】</strong><a
+                                href="tel:05053855279" class="hover:text-brand-red transition-colors">050-5385-5279</a>
+                        </li>
+                        <li class="flex flex-col sm:flex-row sm:gap-4"><strong
+                                class="w-24 text-brand-gray shrink-0 font-normal">【営業時間】</strong><span>16:00 ～
+                                23:00</span></li>
+                        <li class="flex flex-col sm:flex-row sm:gap-4"><strong
+                                class="w-24 text-brand-gray shrink-0 font-normal">【定休日】</strong><span>水曜</span></li>
+                    </ul>
+
+                    <!-- SNS Link -->
+                    <div class="mt-4 text-center lg:text-left">
+                        <a href="https://kintaro-hachioji.happytry.org/jumpo.html" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-3 bg-[#ff0000] text-white px-8 py-4 px-10 rounded-full font-bold tracking-widest hover:opacity-80 transition-opacity">
+                            Hotpepperで予約
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Map (55%) -->
+                <div
+                    class="w-full lg:w-[55%] aspect-square lg:aspect-auto h-[350px] lg:h-auto min-h-[350px] fade-in-up delay-200">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d810.4596477002057!2d139.3132764!3d35.6563482!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60191e9b1f49b317%3A0x8b828addfe72fc31!2z6YeR5aSq6YOO6KW_5YWr546L5a2Q5Y2X5Y-j5bqX!5e0!3m2!1sja!2sjp!4v1772414138607!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white pt-16 pb-8 md:pb-24 lg:pb-8">
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="text-xl font-bold tracking-widest">
+                    金太郎 西八王子北口店
+                </div>
+                <!-- Footer Nav -->
+                <nav class="flex flex-wrap justify-center gap-6 text-sm tracking-widest">
+                    <a href="#about" class="hover:text-brand-red transition-colors">ABOUT</a>
+                    <a href="#service" class="hover:text-brand-red transition-colors">SERVICE</a>
+                    <a href="#menu" class="hover:text-brand-red transition-colors">MENU</a>
+                    <a href="#gallery" class="hover:text-brand-red transition-colors">GALLERY</a>
+                    <a href="#access" class="hover:text-brand-red transition-colors">ACCESS</a>
+                </nav>
+            </div>
+
+            <div class="text-center text-xs tracking-widest opacity-60 mt-8 border-t border-white/20 pt-8">
+                &copy; <span id="year"></span> 金太郎 西八王子北口店. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Sticky CTA bottom for SP -->
+    <div class="fixed bottom-0 left-0 w-full z-40 lg:hidden flex border-t border-brand-dark">
+        <a href="tel:05053855279"
+            class="flex-1 bg-brand-dark text-white text-center py-4 text-sm font-medium border-r border-brand-dark">
+            TEL 問い合わせ
+        </a>
+        <a href="https://kintaro-hachioji.happytry.org/jumpo.html"
+            class="flex-1 bg-brand-red text-white text-center py-4 text-sm font-medium">
+            WEB 予約
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="to-top-btn"
+        class="fixed right-6 lg:right-10 bottom-24 lg:bottom-10 w-12 h-12 bg-brand-dark text-white shadow-md z-40 flex justify-center items-center opacity-0 invisible transition-all duration-300 hover:bg-[#ff0000] rounded-full border border-zinc-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m18 15-6-6-6 6" />
+        </svg>
+    </button>
+
+
+    <!-- JS Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

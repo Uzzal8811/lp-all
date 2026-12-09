@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Outfit:wght@300;400;600&display=swap');
+
+:root {
+    --theme-red: #ff7475;
+    --theme-black: #1a1a1a;
+    --theme-white: #ffffff;
+    --section-padding: 70px;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    font-size: 16px;
+    font-family: 'Outfit', 'Noto Serif JP', serif;
+    background-color: var(--theme-white);
+}
+
+@media (max-width: 767px) {
+    body {
+        font-size: 14px;
+    }
+}
+
+/* Section Padding */
+.section-padding {
+    padding-top: var(--section-padding);
+    padding-bottom: var(--section-padding);
+}
+
+/* SP Padding 10px */
+@media (max-width: 767px) {
+    .container, .px-4, .p-8, .p-12, .section-padding {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+}
+
+/* Fade Animation for sections */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Title Design */
+.stylish-title {
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.stylish-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 2px;
+    background-color: var(--theme-red);
+}
+
+/* Image Styles for different sections */
+.img-style-1 img { border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+.img-style-2 img { border-radius: 50% 20% / 10% 40%; box-shadow: 15px 15px 0 var(--theme-red); }
+.img-style-3 img { filter: grayscale(20%); border-left: 5px solid var(--theme-red); padding-left: 15px; }
+.img-style-4 img { border-radius: 0 50px 0 50px; }
+.img-style-5 img { clip-path: inset(5% 5% 5% 5% round 5%); transition: transform 0.5s; }
+.img-style-5 img:hover { transform: scale(1.02); }
+
+/* FV Styles */
+#fv-video-container {
+    width: 100%;
+    height: 80svh;
+    position: relative;
+    overflow: hidden;
+}
+
+#fv-video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Marquee Gallery - Continuous */
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 40px 0;
+}
+
+.marquee-content {
+    display: flex;
+    width: max-content;
+    animation: marquee-scroll 60s linear infinite;
+}
+
+@keyframes marquee-scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Ensure it never stops */
+.marquee-container:hover .marquee-content,
+.marquee-container:active .marquee-content,
+.marquee-container:focus .marquee-content {
+    animation-play-state: running !important;
+}
+
+/* Lightbox Fixes */
+.lum-lightbox {
+    z-index: 10000 !important;
+    background: rgba(0,0,0,0.95) !important;
+}
+
+.lum-lightbox-inner {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.lum-lightbox-inner img {
+    max-width: 90vw !important;
+    max-height: 85vh !important;
+    object-fit: contain !important;
+    margin: auto !important;
+}
+
+/* Custom Close Button */
+.lum-close-button {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    width: 40px !important;
+    height: 40px !important;
+    background: transparent !important;
+    border: none !important;
+    cursor: pointer !important;
+    z-index: 10001 !important;
+    color: white !important;
+    font-size: 30px !important;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.lum-close-button:hover {
+    opacity: 1;
+}
+
+/* Remove extra icons/elements if any */
+.lum-lightbox-loader, .lum-gallery-caption {
+    display: none !important;
+}
+
+/* Navigation Buttons */
+.lum-next-button, .lum-previous-button {
+    position: fixed !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: rgba(255,255,255,0.1) !important;
+    color: white !important;
+    border: none !important;
+    width: 50px !important;
+    height: 80px !important;
+    cursor: pointer !important;
+    z-index: 10001 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 24px !important;
+    transition: background 0.3s;
+}
+
+.lum-next-button:hover, .lum-previous-button:hover {
+    background: rgba(255,255,255,0.3) !important;
+}
+
+.lum-previous-button { left: 10px !important; }
+.lum-next-button { right: 10px !important; }
+
+.no-js .fade-in-section {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Section Backgrounds - Creative & Premium */
+.bg-section-1 { background: linear-gradient(135deg, #fffafa 0%, #fff0f0 100%); } /* TV Section: Very soft red tint */
+.bg-section-2 { background-color: #ffffff; } /* About Section: Pure White for clarity */
+.bg-section-3 { background: linear-gradient(to bottom, #ffffff 0%, #fffcfc 100%); } /* Service Section: Subtle vertical fade */
+.bg-section-4 { background-color: #fcfcfc; } /* Features Section: Near white */
+.bg-section-5 { background: radial-gradient(circle at center, #fff5f5 0%, #ffffff 100%); } /* Gallery/Voice: Center glow */
+
+/* Custom Line Breaks */
+.line-break-after::after {
+    content: '\A';
+    white-space: pre;
+}
+
+/* Responsive Font Sizes */
+@media (max-width: 768px) {
+    h2 { font-size: 1.5rem !important; }
+    h3 { font-size: 1.25rem !important; }
+}
+
+/* Header fix */
+header {
+    background-color: var(--theme-white);
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
