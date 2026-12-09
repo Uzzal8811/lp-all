@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>スポーツ＆ブレイン保育園</title>
+  <meta name="description" content="習い事まで園内で。勝どきで育む、からだ・こころ・考える力。少人数制の保育環境で、お子さま一人ひとりの可能性を楽しく広げます。">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#014EBE">
+  <link rel="canonical" href="https://sports-brain-hoikuen.happytry.fun/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="スポーツ＆ブレイン保育園">
+  <meta property="og:title" content="スポーツ＆ブレイン保育園">
+  <meta property="og:description" content="習い事まで園内で。勝どきで育む、からだ・こころ・考える力。少人数制の保育環境で、お子さま一人ひとりの可能性を楽しく広げます。">
+  <meta property="og:url" content="https://sports-brain-hoikuen.happytry.fun/">
+  <meta property="og:image" content="https://sports-brain-hoikuen.happytry.fun/images/ogp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sports-brain-hoikuen.happytry.fun/images/ogp.jpg">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <script>
+    /* JS有効時のみアニメーション初期状態を適用。main.js が実行されない場合は3秒後に全コンテンツを表示 */
+    document.documentElement.classList.add('js');
+    setTimeout(function () { if (!window.__lpReady) document.documentElement.classList.remove('js'); }, 3000);
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Webフォントは非ブロッキングで読み込み（表示・スクリプト実行を妨げない） -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Outfit:wght@500;700;800&amp;family=Zen+Maru+Gothic:wght@500;700;900&amp;display=swap"
+    media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Outfit:wght@500;700;800&amp;family=Zen+Maru+Gothic:wght@500;700;900&amp;display=swap">
+  </noscript>
+  <link rel="preload" as="image" href="images/hero.jpg">
+  <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="#top" aria-label="スポーツ＆ブレイン保育園 トップへ">
+        <img class="logo__img" src="images/logo.png" alt="スポーツ＆ブレイン保育園" width="81" height="56">
+      </a>
+
+      <nav class="gnav" aria-label="メインメニュー">
+        <ul class="gnav__list">
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#service">SERVICE</a></li>
+          <li><a href="#feature">特徴</a></li>
+          <li><a href="#inquiry">お問い合わせ</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__tel" href="tel:05054485038">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" />
+          </svg>
+          <span>05054485038</span>
+        </a>
+      </div>
+
+      <button class="hamburger" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false"
+        aria-controls="spMenu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Mobile menu ===== -->
+  <div class="sp-menu" id="spMenu" aria-hidden="true" inert>
+    <div class="sp-menu__head">
+      <span class="logo logo--menu">
+        <img class="logo__img" src="images/logo.png" alt="スポーツ＆ブレイン保育園" width="67" height="46">
+      </span>
+      <button class="sp-menu__close" id="menuClose" type="button" aria-label="メニューを閉じる">
+        <span class="sp-menu__close-icon" aria-hidden="true"></span>
+        <span class="sp-menu__close-text" aria-hidden="true">CLOSE</span>
+      </button>
+    </div>
+    <nav class="sp-menu__nav" aria-label="スマートフォン用メニュー">
+      <ul>
+        <li><a href="#about"><span class="en">ABOUT</span></a></li>
+        <li><a href="#service"><span class="en">SERVICE</span></a></li>
+        <li><a href="#feature"><span class="ja">特徴</span></a></li>
+        <li><a href="#inquiry"><span class="ja">お問い合わせ</span></a></li>
+        <li><a href="#contact"><span class="en">CONTACT</span></a></li>
+      </ul>
+    </nav>
+    <div class="sp-menu__cta">
+      <a class="btn btn--tel" href="tel:05054485038">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" />
+        </svg>
+        <span class="nowrap">05054485038</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ===== Hero / First View ===== -->
+    <section class="hero" id="top" aria-label="ファーストビュー">
+      <!-- Full-bleed photographic stage -->
+      <div class="hero__stage">
+        <img class="hero__img" src="images/hero.jpg" alt="明るい室内のマットの上で、保育士に見守られながら体操をする子どもたち" width="1376" height="768"
+          fetchpriority="high">
+        <div class="hero__scrim" aria-hidden="true"></div>
+      </div>
+
+      <!-- Organic curved top & subtle brand shapes -->
+      <div class="hero__deco" aria-hidden="true">
+        <svg class="hero__top-cloud" viewBox="0 0 720 210" preserveAspectRatio="none" focusable="false">
+          <path d="M0,0 L720,0 C645,86 535,112 430,88 C350,142 240,152 152,120 C92,172 34,192 0,202 Z" fill="#FFFFFF" />
+        </svg>
+        <svg class="hero__top-arc" viewBox="0 0 360 220" focusable="false" data-parallax="-0.06">
+          <path d="M72,-10 C108,104 214,176 370,158 L370,-10 Z" fill="#E62A1B" />
+          <path d="M142,-10 C172,72 252,124 370,110 L370,-10 Z" fill="#FFC800" opacity=".48" />
+        </svg>
+        <span class="hero__blob-blue" data-parallax="0.07"></span>
+        <span class="hero__burst hero__burst--a" data-parallax="0.09"></span>
+        <span class="hero__burst hero__burst--b" data-parallax="-0.05"></span>
+      </div>
+
+      <!-- Custom illustrated mascot: Owl perched on leafy branch -->
+      <div class="hero__owl" aria-hidden="true">
+        <svg viewBox="0 0 280 180" focusable="false">
+          <path d="M-8,118 Q95,98 188,68" fill="none" stroke="#E62A1B" stroke-width="10" stroke-linecap="round" />
+          <path d="M138,85 Q172,102 212,118" fill="none" stroke="#E62A1B" stroke-width="6.5" stroke-linecap="round" />
+          <g fill="#2E9E6B">
+            <ellipse cx="195" cy="58" rx="13.5" ry="6.5" transform="rotate(-38 195 58)" />
+            <ellipse cx="164" cy="52" rx="12.5" ry="6" transform="rotate(-62 164 52)" />
+            <ellipse cx="222" cy="122" rx="12.5" ry="6" transform="rotate(24 222 122)" />
+            <ellipse cx="182" cy="116" rx="10.5" ry="5" transform="rotate(55 182 116)" />
+          </g>
+          <g fill="#FFC800">
+            <ellipse cx="212" cy="68" rx="11.5" ry="5.5" transform="rotate(-12 212 68)" />
+            <ellipse cx="204" cy="100" rx="11.5" ry="5.5" transform="rotate(15 204 100)" />
+          </g>
+          <ellipse cx="184" cy="40" rx="9.5" ry="4.8" fill="#014EBE" transform="rotate(-48 184 40)" />
+          <g class="owl__body">
+            <path d="M62,99 L62,108 M76,97 L76,106" stroke="#E62A1B" stroke-width="4" stroke-linecap="round" />
+            <ellipse cx="70" cy="66" rx="28" ry="34" fill="#014EBE" />
+            <path d="M46,36 L54,48 L44,52 Z" fill="#003891" />
+            <path d="M94,36 L86,48 L96,52 Z" fill="#003891" />
+            <ellipse cx="70" cy="75" rx="18" ry="20" fill="#FFF9F2" />
+            <path d="M60,72 L64,76 L68,72 M72,72 L76,76 L80,72 M64,82 L68,86 L72,82" fill="none" stroke="#E62A1B"
+              stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M42,60 C34,70 36,84 46,88 C45,78 46,68 42,60 Z" fill="#003891" />
+            <path d="M98,60 C106,70 104,84 94,88 C95,78 94,68 98,60 Z" fill="#003891" />
+            <circle cx="59" cy="52" r="12" fill="#FFC800" />
+            <circle cx="81" cy="52" r="12" fill="#FFC800" />
+            <circle cx="59" cy="52" r="4.8" fill="#142342" />
+            <circle cx="81" cy="52" r="4.8" fill="#142342" />
+            <circle cx="60.5" cy="50.5" r="1.7" fill="#FFFFFF" />
+            <circle cx="82.5" cy="50.5" r="1.7" fill="#FFFFFF" />
+            <path d="M66,57 L74,57 L70,64 Z" fill="#E62A1B" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Main Hero Content -->
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span class="line"><span class="line__in" data-dir="left">習い事まで<em class="hero__em">園内で。<svg
+                    class="hero__underline" viewBox="0 0 180 18" preserveAspectRatio="none" aria-hidden="true"
+                    focusable="false">
+                    <path d="M4,13 Q52,4 102,10 T176,7" fill="none" stroke="#FFC800" stroke-width="7"
+                      stroke-linecap="round" />
+                    <path d="M10,14 Q62,8 118,12 T172,9" fill="none" stroke="#E62A1B" stroke-width="2.5"
+                      stroke-linecap="round" opacity=".55" />
+                  </svg></em></span></span>
+            <span class="line"><span class="line__in" data-dir="right">勝どきで育む、</span></span>
+            <span class="line"><span class="line__in" data-dir="up"><span class="c-orange">からだ</span>・<span
+                  class="c-blue">こころ</span>・<span class="c-yellow">考える力</span>。</span></span>
+          </h1>
+          <p class="hero__lead">少人数制の保育環境で、<br>お子さま一人ひとりの可能性を楽しく広げます。</p>
+        </div>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#about">
+            <span>園について</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h12m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a class="btn btn--secondary" href="#inquiry">
+            <span>お問い合わせ</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h12m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Layered asymmetric overlapping circular photo cutouts -->
+      <div class="hero__cutouts" aria-hidden="true">
+        <div class="hero__cutout hero__cutout--1">
+          <img src="images/study.jpg" alt="" width="896" height="1200" loading="lazy">
+        </div>
+        <div class="hero__cutout hero__cutout--3">
+          <img src="images/pool.jpg" alt="" width="1200" height="805" loading="lazy">
+        </div>
+        <div class="hero__cutout hero__cutout--2">
+          <img src="images/art.jpg" alt="" width="896" height="1200" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Refined lower white cloud wave + consistent brand illustrations -->
+      <div class="hero__horizon" aria-hidden="true">
+        <svg class="hero__illust hero__elephant" viewBox="0 0 220 170" focusable="false">
+          <rect x="108" y="114" width="26" height="44" rx="10" fill="#003891" />
+          <rect x="160" y="114" width="26" height="44" rx="10" fill="#003891" />
+          <path d="M196,88 Q212,96 208,116" fill="none" stroke="#014EBE" stroke-width="6" stroke-linecap="round" />
+          <path
+            d="M44,96 C44,44 76,22 126,22 C178,22 204,50 204,96 L204,126 C204,132 198,136 192,136 L192,154 C192,160 186,164 179,164 L166,164 C160,164 156,160 156,154 L156,136 L114,136 L114,154 C114,160 108,164 102,164 L88,164 C82,164 78,160 78,154 L78,128 C64,126 52,122 44,114 Z"
+            fill="#014EBE" />
+          <path d="M54,84 C34,88 26,112 30,132 C33,146 18,150 12,138" fill="none" stroke="#014EBE" stroke-width="20"
+            stroke-linecap="round" />
+          <path d="M104,48 C134,42 152,66 144,96 C138,116 112,118 100,100 C92,86 92,52 104,48 Z" fill="#FFC800" />
+          <circle cx="72" cy="68" r="7.5" fill="#FFFFFF" />
+          <circle cx="70.5" cy="68" r="4.5" fill="#142342" />
+          <circle cx="69" cy="66.5" r="1.5" fill="#FFFFFF" />
+          <circle cx="84" cy="84" r="6" fill="#E62A1B" opacity=".78" />
+        </svg>
+
+        <svg class="hero__illust hero__tree" viewBox="0 0 120 160" focusable="false">
+          <path d="M60,154 L60,52" stroke="#E62A1B" stroke-width="8" stroke-linecap="round" />
+          <path d="M60,118 L34,94 M60,104 L86,80 M60,82 L38,60 M60,70 L82,50" stroke="#E62A1B" stroke-width="5"
+            stroke-linecap="round" />
+          <g fill="#2E9E6B">
+            <ellipse cx="32" cy="92" rx="12" ry="7" transform="rotate(-30 32 92)" />
+            <ellipse cx="88" cy="78" rx="12" ry="7" transform="rotate(30 88 78)" />
+            <ellipse cx="60" cy="36" rx="9" ry="14" />
+            <ellipse cx="42" cy="54" rx="11" ry="6.5" transform="rotate(-40 42 54)" />
+          </g>
+          <g fill="#FFC800">
+            <ellipse cx="82" cy="48" rx="11" ry="6.5" transform="rotate(35 82 48)" />
+            <ellipse cx="24" cy="108" rx="10" ry="6" transform="rotate(-15 24 108)" />
+            <ellipse cx="94" cy="96" rx="10" ry="6" transform="rotate(18 94 96)" />
+          </g>
+          <g fill="#014EBE">
+            <circle cx="48" cy="72" r="5" />
+            <circle cx="74" cy="64" r="5" />
+            <circle cx="52" cy="100" r="4.5" />
+          </g>
+        </svg>
+
+        <svg class="hero__illust hero__squirrel" viewBox="0 0 140 90" focusable="false">
+          <path d="M74,48 C96,24 128,16 134,36 C140,56 112,72 80,62 Z" fill="#E62A1B" />
+          <path d="M88,46 C104,32 122,30 124,42 C126,52 108,60 88,54 Z" fill="#FFC800" opacity=".55" />
+          <ellipse cx="58" cy="54" rx="22" ry="15" fill="#FFC800" transform="rotate(-8 58 54)" />
+          <path d="M52,42 Q60,40 68,44 M54,48 Q62,46 70,50" fill="none" stroke="#E62A1B" stroke-width="3"
+            stroke-linecap="round" />
+          <circle cx="34" cy="44" r="14" fill="#FFC800" />
+          <ellipse cx="32" cy="30" rx="4.5" ry="7" fill="#E62A1B" transform="rotate(-14 32 30)" />
+          <ellipse cx="42" cy="31" rx="4.5" ry="6.5" fill="#E62A1B" transform="rotate(12 42 31)" />
+          <circle cx="29" cy="42" r="2.6" fill="#142342" />
+          <circle cx="20.5" cy="45" r="2.4" fill="#142342" />
+          <path d="M28,56 L18,64 M64,66 L74,76" stroke="#E62A1B" stroke-width="5" stroke-linecap="round" />
+        </svg>
+
+        <svg class="hero__clouds" viewBox="0 0 1440 120" preserveAspectRatio="none" focusable="false">
+          <path
+            d="M0,58 C95,18 215,16 305,56 C390,22 490,28 570,64 C660,26 770,30 855,62 C950,20 1070,18 1165,56 C1255,16 1365,16 1440,50 L1440,120 L0,120 Z"
+            fill="#FFFFFF" />
+        </svg>
+
+        <span class="hero__dot-cluster hero__dot-cluster--o"></span>
+        <span class="hero__dot-cluster hero__dot-cluster--b"></span>
+        <span class="hero__dot-cluster hero__dot-cluster--y"></span>
+      </div>
+    </section>
+
+    <!-- ===== Photo ribbon ===== -->
+    <div class="ribbon" aria-label="園のギャラリー">
+      <div class="ribbon__track">
+        <ul class="ribbon__list">
+          <li><button class="ribbon__btn" type="button" data-gallery="0" aria-label="ギャラリー写真1を拡大表示"><img
+                src="images/gallery01.jpg" alt="園での活動の様子 1" width="2072" height="2182" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="1" aria-label="ギャラリー写真2を拡大表示"><img
+                src="images/gallery02.jpg" alt="園での活動の様子 2" width="2792" height="2254" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="2" aria-label="ギャラリー写真3を拡大表示"><img
+                src="images/gallery03.jpg" alt="園での活動の様子 3" width="2726" height="2308" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="3" aria-label="ギャラリー写真4を拡大表示"><img
+                src="images/gallery04.jpg" alt="園での活動の様子 4" width="2774" height="2268" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="4" aria-label="ギャラリー写真5を拡大表示"><img
+                src="images/gallery05.jpg" alt="園での活動の様子 5" width="2190" height="2872" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="5" aria-label="ギャラリー写真6を拡大表示"><img
+                src="images/gallery06.jpg" alt="園での活動の様子 6" width="2684" height="2344" loading="lazy"></button></li>
+        </ul>
+        <ul class="ribbon__list" aria-hidden="true">
+          <li><button class="ribbon__btn" type="button" data-gallery="0" tabindex="-1"><img src="images/gallery01.jpg"
+                alt="" width="2072" height="2182" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="1" tabindex="-1"><img src="images/gallery02.jpg"
+                alt="" width="2792" height="2254" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="2" tabindex="-1"><img src="images/gallery03.jpg"
+                alt="" width="2726" height="2308" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="3" tabindex="-1"><img src="images/gallery04.jpg"
+                alt="" width="2774" height="2268" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="4" tabindex="-1"><img src="images/gallery05.jpg"
+                alt="" width="2190" height="2872" loading="lazy"></button></li>
+          <li><button class="ribbon__btn" type="button" data-gallery="5" tabindex="-1"><img src="images/gallery06.jpg"
+                alt="" width="2684" height="2344" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ===== Worries ===== -->
+    <section class="worry" id="worry" aria-labelledby="worry-title">
+      <div class="container">
+        <h2 class="worry__title reveal-mask" id="worry-title"><span><span
+              class="worry__title-in">こんなお悩みありませんか</span></span></h2>
+        <ul class="worry__list">
+          <li class="worry__item pop">保育園と習い事の両立が大変</li>
+          <li class="worry__item pop">子どもの得意なことを見つけたい</li>
+          <li class="worry__item pop">少人数で丁寧に見てもらえる園を探している</li>
+          <li class="worry__item pop">小学校受験も視野に入れた環境を選びたい</li>
+          <li class="worry__item pop">運動や学習をバランスよく経験させたい</li>
+          <li class="worry__item pop">勝どき周辺で認可外保育園を探している</li>
+        </ul>
+      </div>
+      <div class="worry__arrow" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about__inner">
+        <div class="about__media">
+          <div class="about__blob blob-reveal">
+            <img class="parallax-img" src="images/about.jpg" alt="保育士が床に座り、輪になった子どもたちに絵本を読み聞かせている様子" width="1200"
+              height="896">
+          </div>
+          <span class="about__deco" aria-hidden="true"></span>
+        </div>
+        <div class="about__body">
+          <p class="sec-label fade-up"><span>ABOUT</span></p>
+          <h2 class="sec-title fade-up" id="about-title">勝どきで学びも運動も<br class="pc-only">楽しめる保育園</h2>
+          <div class="about__text">
+            <p class="fade-up">スポーツ＆ブレイン保育園は、東京都中央区勝どきにある認可外保育園です。</p>
+            <p class="fade-up">「習い事のいらない保育園」をコンセプトに、体操・音楽・絵画・英語・脳育・学習・プールなど、多彩なプログラムを日々の保育に取り入れています。</p>
+            <p class="fade-up">定員8名の少人数制だからこそ、一人ひとりの成長や個性に合わせたきめ細やかな関わりを大切にしています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Service ===== -->
+    <section class="service" id="service" aria-labelledby="service-title">
+      <div class="container">
+        <header class="sec-head sec-head--center">
+          <h2 class="sec-label sec-label--big fade-up" id="service-title"><span>SERVICE</span></h2>
+        </header>
+
+        <div class="service__grid">
+          <div class="service__sticky" aria-hidden="true">
+            <div class="service__stage">
+              <figure class="stage__item is-active" data-index="0">
+                <img src="images/care.jpg" alt="" width="896" height="1200" loading="lazy">
+              </figure>
+              <figure class="stage__item" data-index="1">
+                <img src="images/sports.jpg" alt="" width="896" height="1200" loading="lazy">
+                <span class="stage__inset"><img src="images/pool.jpg" alt="" width="1200" height="805"
+                    loading="lazy"></span>
+              </figure>
+              <figure class="stage__item" data-index="2">
+                <img src="images/study.jpg" alt="" width="896" height="1200" loading="lazy">
+              </figure>
+              <figure class="stage__item" data-index="3">
+                <img src="images/art.jpg" alt="" width="896" height="1200" loading="lazy">
+                <span class="stage__inset"><img src="images/music.jpg" alt="" width="1200" height="805"
+                    loading="lazy"></span>
+              </figure>
+              <ol class="stage__dots">
+                <li class="is-active"></li>
+                <li></li>
+                <li></li>
+                <li></li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="service__list">
+            <article class="svc svc--orange" data-index="0">
+              <div class="svc__media"><img src="images/care.jpg" alt="手洗い場で保育士に手を洗ってもらう小さな子ども" width="896" height="1200"
+                  loading="lazy"></div>
+              <div class="svc__body">
+                <span class="svc__num" aria-hidden="true">01</span>
+                <h3 class="svc__title">保育</h3>
+                <p>日々の生活リズムを大切にしながら、安心して過ごせる保育環境を整えています。<br>少人数制のため、お子さまの様子にしっかり目を向けながらサポートします。</p>
+              </div>
+            </article>
+            <article class="svc svc--blue" data-index="1">
+              <div class="svc__media"><img src="images/sports.jpg" alt="保育士に手を添えてもらいながら平均台を歩く子ども" width="896"
+                  height="1200" loading="lazy"></div>
+              <div class="svc__body">
+                <span class="svc__num" aria-hidden="true">02</span>
+                <h3 class="svc__title">スポーツプログラム</h3>
+                <p>体操やプールなど、身体を動かす活動を通して、基礎体力やバランス感覚を育みます。<br>スポーツを通じて、右脳と左脳の活性化にもつながる時間を目指しています。</p>
+              </div>
+            </article>
+            <article class="svc svc--yellow" data-index="2">
+              <div class="svc__media"><img src="images/study.jpg" alt="保育士と一緒に図形パズルに集中して取り組む子どもたち" width="896"
+                  height="1200" loading="lazy"></div>
+              <div class="svc__body">
+                <span class="svc__num" aria-hidden="true">03</span>
+                <h3 class="svc__title">知育・学習プログラム</h3>
+                <p>脳育や学習を日常の中に取り入れ、考える力や集中力を楽しく育てます。<br>小学校受験を視野に入れたカリキュラムにも対応しています。</p>
+              </div>
+            </article>
+            <article class="svc svc--sky" data-index="3">
+              <div class="svc__media"><img src="images/art.jpg" alt="筆を使って絵を描く子どもたち" width="896" height="1200"
+                  loading="lazy"></div>
+              <div class="svc__body">
+                <span class="svc__num" aria-hidden="true">04</span>
+                <h3 class="svc__title">感性を育むプログラム</h3>
+                <p>音楽・絵画・英語など、さまざまな体験を通して表現力や感性を伸ばします。<br>お子さまの「好き」や「得意」を見つけるきっかけづくりを大切にしています。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA band ===== -->
+    <div class="cta-band" aria-label="お問い合わせ">
+      <div class="container cta-band__inner">
+        <a class="btn btn--white" href="#inquiry">
+          <span>お問い合わせ</span>
+          <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5 12h12m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a class="btn btn--ghost" href="tel:05054485038">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" />
+          </svg>
+          <span class="nowrap">05054485038</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ===== Features ===== -->
+    <section class="feature" id="feature" aria-labelledby="feature-title">
+      <svg class="feature__wave feature__wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"
+        focusable="false">
+        <path d="M0 80V40C180 4 360 0 540 22s360 52 540 34S1320 8 1440 20v60z" />
+      </svg>
+      <div class="feature__bg" aria-hidden="true">
+        <span class="feature__glow feature__glow--a"></span>
+        <span class="feature__glow feature__glow--b"></span>
+      </div>
+      <div class="container">
+        <header class="sec-head sec-head--center">
+          <h2 class="sec-title sec-title--light reveal-mask" id="feature-title"><span>特徴</span></h2>
+          <span class="feature__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        </header>
+
+        <div class="feature__list">
+          <article class="feat feat--o">
+            <div class="feat__visual">
+              <span class="feat__frame" aria-hidden="true"></span>
+              <div class="feat__media wipe">
+                <img src="images/english.jpg" alt="保育士が絵カードを見せ、子どもたちが注目している様子" width="1200" height="805" loading="lazy">
+              </div>
+              <span class="feat__num" aria-hidden="true">01</span>
+              <span class="feat__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <div class="feat__body">
+              <h3 class="feat__title">習い事のような多彩なカリキュラム</h3>
+              <p>体操・音楽・絵画・英語・脳育・学習・プールなどを園内で実施。<br>外部の習い事に通わせる負担を抑えながら、幅広い経験を日常の中で積み重ねられます。</p>
+            </div>
+          </article>
+          <article class="feat feat--rev feat--b">
+            <div class="feat__visual">
+              <span class="feat__frame" aria-hidden="true"></span>
+              <div class="feat__media wipe">
+                <img src="images/small-group.jpg" alt="保育士が子どもたちの目線に合わせて話を聞いている様子" width="1200" height="805"
+                  loading="lazy">
+              </div>
+              <span class="feat__num" aria-hidden="true">02</span>
+              <span class="feat__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+                  <circle cx="17" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M16.5 14.2c2.4.1 4 1.6 4.5 4.3" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <div class="feat__body">
+              <h3 class="feat__title">定員<span class="count" data-count="8">8</span>名の少人数制</h3>
+              <p>一人ひとりに目が届きやすい少人数制の保育を行っています。<br>お子さまの成長ペースや個性に合わせて、保育士や専門講師が丁寧に関わります。</p>
+            </div>
+          </article>
+          <article class="feat feat--y">
+            <div class="feat__visual">
+              <span class="feat__frame" aria-hidden="true"></span>
+              <div class="feat__media wipe">
+                <img src="images/exam.jpg" alt="机に向かってクレヨンでプリントに取り組む子どもと見守る保育士" width="1200" height="805"
+                  loading="lazy">
+              </div>
+              <span class="feat__num" aria-hidden="true">03</span>
+              <span class="feat__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M3 9l9-5 9 5-9 5z" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linejoin="round" />
+                  <path d="M7 11.3V16c0 1.4 2.2 3 5 3s5-1.6 5-3v-4.7M21 9v5" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+            </div>
+            <div class="feat__body">
+              <h3 class="feat__title">小学校受験も見据えたサポート</h3>
+              <p>日々の保育の中で、学習面や生活面の土台づくりを大切にしています。<br>小学校受験を視野に入れているご家庭にも、園内で一貫した教育環境をご提供します。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <svg class="feature__wave feature__wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none"
+        aria-hidden="true" focusable="false">
+        <path d="M0 0v40c160 34 340 40 520 18S880 6 1060 24s300 36 380 22V0z" />
+      </svg>
+    </section>
+
+    <!-- ===== Message ===== -->
+    <section class="message" id="message" aria-labelledby="message-title">
+      <div class="message__bg" aria-hidden="true">
+        <img src="images/message.jpg" alt="" width="1376" height="768" loading="lazy">
+      </div>
+      <div class="container message__inner">
+        <div class="message__card">
+          <span class="message__badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4.2" fill="#FFC800" />
+              <path
+                d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"
+                fill="none" stroke="#E62A1B" stroke-width="2.1" stroke-linecap="round" />
+            </svg>
+          </span>
+          <svg class="message__quote" viewBox="0 0 48 36" aria-hidden="true" focusable="false">
+            <path
+              d="M18 6c-6.6 2.8-10.5 7.4-11 13.8 1.5-.8 3.2-1.2 5-1.2 4.8 0 8.5 3.6 8.5 8.2S16.8 35 12 35C5.6 35 1 29.8 1 22.4 1 12.6 7.4 4.8 16.4 1L18 6zm27 0c-6.6 2.8-10.5 7.4-11 13.8 1.5-.8 3.2-1.2 5-1.2 4.8 0 8.5 3.6 8.5 8.2S43.8 35 39 35c-6.4 0-11-5.2-11-12.6C28 12.6 34.4 4.8 43.4 1L45 6z"
+              fill="currentColor" />
+          </svg>
+          <h2 class="message__title" id="message-title">
+            <span class="line"><span class="line__in" data-dir="left">お子さまの未来につながる、</span></span>
+            <span class="line"><span class="line__in" data-dir="right"><span class="message__hl">楽しい毎日を。<svg
+                    class="message__underline" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"
+                    focusable="false">
+                    <path d="M4,12 Q58,4 114,10 T196,7" fill="none" stroke="#FFC800" stroke-width="6.5"
+                      stroke-linecap="round" />
+                    <path d="M12,13 Q68,8 124,12 T190,9" fill="none" stroke="#E62A1B" stroke-width="2.2"
+                      stroke-linecap="round" opacity=".5" />
+                  </svg></span></span></span>
+          </h2>
+          <span class="message__divider" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div class="message__text">
+            <p class="slide-l">子どもたちは、毎日の小さな体験の中でたくさんの力を育んでいきます。</p>
+            <p class="slide-r">スポーツ＆ブレイン保育園では、身体を動かすこと、考えること、表現することをバランスよく取り入れながら、お子さま一人ひとりの可能性を広げる保育を大切にしています。</p>
+            <p class="slide-u">保護者の方にとっても、安心して預けられる場所でありたい。<br>そんな想いで、お子さまの成長を明るくあたたかくサポートいたします。</p>
+          </div>
+          <svg class="message__leaf" viewBox="0 0 96 64" aria-hidden="true" focusable="false">
+            <path d="M8,56 Q44,44 84,18" fill="none" stroke="#E62A1B" stroke-width="3.2" stroke-linecap="round"
+              opacity=".6" />
+            <ellipse cx="44" cy="34" rx="11" ry="5.5" fill="#2E9E6B" opacity=".65" transform="rotate(-48 44 34)" />
+            <ellipse cx="64" cy="24" rx="10" ry="5" fill="#FFC800" opacity=".85" transform="rotate(-35 64 24)" />
+            <ellipse cx="68" cy="40" rx="10" ry="5" fill="#014EBE" opacity=".5" transform="rotate(18 68 40)" />
+            <ellipse cx="83" cy="14" rx="9" ry="4.5" fill="#2E9E6B" opacity=".7" transform="rotate(-24 83 14)" />
+          </svg>
+        </div>
+      </div>
+      <svg class="message__wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0,34 C220,72 480,6 760,36 C1040,66 1260,16 1440,34 L1440,72 L0,72 Z" />
+      </svg>
+    </section>
+
+    <!-- ===== Inquiry ===== -->
+    <section class="inquiry" id="inquiry" aria-labelledby="inquiry-title">
+      <div class="inquiry__deco" aria-hidden="true">
+        <span class="shape shape--ring2"></span>
+        <span class="shape shape--half2"></span>
+      </div>
+      <div class="container inquiry__inner">
+        <p class="sec-label sec-label--center fade-up"><span>お問い合わせ</span></p>
+        <h2 class="inquiry__title fade-up" id="inquiry-title">まずは見学・入園相談へ<br class="sp-only">お越しください</h2>
+        <ul class="inquiry__voices">
+          <li class="voice voice--o">「園の雰囲気を見てみたい」</li>
+          <li class="voice voice--b">「カリキュラムについて詳しく知りたい」</li>
+          <li class="voice voice--y">「小学校受験も含めて相談したい」</li>
+        </ul>
+        <div class="inquiry__text fade-up">
+          <p>そんな方は、ぜひ一度お問い合わせください。</p>
+          <p>お子さまの年齢やご家庭のご希望を伺いながら、保育内容やご利用について分かりやすくご案内いたします。</p>
+        </div>
+        <div class="inquiry__actions fade-up">
+          <a class="btn btn--tel btn--xl" href="tel:05054485038">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" />
+            </svg>
+            <span>電話</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact / Access ===== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner">
+        <div class="contact__head">
+          <h2 class="sec-label sec-label--big sec-label--left fade-in" id="contact-title"><span>CONTACT</span></h2>
+          <div class="contact__photo fade-in">
+            <img src="images/contact.jpg" alt="" width="1200" height="805" loading="lazy">
+          </div>
+        </div>
+        <div class="contact__body">
+          <dl class="info fade-in">
+            <div class="info__row">
+              <dt>店舗名</dt>
+              <dd>スポーツ＆ブレイン保育園</dd>
+            </div>
+            <div class="info__row">
+              <dt>住所</dt>
+              <dd><span class="nowrap">〒104-0054</span><br><span class="nowrap">東京都中央区</span><span
+                  class="nowrap">勝どき２丁目１０−１４</span> <span class="nowrap">勝どき中央ロードス</span> <span
+                  class="nowrap">407号室</span></dd>
+            </div>
+            <div class="info__row">
+              <dt>電話番号</dt>
+              <dd><span class="info__tel nowrap">05054485038</span></dd>
+            </div>
+            <div class="info__row">
+              <dt>営業時間</dt>
+              <dd class="nowrap">8:00～18:00</dd>
+            </div>
+            <div class="info__row">
+              <dt>定休日</dt>
+              <dd>土曜日、日曜日</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+      <div class="contact__map fade-in">
+        <iframe title="スポーツ＆ブレイン保育園の地図"
+          src="https://www.google.com/maps?q=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%EF%BC%86%E3%83%96%E3%83%AC%E3%82%A4%E3%83%B3%E4%BF%9D%E8%82%B2%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8B%9D%E3%81%A9%E3%81%8D2%E4%B8%81%E7%9B%AE10-14&amp;hl=ja&amp;z=16&amp;output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo logo--footer" href="#top" aria-label="スポーツ＆ブレイン保育園 トップへ">
+        <img class="logo__img" src="images/logo.png" alt="スポーツ＆ブレイン保育園" width="93" height="64" loading="lazy">
+      </a>
+      <nav aria-label="フッターメニュー">
+        <ul class="footer__nav">
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#service">SERVICE</a></li>
+          <li><a href="#feature">特徴</a></li>
+          <li><a href="#inquiry">お問い合わせ</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy"><small>&copy; スポーツ＆ブレイン保育園</small></p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to top ===== -->
+  <a class="to-top" id="toTop" href="#top" aria-label="ページの先頭へ戻る">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 19V6m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </svg>
+  </a>
+
+  <!-- ===== Mobile fixed CTA ===== -->
+  <div class="fixed-cta" id="fixedCta">
+    <a class="fixed-cta__btn fixed-cta__btn--tel" href="tel:05054485038">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path
+          d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" />
+      </svg>
+      <span class="nowrap">05054485038</span>
+    </a>
+    <a class="fixed-cta__btn fixed-cta__btn--inq" href="#inquiry">
+      <span>お問い合わせ</span>
+    </a>
+  </div>
+
+  <!-- ===== Gallery Lightbox Popup ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="写真の拡大表示" aria-hidden="true" inert>
+    <div class="lightbox__backdrop" data-lb-close></div>
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="閉じる">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="前の写真">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lbImg" src="" alt="">
+      <figcaption class="lightbox__count" id="lbCount"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="次の写真">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="js/main.js?v=2" defer></script>
+</body>
+
+</html>
