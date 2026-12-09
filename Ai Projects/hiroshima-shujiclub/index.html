@@ -1,0 +1,962 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =================== SEO / OGP（差し替え可） =================== -->
+  <title>広島習字倶楽部｜広島市で人間力を高める習字教室・書道教室</title>
+  <meta name="description"
+    content="広島県広島市で習字教室や作品販売を行う「広島習字倶楽部」です。市内8ヶ所に教室を展開。単なる美しい文字の習得にとどまらず、豊かな心を育て人間力を向上させることを目指しています。幼児から成人まで指導、無料体験受付中。">
+  <meta name="keywords" content="書道教室,習字教室,広島市,広島習字倶楽部,作品販売,幼児,小学生,成人,習い事">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hiroshima-shujiclub.happytry.org/">
+
+  <!-- OGP -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="広島習字倶楽部｜広島市で人間力を高める習字教室・書道教室">
+  <meta property="og:description"
+    content="広島県広島市で習字教室や作品販売を行う「広島習字倶楽部」です。単なる美しい文字の習得にとどまらず、豊かな心を育て人間力を向上させることを目指しています。">
+  <meta property="og:image" content="https://hiroshima-shujiclub.happytry.org/img/ogp.jpg">
+  <meta property="og:url" content="https://hiroshima-shujiclub.happytry.org/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="広島習字倶楽部">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="広島習字倶楽部｜広島市で人間力を高める習字教室・書道教室">
+  <meta name="twitter:description"
+    content="広島県広島市で習字教室や作品販売を行う「広島習字倶楽部」です。単なる美しい文字の習得にとどまらず、豊かな心を育て人間力を向上させることを目指しています。">
+  <meta name="twitter:image" content="https://hiroshima-shujiclub.happytry.org/img/ogp.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+
+  <!-- Schema.org 構造化データ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "広島習字倶楽部",
+    "description": "広島県広島市で習字教室や作品販売を行う書道教室。幼児から成人まで通える",
+    "url": "https://hiroshima-shujiclub.happytry.org",
+    "telephone": "050-5795-3570",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "伴南５丁目１−１",
+      "addressLocality": "広島市安佐南区",
+      "addressRegion": "広島県",
+      "postalCode": "731-3168",
+      "addressCountry": "JP"
+    },
+    "openingHours": "Tu 16:00-21:00, We 16:00-21:00, Sa 10:00-12:00",
+    "sameAs": [
+      "https://hiroshima-shujiclub.happytry.org/jump01.html",
+      "https://hiroshima-shujiclub.happytry.org/jump02.html",
+      "https://hiroshima-shujiclub.happytry.org/jump03.html"
+    ]
+  }
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+</head>
+
+<body>
+
+  <!-- ============================================================
+     MOBILE MENU OVERLAY（<header>の外）
+     ============================================================ -->
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="メニュー">
+    <button id="mobile-close" class="mobile-menu-close" aria-label="メニューを閉じる">閉じる</button>
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav" aria-label="モバイルナビゲーション">
+        <ul>
+          <li><a href="#about">教室について</a></li>
+          <li><a href="#service">特徴・ポイント</a></li>
+          <li><a href="#recommend">無料体験</a></li>
+          <li><a href="#price">料金案内</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#contact">アクセス・お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-cta">
+        <a href="tel:05057953570" class="btn btn-gold" id="mobile-phone-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+          </svg>
+          050-5795-3570
+        </a>
+        <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="btn btn-red-cta" id="mobile-insta-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+            style="margin-right: 6px; vertical-align: middle;">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          無料体験お申し込み
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+     HEADER（固定）
+     ============================================================ -->
+  <header id="header" role="banner">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <div class="header-logo">
+        <a href="#" aria-label="広島習字倶楽部 トップへ">
+          <img src="img/logo.png" alt="広島習字倶楽部" class="logo-img">
+        </a>
+      </div>
+
+      <!-- PC Nav -->
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul>
+          <li><a href="#about">教室について</a></li>
+          <li><a href="#service">特徴</a></li>
+          <li><a href="#recommend">無料体験</a></li>
+          <li><a href="#price">料金</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#contact">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <!-- PC CTA -->
+      <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="btn btn-red-cta header-cta-btn"
+        id="header-cta-btn" aria-label="無料体験・アクセス">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+          style="margin-right: 6px; vertical-align: middle;">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+        </svg>
+        <span>無料体験お申し込み</span>
+      </a>
+
+      <!-- Hamburger (SP only) -->
+      <button id="hamburger" class="hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+     MAIN
+     ============================================================ -->
+  <main id="main">
+
+    <!-- ====================================================
+       FV (FIRST VIEW) – Swiper クロスフェード
+       ==================================================== -->
+    <section id="fv" aria-label="ファーストビュー">
+      <div class="swiper fv-swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide fv-slide" data-pc="img/fv.jpg" data-sp="img/fv.jpg">
+            <picture>
+              <source media="(max-width: 767px)" srcset="img/fv.jpg">
+              <img src="img/fv.jpg" alt="広島習字倶楽部 教室風景1" loading="eager">
+            </picture>
+          </div>
+          <div class="swiper-slide fv-slide" data-pc="img/fv2.jpg" data-sp="img/fv2.jpg">
+            <picture>
+              <source media="(max-width: 767px)" srcset="img/fv2.jpg">
+              <img src="img/fv2.jpg" alt="広島習字倶楽部 教室風景2" loading="lazy">
+            </picture>
+          </div>
+          <div class="swiper-slide fv-slide" data-pc="img/fv3.jpg" data-sp="img/fv3.jpg">
+            <picture>
+              <source media="(max-width: 767px)" srcset="img/fv3.jpg">
+              <img src="img/fv3.jpg" alt="広島習字倶楽部 教室風景3" loading="lazy">
+            </picture>
+          </div>
+
+
+
+        </div>
+      </div>
+
+      <!-- FV Overlay Text & Character -->
+      <div class="fv-overlay">
+        <div class="fv-character">
+          <img src="img/mv_manga.png" alt="書道イメージキャラクター" loading="eager">
+        </div>
+
+        <div class="fv-overlay-right">
+          <div class="fv-main-vertical">
+            書道を通して、<br>
+            人を鍛える。
+          </div>
+          <div class="fv-sub-vertical">
+            書道・習字の教育だけではなく、<br>
+            人間力の向上と豊かな心を<br>
+            育てることを目指しています。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+       CTA ① – 電話 / Instagram
+       ==================================================== -->
+    <div class="cta-section section" role="complementary" aria-label="お問い合わせ（上部）">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <p class="cta-title">無料体験随時受付中</p>
+          <p class="cta-desc">まずはお気軽に<br class="br-sp">ご連絡ください</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="tel:05057953570" class="cta-btn-phone" id="cta-top-phone" aria-label="電話で問い合わせ 050-5795-3570">
+            <span class="phone-number">050-5795-3570</span>
+          </a>
+          <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="cta-btn-insta" id="cta-top-insta"
+            aria-label="無料体験お申し込み">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            無料体験お申し込み
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================
+       TV – お悩みセクション
+       ==================================================== -->
+    <section id="tv" class="section" aria-labelledby="tv-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Consultation</span>
+          <h2 class="jp-title" id="tv-heading">こんなお悩み、<br>ありませんか？</h2>
+        </div>
+      </div>
+
+      <div class="tv-inner">
+
+        <div class="tv-image fade-in fade-left">
+          <img src="img/tv_01.jpg" alt="書道教室 イメージ" loading="lazy">
+        </div>
+
+        <div class="tv-content fade-in fade-right">
+          <ul class="concern-list">
+            <li class="concern-item fade-in fade-right delay-1">
+              <span class="dot" aria-hidden="true"></span>
+              <p>お子様の集中力や<br class="br-sp">忍耐力を養いたい方</p>
+            </li>
+            <li class="concern-item fade-in fade-right delay-2">
+              <span class="dot" aria-hidden="true"></span>
+              <p>正しい姿勢と<br class="br-sp">礼儀作法を身につけさせたい方</p>
+            </li>
+            <li class="concern-item fade-in fade-right delay-3">
+              <span class="dot" aria-hidden="true"></span>
+              <p>個人のレベルに合った<br class="br-sp">丁寧な指導を受けたい方</p>
+            </li>
+            <li class="concern-item fade-in fade-right delay-4">
+              <span class="dot" aria-hidden="true"></span>
+              <p>将来役に立つ<br class="br-sp">「自分で考える力」を育てたい方</p>
+            </li>
+            <li class="concern-item fade-in fade-right delay-5">
+              <span class="dot" aria-hidden="true"></span>
+              <p>実績ある講師のもとで<br class="br-sp">確かな技術を学びたい方</p>
+            </li>
+          </ul>
+          <p class="tv-support-text"
+            style="font-family: var(--font-serif); font-size: 1.05rem; color: var(--color-ink); border-top: 1px solid var(--color-border); padding-top: 18px; margin-top: 10px; font-weight: 600; line-height: 1.6;">
+            広島習字倶楽部が、<br class="br-sp">書道を通じてその願いを<br>力強くサポートいたします。
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+       ABOUT – 教室紹介（ブロークングリッド）
+       ==================================================== -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">About Us</span>
+          <h2 class="jp-title" id="about-heading">広島市で人間力を<br>高める習字教室</h2>
+        </div>
+      </div>
+
+      <div class="about-inner">
+        <div class="about-grid">
+
+          <div class="about-text fade-in fade-left">
+            <p>
+              広島県広島市で習字教室や作品販売を行う広島習字倶楽部です。<br>
+              矢賀駅から車で8分、天神川駅から車で11分の立地にあり、市内8ヶ所に教室を展開しております。
+            </p>
+            <p>
+              当倶楽部では、単なる美しい文字の習得にとどまらず、豊かな心を育て人間力を向上させることを目指しています。<br>
+              小学生は硬筆から基礎や姿勢を整え、毛筆へとスムーズに移行します。
+            </p>
+            <p>
+              正しい姿勢を身につけることは、将来の面接など様々な場面で役立つ大切な要素です。
+            </p>
+            <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="free-tour">
+              無料体験・教室一覧はこちら →
+            </a>
+          </div>
+
+          <div class="about-image fade-in fade-right">
+            <div class="about-image-collage">
+              <img src="img/about_01.jpg" alt="広島習字倶楽部 教室内の様子" loading="lazy">
+              <img src="img/3.jpg" alt="生徒たちの練習風景" loading="lazy">
+              <img src="img/4.jpg" alt="毛筆の練習" loading="lazy">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+       SERVICE – 特徴・ポイント
+       ==================================================== -->
+    <section id="service" class="section" aria-labelledby="service-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Features</span>
+          <h2 class="jp-title">広島習字倶楽部の<br>特徴と強み</h2>
+        </div>
+      </div>
+
+      <div class="service-inner">
+
+        <!-- POINT 1 -->
+        <div class="service-block">
+          <div class="service-image fade-in fade-left">
+            <img src="img/5.jpg" alt="手作りテキストで個人の段階に対応" loading="lazy">
+          </div>
+          <div class="service-content fade-in fade-right">
+            <span class="point-label">Point 01</span>
+            <h3>手作りテキストで<br>個人の段階に対応</h3>
+            <p>
+              幼児から成人まで、一人ひとりの段階やご要望に合わせた手作りのテキストをご用意しております。<br>
+              小学生はまず硬筆から始め、基礎の腕の動かし方や姿勢を整え、ひらがなやカタカナ、自分の名前をしっかりと書けるように指導します。<br>
+              その後、毛筆の基礎へと進むことで、無理なくステップアップできる環境を整えております。
+            </p>
+          </div>
+        </div>
+
+        <!-- POINT 2 -->
+        <div class="service-block reverse">
+          <div class="service-image fade-in fade-right">
+            <img src="img/6.jpg" alt="時に厳しく指導し自立した人材へ" loading="lazy">
+          </div>
+          <div class="service-content fade-in fade-left">
+            <span class="point-label">Point 02</span>
+            <h3>時に厳しく指導し<br>自立した人材へ</h3>
+            <p>
+              当教室では、優しさだけでなく、時には厳しく生徒と向き合うことで、人として必要な集中力や礼儀、忍耐力を養います。<br>
+              「自分で考えて行動できる人間」を育てるため、11カ条を掲げ、高いレベルの人材育成に取り組んでおります。<br>
+              全国高等学校総合文化祭出場などの受賞経験を持つ講師陣が、生徒の上達をサポートいたします。
+            </p>
+          </div>
+        </div>
+
+        <!-- POINT 3 -->
+        <div class="service-block">
+          <div class="service-image fade-in fade-left">
+            <img src="img/7.jpg" alt="既存作品からオーダーメイドの販売" loading="lazy">
+          </div>
+          <div class="service-content fade-in fade-right">
+            <span class="point-label">Point 03</span>
+            <h3>既存作品から<br>オーダーメイドの販売</h3>
+            <p>
+              日本の書や中国の書をはじめ、実績豊富な書道家による魅力的な商品を多数取り揃えております。<br>
+              既存の書道作品の販売はもちろん、お客様のご要望に合わせたオーダーメイド作品の制作と販売も承っております。<br>
+              お部屋のインテリアや大切な方への贈り物として、本物の書の力強さと美しさをお届けいたします。
+            </p>
+          </div>
+        </div>
+
+        <!-- POINT 4 -->
+        <div class="service-block reverse">
+          <div class="service-image fade-in fade-right">
+            <img src="img/8.jpg" alt="広島習字倶楽部の強み" loading="lazy">
+          </div>
+          <div class="service-content fade-in fade-left">
+            <span class="point-label">Point 04</span>
+            <h3>広島習字倶楽部の強み<br>「11カ条の育成方針」</h3>
+            <p>
+              広島習字倶楽部は、広島市内に8ヶ所の教室を開いており、11カ条を掲げ、書道・習字だけでなく、人として必要な教育を行い、「広島習字倶楽部に通っていて、本当に良かった」と、10年20年後に実感できる教育をご提供いたしております。
+            </p>
+            <div class="strength-rules">
+              <span class="rule-item fade-in fade-up delay-1">一、 忍耐力</span>
+              <span class="rule-item fade-in fade-up delay-2">二、 基本を身に着ける</span>
+              <span class="rule-item fade-in fade-up delay-3">三、 人間力</span>
+              <span class="rule-item fade-in fade-up delay-4">四、 達成感</span>
+              <span class="rule-item fade-in fade-up delay-5">五、 姿勢</span>
+              <span class="rule-item fade-in fade-up delay-1">六、 向上心</span>
+              <span class="rule-item fade-in fade-up delay-2">七、 天性を引き出す</span>
+              <span class="rule-item fade-in fade-up delay-3">八、 学習意欲</span>
+              <span class="rule-item fade-in fade-up delay-4">九、 学力向上</span>
+              <span class="rule-item fade-in fade-up delay-5">十、 礼儀</span>
+              <span class="rule-item fade-in fade-up delay-1">十一、 美しい文字</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+       CTA ② – 電話 / Instagram（中間）
+       ==================================================== -->
+    <div class="cta-section cta-light section" role="complementary" aria-label="お問い合わせ（中間）">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <p class="cta-title" style="color:var(--color-ink)">まずはお気軽に<br class="br-sp">ご相談ください</p>
+          <p class="cta-desc">無料体験随時受付中 ｜<br class="br-sp"> お電話・Googleマップにて</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="tel:05057953570" class="cta-btn-phone" id="cta-mid-phone" style="background:var(--color-ink)"
+            aria-label="電話で問い合わせ 050-5795-3570">
+            <span class="phone-label"></span>
+            <span class="phone-number">050-5795-3570</span>
+          </a>
+          <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="cta-btn-insta" id="cta-mid-insta"
+            aria-label="無料体験お申し込み">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            無料体験お申し込み
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================
+       RECOMMEND – パララックス背景
+       ==================================================== -->
+    <section id="recommend" class="section" aria-labelledby="recommend-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in"
+        style="position:relative;z-index:2;margin-bottom:60px;display:flex;justify-content:center;margin-top:-30px;">
+        <div class="section-title-stylish">
+          <span class="en-category" style="color:var(--color-white);">Free Trial</span>
+          <h2 class="jp-title" style="color:var(--color-accent);">無料体験</h2>
+        </div>
+      </div>
+
+      <div class="recommend-inner">
+
+        <div class="recommend-image fade-in fade-left">
+          <img src="img/recommend_01.jpg" alt="無料体験教室のイメージ" loading="lazy">
+        </div>
+
+        <div class="recommend-content fade-in fade-right">
+          <span class="en-label">Free Trial</span>
+          <h2 id="recommend-heading">習字のプロが<br class="br-sp">指導するからこその実績</h2>
+          <p>
+            日本教育公務員弘済会 広島支部所属の代表を始め、数々の受賞経験をもつ講師が上達をしっかりサポートいたします。<br><br>
+            無料体験も行っていますので、まずは、お気軽にお問合せ下さい。
+          </p>
+          <div class="recommend-cta-buttons" style="display:flex; gap:15px; flex-wrap:wrap; margin-top:10px;">
+            <a href="tel:05057953570" class="btn btn-gold" id="recommend-phone-btn"
+              aria-label="電話でのお問い合わせ 050-5795-3570">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+                style="margin-right:8px; vertical-align: middle;">
+                <path
+                  d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+              </svg>
+              050-5795-3570
+            </a>
+            <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="btn btn-red-cta"
+              id="recommend-web-btn">
+              無料体験のお申込み・お問い合わせ
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+       PRICE – コース・料金
+       ==================================================== -->
+    <section id="price" class="section" aria-labelledby="price-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Courses & Fees</span>
+          <h2 class="jp-title" id="price-heading">料金案内</h2>
+        </div>
+      </div>
+
+      <div class="price-cards-wrapper fade-in fade-up">
+
+        <!-- Card 1 -->
+        <div class="price-card">
+          <div class="price-section-box"
+            style="border-bottom: 1px dashed rgba(26, 20, 16, 0.1); padding-bottom: 20px; margin-bottom: 20px;">
+            <h3 class="price-sub-heading">■入会金</h3>
+            <p class="price-amount">3,000円</p>
+          </div>
+          <div class="price-section-box" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+            <h3 class="price-sub-heading">■受講料（月単位）</h3>
+            <p class="price-note-inline">※教室により異なる場合があります。</p>
+            <ul class="price-detail-list">
+              <li><strong>幼児～高校生：</strong>3,700円</li>
+              <li><strong>大学生：</strong>5,700円</li>
+              <li><strong>成人：</strong>3,700円（月2回）～ 5,700円（月4回）
+                <span class="small-desc">※教室によっては、月2回などの設定はありません。</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="price-card">
+          <div class="price-section-box" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+            <h3 class="price-sub-heading">■必要経費</h3>
+            <ul class="price-detail-list">
+              <li><strong>習字道具、鉛筆等の道具：</strong>必要な分だけ実費</li>
+              <li><strong>用紙、墨汁等の材料：</strong>必要な分だけ実費</li>
+              <li><strong>段級が付与される書道誌代：</strong>年間8,500円前後</li>
+              <li><strong>進級試験受講料、展覧会出品料等：</strong>年間5,000円前後</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="display:flex; justify-content:center; margin-top:40px; position:relative; z-index:10;"
+        class="fade-in">
+        <a href="tel:05057953570" class="btn btn-primary" id="price-phone-btn" aria-label="料金について問い合わせる">
+          料金について問い合わせる
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================
+       GALLERY – スライドショー + モーダル
+       ==================================================== -->
+    <section id="gallery" class="section" aria-labelledby="gallery-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Gallery</span>
+          <h2 class="jp-title">心が安らぐ、<br>書道の時間<span class="small">作品・教室風景</span></h2>
+        </div>
+      </div>
+
+      <div class="gallery-inner">
+
+        <div class="swiper gallery-swiper fade-in zoom-in">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_01.jpg" alt="広島習字倶楽部 作品・教室風景1"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_02.jpg" alt="広島習字倶楽部 作品・教室風景2"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_04.jpg" alt="広島習字倶楽部 作品・教室風景3"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_05.jpg" alt="広島習字倶楽部 作品・教室風景4"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_06.jpg" alt="広島習字倶楽部 作品・教室風景5"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_07.jpg" alt="広島習字倶楽部 作品・教室風景6"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/gallery_08.jpg" alt="広島習字倶楽部 作品・教室風景7"
+                loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/3.jpg" alt="生徒たちの練習風景" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/4.jpg" alt="毛筆の練習" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/5.jpg" alt="硬筆指導の様子" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/6.jpg" alt="毛筆運筆指導" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/7.jpg" alt="作品制作に励む生徒たち" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/8.jpg" alt="文字のバランス練習" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/9.jpg" alt="姿勢を正す指導" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/10.jpg" alt="作品展示と選考" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/11.jpg" alt="学習意欲を高める教材" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/12.jpg" alt="練習用書道道具" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/13.jpg" alt="優秀表彰作品の数々" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/15.jpg" alt="お稽古場全体の風景" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/16.jpg" alt="丁寧な実演指導" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/1.webp" alt="子供たちの練習風景" loading="lazy"></div>
+            <div class="swiper-slide"><img class="gallery-thumb" src="img/2.webp" alt="展示作品の全体" loading="lazy"></div>
+          </div>
+          <div class="swiper-button-prev gallery-prev"></div>
+          <div class="swiper-button-next gallery-next"></div>
+          <div class="swiper-pagination gallery-pagination"></div>
+        </div>
+      </div>
+
+      <!-- Gallery Lightbox Modal -->
+      <div id="gallery-modal" role="dialog" aria-modal="true" aria-label="画像を拡大表示">
+        <button id="modal-close" class="modal-close" aria-label="モーダルを閉じる">×</button>
+        <img id="modal-img" src="" alt="拡大画像">
+      </div>
+
+    </section>
+
+    <!-- ====================================================
+       VOICE – 生徒様・保護者様の声
+       ==================================================== -->
+    <section id="voice" class="section" aria-labelledby="voice-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Voice</span>
+          <h2 class="jp-title" id="voice-heading">生徒様・保護者様の声</h2>
+        </div>
+      </div>
+
+      <div class="voice-inner">
+        <div class="voice-grid">
+
+          <div class="voice-card fade-in fade-up">
+            <p class="voice-text">
+              趣味として新しい挑戦を始めたい方にとって、この書道教室は完璧な場所です。講師の先生が親切で指導が丁寧なので、初心者でも安心して習字教室に通えます。大人向けのクラスも充実しており、リラックスした雰囲気の中で集中して技術を磨けます。教室の環境も清潔で落ち着いているため、忙しい日常から一息つける絶好の場所です。心豊かな時間を過ごしたい方にぜひおすすめします！
+
+            </p>
+            <p class="voice-author">kurawa 888 様</p>
+          </div>
+
+          <div class="voice-card fade-in fade-up delay-1">
+            <p class="voice-text">
+              「手作りのテキストが娘の進度にぴったり合っていて、無理なく楽しんで通っています。硬筆から始めて姿勢や筆の持ち方をしっかり教えていただいたおかげで、小学校の書き方でも褒められたと喜んでいます。」
+            </p>
+            <p class="voice-author">幼児のお子様の保護者様</p>
+          </div>
+
+          <div class="voice-card fade-in fade-up delay-2">
+            <p class="voice-text">
+              「仕事の合間のリフレッシュとして通い始めました。日本の書や中国の書など本格的な作品づくりにも挑戦でき、非常に充実しています。自宅用にオーダーメイド作品も制作していただき、宝物です。」
+            </p>
+            <p class="voice-author">成人クラス 受講生</p>
+          </div>
+
+        </div>
+
+        <div class="voice-cta-wrap fade-in">
+          <a href="jump01.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="voice-more-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+              style="margin-right: 6px; vertical-align: middle;">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+            </svg>
+            クチコミをもっと見る
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+       MESSAGE – 代表メッセージ
+       ==================================================== -->
+    <section id="message" class="section" aria-labelledby="message-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Message</span>
+          <h2 class="jp-title">代表メッセージ</h2>
+        </div>
+      </div>
+
+      <div class="message-inner">
+        <div class="message-grid">
+
+          <div class="message-image fade-in fade-left">
+            <img src="img/message.jpg" alt="代表 鵜川 稲山" loading="lazy">
+          </div>
+
+          <div class="message-content fade-in fade-right">
+            <h3 id="message-heading" class="message-title">十年後も実感できる教育を目指して</h3>
+            <p class="message-text">
+              書道や習字を通して、子どもたちの人間力向上と豊かな心の育成に取り組んでおります。<br>
+              「広島習字倶楽部に通っていて、本当に良かった」と、10年、20年後に心から実感していただけるような教育をご提供いたします。<br>
+              礼儀や美しい文字の習得とともに、自分で考えて行動できる自立した子どもたちを育ててまいります。
+            </p>
+            <div class="message-profile">
+              <p class="instructor-name">鵜川 稲山 <span class="en-name">TOZAN UGAWA</span></p>
+              <p class="instructor-role">広島習字倶楽部 代表</p>
+              <p class="instructor-bio">
+                早稲田大学卒業。日本書芸院二科審査員、読売書法会幹事、広島県書美術振興会評議員を務める。<br>
+                広島県美術展にて大賞1回・優秀賞3回など多数受賞。日光東照宮奉納書家選出。<br>
+                広島市内の小学校での非常勤講師・ゲストティーチャーを歴任し、地域に密着した書道教育に尽力。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+       CONTACT / ACCESS
+       ==================================================== -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+
+      <!-- セクション見出し -->
+      <div class="section-heading-wrap fade-in blur-in">
+        <div class="section-title-stylish">
+          <span class="en-category">Contact</span>
+          <h2 class="jp-title">お問い合わせ・アクセス</h2>
+        </div>
+      </div>
+
+      <div class="contact-inner">
+
+        <!-- 左: 店舗情報 -->
+        <div class="contact-info fade-in fade-left">
+          <dl class="info-list">
+
+            <div class="info-item">
+              <dt class="info-label">店舗名</dt>
+              <dd class="info-value">広島習字倶楽部</dd>
+            </div>
+
+            <div class="info-item">
+              <dt class="info-label">住所</dt>
+              <dd class="info-value">
+                〒731-3168<br>
+                広島県広島市安佐南区伴南５丁目１−１
+              </dd>
+            </div>
+
+            <div class="info-item">
+              <dt class="info-label">電話番号</dt>
+              <dd>
+                <a href="tel:05057953570" class="info-phone" id="contact-phone-link"
+                  aria-label="電話 050-5795-3570">050-5795-3570</a>
+              </dd>
+            </div>
+
+            <div class="info-item">
+              <dt class="info-label">開講日時（こころ教室）</dt>
+              <dd class="info-value">
+                火曜・水曜 16:00〜21:00 / <br class="br-sp">土曜 10:00〜12:00<br>
+                <span style="font-size: 0.8rem; opacity: 0.8;">※開講日時は教室により異なります。</span>
+              </dd>
+            </div>
+
+            <div class="info-item">
+              <dt class="info-label">定休日</dt>
+              <dd class="info-value">月曜・木曜・金曜・日曜・祝日（教室スケジュールによる）</dd>
+            </div>
+
+            <div class="info-item">
+              <dt class="info-label">公式リンク・クチコミ</dt>
+              <dd>
+                <ul class="sns-list">
+
+                  <li>
+                    <a href="jump02.html" target="_blank" rel="noopener noreferrer" class="sns-btn" id="contact-web-btn"
+                      aria-label="公式ホームページ">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                        style="margin-right: 6px; vertical-align: middle;">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path
+                          d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                        </path>
+                      </svg>
+                      公式ホームページ
+                    </a>
+                  </li>
+                  <li>
+                    <a href="jump03.html" target="_blank" rel="noopener noreferrer" class="sns-btn"
+                      id="contact-instagram-btn" aria-label="公式Instagram">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                        style="margin-right: 6px; vertical-align: middle;">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                      </svg>
+                      公式Instagram
+                    </a>
+                  </li>
+                  <li>
+                    <a href="jump04.html" target="_blank" rel="noopener noreferrer" class="sns-btn" id="contact-lp-btn"
+                      aria-label="教室紹介LP">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                        style="margin-right: 6px; vertical-align: middle;">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                      </svg>
+                      教室紹介LP
+                    </a>
+                  </li>
+                </ul>
+              </dd>
+            </div>
+
+            <div class="info-item">
+              <dt class="info-label">開講教室一覧</dt>
+              <dd class="info-value">
+                <div class="contact-classrooms-vertical">
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">こころ教室</h5>
+                    <p class="classroom-sub-desc">広島市安佐南区伴南 ｜ <br>火曜・水曜 16:00～21:00 / 土曜 10:00～12:00</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">沼田教室</h5>
+                    <p class="classroom-sub-desc">広島市安佐南区沼田 ｜ 金曜日 16:00～21:00</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">戸坂教室</h5>
+                    <p class="classroom-sub-desc">広島市東区戸坂桜西 ｜ 土曜日 14:00～16:00</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">安佐南教室</h5>
+                    <p class="classroom-sub-desc">広島市安佐南区中筋 ｜ 木曜日 16:30～20:30</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">春日野教室</h5>
+                    <p class="classroom-sub-desc">広島市安佐南区山本新町 ｜ <br class="br-sp">月曜日 16:30～21:30</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">大塚教室</h5>
+                    <p class="classroom-sub-desc">広島市安佐南区大塚 ｜ 土曜日 18:00～21:00</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">温品教室</h5>
+                    <p class="classroom-sub-desc">広島市東区温品 ｜ 水曜日 16:30～21:30</p>
+                  </div>
+                  <div class="contact-classroom-item">
+                    <h5 class="classroom-sub-title">楠那教室</h5>
+                    <p class="classroom-sub-desc">広島市南区楠那 ｜ 土曜日 9:30～11:30</p>
+                  </div>
+                </div>
+              </dd>
+            </div>
+
+          </dl>
+        </div>
+
+        <!-- 右: 地図 -->
+        <div class="contact-map fade-in fade-right">
+          <iframe src="https://maps.google.com/maps?q=広島県広島市安佐南区伴南5丁目1-1&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            style="width: 100%; height: 100%; min-height: 400px; border: none; border-radius: 8px;" allowfullscreen=""
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <div class="footer-brand fade-in">
+        <a href="#" aria-label="広島習字倶楽部 トップへ" style="display: inline-block; margin-bottom: 15px;">
+          <img src="img/logo.png" alt="広島習字倶楽部" class="logo-img">
+        </a>
+      </div>
+
+      <nav class="footer-nav fade-in delay-1" aria-label="フッターナビゲーション">
+        <ul>
+          <li><a href="#about">教室について</a></li>
+          <li><a href="#service">特徴</a></li>
+          <li><a href="#recommend">無料体験</a></li>
+          <li><a href="#price">料金</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#contact">アクセス</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer-inner" style="padding-top:0;">
+      <div class="footer-bottom" style="width:100%;">
+        <p class="copyright">&copy; 2026 広島習字倶楽部. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+     STICKY CTA (SP fixed bottom)
+     ============================================================ -->
+  <div id="sticky-cta" role="complementary" aria-label="クイックアクセス">
+    <a href="tel:05057953570" class="sticky-cta-phone" id="sticky-phone-btn" aria-label="電話をかける 050-5795-3570">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path
+          d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+      </svg>
+      電話で問い合わせ
+    </a>
+    <a href="jump05.html" target="_blank" rel="noopener noreferrer" class="sticky-cta-insta" id="sticky-insta-btn"
+      aria-label="無料体験お申し込み">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 4px;">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+        <polyline points="22,6 12,13 2,6" />
+      </svg>
+      体験お申し込み
+    </a>
+  </div>
+
+  <!-- ============================================================
+     SCROLL TO TOP
+     ============================================================ -->
+  <button id="scroll-top" aria-label="ページトップへ戻る">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6 1.41 1.41z" />
+    </svg>
+  </button>
+
+  <!-- ============================================================
+     SCRIPTS
+     ============================================================ -->
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Main JS -->
+  <script src="Js/main.js"></script>
+
+</body>
+
+</html>

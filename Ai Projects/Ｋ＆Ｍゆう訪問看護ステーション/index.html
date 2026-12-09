@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>炭焼うなぎふじさんガーデンパーク和歌山店</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+  <meta name="description" content="名古屋の鰻激戦区で行列が絶えない人気店監修。“コスパ最強”と話題の「炭焼うなぎふじさん」が、関西1号店として和歌山にNEW OPEN。">
+
+  <!-- FAVICON & OGP -->
+  <link rel="icon" href="img/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="img/favicon.jpg">
+  <meta property="og:site_name" content="炭焼うなぎふじさんガーデンパーク和歌山店">
+  <meta property="og:title" content="炭焼うなぎふじさんガーデンパーク和歌山店 | コスパ最強の本格炭火うなぎ">
+  <meta property="og:description" content="名古屋の鰻激戦区で行列が絶えない人気店監修。“コスパ最強”と話題の「炭焼うなぎふじさん」が、関西1号店として和歌山にNEW OPEN。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://unagi-fujisan.happytry.org/img/eyecatch.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://unagi-fujisan.happytry.org/img/eyecatch.png">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#C3A14A',      /* Gold/Bronze */
+            accent: '#D20505',       /* Red */
+            accentLight: '#FEF9EE',  /* Cream */
+            black: '#000000',        /* Pure Black */
+            bg: '#FEF9EE',           /* Cream */
+          },
+          maxWidth: {
+            'lg': '36rem',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body class="relative bg-bg text-black">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 flex items-center px-4 md:px-10">
+    <!-- Logo -->
+    <div class="flex-none z-50 py-1">
+      <a href="#" class="block transform transition-transform hover:scale-105">
+        <img src="img/logo_fujisan.jpg" alt="炭焼うなぎふじさん"
+          class="h-20 md:h-28 w-auto object-contain bg-white px-3 py-1 shadow-sm">
+      </a>
+    </div>
+
+    <!-- PC Nav (Centered) -->
+    <nav class="hidden lg:flex flex-1 justify-center space-x-6 items-center">
+      <a href="#about" class="text-black hover:text-primary transition-colors font-medium">About</a>
+      <a href="#service" class="text-black hover:text-primary transition-colors font-medium">Service</a>
+      <a href="#menu" class="text-black hover:text-primary transition-colors font-medium">Menu</a>
+      <a href="#gallery" class="text-black hover:text-primary transition-colors font-medium">Gallery</a>
+      <a href="#voice" class="text-black hover:text-primary transition-colors font-medium">Voice</a>
+      <a href="#message" class="text-black hover:text-primary transition-colors font-medium">Message</a>
+      <a href="#access" class="text-black hover:text-primary transition-colors font-medium">Access</a>
+    </nav>
+
+    <!-- Spacer on non-lg (push buttons to right) -->
+    <div class="lg:hidden flex-1"></div>
+
+    <!-- PC/SP Right Actions -->
+    <div class="flex-none flex items-center gap-2 md:gap-3 z-50">
+      <!-- Tablelog Reservation button -->
+      <a href="jump04.html" target="_blank"
+        class="bg-accent text-white px-4 py-2 lg:w-64 lg:py-3 rounded-full font-bold hover:opacity-90 transition-opacity flex items-center justify-center shadow-sm text-sm lg:text-base whitespace-nowrap">
+        <i class="fas fa-calendar-check mr-1 lg:mr-2"></i> <span class="hidden sm:inline">ネット予約</span><span
+          class="sm:hidden">予約</span>
+      </a>
+
+      <!-- Instagram Button (PC only) -->
+      <a href="jump02.html" target="_blank"
+        class="hidden lg:flex bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white w-64 py-3 rounded-full font-bold hover:opacity-90 transition-opacity items-center justify-center shadow-sm text-base whitespace-nowrap">
+        <i class="fab fa-instagram mr-2 text-base"></i> Instagram
+      </a>
+
+      <!-- SP/Tablet Hamburger Button -->
+      <button id="btn-menu" class="lg:hidden flex flex-col space-y-1.5 w-8 h-8 justify-center items-center z-50">
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Menu Overlay -->
+  <div id="menu-overlay" class="menu-overlay">
+    <button id="btn-close-menu" class="absolute top-6 right-6 text-4xl text-black">&times;</button>
+    <nav class="w-full flex flex-col space-y-6 text-center text-xl font-bold px-6">
+      <a href="#about" class="hover:text-primary transition-colors">About</a>
+      <a href="#service" class="hover:text-primary transition-colors">Service</a>
+      <a href="#menu" class="hover:text-primary transition-colors">Menu</a>
+      <a href="#gallery" class="hover:text-primary transition-colors">Gallery</a>
+      <a href="#voice" class="hover:text-primary transition-colors">Voice</a>
+      <a href="#message" class="hover:text-primary transition-colors">Message</a>
+      <a href="#access" class="hover:text-primary transition-colors">Access</a>
+
+      <!-- CTA Buttons in Menu -->
+      <div class="flex flex-col space-y-4 pt-10">
+        <a href="jump04.html" target="_blank"
+          class="w-full bg-accent text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fas fa-calendar-check mr-3 text-2xl"></i> ネット予約
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fab fa-instagram mr-3 text-2xl"></i> Instagram
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- First View -->
+  <section id="fv" class="relative w-full mt-[80px] min-h-[calc(100vh-80px)] bg-white">
+    <div class="flex flex-col lg:flex-row lg:min-h-[calc(100vh-80px)] w-full">
+      <!-- Left/Top Image (Video) -->
+      <div
+        class="w-full lg:w-[30%] h-[50vh] sm:h-[60vh] min-h-[350px] lg:h-auto lg:min-h-full relative overflow-hidden border-b lg:border-b-0 lg:border-r border-white/5"
+        data-aos="fade-down" data-aos-duration="1500">
+        <video src="img/fv_left.mp4" autoplay loop muted playsinline
+          class="w-full h-full object-cover opacity-90 brightness-95 absolute inset-0"></video>
+      </div>
+
+      <!-- Center Content (Stylized Logo) -->
+      <div class="flex-1 py-6 lg:py-0 relative flex flex-col justify-center items-center px-4"
+        style="background-color: #FEF9EE;">
+        <div class="relative z-10 flex flex-col items-center" data-aos="zoom-in" data-aos-duration="1200">
+
+          <!-- Removed Stylized Text Layout -->
+
+          <!-- Message Text -->
+          <div class="text-center space-y-4 max-w-lg mt-4 px-2">
+            <div class="text-black text-base sm:text-lg md:text-2xl font-bold tracking-[0.1em] leading-tight">
+              秘伝のタレ×炭火焼き。“コスパ最強”<br>話題の「炭焼うなぎふじさん」！
+            </div>
+            <div class="w-16 h-0.5 bg-primary mx-auto"></div>
+            <div class="text-black/70 text-[10px] sm:text-xs md:text-sm font-medium tracking-widest leading-loose">
+              新鮮な特選あおてうなぎ / 職人技の関西風炭焼き / <br>京都老舗店と共同開発した秘伝のタレ / 国産米食べ放題！
+            </div>
+          </div>
+
+          <!-- 4 Round Images Showcase -->
+          <div class="flex gap-2 sm:gap-3 md:gap-4 mt-4 sm:mt-6 md:mt-8 justify-center" data-aos="fade-up"
+            data-aos-delay="400">
+            <!-- Salad -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/unadon_fuji.jpg" alt="うな丼" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <!-- Soup -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/hitsumabushi.jpg" alt="ひつまぶし" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <!-- Coffee -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/kimoyaki.jpg" alt="肝焼き" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <!-- Protein -->
+            <div class="fv-float-img cursor-pointer">
+              <div
+                class="w-14 h-14 sm:w-20 sm:h-20 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-white shadow-lg hover:scale-110 transition-transform duration-300">
+                <img src="img/fujitamadon.jpg" alt="ふじたま丼" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 sm:mt-8 px-2 text-center w-full" data-aos="fade-up" data-aos-delay="500">
+            <p class="text-black font-bold text-sm sm:text-base md:text-lg leading-relaxed tracking-wide">
+              名古屋発コスパ最強と行列の絶えない、<br>「昼だけうなぎ屋」監修の、<br>新ブランド：炭焼きうなぎ「ふじさん」が<br>和歌山に初進出！！
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right/Bottom Image -->
+      <div
+        class="w-full lg:w-[30%] h-[28vh] sm:h-[35vh] lg:h-auto lg:min-h-full relative overflow-hidden border-t lg:border-t-0 lg:border-l border-white/5"
+        data-aos="fade-up" data-aos-duration="1500">
+        <div class="swiper fv-right-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="img/1-1.jpg" alt="炭火焼きの様子" class="opacity-90 brightness-95">
+            </div>
+            <div class="swiper-slide"><img src="img/18.webp" alt="秘伝のタレ" class="opacity-90 brightness-95">
+            </div>
+            <div class="swiper-slide"><img src="img/12.webp" alt="国産米" class="opacity-90 brightness-95"></div>
+            <div class="swiper-slide"><img src="img/store_exterior.jpg" alt="店舗外観" class="opacity-90 brightness-95">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animated Wave (Subtle Bottom Wave) -->
+    <div class="wave-container">
+      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(195,161,74,0.5)" />
+          <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(195,161,74,0.3)" />
+          <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(195,161,74,0.15)" />
+          <use xlink:href="#gentle-wave" x="48" y="7" fill="#FEF9EE" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="bg-accentLight text-black py-12 border-b border-gray-100">
+    <div class="container mx-auto text-center" data-aos="fade-up">
+      <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider" style="color: #D20505;">
+        <a href="tel:050-5795-3537" class="hover:opacity-75 transition-opacity font-branding"
+          style="color: #D20505;">050-5795-3537</a>
+      </h3>
+      <div class="inline-grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-left mb-8 font-medium">
+        <span class="font-bold">【営業時間】</span>
+        <span>11:00〜20:00(LO.19:30) / <br>火・木のみ11:00〜15:00(LO.14:30)</span>
+        <span class="font-bold">【定休日】</span>
+        <span>不定休</span>
+      </div>
+      <div class="flex flex-col md:flex-row justify-center items-center gap-4 max-w-3xl mx-auto">
+        <a href="jump04.html" target="_blank"
+          class="w-full md:w-64 bg-accent text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fas fa-calendar-check mr-2"></i> ネット予約はこちら
+        </a>
+        <a href="https://www.instagram.com/unagi_fujisan_wakayama?igsh=OHFiMGtvYjdkNWE4" target="_blank"
+          class="w-full md:w-64 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+          <i class="fab fa-instagram mr-2"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TV (Third View) -->
+  <section class="bg-black text-white overflow-hidden md:min-h-[60vh] flex items-stretch">
+    <div class="grid grid-cols-1 md:grid-cols-2 w-full items-stretch">
+      <!-- Left Column: Image (50% fullscreen on desktop) -->
+      <div class="w-full min-h-[30vh] md:min-h-full relative overflow-hidden" data-aos="fade-right">
+        <img src="img/store_interior.jpg" alt="店舗内観" class="absolute inset-0 w-full h-full object-cover">
+      </div>
+      <!-- Right Column: Content -->
+      <div class="flex flex-col justify-center px-6 py-16 sm:px-12 md:px-16 lg:px-24 bg-black" data-aos="fade-left"
+        data-aos-delay="200">
+        <div class="max-w-xl mx-auto md:mx-0 w-full text-left">
+          <h3 class="text-base sm:text-xl md:text-3xl font-bold mb-6 md:mb-10 leading-tight">
+            <span class="bg-primary text-black px-3 sm:px-6 py-2 sm:py-3 inline-block shadow-sm">
+              こんな方におすすめ
+            </span>
+          </h3>
+
+          <ul class="space-y-6">
+            <li
+              class="hover-slide group flex items-center p-4 bg-white border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+              <div
+                class="w-8 h-8 bg-primary text-black rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                <i class="fas fa-check text-xs"></i>
+              </div>
+              <span class="font-medium text-gray-800">本格的な炭焼うなぎを<br class="md:hidden">気軽に楽しみたい方</span>
+            </li>
+            <li
+              class="hover-slide group flex items-center p-4 bg-white border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+              <div
+                class="w-8 h-8 bg-primary text-black rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                <i class="fas fa-check text-xs"></i>
+              </div>
+              <span class="font-medium text-gray-800">コスパ良く贅沢な<br class="md:hidden">鰻料理を味わいたい方</span>
+            </li>
+            <li
+              class="hover-slide group flex items-center p-4 bg-white border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+              <div
+                class="w-8 h-8 bg-primary text-black rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                <i class="fas fa-check text-xs"></i>
+              </div>
+              <span class="font-medium text-gray-800">ひつまぶしや関西風地焼きが<br class="md:hidden">好きな方</span>
+            </li>
+          </ul>
+          <p class="font-bold text-primary mt-8 leading-relaxed">本格的な炭焼うなぎを気軽に楽しみたい方は、<br
+              class="md:hidden">ぜひ「炭焼うなぎふじさん」へ。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="relative py-24 md:py-32 bg-fixed bg-center bg-cover"
+    style="background-image: url('img/unagi_grill.jpg');">
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="container mx-auto relative z-10 px-4">
+      <h2 class="section-title text-center mb-16" data-aos="fade-up">
+        <span class="en !text-primary">ABOUT</span>
+        <span class="jp !text-white">どんなお店か</span>
+      </h2>
+
+      <div
+        class="max-w-7xl mx-auto bg-accentLight/95 backdrop-blur-md border border-primary/30 p-8 md:p-12 lg:p-16 shadow-2xl relative">
+        <!-- Decorative corner accents -->
+        <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-primary m-4"></div>
+        <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-primary m-4"></div>
+
+        <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-16">
+          <div class="w-full md:w-1/2 relative" data-aos="fade-right">
+            <!-- Offset Image Frame -->
+            <div
+              class="absolute -inset-4 border-2 border-primary/50 transform translate-x-4 translate-y-4 hidden md:block">
+            </div>
+            <img src="img/about.webp" alt="炭焼きうなぎ"
+              class="w-full h-auto object-cover relative z-10 shadow-lg border border-primary/20">
+
+            <!-- Vertical Japanese Tag -->
+            <div
+              class="absolute -right-2 md:-right-6 top-8 z-20 text-white px-2 py-4 font-bold font-branding tracking-[0.3em] shadow-lg"
+              style="writing-mode: vertical-rl; background-color: #D20505;">
+              関西一号店
+            </div>
+          </div>
+
+          <div class="w-full md:w-1/2" data-aos="fade-left" data-aos-delay="200">
+            <h3 class="text-2xl lg:text-3xl font-bold mb-6 font-branding leading-tight" style="color: #D20505;">
+              話題の<br class="md:hidden">「炭焼うなぎふじさん」<br>関西1号店
+            </h3>
+            <p class="mb-6 leading-loose text-black/80 font-medium">
+              名古屋の鰻激戦区で行列が絶えない人気店監修。<br>“コスパ最強”と話題の「炭焼うなぎふじさん」が、関西1号店としてメッサオークワガーデンパーク和歌山店2階飲食店街にNEW OPEN。
+            </p>
+            <p class="mb-6 leading-loose text-black/80 font-medium">
+              三重の老舗鰻問屋から仕入れる新鮮な特選あおてうなぎを使用し、関西風地焼きで一尾ずつ丁寧に炭火焼き。
+            </p>
+            <p class="leading-loose text-black/80 font-medium">
+              外はパリッと香ばしく、中はふっくら脂がのった本格炭焼うなぎを、リーズナブルにお楽しみいただけます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service" class="section bg-white text-black bg-organic-light">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">SERVICE</span>
+        <span class="jp">3つのこだわりポイント</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Item 1 -->
+        <div
+          class="bg-white rounded-none border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300 group"
+          data-aos="fade-up">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/2-1.jpg" alt="京都老舗店と共同開発した秘伝のタレ"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-black font-bold py-1 px-3 text-sm shadow">01</div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl font-bold mb-4" style="color: #D20505;">京都老舗店と<br class="md:hidden">共同開発した秘伝のタレ</h3>
+            <p class="text-gray-700 leading-relaxed text-sm md:text-base">
+              鰻の旨みを最大限に引き立てるため、京都の老舗店と共同開発した特製ダレを使用。<br>香ばしく焼き上げた鰻に絡む、深いコクと上品な甘みをご堪能いただけます。
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div
+          class="bg-white rounded-none border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/2-2.png" alt="国産米「虹の煌めき」食べ放題"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-black font-bold py-1 px-3 text-sm shadow">02</div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl font-bold mb-4" style="color: #D20505;">国産米「虹の煌めき」<br class="md:hidden">食べ放題</h3>
+            <p class="text-gray-700 leading-relaxed">
+              鰻との相性を追求し、契約農家こだわりの国産米「虹の煌めき」を採用。<br class="md:hidden">粒立ちが良く甘みのあるご飯を、おかわり自由でお楽しみいただけます。
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div
+          class="bg-white rounded-none border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/2-3.webp" alt="厳選鰻×職人技の関西風炭焼き"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-black font-bold py-1 px-3 text-sm shadow">03</div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl font-bold mb-4" style="color: #D20505;">厳選鰻×職人技の<br class="md:hidden">関西風炭焼き</h3>
+            <p class="text-gray-700 leading-relaxed">
+              三重県の鰻問屋が徹底管理した鮮度の高い鰻を使用。<br class="md:hidden">店舗職人が一串ずつ丁寧に炭火で焼き上げ、外はサクッと香ばしく、身はふっくら脂が乗った“関西風地焼き”に仕上げています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 2 -->
+  <section class="relative py-20 bg-fixed bg-center bg-cover" style="background-image: url('img/store_exterior.jpg');">
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="container mx-auto text-center relative z-10" data-aos="fade-up">
+      <div
+        class="max-w-4xl mx-auto bg-accentLight/95 backdrop-blur-md border border-primary/30 p-8 md:p-12 shadow-2xl relative">
+        <!-- Decorative corner accents -->
+        <div class="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-primary m-3"></div>
+        <div class="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-primary m-3"></div>
+
+        <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider" style="color: #D20505;">
+          <a href="tel:050-5795-3537" class="hover:opacity-75 transition-opacity font-branding"
+            style="color: #D20505;">050-5795-3537</a>
+        </h3>
+        <div class="inline-grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-left mb-8 font-medium">
+          <span class="font-bold">【営業時間】</span>
+          <span>11:00〜20:00(LO.19:30) / <br>火・木のみ11:00〜15:00(LO.14:30)</span>
+          <span class="font-bold">【定休日】</span>
+          <span>不定休</span>
+        </div>
+        <div class="flex flex-col md:flex-row justify-center items-center gap-4 max-w-3xl mx-auto">
+          <a href="jump04.html" target="_blank"
+            class="w-full md:w-64 bg-accent text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+            <i class="fas fa-calendar-check mr-2"></i> ネット予約
+          </a>
+          <a href="https://www.instagram.com/unagi_fujisan_wakayama?igsh=OHFiMGtvYjdkNWE4" target="_blank"
+            class="w-full md:w-64 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-3 font-bold hover:opacity-90 transition flex justify-center items-center shadow-sm whitespace-nowrap text-base">
+            <i class="fab fa-instagram mr-2"></i> Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Recommend (Parallax) -->
+  <section id="menu" class="relative py-24 md:py-32 bg-fixed bg-center bg-cover"
+    style="background-image: url('img/hitsumabushi.jpg');">
+    <div class="absolute inset-0 bg-black/80"></div>
+    <div class="container mx-auto relative z-10 px-4">
+      <h2 class="section-title text-center mb-16" data-aos="fade-up">
+        <span class="en !text-primary">RECOMMEND</span>
+        <span class="jp !text-white">おすすめメニュー</span>
+      </h2>
+
+      <div
+        class="max-w-6xl mx-auto bg-accentLight/95 backdrop-blur-md border border-primary/30 p-8 md:p-12 lg:p-16 shadow-2xl relative flex flex-col md:flex-row items-center gap-10 lg:gap-16">
+        <!-- Decorative corner accents -->
+        <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-primary m-4"></div>
+        <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-primary m-4"></div>
+
+        <div class="w-full md:w-1/2 relative" data-aos="fade-up">
+          <div
+            class="absolute -inset-4 border-2 border-primary/50 transform -translate-x-4 -translate-y-4 hidden md:block">
+          </div>
+          <img src="img/5-2.jpg" alt="おすすめメニュー 櫃まぶし"
+            class="w-full h-auto object-cover relative z-10 shadow-lg border border-primary/20">
+
+          <div
+            class="absolute -left-2 md:-left-6 top-8 z-20 text-white px-3 py-4 font-bold font-branding tracking-[0.2em] shadow-lg flex items-center justify-center"
+            style="background-color: #D20505;">
+            人気No.1
+          </div>
+        </div>
+
+        <div class="w-full md:w-1/2 flex flex-col justify-center" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-3xl lg:text-4xl font-bold mb-2 font-branding leading-tight" style="color: #000000;">
+            櫃まぶし
+          </h3>
+          <p class="text-lg font-bold mb-6" style="color: #D20505;">ひつまぶし特上（うなぎ一尾）</p>
+
+          <div class="text-right border-b-2 border-black/10 pb-4 mb-6">
+            <span class="text-4xl lg:text-5xl font-bold font-branding" style="color: #000000;">3,000</span>
+            <span class="text-lg text-black/60 font-branding ml-1">yen</span>
+          </div>
+
+          <p class="text-black/80 leading-loose font-medium text-base lg:text-lg">
+            香ばしく焼き上げたうなぎを丸ごと一尾使用した、贅沢な櫃まぶしです。<br class="md:hidden">そのまま、薬味、だし茶漬けと、三度楽しめるおすすめの逸品。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Price / Details -->
+  <section class="section bg-organic-light text-black" style="background-color: #FEF9EE;">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">MENU</span>
+        <span class="jp text-black">メニューのご案内</span>
+      </h2>
+
+      <!-- うな丼 Grid -->
+      <h3
+        class="text-xl md:text-2xl font-bold text-black border-b-2 border-primary/50 pb-3 mb-8 tracking-wider font-branding flex items-center">
+        うな丼・その他メニュー
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 max-w-5xl mx-auto">
+
+        <!-- Item 1 -->
+        <div class="bg-white shadow-md overflow-hidden group border border-gray-100" data-aos="fade-up">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/4-1.jpg" alt="肉厚一本うな丼 ふじ"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-4 right-4 bg-primary text-black text-sm font-bold px-3 py-1 tracking-widest shadow-md">名物</span>
+          </div>
+          <div class="p-8">
+            <h4 class="text-xl font-bold mb-2" style="color: #D20505;">肉厚一本うな丼 ふじ（2尾使用）</h4>
+            <p class="text-black/80 leading-relaxed mb-6 font-medium">
+              当店名物の満腹メニュー。<br>肉厚のうなぎを豪快に二尾使用し、炭火で香ばしく焼き上げました。ボリューム・味・満足感すべてを堪能できる特別な一杯です。
+            </p>
+            <div class="flex justify-end items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-2xl font-bold text-black font-branding">5,600 <span
+                  class="text-sm text-black/60 font-medium">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="bg-white shadow-md overflow-hidden group border border-gray-100" data-aos="fade-up"
+          data-aos-delay="100">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/8-1.jpg" alt="ふじたま丼"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-4 right-4 bg-primary text-black text-sm font-bold px-3 py-1 tracking-widest shadow-md">おすすめ</span>
+          </div>
+          <div class="p-8">
+            <h4 class="text-xl font-bold mb-2" style="color: #D20505;">ふじたま丼</h4>
+            <p class="text-black/80 leading-relaxed mb-6 font-medium">
+              紀州梅たまごを使った、ふわふわのだし巻き玉子の中にも、贅沢にうなぎを使用。<br>“うなぎ”と“だし巻き玉子”の二つの主役が楽しめる、満足感たっぷりの人気メニューです。
+            </p>
+            <div class="flex justify-end items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-2xl font-bold text-black font-branding">2,800 <span
+                  class="text-sm text-black/60 font-medium">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="bg-white shadow-md overflow-hidden group border border-gray-100" data-aos="fade-up">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/4-3.jpg" alt="肝焼き（10個）"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-4 right-4 text-white text-sm font-bold px-3 py-1 tracking-widest shadow-md"
+              style="background-color: #D20505;">一品</span>
+          </div>
+          <div class="p-8">
+            <h4 class="text-xl font-bold mb-2" style="color: #D20505;">肝焼き（10個）</h4>
+            <p class="text-black/80 leading-relaxed mb-6 font-medium">
+              一尾から一つしか取れない希少な肝を、炭火でじっくり焼き上げた人気の一品。<br>香ばしさと濃厚な旨みがお酒にもよく合います。
+            </p>
+            <div class="flex justify-end items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-2xl font-bold text-black font-branding">880 <span
+                  class="text-sm text-black/60 font-medium">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="bg-white shadow-md overflow-hidden group border border-gray-100" data-aos="fade-up"
+          data-aos-delay="100">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/4-4.jpg" alt="うまき"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span class="absolute top-4 right-4 text-white text-sm font-bold px-3 py-1 tracking-widest shadow-md"
+              style="background-color: #D20505;">一品</span>
+          </div>
+          <div class="p-8">
+            <h4 class="text-xl font-bold mb-2" style="color: #D20505;">うまき</h4>
+            <p class="text-black/80 leading-relaxed mb-6 font-medium">
+              ふんわり焼き上げただし巻き玉子に、香ばしいうなぎを合わせた定番人気メニュー。<br>上品な出汁の香りとうなぎの旨みをお楽しみください。
+            </p>
+            <div class="flex justify-end items-baseline border-t border-black/10 pt-4 mt-auto">
+              <span class="text-2xl font-bold text-black font-branding">1,100 <span
+                  class="text-sm text-black/60 font-medium">yen</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="bg-white shadow-md overflow-hidden group border border-gray-100 flex flex-col" data-aos="fade-up">
+          <div class="h-64 overflow-hidden relative shrink-0">
+            <img src="img/10-1.jpg" alt="名物 桶うなぎ"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-4 right-4 bg-primary text-black text-sm font-bold px-3 py-1 tracking-widest shadow-md">名物</span>
+          </div>
+          <div class="p-8 flex flex-col flex-1">
+            <h4 class="text-xl font-bold mb-4" style="color: #D20505;">名物 桶うなぎ</h4>
+            <div class="text-black/80 font-medium space-y-3 mb-4 flex-1">
+              <div class="flex justify-between items-end border-b border-black/10 pb-2">
+                <div>
+                  <div class="font-bold">横綱5人前</div>
+                  <div class="text-xs text-black/60">（5尾使用）</div>
+                </div>
+                <div class="text-xl font-bold font-branding">15,000 <span class="text-sm font-medium">yen</span></div>
+              </div>
+              <div class="flex justify-between items-end border-b border-black/10 pb-2">
+                <div>
+                  <div class="font-bold">大関4人前</div>
+                  <div class="text-xs text-black/60">（4尾使用）</div>
+                </div>
+                <div class="text-xl font-bold font-branding">12,000 <span class="text-sm font-medium">yen</span></div>
+              </div>
+              <div class="flex justify-between items-end border-b border-black/10 pb-2">
+                <div>
+                  <div class="font-bold">関脇3人前</div>
+                  <div class="text-xs text-black/60">（3尾使用）</div>
+                </div>
+                <div class="text-xl font-bold font-branding">9,000 <span class="text-sm font-medium">yen</span></div>
+              </div>
+            </div>
+            <p class="text-xs text-black/70 tracking-wide mt-auto">※吸物・漬け物・薬味・出汁付き</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="bg-white shadow-md overflow-hidden group border border-gray-100 flex flex-col" data-aos="fade-up"
+          data-aos-delay="100">
+          <div class="h-64 overflow-hidden relative shrink-0">
+            <img src="img/10-2.jpg" alt="桶ひつまぶし"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <span
+              class="absolute top-4 right-4 bg-primary text-black text-sm font-bold px-3 py-1 tracking-widest shadow-md">名物</span>
+          </div>
+          <div class="p-8 flex flex-col flex-1">
+            <h4 class="text-xl font-bold mb-2" style="color: #D20505;">桶ひつまぶし</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recruit Section -->
+      <div class="max-w-4xl mx-auto mt-20" data-aos="fade-up">
+        <h3
+          class="text-xl md:text-2xl font-bold text-black border-b-2 border-primary/50 pb-3 mb-8 tracking-wider font-branding flex items-center">
+          STAFF RECRUIT
+        </h3>
+        <div class="bg-white shadow-lg border border-primary/20 flex flex-col md:flex-row overflow-hidden">
+          <div class="w-full md:w-5/12 h-64 md:h-auto overflow-hidden relative">
+            <img src="img/5-1.webp" alt="スタッフ募集" class="w-full h-full object-cover">
+          </div>
+          <div class="w-full md:w-7/12 p-8 md:p-10 flex flex-col justify-center">
+            <h4 class="text-2xl font-bold text-black mb-4">スタッフ募集</h4>
+            <p class="text-black/80 leading-relaxed mb-8 font-medium">
+              「炭焼うなぎふじさん」では、ホール・キッチンスタッフを募集中！<br>
+              未経験の方も大歓迎。温かい雰囲気のお店で、一緒に“美味しい”を届けませんか？お気軽にお電話にてお問い合わせください。
+            </p>
+
+            <div class="space-y-4 border-t border-black/10 pt-6">
+              <div class="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-4">
+                <span class="text-sm font-bold w-24 shrink-0" style="color: #D20505;">給与</span>
+                <span class="text-sm text-black/80 font-medium">正社員：月給25万円〜40万円<br>アルバイト：時給1,150円〜1,550円</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-4">
+                <span class="text-sm font-bold w-24 shrink-0" style="color: #D20505;">時間・休日</span>
+                <span class="text-sm text-black/80 font-medium">10:00〜20:00 シフト制<br>完全週休2日制（年間休日104日）</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-4">
+                <span class="text-sm font-bold w-24 shrink-0" style="color: #D20505;">待遇・資格</span>
+                <span class="text-sm text-black/80 font-medium">通勤手当、残業手当、食事補助、昇給あり<br>18歳以上（高卒以上）</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section text-black" style="background-color: #C3A14A;">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en !text-white">GALLERY</span>
+        <span class="jp !text-white">ギャラリー</span>
+      </h2>
+    </div>
+
+    <div class="marquee-container mt-10">
+      <div class="marquee-content">
+        <!-- Set 1 -->
+        <div class="marquee-item"><img src="img/gallery_01.jpg" alt="うな丼"></div>
+        <div class="marquee-item"><img src="img/gallery_02.jpg" alt="ひつまぶし"></div>
+        <div class="marquee-item"><img src="img/gallery_03.jpg" alt="店舗外観"></div>
+        <div class="marquee-item"><img src="img/gallery_04.jpg" alt="ふじたま丼"></div>
+        <div class="marquee-item"><img src="img/gallery_05.jpg" alt="うまき"></div>
+        <!-- Set 2 for infinite scroll -->
+        <div class="marquee-item"><img src="img/gallery_01.jpg" alt="うな丼"></div>
+        <div class="marquee-item"><img src="img/gallery_02.jpg" alt="ひつまぶし"></div>
+        <div class="marquee-item"><img src="img/gallery_03.jpg" alt="店舗外観"></div>
+        <div class="marquee-item"><img src="img/gallery_04.jpg" alt="ふじたま丼"></div>
+        <div class="marquee-item"><img src="img/gallery_05.jpg" alt="うまき"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="section bg-accentLight text-black bg-organic-light">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">VOICE</span>
+        <span class="jp">お客様の声</span>
+      </h2>
+
+      <div class="swiper voice-swiper pb-12 max-w-6xl mx-auto" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <!-- Voice 1 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black border border-gray-100 flex flex-col justify-start">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">中谷 吉男 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="leading-relaxed text-gray-700">
+                名古屋のお店か？
+                安め設定で、炭火焼きらしいので入ってみました、そんなに並んでないみたいで、すぐに席へ
+                店員さんが説明してくれたので、今回は
+                名古屋名物ふつまぶし特上￥３０００（１尾使用）
+                まずはそのまま、次は薬味をのせて、最後は出汁かお茶でという食べ方です
+                柔らかくて美味しかった食べ応えあります
+                皆様ぜひぜひぜひ
+
+                ＃焼うなぎふじさん #昼だけうなぎ屋 #うなぎ #unagi #鰻三重グルメ 和歌山グルメ 和歌山ランチ 和歌山うなぎ 和歌山観光＃うなぎ＃鰻。 </p>
+            </div>
+          </div>
+          <!-- Voice 2 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black border border-gray-100 flex flex-col justify-start">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">山野d-sark 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="leading-relaxed text-gray-700">
+                … の薬味をのせ、三杯目は出汁茶漬けで。
+                味変していただくので最後はあっさり目で美味しかったです。ひつまぶしが初めてでもスタッフが説明してくれるので大丈夫。
+                お吸い物も美味しかったしご飯のおかわりも出来るそうなので、ご飯が足りなくなったら是非。
+                メニューは他にも鰻丼、う巻きなどもあります。テイクアウトもあります。
+                店内は落ち着いた雰囲気で、静かに食事が出来ました。
+              </p>
+            </div>
+          </div>
+          <!-- Voice 3 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black border border-gray-100 flex flex-col justify-start">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">s tsuchihashi 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="leading-relaxed text-gray-700">
+                新しくオープンしたので行ってみました。
+                鰻はサクッとした食感でとても美味しかったです。個人的にお米はもう少しかためが好みです。
+                今回は鰻丼にしたので、次回はひつまぶしを食べてみようと思います。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="text-center mt-6" data-aos="fade-up">
+        <a href="jump03.html" target="_blank"
+          class="inline-block border-2 px-8 py-3 font-bold transition shadow-sm hover:opacity-80"
+          style="border-color: #D20505; color: #D20505;">
+          Googleの口コミを見る
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message -->
+  <section id="message" class="relative py-24 md:py-32 bg-fixed bg-center bg-cover"
+    style="background-image: url('img/charcoal_fire.jpg');">
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-black/90"></div>
+
+    <div class="container mx-auto relative z-10 px-4">
+      <h2 class="section-title text-center mb-16" data-aos="fade-up">
+        <span class="en" style="color: #C3A14A;">MESSAGE</span>
+        <span class="jp !text-white">私たちの想い</span>
+      </h2>
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20 max-w-6xl mx-auto">
+        <!-- Image with decorative elements -->
+        <div class="w-full lg:w-5/12 order-1 lg:order-2" data-aos="fade-left">
+          <div class="relative max-w-md mx-auto lg:max-w-none">
+            <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary z-0"></div>
+            <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary z-0"></div>
+            <img src="img/logo_fujisan.jpg" alt="炭焼うなぎふじさん ロゴ"
+              class="w-full h-auto relative z-10 shadow-2xl transition-all duration-700 max-w-[300px] mx-auto bg-white p-6">
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="w-full lg:w-7/12 order-2 lg:order-1 text-center lg:text-left" data-aos="fade-right">
+          <div class="space-y-8 text-white">
+            <div
+              class="text-xl md:text-2xl leading-loose font-bold text-white font-branding border-l-4 border-primary pl-6">
+              和歌山の皆さまに、<br class="md:hidden">本格炭焼うなぎをもっと気軽に<br>楽しんでいただきたい。<br>
+              そんな想いから、<br class="md:hidden">「炭焼うなぎふじさん」<br>関西1号店を和歌山に<br class="md:hidden">OPENしました。
+            </div>
+            <p class="leading-loose font-medium text-white/80">
+              三重の老舗鰻問屋から仕入れる新鮮な特選あおてうなぎを、職人が一尾ずつ丁寧に炭火焼き。<br class="md:hidden">外は香ばしく、中はふっくらとした本格うなぎを、リーズナブルにご提供しております。
+            </p>
+            <div class="pt-8 border-t border-white/20">
+              <div class="text-xl md:text-2xl font-bold font-branding" style="color: #C3A14A;">
+                ぜひお気軽にご来店ください。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shop List -->
+      <div class="mt-20 pt-16 border-t border-white/20" data-aos="fade-up">
+        <h3 class="text-2xl md:text-3xl font-bold text-center mb-12 font-branding" style="color: #C3A14A;">店舗一覧</h3>
+
+        <div class="space-y-16">
+          <!-- 昼だけうなぎ屋 -->
+          <div>
+            <h4 class="text-xl font-bold mb-6 text-white border-l-4 border-primary pl-4 tracking-wider">昼だけうなぎ屋</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 栄本店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒460-0008<br>愛知県名古屋市中区栄3丁目13-6<br>オー・ド・ヴィー 栄
+                  2F TATE-GAMI栄店</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 大須店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
+                  〒460-0011<br>愛知県名古屋市中区大須2丁目32-25<br>炭火焼鳥とりもりを間借り営業</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 名駅店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒450-0002<br>愛知県名古屋市中村区名駅4丁目13-11<br>M5ビル 3F
+                </p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 今池店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒464-0850<br>愛知県名古屋市千種区今池1丁目12-2<br>第26
+                  第27プロスパー今池 1階</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 安城店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒446-0032<br>愛知県安城市御幸本町2-10</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 須賀川店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒962-0851<br>福島県須賀川市中宿357</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 日立店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒319-1221<br>茨城県日立市大みか町1丁目35-5</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 太田川駅前店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒477-0031<br>愛知県東海市大田町下浜田1003<br>ストリームビル 2階
+                  炭火焼鳥かぐらにて間借り営業</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 福井店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒918-8204<br>福井県福井市南四ツ居1丁目1-2</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 西中島店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒532-0011<br>大阪府大阪市淀川区西中島3丁目17-12 2F</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 池袋店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒171-0022<br>東京都豊島区南池袋1丁目16-20<br>ぬかりやビル B1F
+                </p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 天満橋店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒540-0032<br>大阪府大阪市中央区天満橋京町1-21</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 水戸店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒310-0847<br>茨城県水戸市米沢町166-2 201</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">昼だけうなぎ屋 北鎌倉店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒247-0062<br>神奈川県鎌倉市山ノ内495-9</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 炭焼うなぎ ふじさん -->
+          <div>
+            <h4 class="text-xl font-bold mb-6 text-white border-l-4 border-primary pl-4 tracking-wider">炭焼うなぎ ふじさん</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 名駅店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒450-0002<br>愛知県名古屋市中村区名駅4丁目13-11<br>M5ビル 3F
+                </p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 四日市店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒510-0836<br>三重県四日市市松本3丁目7-10</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 和歌山店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒640-8421<br>和歌山県和歌山市松江1469-1<br>ガーデンパーク和歌山
+                  2階</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 岡崎店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒444-0011<br>愛知県岡崎市欠町広見西通9-3</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 奈良天理店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒632-0084<br>奈良県天理市嘉幡町671</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 金沢野々市店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒921-8801<br>石川県野々市市御経塚3丁目512</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 富山店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒930-0033<br>富山県富山市元町1丁目4-3</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 福井春江店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒918-8204<br>福井県福井市南四ツ居1丁目1-36</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 浜松原島店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒435-0047<br>静岡県浜松市中央区原島町288-4</p>
+              </div>
+              <div class="bg-white/5 p-5 border border-white/10 rounded">
+                <h5 class="font-bold text-primary mb-2 text-sm sm:text-base">炭焼うなぎ ふじさん 春日井店</h5>
+                <p class="text-xs sm:text-sm text-white/80 leading-relaxed">〒486-0844<br>愛知県春日井市鳥居松町2丁目15</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 新店舗情報 -->
+          <div>
+            <h4 class="text-xl font-bold mb-6 text-white border-l-4 border-primary pl-4 tracking-wider">新店舗情報 <span
+                class="text-sm font-normal text-white/60 ml-2">Coming soon</span></h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="bg-white/5 p-5 border border-white/10 rounded flex items-center">
+                <h5 class="font-bold text-primary text-sm sm:text-base mb-0">練馬店</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Access -->
+  <section id="access" class="section bg-white text-black bg-organic-light pb-32 md:pb-48">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">ACCESS</span>
+        <span class="jp">アクセス</span>
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-10 items-stretch">
+        <div class="bg-white border border-gray-100 p-8 flex flex-col justify-center shadow-sm" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-6 border-b border-gray-200 pb-4 font-branding" style="color: #D20505;">
+            炭焼うなぎふじさん<br>ガーデンパーク和歌山店</h3>
+          <dl class="space-y-4 mb-8">
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">住所</dt>
+              <dd class="text-gray-700">〒640-8421<br>和歌山市松江1469-1<br>ガーデンパーク和歌山2階</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">電話番号</dt>
+              <dd class="text-xl font-bold font-branding" style="color: #D20505;"><a href="tel:050-5795-3537"
+                  style="color: #D20505;">050-5795-3537</a></dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">営業時間</dt>
+              <dd class="text-gray-700">11:00〜20:00(LO.19:30)<br>火・木のみ11:00〜15:00(LO.14:30)</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">定休日</dt>
+              <dd class="text-gray-700">不定休</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">その他情報</dt>
+              <dd class="text-gray-700">テイクアウト・店内飲食可能
+              </dd>
+            </div>
+          </dl>
+
+          <!-- SNS Links -->
+          <div class="flex flex-col space-y-4 mt-auto text-center md:text-left">
+            <a href="jump02.html" target="_blank"
+              class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-6 py-3 font-bold text-center hover:opacity-90 transition flex justify-center items-center shadow-sm">
+              <i class="fab fa-instagram mr-2 text-xl"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="h-64 md:h-auto min-h-[300px]" data-aos="fade-up" data-aos-delay="200">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3298.3673256660786!2d135.1533977!3d34.239169499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000b3c6e2ea89e3%3A0x3fc574e96b32d16c!2z54Kt54S844GG44Gq44GO44G144GY44GV44KT44Ks44O844OH44Oz44OR44O844Kv5ZKM5q2M5bGx5bqX!5e0!3m2!1sja!2sjp!4v1781231006659!5m2!1sja!2sjp"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative bg-accent text-white py-12 pb-24 md:pb-12 text-center">
+    <!-- Animated Wave (Footer) -->
+    <div class="wave-container footer-wave">
+      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave-footer" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#gentle-wave-footer" x="48" y="0" fill="rgba(210,5,5,0.3)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="3" fill="rgba(210,5,5,0.2)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="5" fill="rgba(210,5,5,0.1)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="7" fill="#D20505" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="container mx-auto">
+      <div class="mb-8 flex justify-center">
+        <a href="#fv" class="inline-block transform transition-transform hover:scale-105">
+          <img src="img/logo_fujisan.jpg" alt="炭焼うなぎふじさん"
+            class="h-16 w-auto object-contain bg-white px-4 py-2 shadow-md">
+        </a>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-6 mb-8 text-white/70 text-sm">
+        <a href="#fv" class="hover:text-white transition">Top</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#service" class="hover:text-white transition">Service</a>
+        <a href="#menu" class="hover:text-white transition">Menu</a>
+        <a href="#gallery" class="hover:text-white transition">Gallery</a>
+        <a href="#voice" class="hover:text-white transition">Voice</a>
+        <a href="#message" class="hover:text-white transition">Message</a>
+        <a href="#access" class="hover:text-white transition">Access</a>
+      </nav>
+      <div class="text-xs text-white/50">&copy; 2026 炭焼うなぎふじさんガーデンパーク和歌山店. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA (SP only) -->
+  <div id="floating-cta" class="fixed-bottom-cta bg-white p-3 flex gap-2">
+    <a href="tel:050-5795-3537"
+      class="flex-1 bg-primary text-black py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fas fa-phone mb-1"></i> 電話する
+    </a>
+    <a href="jump04.html" target="_blank"
+      class="flex-1 bg-accent text-white py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fas fa-calendar-check mb-1"></i> ネット予約
+    </a>
+  </div>
+
+  <!-- Scroll Top Button -->
+  <button id="scroll-top" class="scroll-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Custom Gallery Modal -->
+  <div id="gallery-modal" class="gallery-modal">
+    <div class="gallery-modal-content">
+      <button id="modal-close" class="modal-close">&times;</button>
+      <button id="modal-prev" class="modal-nav modal-prev"><i class="fas fa-chevron-left"></i></button>
+      <img id="gallery-modal-img" src="" alt="Enlarged view">
+      <button id="modal-next" class="modal-nav modal-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="Js/main.js"></script>
+</body>
+
+</html>
