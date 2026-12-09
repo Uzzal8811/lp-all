@@ -1,0 +1,3106 @@
+# Translation of Plugins - VK All in One Expansion Unit - Stable (latest release) in Japanese
+# This file is distributed under the same license as the Plugins - VK All in One Expansion Unit - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-31 02:23:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ja_JP\n"
+"Project-Id-Version: Plugins - VK All in One Expansion Unit - Stable (latest release)\n"
+
+#: inc/sns/sns_admin.php:110 inc/sns/sns_customizer.php:481
+msgid "Share button block display setting"
+msgstr "シェアボタンブロック表示設定"
+
+#: inc/sns/sns_admin.php:112 inc/sns/sns_customizer.php:504
+msgid "Always display the share button block regardless of excluded post types"
+msgstr "除外する投稿タイプにかかわらず常にシェアボタンブロックを表示する"
+
+#: inc/sns/sns_admin.php:124
+msgid "The share button block placed manually in the block editor follows the \"Exclude Post Types\" setting above by default, and will not appear on the front end for those post types."
+msgstr "ブロックエディターで手動配置された「シェアボタン」ブロックは、デフォルトで上記の「除外する投稿タイプ」の設定に従い、それらの投稿タイプではフロントエンドに表示されません。"
+
+#: inc/sns/sns_admin.php:126
+msgid "Check this box to always display the block regardless of it."
+msgstr "このチェックボックスをオンにすると、その条件にかかわらず常にブロックを表示します。"
+
+#: inc/sns/sns_customizer.php:511
+msgid "When unchecked, the block follows the \"Exclude Post Types\" setting above."
+msgstr "チェックを外すと上記の「投稿タイプを除外」設定に従います。"
+
+#: inc/sns/sns_admin.php:128 inc/sns/sns_customizer.php:511
+msgid "The per-post \"Hide setting of share button\" always takes priority over this option."
+msgstr "投稿ごとの「共有ボタンの非表示設定」は、常にこのオプションよりも優先されます。"
+
+#: inc/sns/function-sns-btns.php:262
+msgid "Open the SNS settings"
+msgstr "SNS設定を開く"
+
+#: inc/sns/function-sns-btns.php:266
+msgid "The share button block will not appear on the front end for this post type because of the \"Exclude Post Types\" setting."
+msgstr "「投稿タイプを除外（Exclude Post Types）」設定のため、この投稿タイプではフロントエンドにシェアボタンブロックが表示されません。"
+
+#: inc/sns/function-sns-btns.php:263
+msgid "Opens in a new tab."
+msgstr "新しいタブで開く"
+
+#: inc/sns/function-sns-btns.php:245
+msgid "The share button will not appear on the front end because of this post's \"Hide setting of share button\"."
+msgstr "この投稿の「シェアボタンの非表示設定」により、フロントエンドに共有ボタンは表示されません。"
+
+#: inc/template-tags/exunit-template-tags.php:446
+#: inc/template-tags/package/template-tags.php:479
+msgid "No taxonomies are available to exclude."
+msgstr "除外対象となるタクソノミーはありません。"
+
+#: inc/sitemap-page/sitemap-page-admin-main-setting.php:90
+msgid "The term list of a checked taxonomy will not be displayed on the sitemap, regardless of the post type exclusion setting above."
+msgstr "選択されたタクソノミーのタームリストは、上記の投稿タイプ除外設定にかかわらず、サイトマップには表示されません。"
+
+#: inc/sitemap-page/sitemap-page-admin-main-setting.php:79
+msgid "Exclude taxonomy from the sitemap"
+msgstr "サイトマップから除外するタクソノミー"
+
+#: inc/contact-section/contact-section.php:246
+#: inc/contact-section/customizer.php:329
+msgid "If you leave it blank, and the image is in the media library and has an alternative text set on it, that text is filled in automatically when you save."
+msgstr "空欄のままにした場合、画像がメディアライブラリにあり、かつ代替テキストが設定されていれば、保存時にそのテキストが自動的に反映されます。"
+
+#: inc/contact-section/contact-section.php:244
+#: inc/contact-section/customizer.php:325
+msgid "Enter a text that tells where the link goes, not a text that describes how the image looks."
+msgstr "画像の見た目を説明するテキストではなく、リンク先を示すテキストを入力してください。"
+
+#: inc/contact-section/contact-section.php:243
+#: inc/contact-section/customizer.php:323
+msgid "The banner image is a link, so the text you enter here is read aloud as the name of the link."
+msgstr "バナー画像はリンクになっているため、ここで入力したテキストはリンク名として読み上げられます。"
+
+#: inc/contact-section/contact-section.php:241
+#: inc/contact-section/customizer.php:334
+msgid "Alternative text of the inquiry banner image"
+msgstr "お問い合わせバナー画像の代替テキスト"
+
+#: inc/smooth-scroll/smooth-scroll.php:75
+msgid "CSS only (recommended)."
+msgstr "CSS のみ (推奨)"
+
+#: inc/smooth-scroll/smooth-scroll.php:76
+msgid "Not supported on Safari 15.3 or earlier."
+msgstr "Safari 15.3以前ではサポートされていません。"
+
+#: inc/smooth-scroll/smooth-scroll.php:76
+msgid "Loading is slightly lighter than the JavaScript mode."
+msgstr "読み込みは JavaScript モードよりもわずかに軽量です。"
+
+#: inc/other-widget/widget-profile.php:477
+msgid "Subscribe via RSS"
+msgstr "RSSで購読する"
+
+#: inc/other-widget/widget-profile.php:466
+msgid "Email"
+msgstr "メール"
+
+#. translators: %s: social media service name
+#: inc/other-widget/widget-profile.php:455
+#: inc/other-widget/widget-profile.php:461
+#: inc/other-widget/widget-profile.php:472
+#: inc/other-widget/widget-profile.php:483
+#: inc/other-widget/widget-profile.php:489
+msgid "Follow us on %s"
+msgstr "Follow us on %s"
+
+#. translators: "threads" is the brand name of Meta's social network. Keep it
+#. lowercase and do not translate.
+#: inc/sns/sns_admin.php:179 inc/sns/sns_customizer.php:609
+msgid "threads"
+msgstr "threads"
+
+#: inc/pagetop-btn/pagetop-btn.php:121
+msgid "Back to top"
+msgstr "トップへ戻る"
+
+#: inc/pagetop-btn/pagetop-btn.php:698
+msgid "Image height (px)"
+msgstr "画像の高さ (px)"
+
+#: inc/pagetop-btn/pagetop-btn.php:692
+msgid "Image width (px)"
+msgstr "画像の幅 (px)"
+
+#: inc/pagetop-btn/pagetop-btn.php:498
+msgid "Image height"
+msgstr "画像の高さ"
+
+#: inc/pagetop-btn/pagetop-btn.php:462
+msgid "Image width"
+msgstr "画像の幅"
+
+#: inc/pagetop-btn/pagetop-btn.php:429
+msgid "Image size"
+msgstr "画像サイズ"
+
+#: inc/pagetop-btn/pagetop-btn.php:410 inc/pagetop-btn/pagetop-btn.php:720
+msgid "The width / height values are kept when the image is cleared."
+msgstr "画像がクリアされても幅と高さの値は保持されます。"
+
+#: inc/pagetop-btn/pagetop-btn.php:409 inc/pagetop-btn/pagetop-btn.php:717
+msgid "44 px or larger is recommended for touch screen devices."
+msgstr "タッチスクリーンデバイスの場合は 44px 以上を推奨します。"
+
+#: inc/pagetop-btn/pagetop-btn.php:408 inc/pagetop-btn/pagetop-btn.php:714
+msgid "Default: 40 x 38 px / Max: 500 px."
+msgstr "デフォルト: 40 x 38 px / 最大: 500 px."
+
+#: inc/pagetop-btn/pagetop-btn.php:408 inc/pagetop-btn/pagetop-btn.php:713
+msgid "Specify the image size in pixels."
+msgstr "画像サイズをピクセル単位で指定してください。"
+
+#: inc/pagetop-btn/pagetop-btn.php:368
+msgid "Choose image"
+msgstr "画像を選択"
+
+#: inc/pagetop-btn/pagetop-btn.php:366
+msgid "No image selected"
+msgstr "画像が選択されていません"
+
+#: inc/pagetop-btn/pagetop-btn.php:742
+msgid "Configure with live preview in the Customizer"
+msgstr "カスタマイザーでライブプレビューを使用して設定"
+
+#: inc/pagetop-btn/pagetop-btn.php:365
+msgid "Default"
+msgstr "デフォルト"
+
+#: inc/pagetop-btn/pagetop-btn.php:364 inc/pagetop-btn/pagetop-btn.php:675
+msgid "Clear image selection"
+msgstr "画像の選択をクリア"
+
+#: inc/pagetop-btn/pagetop-btn.php:324 inc/pagetop-btn/pagetop-btn.php:739
+msgid "Images with a very different aspect ratio may show extra empty space."
+msgstr "アスペクト比が大きく異なる画像では、余分な余白が表示される場合があります。"
+
+#: inc/pagetop-btn/pagetop-btn.php:324 inc/pagetop-btn/pagetop-btn.php:738
+msgid "A square (1:1) image is recommended."
+msgstr "正方形（1:1）の画像推奨。"
+
+#: inc/pagetop-btn/pagetop-btn.php:323 inc/pagetop-btn/pagetop-btn.php:735
+msgid "Recommended formats: SVG, PNG, JPG, GIF, WebP."
+msgstr "推奨フォーマット：PNG、JPG、GIF、SVG、WebP。"
+
+#: inc/pagetop-btn/pagetop-btn.php:322 inc/pagetop-btn/pagetop-btn.php:732
+msgid "Upload an image to replace the default page top button icon."
+msgstr "デフォルトのページトップボタンアイコンを置き換える画像をアップロードしてください。"
+
+#: inc/pagetop-btn/pagetop-btn.php:338 inc/pagetop-btn/pagetop-btn.php:640
+msgid "Page top button image"
+msgstr "ページトップボタン画像"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:306
+msgid "\"custom-fields\" is always enabled to save ExUnit settings (noindex / CSS / CTA, etc.)."
+msgstr "ExUnitの設定（noindex、CSS、CTAなど）を保存するために、「custom-fields」は常に有効になっています。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:291
+msgid "Always enabled"
+msgstr "常時有効"
+
+#: inc/block-editor-panels/enqueue.php:485
+msgid "CTA text"
+msgstr "CTA テキスト"
+
+#: inc/block-editor-panels/enqueue.php:484
+msgid "Text"
+msgstr "テキスト"
+
+#: inc/block-editor-panels/enqueue.php:483
+msgid "Open link in new window"
+msgstr "リンクを新しいタブで開く"
+
+#: inc/block-editor-panels/enqueue.php:482
+msgid "URL"
+msgstr "URL"
+
+#: inc/block-editor-panels/enqueue.php:479
+msgid "Right"
+msgstr "右"
+
+#: inc/block-editor-panels/enqueue.php:478
+msgid "Normal"
+msgstr "ノーマル"
+
+#: inc/block-editor-panels/enqueue.php:429
+msgid "OGP Title"
+msgstr "OGP タイトル"
+
+#: inc/block-editor-panels/enqueue.php:477
+msgid "Image position"
+msgstr "画像の位置"
+
+#: inc/block-editor-panels/enqueue.php:433
+msgid "Head Title (Title tag)"
+msgstr "Head Title (Title タグ)"
+
+#: inc/block-editor-panels/enqueue.php:301
+msgid "Sorry, you are not allowed to edit this post."
+msgstr "申し訳ありません、この投稿を編集することはできません。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:700
+msgid "Post Type ID (Required): please enter a value."
+msgstr "投稿タイプID（必須）：値を入力してください。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:815
+msgid "Could not save because required fields are missing."
+msgstr "必須項目が入力されていないため保存できませんでした。"
+
+#: inc/other-widget/widget-button.php:160
+msgid "icon font"
+msgstr "アイコンフォント"
+
+#: inc/add_menu_to_block_reuse.php:17
+msgid "Patterns"
+msgstr "パターン"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:286
+msgid "Disclosure Text"
+msgstr "広告開示テキスト"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:208
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:277
+#: veu-packages.php:362
+msgid "Promotion Disclosure"
+msgstr "広告開示"
+
+#: inc/block-editor-panels/enqueue.php:427
+#: inc/promotion-alert/package/class-veu-promotion-alert-metabox.php:22
+#: inc/promotion-alert/package/class-veu-promotion-alert-metabox.php:43
+msgid "Promotion Disclosure Setting"
+msgstr "広告開示設定"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:300
+msgid "Custom Disclosure Content"
+msgstr "カスタム広告開示コンテント"
+
+#: veu-packages.php:240
+msgid "Add Patterns menu to admin menu."
+msgstr "パターンへのリンクを管理メニューに追加"
+
+#: veu-packages.php:239
+msgid "Add Patterns menu"
+msgstr "パターンメニュー追加"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:330
+msgid "Disclosure Hook ( Optional )"
+msgstr "広告開示フック (任意)"
+
+#: inc/wp-title/package/wp-title.php:177
+msgid "Category / Tag"
+msgstr "カテゴリー / タグ"
+
+#: inc/wp-title/package/wp-title.php:180
+msgid "Taxonomy title tag can be specified from the VK all in One Expansion Unit Metabox under the content edit area of each edit screen."
+msgstr "タクソノミータイトルタグは、各編集画面のコンテンツ編集エリアの下にある VK All in One Expansion Unit メタボックスから指定できます。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:598
+msgid "Import existing settings"
+msgstr "既存の設定をインポート"
+
+#. translators: %s: Post type titles list.
+#: inc/post-type-manager/package/class.post-type-manager.php:1286
+msgid "This taxonomy is already used by the following post types: %s"
+msgstr "このタクソノミーは既に次の投稿タイプで使用されています: %s"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:452
+msgid "You can use a taxonomy used by other post types. However, changing settings like hierarchy or REST API support will affect all."
+msgstr "他の投稿タイプで使用されているタクソノミーを使用できます。ただし、階層やREST APIサポートなどの設定を変更すると、すべての投稿タイプに影響します。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:410
+msgid "Disable embedding from external sites (oEmbed)"
+msgstr "外部サイトからの埋め込み（oEmbed）を許可しない"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:411
+msgid "When checked, this post type will not be embeddable from external sites. This prevents blog card-like embedding when the URL is shared on other sites. Useful for creating post types that you want to prevent from being visible externally."
+msgstr "この投稿タイプにチェックを入れると、外部サイトからの埋め込みができなくなります。これは、URLが他のサイトで共有された際に、ブログカードのような形式で埋め込まれるのを防ぎます。外部からの表示を防ぎたい投稿タイプを作成する際に便利です。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:405
+msgid "Embed Settings (Optional)"
+msgstr "埋め込み設定（任意）"
+
+#: inc/sns/function_follow.php:54 inc/sns/sns.php:95
+msgid "＼ Get the latest news ／"
+msgstr "＼ 最新情報をチェック ／"
+
+#: inc/sns/sns_admin.php:145
+msgid "Clear"
+msgstr "クリア"
+
+#: inc/noindex/noindex.php:318
+msgid "To disable this setting, go to <a href=\"%s\">Settings > Reading</a> and uncheck \"Discourage search engines from indexing this site\"."
+msgstr "この設定を無効にするには、<a href=\"%s\">設定 > 表示</a> に移動し、「検索エンジンがサイトをインデックスしないようにする」のチェックを外します。"
+
+#: inc/noindex/noindex.php:316
+msgid "This site is set to not be indexed by search engines."
+msgstr "このサイトは検索エンジンにインデックスされないように設定されています。"
+
+#: inc/sns/sns_admin.php:173 inc/sns/sns_customizer.php:587
+msgid "Bluesky"
+msgstr "Bluesky"
+
+#: inc/other-widget/widget-taxonomies.php:168
+msgid "Display order"
+msgstr "表示順"
+
+#: veu-packages.php:567
+msgid "Learn more"
+msgstr "さらに詳しく"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:158
+msgid "Dismiss this notice"
+msgstr "この通知を非表示にする"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:155
+msgid "Vektor Training: X-T9 Setup Guide for Custom Post Types"
+msgstr "ベクトレ: X-T9 設定ガイド カスタム投稿タイプ編"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:156
+msgid "Vektor Training: Lightning Basic Settings for Custom Post Types"
+msgstr "ベクトレ: Lightning 基本設定解説 カスタム投稿タイプの設定"
+
+#: inc/sns/widget-twitter.php:34
+msgid "Due to recent changes in X policies, embedded timelines may not display as expected."
+msgstr "最近の「X」のポリシー変更により、埋め込みタイムラインが予期した通りに表示されない可能性があります。"
+
+#: inc/other-widget/widget-taxonomies.php:171
+msgid "Descending Order ( Z → A )"
+msgstr "降順 ( Z → A )"
+
+#: inc/other-widget/widget-taxonomies.php:170
+msgid "Ascending Order ( A → Z )"
+msgstr "昇順 ( A → Z )"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:152
+msgid "Help and Documentation"
+msgstr "ヘルプドキュメント"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:154
+msgid "ExUnit Site: Custom Post Type Manager"
+msgstr "ExUnit : カスタム投稿タイプマネージャー"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:152
+msgid "Learn more about custom post type settings by visiting the following resources:"
+msgstr "カスタム投稿タイプの設定についてさらに詳しく知りたい方は、以下のリソースをご覧ください。"
+
+#: inc/sns/widget-twitter.php:34
+msgid "Note: "
+msgstr "注: "
+
+#: inc/other-widget/widget-taxonomies.php:134
+msgid "Category / Taxonomy"
+msgstr "カテゴリー / タクソノミー"
+
+#: inc/other-widget/widget-taxonomies.php:82
+msgid "Any"
+msgstr "指定なし"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:353
+msgid "Dashicons Library"
+msgstr "ダッシュアイコン ライブラリ"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:324
+msgid "Select an icon from the images below, or enter a custom Dashicon class."
+msgstr "以下のイメージからアイコンを選ぶか、ダッシュアイコンのクラス名を入力してください。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:323
+msgid "Menu Icon(Optional)"
+msgstr "メニューアイコン (任意)"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:374
+msgid "Please enter a valid input. You can enter a Dashicon class, a base64-encoded SVG, or 'none' to leave it blank for CSS customization."
+msgstr "有効な入力をしてください。Dashicon クラス、base64 エンコードされたSVG、またはでCSSカスタマイズするために「none」を入力できます。"
+
+#: veu-packages.php:550
+msgid "Others"
+msgstr "その他"
+
+#: veu-packages.php:532
+msgid "Related to other plugins"
+msgstr "他プラグイン関連"
+
+#: veu-packages.php:502
+msgid "Deactive features"
+msgstr "無効化機能"
+
+#: veu-packages.php:438
+msgid "Widget features"
+msgstr "ウィジェット機能"
+
+#: veu-packages.php:250
+msgid "Add visible elements"
+msgstr "表示要素追加"
+
+#: veu-packages.php:212
+msgid "Admin page features"
+msgstr "管理画面機能"
+
+#: veu-packages.php:144
+msgid "External integration"
+msgstr "外部連携"
+
+#: veu-packages.php:55
+msgid "SEO"
+msgstr "SEO"
+
+#: veu-packages.php:48
+msgid "Deprecated"
+msgstr "非推奨"
+
+#: veu-packages.php:611
+msgid "Font Awesome Icon Accessibility"
+msgstr "Font Awesome Icon Accessibility"
+
+#: inc/template-tags/exunit-template-tags.php:323
+#: inc/template-tags/package/template-tags.php:268
+msgid "This article is protected by a password."
+msgstr "この記事はパスワードで保護されています。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:439
+msgid "It is not affected if you do not add strings like \"news\" to the Custom Structure."
+msgstr "カスタム構造 に news など任意の文字列を追加したりしない場合は関係ありません。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:437
+msgid "By setting with_front to false, you can ensure the URL is formatted as https://xxxx.xxx/event/%postname%/ without being affected by the Custom Structure settings."
+msgstr "リライトの with_front を false にする事によって、カスタム構造 に入力した内容に影響を受けずに https://xxxx.xxx/event/%postname%/ とする事ができます。"
+
+#. translators: %1$s: URL to the Permalink Settings screen.
+#: inc/post-type-manager/package/class.post-type-manager.php:432
+msgid "For example, if \"news/%%postname%%/\" is set in the Custom Structure of the <a href=\"%1$s\" target=\"_blank\">Permalink Settings</a>, the URL for the custom post type \"event\" will also include \"news\", resulting in a URL like https://xxxx.xxx/news/event/%%postname%%/."
+msgstr "例えば <a href=\"%1$s\" target=\"_blank\">パーマリンクの設定</a> の カスタム構造 で \"news/%%postname%%/\" とした場合に、カスタム投稿タイプ event においても url が https://xxxx.xxx/news/event/%%postname%%/ というように \"news\" が付いてしまいます。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:270
+msgid "custom-fields"
+msgstr "カスタムフィールド"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:426
+msgid "Disable the permalink settings specified in Custom Structure.（ Set with_front to false ）"
+msgstr "「カスタム構造」で指定したパーマリンク設定を無効にする（ with_front を false にする ）"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:420
+msgid "Rewrite permalink (optional)"
+msgstr "パーマリンクの書き換え (任意)"
+
+#: veu-packages.php:612
+msgid "Add aria-hidden=\"true\" to Font Awesome icons to hide them from screen readers, improving accessibility"
+msgstr "Font Awesome のアイコンタブに aria-hidden=\"true\" を自動的に追加し、スクリーンリーダーが読み上げないようにします。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:486
+msgid "* Please enter a string consisting of half-width lowercase alphanumeric characters, half-width hyphens, and half-width underscores."
+msgstr "* 半角の小文字英数字、半角のハイフン、および半角のアンダースコアで構成される文字列を入力してください。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:257
+msgid "Please enter a string of up to 20 characters consisting of half-width lowercase alphanumeric characters, half-width hyphens, and half-width underscores."
+msgstr "半角の小文字英数字、半角のハイフン、および半角のアンダースコアから成る20文字までの文字列を入力してください。"
+
+#: inc/other-widget/widget-profile.php:135
+msgid "X ( Twitter ) URL:"
+msgstr "X ( Twitter ) URL:"
+
+#: inc/footer-copyright-change.php:11
+msgid "<p>Powered by <a href=\"https://wordpress.org/\">WordPress</a> with <a href=\"https://wordpress.org/themes/lightning/\" target=\"_blank\" title=\"Free WordPress Theme Lightning\">Lightning Theme</a> &amp; <a href=\"https://wordpress.org/plugins/vk-all-in-one-expansion-unit/\" target=\"_blank\">VK All in One Expansion Unit</a></p>"
+msgstr "<p>Powered by <a href=\"https://wordpress.org/\">WordPress</a> with <a href=\"https://wordpress.org/themes/lightning/\" target=\"_blank\" title=\"Free WordPress Theme Lightning\">Lightning Theme</a> &amp; <a href=\"https://wordpress.org/plugins/vk-all-in-one-expansion-unit/\" target=\"_blank\">VK All in One Expansion Unit</a></p>"
+
+#: veu-packages.php:111
+msgid "Structured data - WebSite"
+msgstr "構造化データ - WebSite"
+
+#: veu-packages.php:112
+msgid "Output the Structured data of the WebSite to the html header."
+msgstr "WebSiteの構造化データを html のヘッダーに出力します。"
+
+#: inc/block-editor-panels/enqueue.php:452
+#: inc/promotion-alert/package/class-veu-promotion-alert-metabox.php:46
+msgid "Display"
+msgstr "表示"
+
+#: inc/block-editor-panels/enqueue.php:453
+#: inc/promotion-alert/package/class-veu-promotion-alert-metabox.php:47
+msgid "Hide"
+msgstr "非表示"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:311
+msgid "Display Post Types"
+msgstr "表示する投稿タイプ"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:295
+msgid "This article is posted with products provided by ***."
+msgstr "この記事は***から商品の提供を受けて投稿しています"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:332
+msgid "Ex) lightning_entry_body_prepend"
+msgstr "例) lightning_entry_body_prepend"
+
+#: inc/block-editor-panels/enqueue.php:451
+#: inc/promotion-alert/package/class-veu-promotion-alert-metabox.php:45
+msgid "Apply common settings"
+msgstr "共通設定を適用"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:293
+msgid "This article contains affiliate advertisements."
+msgstr "この記事はアフィリエイト広告を利用しています。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:294
+msgid "This article contains promotions."
+msgstr "この記事はプロモーションが含まれています。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:282
+msgid "By inputting here, you can automatically insert it at the beginning of the article."
+msgstr "ここに入力すると記事の最初に一括で挿入する事ができます。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:305
+msgid "You can insert HTML tags here. This is designed to be used by pasting content created in the Block Editor."
+msgstr "HTMLタグを使用する事ができます。ブロックエディタで作成したものをコピーして貼り付けて利用する事を想定しています。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:332
+msgid "By default, it is output at the top of the content."
+msgstr "標準では記事本文の最初に表示されます。"
+
+#: veu-packages.php:363
+msgid "Using this feature, you can automatically insert the content set in ExUnit > Main Settings into the post."
+msgstr "この機能を使用すると、ExUnit > メイン設定で設定した内容を投稿に自動的に挿入することができます。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:323
+msgid "Settings for individual articles take precedence over settings here."
+msgstr "個別の記事から表示・非表示を設定すると、こちらの設定より優先されます。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:304
+msgid "If there is any input in \"Custom Disclosure Content\", \"Disclosure Text\" will not be displayed and will be overwritten by the content entered in \"Custom Disclosure Content\"."
+msgstr "\"カスタム広告開示コンテント\"に何か入力がある場合、\"広告開示テキスト\"は表示されず、\"カスタム広告開示コンテント\"に入力された内容で上書きされます。"
+
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:280
+msgid "If the article contains advertisements, it's necessary to provide a clear disclosure for general consumers to recognize."
+msgstr "記事に広告が含まれる場合、一般消費者が認識できるような明確な開示が必要です。"
+
+#: veu-packages.php:363
+msgid "If the article contains advertisements, it's essential to have a disclosure that general consumers can recognize."
+msgstr "記事に広告が含まれる場合、一般消費者が認識できるような開示をすることが重要です。"
+
+#: veu-packages.php:183
+msgid "Print X card tags to html head."
+msgstr "X カードタグを html head 内に出力します。"
+
+#: inc/sns/sns_admin.php:167
+msgid "X"
+msgstr "X"
+
+#: inc/sns/sns_admin.php:60
+msgid "X ID"
+msgstr "X ID"
+
+#: inc/sns/sns_admin.php:73
+msgid "X Card tags"
+msgstr "X カードタグ"
+
+#: inc/sns/sns_admin.php:75
+msgid "Print the X Card tags"
+msgstr "X カードタグの出力"
+
+#: veu-packages.php:583
+msgid "You can exclude pages specified from the edit screen from the fixed page list (wp_list_pages)."
+msgstr "編集画面から指定したページを固定ページリスト(wp_list_pages)から除外することができます。"
+
+#: inc/block-editor-panels/enqueue.php:448
+#: inc/page-exclude-from-list-pages/class-page-exclude-from-list-pages.php:33
+msgid "Exclude from displaying Page List (wp_list_pages)"
+msgstr "ページリスト (wp_list_pages)の表示から除外"
+
+#: inc/block-editor-panels/enqueue.php:436
+#: inc/page-exclude-from-list-pages/class-page-exclude-from-list-pages.php:32
+msgid "Exclusion settings from the page list"
+msgstr "ページリストからの除外設定"
+
+#: veu-packages.php:582
+msgid "Exclude Page from Page List"
+msgstr "ページリストから指定ページを除外"
+
+#: inc/call-to-action/package/block/block.json
+msgctxt "block title"
+msgid "CTA"
+msgstr "CTA"
+
+#: inc/call-to-action/package/block/block.json
+msgctxt "block description"
+msgid "Display CTA Content"
+msgstr "CTAコンテンツを表示"
+
+#: inc/sns/block/block.json
+msgctxt "block title"
+msgid "Share button"
+msgstr "シェアボタン"
+
+#: inc/sns/block/block.json
+msgctxt "block description"
+msgid "Display SNS Share Button"
+msgstr "SNSのシェアボタンを表示します"
+
+#: inc/sitemap-page/block/block.json
+msgctxt "block description"
+msgid "Display HTML Sitemap"
+msgstr "HTMLサイトマップを表示します"
+
+#: inc/sitemap-page/block/block.json
+msgctxt "block title"
+msgid "HTML Sitemap"
+msgstr "HTMLサイトマップ"
+
+#: inc/contact-section/block/block.json
+msgctxt "block title"
+msgid "Contact Section"
+msgstr "お問い合わせセクション"
+
+#: inc/contact-section/block/block.json
+msgctxt "block description"
+msgid "Display Contact Section"
+msgstr "お問い合わせセクションを表示します"
+
+#: inc/page-list-ancestor/block/block.json
+msgctxt "block title"
+msgid "Page List Ancestor"
+msgstr "先祖階層からのページリスト"
+
+#: inc/page-list-ancestor/block/block.json
+msgctxt "block description"
+msgid "Display Ansestor Pages"
+msgstr "先祖階層のページを表示します。先祖階層からのページリストを表示します"
+
+#: inc/child-page-index/block/block.json
+msgctxt "block title"
+msgid "Child Page Index"
+msgstr "子ページ一覧"
+
+#: inc/child-page-index/block/block.json
+msgctxt "block description"
+msgid "Page List of Child Page"
+msgstr "固定ページの子ページリスト"
+
+#: inc/call-to-action/package/block/index.php:199
+msgid "Specified CTA does not exist."
+msgstr "指定された CTA は存在しません。"
+
+#: inc/sns/sns_admin.php:87
+msgid "Automatic insertion"
+msgstr "自動挿入"
+
+#: inc/sns/sns_admin.php:88
+msgid "Automatically insert social bookmarks (share buttons and tweet buttons) into the body content field or specified action hooks."
+msgstr "ソーシャルブックマーク（シェアボタンやtweetボタン）を本文コンテンツ欄または指定したアクションフックに自動挿入します。"
+
+#: inc/wp-title/package/wp-title.php:165
+msgid "Page / Posts"
+msgstr "固定ページ / 投稿"
+
+#: inc/wp-title/package/wp-title.php:137
+msgid "Homepage"
+msgstr "トップページ"
+
+#: inc/wp-title/package/wp-title.php:18 inc/wp-title/package/wp-title.php:126
+msgid "&lt;title&gt; tag setting"
+msgstr "&lt;title&gt; タグ設定"
+
+#: inc/wp-title/package/wp-title.php:168
+msgid "Title tags for pages and post can be specified from the VK all in One Expansion Unit Metabox under the content edit area of each edit screen."
+msgstr "固定ページや投稿ページのタイトルタグは、各記事の編集画面の本文編集エリア下の VK all in One Expansion Unit のメタボックスから指定する事ができます。"
+
+#: inc/wp-title/package/wp-title.php:156
+msgid "Edit screen of the page specified as the front page"
+msgstr "トップページに指定した固定ページの編集画面"
+
+#: inc/wp-title/package/wp-title.php:157
+msgid "If you specify the content of the title tag in %s, that will take precedence."
+msgstr "%sでタイトルタグの内容を指定している場合はそちらが優先されます。"
+
+#: inc/google_analytics/ga_admin.php:21
+msgid "GA4"
+msgstr "GA4"
+
+#: inc/google_analytics/ga_admin.php:24
+msgid "You can check the measurement ID by selecting the stream name you want to measure from \"Management\" -> \"Data stream\" of the gear icon at the bottom left of the Google Analytics screen."
+msgstr "測定IDは、Googleアナリティクス画面左下の歯車アイコンの「管理」→「データストリーム」→ 測定したいストリーム名を選択することで確認できます。"
+
+#: inc/google_analytics/ga_admin.php:24
+msgid "Stream ID and measurement ID are different."
+msgstr "ストリームIDと測定IDは異なります。"
+
+#: inc/google_analytics/ga_admin.php:26
+msgid "Universal Analytics"
+msgstr "ユニバーサルアナリティクス"
+
+#: veu-packages.php:122
+msgid "Structured data - Article"
+msgstr "構造化データ - 記事"
+
+#: veu-packages.php:133
+msgid "Structured data - Breadcrumb"
+msgstr "構造化データ - パンくずリスト"
+
+#: veu-packages.php:123
+msgid "Output the Structured data of the Article to the html header."
+msgstr "記事の構造化データを html のヘッダーに出力します。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:51
+msgid "Select Person if the author is an individual and Organization if the author is an organization."
+msgstr "著者が個人のときは Person を、著者が組織のときは Organization を選択してください。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:61
+msgid "If not entered, the display name on the blog will be used."
+msgstr "未入力の場合、ブログ上の表示名が使用されます。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:71
+msgid "Enter the URL of this user's profile page."
+msgstr "このユーザーのプロフィールページのURLを入力してください。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:72
+msgid "If not entered"
+msgstr "未入力の場合"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:73
+msgid "If @type is individual"
+msgstr "@type が 個人の場合"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:74
+msgid "The URL of the contributor archive page on this site will be used."
+msgstr "このサイトの投稿者アーカイブページのURLが使用されます。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:75
+msgid "If @type is organization"
+msgstr "@type が 組織の場合"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:76
+msgid "The URL of the top page of this homepage is applied."
+msgstr "このホームページのトップページのURLが適用されます。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:77
+msgid "* The URL of the site specified in the contact information of the user profile is not reflected in the url."
+msgstr "※ ユーザープロフィールの連絡先情報に指定したサイトのURLは、url には反映されません"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:87
+msgid "Specify the profile URL of SNS, Wikipedia, etc."
+msgstr "SNSやWikipediaなどのプロフィールURLを指定します。"
+
+#: inc/article-structure-data/class-vk-article-structure-data.php:39
+msgid "Author information structured data"
+msgstr "投稿者情報の構造化データ"
+
+#: inc/call-to-action/package/block/index.php:146
+msgid "Please Select"
+msgstr "選択してください"
+
+#: inc/sns/sns_admin.php:254
+msgid "Ex) lightning_comment_before"
+msgstr "Ex) lightning_comment_before"
+
+#: inc/sns/sns_admin.php:253
+msgid "If you want to multiple display that, input action hook name separated by line breaks."
+msgstr "複数箇所に表示したい場合は、表示したい場所のアクションフック名を改行で区切って入力してください。"
+
+#: inc/sns/sns_admin.php:252
+msgid "If you want to change the location of share buttons, please enter the action hook name."
+msgstr "シェアボタンの位置を変更したい場合は、アクションフック名を入力してください。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:394
+#: inc/post-type-manager/package/class.post-type-manager.php:525
+msgid "Does not correspond to the block editor"
+msgstr "ブロックエディタには対応していません"
+
+#: inc/google_analytics/ga_admin.php:31
+msgid "Disable tracking of logged in user"
+msgstr "ログインしているユーザーの追跡を無効化"
+
+#: veu-packages.php:134
+msgid "However not required if you are viewing a breadcrumb with schema data on the page."
+msgstr "ただし、ページにパンくずリストを表示している場合は必要ありません。"
+
+#: veu-packages.php:134
+msgid "It is important to accurately convey the hierarchy of the site to search engines such as Google."
+msgstr "サイトの階層をGoogleなど検索エンジンに正確に伝えることが重要です。"
+
+#: veu-packages.php:134
+msgid "Output the Structured data of the Breadcrumb to the html header."
+msgstr "パンくずリストの構造化データをhtmlヘッダーに出力します。"
+
+#: inc/block-editor-panels/enqueue.php:463
+#: inc/wp-title/package/class-veu-title-form-helper.php:42
+msgid "If there is any input here, the input will be reflected in the title tag."
+msgstr "ここに入力がある場合、入力内容がタイトルタグに反映されます。"
+
+#: inc/block-editor-panels/enqueue.php:444
+#: inc/wp-title/package/class-veu-metabox-head-title.php:23
+#: inc/wp-title/package/class-veu-title-form-helper.php:80
+msgid "Head Title"
+msgstr "head タグ内の title タグのテキスト"
+
+#: inc/block-editor-panels/enqueue.php:445
+#: inc/wp-title/package/class-veu-title-form-helper.php:46
+msgid "Add Separator and Site Title"
+msgstr "セパレーターとサイトタイトルを追加する"
+
+#: inc/block-editor-panels/enqueue.php:464
+#: inc/wp-title/package/class-veu-title-form-helper.php:43
+msgid "Please note that the notation on the page will not be rewritten."
+msgstr "ページ上のタイトルの表記は書き換えられません。"
+
+#: inc/sns/sns_admin.php:198 inc/sns/sns_customizer.php:670
+msgid "Copy"
+msgstr "Copy"
+
+#: inc/smooth-scroll/smooth-scroll.php:73
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#: inc/smooth-scroll/smooth-scroll.php:69
+msgid "Smooth scroll Type"
+msgstr "スムーススクロールタイプ"
+
+#: inc/call-to-action/package/view-adminsetting.php:67
+msgid "Ex) lightning_site_footer_before"
+msgstr "例) lightning_site_footer_before"
+
+#: inc/call-to-action/package/view-adminsetting.php:66
+#: inc/promotion-alert/package/class-veu-promotion-alert.php:332
+msgid "If you want to change the location of any action hook, enter the action hook name."
+msgstr "任意のアクションフックの場所に変更したい場合はアクションフック名を入力してください。"
+
+#: inc/call-to-action/package/view-adminsetting.php:65
+#: inc/sns/sns_admin.php:251
+msgid "By default, it is output at the bottom of the content."
+msgstr "標準では記事本文欄の下部に表示されます。"
+
+#: inc/call-to-action/package/view-adminsetting.php:62
+#: inc/sns/sns_admin.php:248
+msgid "Output action hook (optional)"
+msgstr "表示場所（オプション）"
+
+#: inc/vk-google-tag-manager/admin-page.php:18
+msgid "Google tag manager ID"
+msgstr "Google タグマネージャーID"
+
+#: veu-packages.php:171
+msgid "Setting of Google Tag Manager"
+msgstr "Google タグマネージャーの設定"
+
+#: inc/vk-google-tag-manager/admin-page.php:14
+#: inc/vk-google-tag-manager/admin.php:9
+msgid "Google Tag Manager Setting"
+msgstr "Google タグマネージャー設定"
+
+#: inc/vk-google-tag-manager/admin-page.php:20
+#: inc/vk-google-tag-manager/package/class-vk-google-tag-manager.php:101
+#: inc/vk-google-tag-manager/package/class-vk-google-tag-manager.php:114
+msgid "Please enter the Google Tag Manager ID to use on this site."
+msgstr "このサイトで使用するGoogleタグマネージャーのIDを入力してください。"
+
+#: inc/vk-google-tag-manager/package/class-vk-google-tag-manager.php:97
+#: inc/vk-google-tag-manager/package/class-vk-google-tag-manager.php:110
+msgid "Google tag manager ID :"
+msgstr "Google タグマネージャーID"
+
+#: inc/vk-google-tag-manager/package/class-vk-google-tag-manager.php:74
+#: veu-packages.php:170
+msgid "Google Tag Manager"
+msgstr "Google タグマネージャー"
+
+#: inc/default-thumbnail/default-thumbnail-admin.php:45
+msgid "Delete image"
+msgstr "画像を削除"
+
+#: inc/other-widget/widget-archives.php:193
+#: inc/other-widget/widget-taxonomies.php:154
+msgid "Drop down"
+msgstr "ドロップダウン"
+
+#: inc/noindex/noindex.php:231
+msgid "Custom taxonomy archive"
+msgstr "カスタム分類アーカイブ"
+
+#: inc/noindex/noindex.php:227
+msgid "Tag archive"
+msgstr "タグアーカイブ"
+
+#: inc/noindex/noindex.php:223
+msgid "Category archive"
+msgstr "カテゴリーアーカイブ"
+
+#: inc/noindex/noindex.php:214 inc/noindex/noindex.php:251
+msgid "Post type archive"
+msgstr "投稿タイプアーカイブ"
+
+#: inc/noindex/noindex.php:210
+msgid "Author archive"
+msgstr "投稿者アーカイブ"
+
+#: inc/noindex/noindex.php:202
+msgid "Date ( Yearly / Monthly / Daily /time ) archive"
+msgstr "日付別（年別/月別/日別/時間別）アーカイブページ"
+
+#: inc/noindex/noindex.php:114
+msgid "Add noindex page"
+msgstr "noindexの追加"
+
+#: inc/noindex/noindex.php:111
+msgid "Noindex"
+msgstr "Noindex"
+
+#: inc/noindex/noindex.php:97
+msgid "Noindex "
+msgstr "Noindex"
+
+#: inc/add_archive_loop_before_widget_area.php:27
+msgid "Post type archive before loop (%s)"
+msgstr "投稿タイプアーカイブのループ前 （%s）"
+
+#: veu-packages.php:481
+msgid "Add widget area before loop at published post type archive page"
+msgstr "投稿タイプアーカイブページの投稿ループの前にウィジェットエリアを追加します。"
+
+#: veu-packages.php:480
+msgid "Before loop widget area"
+msgstr "投稿ループ前ウィジェットエリア"
+
+#: veu-packages.php:94
+msgid "If you want add to the other page such as archive page that, you can set to ExUnit Main Setting Page."
+msgstr "アーカイブページなどにも noindex を追加したい場合は ExUnit メイン設定画面から設定できます。"
+
+#: inc/other-widget/widget-archives.php:178
+msgid "Archive type"
+msgstr "アーカイブタイプ"
+
+#: inc/other-widget/widget-archives.php:189
+#: inc/other-widget/widget-taxonomies.php:151
+msgid "Display design"
+msgstr "表示形式"
+
+#: inc/other-widget/widget-archives.php:192
+#: inc/other-widget/widget-taxonomies.php:153
+msgid "Lists"
+msgstr "リスト"
+
+#: inc/add_plugin_link_to_adminbar.php:20
+msgid "Plugin"
+msgstr "プラグイン"
+
+#: veu-packages.php:221
+msgid "Add Plugin setting page link to admin bar."
+msgstr "プラグイン設定画面へのリンクを管理バーに追加します。"
+
+#: veu-packages.php:220
+msgid "Add Plugin link to admin bar"
+msgstr "管理バーにプラグインリンク追加"
+
+#: veu-packages.php:662
+msgid "CSS Optimize"
+msgstr "CSS最適化"
+
+#: veu-packages.php:663
+msgid "Optimize the CSS to speeding display."
+msgstr "CSSを最適化して表示速度を改善します。"
+
+#: inc/sns/sns.php:152 inc/wp-title/package/wp-title.php:100
+msgid "Search Results"
+msgstr "検索結果"
+
+#: inc/contact-section/contact-section.php:195
+#: inc/contact-section/customizer.php:201
+msgid "Open in New Tab"
+msgstr "別タブで開く"
+
+#: inc/contact-section/contact-section.php:192
+msgid "Contact button link target setting"
+msgstr "お問い合わせボタンのリンクターゲット設定"
+
+#: inc/common-block.php:39
+msgid "VK Blocks in ExUnit will be deleted soon."
+msgstr "ExUnit内の VK Blocks は間もなく廃止されます。"
+
+#: inc/common-block.php:46
+msgid "Please install VK Blocks Plugin."
+msgstr "プラグイン版の VK Blocks をインストールしてください。"
+
+#: inc/common-block.php:47
+msgid "Install VK Blocks"
+msgstr "VK Blocks をインストール"
+
+#: inc/common-block.php:52
+msgid "Deactive VK Blocks at ExUnit"
+msgstr "ExUnit の VK Blocks を無効化"
+
+#: inc/common-block.php:54
+msgid "* Normally if VK Blocks plugin activate that VK Blocks in ExUnit is deactivated automatically."
+msgstr "* 通常 プラグイン版の VK Blocks を有効化すると、ExUnit内 の VK Blocks は自動的に無効化されます。"
+
+#: inc/pagetop-btn/pagetop-btn.php:279 inc/pagetop-btn/pagetop-btn.php:636
+msgid "Do not display on touch screen devices"
+msgstr "タッチデバイスの端末では表示しない"
+
+#: veu-packages.php:522
+msgid "Stop the XML Sitemap feature added from WordPress 5.5."
+msgstr "WordPress 5.5 から追加された XML Sitemap 機能を停止します。"
+
+#: veu-packages.php:522
+msgid "If you already creating XML Sitemap by another Plugin that you can stop  native WordPress Sitemap function by this function."
+msgstr "既に別のプラグインによってXMLサイトマップを作成している場合は、この関数によってネイティブのWordPressサイトマップ機能を停止できます。"
+
+#: veu-packages.php:510
+msgid "Disable Emojis"
+msgstr "絵文字の無効化"
+
+#: veu-packages.php:511
+msgid "You can disable emojis."
+msgstr "絵文字機能を無効化する事ができます。"
+
+#: veu-packages.php:511
+msgid "If you do not using Emojis that I recommend to enable this function."
+msgstr "絵文字を使わない場合はこの機能を有効化する事をおすすめします。"
+
+#: veu-packages.php:511
+msgid "If disable emoji that you can stop print emoji codes on html head and it bring to small effect of speeding up."
+msgstr "絵文字を無効にすると、HTMLヘッドでの絵文字コードの出力を停止することができ、少しだけスピードアップに繋がります。"
+
+#: veu-packages.php:94
+msgid "Outputs the noindex tag to the html head of the specified page."
+msgstr "指定したページの html head に noindex タグを出力します。"
+
+#: veu-packages.php:94
+msgid "If you want to add the noindex tag to specific page that, move to that post edit screen and set from VK All in One Expansion Unit metabox in lower part of content editing field."
+msgstr "特定のページにnoindexタグを追加する場合は、その投稿編集画面に移動し、コンテンツ編集フィールドの下部にあるVK All in One Expansion Unitメタボックスから設定します。"
+
+#: veu-packages.php:381
+msgid "Related posts are displayed based on tags, so please set tags for posts."
+msgstr "関連記事はタグを基準に表示しますので、投稿にタグを設定してください。"
+
+#: inc/contact-section/contact-section.php:711
+#: inc/contact-section/block/build/block.js:1
+#: inc/contact-section/block/src/edit.js:102
+msgid "Set telephone and mail form vertically"
+msgstr "電話番号とメールの形式を縦並びにします"
+
+#: inc/contact-section/contact-section.php:707
+msgid "Display Setting"
+msgstr "表示設定"
+
+#: veu-packages.php:305
+msgid "It displays a HTML Site Map."
+msgstr "HTMLサイトマップを表示します。"
+
+#: veu-packages.php:286
+msgid "It displays a contact information."
+msgstr "お問い合わせ情報を表示します。"
+
+#: veu-packages.php:262
+msgid "It displays a list of the child page."
+msgstr "子ページ一覧を表示します。"
+
+#: veu-packages.php:253
+msgid "You can insert by metabox of bottom of content edit area at post edit screen, or from by the block or widget and so on."
+msgstr "記事本文編集画面下部のメタボックスやブロック、ウィジェットなどから挿入する事ができます。"
+
+#: veu-packages.php:521
+msgid "Disable XML Sitemap"
+msgstr "XMLサイトマップ無効化"
+
+#: veu-packages.php:274
+msgid "It displays a page list from ancestor."
+msgstr "先祖階層からのページ一覧を表示します。"
+
+#: inc/sns/sns_admin.php:230
+msgid "Disable"
+msgstr "無効化"
+
+#: inc/sns/sns_admin.php:242
+msgid "POST"
+msgstr "POST"
+
+#: inc/sns/sns_admin.php:236
+msgid "GET (Default)"
+msgstr "GET (Default)"
+
+#: inc/sns/sns_admin.php:223
+msgid "Entry Count"
+msgstr "投稿数"
+
+#: inc/sns/sns_admin.php:243
+msgid "* manage entry count Api. change to 'POST' if fail entry count. (POST mode is can't use cache)"
+msgstr "* シェアカウントAPIの管理。POSTに指定するとキャッシュは利用できません。"
+
+#: inc/other-widget/widget-profile.php:181
+msgid "No background frame"
+msgstr "背景枠無し"
+
+#: inc/sns/sns_admin.php:144
+msgid "Select"
+msgstr "選択"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:449
+msgid "Use Classic layout"
+msgstr "従来のレイアウトを使用する"
+
+#: inc/block-editor-panels/enqueue.php:472
+#: inc/call-to-action/package/class-vk-call-to-action.php:456
+msgid "Use following data (Do not use content data)"
+msgstr "以下の情報を利用する（本文欄の入力内容を使用しない）"
+
+#: veu-packages.php:403
+msgid "You can set Default Thumbnail."
+msgstr "デフォルト画像を設定する事ができます。"
+
+#: inc/default-thumbnail/customize.php:27
+msgid "Defualt Thumbnail Settings"
+msgstr "デフォルトサムネイル設定"
+
+#: inc/default-thumbnail/default-thumbnail-admin.php:12
+#: inc/default-thumbnail/default-thumbnail.php:128 veu-packages.php:402
+msgid "Default Thumbnail"
+msgstr "デフォルトサムネイル画像"
+
+#: inc/default-thumbnail/default-thumbnail-admin.php:17
+msgid "Default Thumbnail Image"
+msgstr "デフォルトサムネイル画像"
+
+#: inc/default-thumbnail/customize.php:48
+msgid "Default List Image"
+msgstr "デフォルトリスト画像"
+
+#: inc/sns/sns_admin.php:39
+msgid "facebook Access Token"
+msgstr "Facebook アクセストークン"
+
+#: inc/sns/sns_admin.php:41
+msgid "Access Tokens"
+msgstr "アクセストークン"
+
+#: inc/sns/sns_admin.php:42
+msgid "If you need show share counts in SNS buttons. You need get Access Token in facebook developers."
+msgstr "シェアボタンの数を表示したい場合はFacebookのアクセストークンを取得する必要があります。"
+
+#: inc/sns/sns_admin.php:41
+msgid "en_US"
+msgstr "en_US"
+
+#: inc/contact-section/block/index.php:93
+msgid "No Contact Page Setting."
+msgstr "お問い合わせページ設定がありません。"
+
+#: veu-package-manager.php:140
+msgid "ExUnit Blocks"
+msgstr "ExUnit Blocks"
+
+#: inc/child-page-index/block/index.php:83
+#: inc/page-list-ancestor/block/index.php:79
+msgid "No Child Pages."
+msgstr "子ページがありません。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:520
+msgid "Corresponds to the block editor"
+msgstr "ブロックエディタ対応"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:384
+msgid "Corresponds to the block editor (optional)"
+msgstr "ブロックエディタ対応（任意）"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:392
+#: inc/post-type-manager/package/class.post-type-manager.php:522
+msgid "Corresponds to the block editor ( Export to REST API / optional )"
+msgstr "ブロックエディタ対応（REST APIに出力 / 任意）"
+
+#: veu-packages.php:540
+msgid "Contactform7 Asset Optimize"
+msgstr "Contact Form 7 アセットファイル最適化"
+
+#: veu-packages.php:541
+msgid "unqueue Contact Form 7 assets at page of unuse form."
+msgstr "Contact Form 7 が利用されていないページで関連ファイルの読み込みを解除します。"
+
+#: veu-packages.php:541
+msgid "Do not activate if you using css/js optimize plugin like \"Autoptimize\"."
+msgstr "Autoptimize などcssやJavaScript最適化プラグインを利用している場合は競合して正常に動作しない事があります。"
+
+#: inc/other-widget/widget-new-posts.php:443
+msgid "Button option"
+msgstr "ボタンオプション"
+
+#: inc/other-widget/template/admin_setting.php:10
+msgid "Widget Enablation"
+msgstr "ウィジェット有効化設定"
+
+#: veu-packages.php:466
+msgid "Widget Setting"
+msgstr "ウィジェット設定"
+
+#: inc/other-widget/widget-side-child-page-list.php:26
+msgid "Displays list of child page for the current page on such as sidebar of page."
+msgstr "子ページ一覧をサイドバーに追加します"
+
+#: veu-packages.php:461
+msgid "Enable Setting"
+msgstr "有効化設定"
+
+#: inc/other-widget/widget-pr-blocks.php:102
+msgid "If you want to change the number of columns, please change from Appearance -> Widgets screen."
+msgstr "カラム数を変更したい場合は「外観 > ウィジェット」画面より設定してください。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:396
+msgid "If you want to use the block editor that, you have to use the REST API."
+msgstr "ブロックエディターを使用する場合は、REST APIを使用する必要があります。"
+
+#: inc/sitemap-page/sitemap-page-admin-main-setting.php:65
+msgid "Exclude post type from the sitemap"
+msgstr "サイトマップから除外する投稿タイプ"
+
+#: inc/sitemap-page/sitemap-page-admin-main-setting.php:95
+msgid "If you want to do not display specific page that, you can set on that page edit screen."
+msgstr "特定の固定ページをサイトマップに表示したくない場合は、該当の固定ページの編集画面から除外設定をしてください。"
+
+#: admin/admin-active-setting-page.php:11
+msgid "Enable setting"
+msgstr "有効化設定"
+
+#: admin/admin-active-setting-page.php:26
+#: admin/admin-active-setting-page.php:117
+#: inc/other-widget/template/admin_setting.php:16
+msgid "Function"
+msgstr "有効化"
+
+#: admin/admin-active-setting-page.php:26
+#: admin/admin-active-setting-page.php:117
+#: inc/other-widget/template/admin_setting.php:16
+msgid "Description"
+msgstr "説明"
+
+#: veu-packages.php:391
+msgid "Automatic Eye Catch insert"
+msgstr "アイキャッチ画像自動挿入"
+
+#: admin/admin-active-setting-page.php:128
+msgid "Extension Setting"
+msgstr "拡張設定"
+
+#: admin/admin-active-setting-page.php:133
+msgid "Extention contents"
+msgstr "拡張コンテンツ"
+
+#: admin/admin-active-setting-page.php:139
+msgid "set extension contents to loop_end hook"
+msgstr "ループ終了時にコンテンツを追加する"
+
+#: admin/admin-active-setting-page.php:145
+msgid "Post edit page metabox settings"
+msgstr "投稿編集画面metabox設定"
+
+#: admin/admin-active-setting-page.php:147
+msgid "Do not combine ExUnit's meta box"
+msgstr "ExUnitのmetaboxを統合しない"
+
+#: admin/admin-active-setting-page.php:150
+msgid "Plugin setting options"
+msgstr "プラグイン設定オプション"
+
+#: admin/admin-active-setting-page.php:152
+msgid "Delete myOptions when deactivate me."
+msgstr "プラグインを無効化する際にDBに保存したオプション項目を削除します。"
+
+#: admin/admin-main-setting-page.php:23 admin/admin-main-setting-page.php:24
+msgid "Main setting"
+msgstr "メイン設定"
+
+#: admin/admin-main-setting-page.php:97
+msgid "Activated Packages is noting. please activate some package."
+msgstr "有効化されているパッケージがありません。何かの機能を有効化してください。"
+
+#: admin/admin-post-metabox.php:80
+msgid "Open all"
+msgstr "すべて開く"
+
+#: admin/admin.php:86 admin/admin.php:88 admin/admin_bar.php:35
+#: inc/common-block.php:53
+msgid "Active Setting"
+msgstr "有効化設定"
+
+#: admin/admin_bar.php:45
+msgid "Main Setting"
+msgstr "メイン設定"
+
+#: admin/class-veu-metabox-insert-items.php:16
+#: inc/block-editor-panels/enqueue.php:428
+msgid "Setting of insert items"
+msgstr "挿入アイテムの設定"
+
+#: admin/class-veu-metabox.php:162 inc/block-editor-panels/enqueue.php:443
+#: inc/sitemap-page/class-veu-metabox-sitemap.php:40
+msgid "Hide this page to HTML Sitemap."
+msgstr "このページをHTMLサイトマップに表示しない。"
+
+#: admin/customizer.php:46
+msgid "Settings"
+msgstr "設定"
+
+#: admin/disable-guide.php:20
+msgid "Edit Guide"
+msgstr "編集ガイド"
+
+#: inc/auto-eyecatch/class-veu-metabox-eyecatch.php:14
+#: inc/block-editor-panels/enqueue.php:434
+msgid "Automatic EyeCatch"
+msgstr "アイキャッチ自動挿入"
+
+#: inc/auto-eyecatch/class-veu-metabox-eyecatch.php:36
+#: inc/block-editor-panels/enqueue.php:446
+msgid "Do not set eyecatch image automatic."
+msgstr "アイキャッチ画像を自動挿入しない"
+
+#: inc/block-editor-panels/enqueue.php:435
+#: inc/call-to-action/package/class-veu-metabox-cta.php:18
+msgid "Call to Action setting"
+msgstr "CTA設定"
+
+#: inc/block-editor-panels/enqueue.php:396
+#: inc/call-to-action/package/class-veu-metabox-cta.php:50
+#: inc/call-to-action/package/class-vk-call-to-action.php:880
+msgid "Disable display"
+msgstr "表示しない"
+
+#: inc/block-editor-panels/enqueue.php:392
+#: inc/call-to-action/package/class-veu-metabox-cta.php:57
+msgid "Follow common setting"
+msgstr "共通設定を使用"
+
+#: inc/block-editor-panels/enqueue.php:467
+#: inc/call-to-action/package/class-veu-metabox-cta.php:68
+msgid "CTA common setting"
+msgstr "CTA共通設定"
+
+#: inc/block-editor-panels/enqueue.php:468
+#: inc/call-to-action/package/class-veu-metabox-cta.php:69
+#: inc/call-to-action/package/view-adminsetting.php:30
+#: inc/call-to-action/package/widget-call-to-action.php:100
+msgid "Show CTA index page"
+msgstr "CTAの一覧を表示"
+
+#: inc/call-to-action/package/block/index.php:327
+#: inc/call-to-action/package/class-vk-call-to-action.php:142
+#: inc/call-to-action/package/class-vk-call-to-action.php:594
+msgid "Edit CTA"
+msgstr "CTAの編集"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:143
+msgid "Add new CTA"
+msgstr "CTAの新規作成"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:144
+msgid "New CTA"
+msgstr "CTA 新規作成"
+
+#: inc/block-editor-panels/enqueue.php:471
+#: inc/call-to-action/package/class-vk-call-to-action.php:175
+msgid "CTA Contents"
+msgstr "CTA Contents"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:441
+msgid "You can create it with a free layout in the content field using, such as Outer block and PR Content block in VK Blocks."
+msgstr "VK Blocks の アウターブロックやPR Content ブロックを使って本文欄に自由なレイアウトで作成する事もできます。"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:442
+msgid "If the contents field is entered, the contents of the body will be displayed with priority, so the following contents will be ignored."
+msgstr "本文欄が入力されている場合は本文の内容が優先して表示されるので以下の内容は無視されます。"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:443
+msgid "The entered contents are displayed directly. You can not use Dynamic blocks, reuse blocks, etc."
+msgstr "入力された内容は直接表示されます。 動的ブロックや再利用ブロックなどは使用できません。"
+
+#: inc/block-editor-panels/enqueue.php:473
+#: inc/call-to-action/package/class-vk-call-to-action.php:461
+msgid "CTA image"
+msgstr "CTA画像"
+
+#: inc/block-editor-panels/enqueue.php:474
+#: inc/call-to-action/package/class-vk-call-to-action.php:467
+msgid "Add image"
+msgstr "画像を追加"
+
+#: inc/block-editor-panels/enqueue.php:475
+#: inc/call-to-action/package/class-vk-call-to-action.php:468
+#: inc/pagetop-btn/pagetop-btn.php:363
+msgid "Change image"
+msgstr "画像を変更"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:474
+msgid "CTA image position"
+msgstr "CTA画像の位置"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:477
+msgid "right"
+msgstr "右寄せ"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:478
+msgid "center"
+msgstr "中央"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:479
+msgid "left"
+msgstr "左寄せ"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:487
+msgid "Button icon"
+msgstr "ボタンアイコン"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:492
+#: inc/other-widget/widget-button.php:162
+msgid "Before :"
+msgstr "文字の前 :"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:496
+#: inc/other-widget/widget-button.php:164
+msgid "After :"
+msgstr "文字の後 :"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:510
+msgid "Button link url"
+msgstr "ボタンのリンク先URL"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:518
+msgid "Target window"
+msgstr "リンク先ターゲット"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:520
+msgid "Open in a self window"
+msgstr "同じウィンドウで開く"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:522
+msgid "Text message"
+msgstr "テキストメッセージ"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:528
+#: inc/call-to-action/package/widget-call-to-action.php:103
+msgid "CTA setting"
+msgstr "CTA設定"
+
+#: inc/call-to-action/package/view-adminsetting.php:14 veu-packages.php:321
+msgid "Call To Action"
+msgstr "Call To Action"
+
+#: inc/call-to-action/package/view-adminsetting.php:18 veu-packages.php:313
+msgid "Display the CTA at the end of the post content."
+msgstr "投稿内容の最後にCTAを表示します。"
+
+#: inc/call-to-action/package/view-adminsetting.php:19 veu-packages.php:315
+msgid "The CTA stands for \"Call to action\" and this is the area that prompts the user behavior."
+msgstr "CTAは「Call To Action」の略で、ユーザーにとってもらいたい行動へ誘導するための情報を表示します。"
+
+#: inc/call-to-action/package/view-adminsetting.php:20 veu-packages.php:317
+msgid "As an example, text message and a link button for induction to the free sample download page."
+msgstr "例えば、無料サンプルのダウンロードページへの誘導のためのテキストやリンクボタンなどです。"
+
+#: inc/call-to-action/package/view-adminsetting.php:22
+msgid "How to use"
+msgstr "使い方"
+
+#: inc/call-to-action/package/view-adminsetting.php:25
+msgid "You register the contents on \"CTA\" that you want to display to bottom of the content."
+msgstr "まずは投稿タイプCTAで、本文の最後に表示させたい内容を登録します。"
+
+#: inc/call-to-action/package/view-adminsetting.php:26
+msgid "Choose the CTA to be displayed from the following."
+msgstr "下記のプルダウンで、投稿タイプ別に表示するCTAを選択して保存します。"
+
+#: inc/call-to-action/package/view-adminsetting.php:27
+msgid "If you want to switch the CTA to be displayed on each post, please set in the details page of such posting."
+msgstr "投稿毎に表示するCTAを切り替えたい場合は、投稿などの詳細ページで設定してください。"
+
+#: inc/call-to-action/package/view-adminsetting.php:48
+msgid "Show index page"
+msgstr "一覧ページを表示する"
+
+#: inc/call-to-action/package/widget-call-to-action.php:18
+msgid "CTA"
+msgstr "CTA"
+
+#: inc/call-to-action/package/widget-call-to-action.php:24
+msgid "Select CTA and display it."
+msgstr "CTAを選択して表示します。"
+
+#: inc/call-to-action/package/widget-call-to-action.php:77
+msgid "Please select CTA to display."
+msgstr "表示するCTAを選択してください。"
+
+#: inc/call-to-action/package/widget-call-to-action.php:92
+#: inc/other-widget/widget-archives.php:90
+msgid "Please select"
+msgstr "選択してください"
+
+#: inc/block-editor-panels/enqueue.php:457
+#: inc/child-page-index/child-page-index.php:152
+#: inc/other-widget/widget-page.php:189
+msgid "Display a child page index"
+msgstr "子ページ一覧の表示"
+
+#: inc/contact-section/contact-section.php:123
+#: inc/contact-section/contact-section.php:157
+#: inc/contact-section/customizer.php:66 inc/contact-section/customizer.php:81
+msgid "Please feel free to inquire."
+msgstr "お気軽にお問い合わせください。"
+
+#: inc/contact-section/contact-section.php:126
+#: inc/contact-section/customizer.php:145
+msgid "Office hours 9:00 - 18:00 [ Weekdays except holidays ]"
+msgstr "受付時間 9:00-18:00 [ 土・日・祝日除く ]"
+
+#: inc/contact-section/contact-section.php:129
+#: inc/contact-section/contact-section.php:131
+#: inc/contact-section/contact-section.php:245
+#: inc/contact-section/contact-section.php:492
+#: inc/contact-section/customizer.php:213
+#: inc/contact-section/customizer.php:259
+#: inc/contact-section/customizer.php:327
+msgid "Contact us"
+msgstr "お問い合わせ"
+
+#: inc/contact-section/contact-section.php:148
+#: inc/contact-section/customizer.php:43
+msgid "The contents entered here will be reflected in the bottom of each fixed page, the \"Contact Section\" widget, the \"Contact Button\" widget, etc."
+msgstr "ここに入力された内容が各固定ページ下部や『お問い合わせ情報』ウィジェット、『お問い合わせボタン』ウィジェットなどに反映されます。"
+
+#: inc/contact-section/contact-section.php:150
+#: inc/contact-section/customizer.php:45
+msgid "When I display it on the page, it is necessary to classify a check into \"Display Contact Section\" checkbox with the edit page of each page."
+msgstr "固定ページに表示する場合は、各固定ページの編集画面で\"お問い合わせ情報の表示\"にチェックを入れる必要があります。"
+
+#: inc/contact-section/contact-section.php:154
+#: inc/contact-section/customizer.php:76
+msgid "Message"
+msgstr "メッセージ"
+
+#: inc/contact-section/contact-section.php:157
+#: inc/contact-section/contact-section.php:164
+#: inc/contact-section/contact-section.php:171
+#: inc/contact-section/contact-section.php:178
+#: inc/contact-section/contact-section.php:186
+#: inc/contact-section/contact-section.php:202
+#: inc/contact-section/contact-section.php:210
+#: inc/contact-section/contact-section.php:245
+#: inc/contact-section/customizer.php:81 inc/contact-section/customizer.php:104
+#: inc/contact-section/customizer.php:160
+#: inc/contact-section/customizer.php:183
+#: inc/contact-section/customizer.php:228
+#: inc/contact-section/customizer.php:251
+#: inc/contact-section/customizer.php:327 inc/google_analytics/ga_admin.php:23
+#: inc/google_analytics/ga_admin.php:28 inc/sns/sns_admin.php:55
+msgid "ex) "
+msgstr "例) "
+
+#: inc/contact-section/contact-section.php:161
+#: inc/contact-section/customizer.php:99
+msgid "Phone number"
+msgstr "電話番号"
+
+#: inc/contact-section/contact-section.php:168
+#: inc/contact-section/customizer.php:132
+msgid "Phone icon"
+msgstr "電話アイコン"
+
+#: inc/contact-section/contact-section.php:175
+#: inc/contact-section/contact-section.php:178
+#: inc/contact-section/customizer.php:155
+#: inc/contact-section/customizer.php:160
+msgid "Office hours"
+msgstr "営業時間"
+
+#: inc/contact-section/contact-section.php:178
+#: inc/contact-section/customizer.php:160
+msgid "Weekdays except holidays"
+msgstr "土日・祝日除く"
+
+#: inc/contact-section/contact-section.php:183
+#: inc/contact-section/customizer.php:178
+msgid "The contact page URL"
+msgstr "お問い合わせ先URL"
+
+#: inc/contact-section/contact-section.php:187
+#: inc/contact-section/customizer.php:183
+msgid "* If you fill in the blank, widget's contact button does not appear."
+msgstr "※ 未入力の場合、お問い合わせウィジェットには何も表示されません。"
+
+#: inc/contact-section/contact-section.php:199
+#: inc/contact-section/customizer.php:223
+msgid "Contact button Text"
+msgstr "お問い合わせボタンに表示するテキスト"
+
+#: inc/contact-section/contact-section.php:202
+#: inc/contact-section/customizer.php:228
+msgid "Contact Us from email."
+msgstr "メールでのお問い合わせはこちら"
+
+#: inc/contact-section/contact-section.php:207
+#: inc/contact-section/customizer.php:246
+msgid "Contact button text( sub )"
+msgstr "お問い合わせボタンに表示するテキスト2（オプション）"
+
+#: inc/contact-section/contact-section.php:211
+#: inc/contact-section/customizer.php:251
+msgid "Email contact form"
+msgstr "お気軽にお問い合わせください。"
+
+#: inc/contact-section/contact-section.php:216
+#: inc/contact-section/customizer.php:269
+msgid "Contact button short text for side widget"
+msgstr "お問い合わせボタンウィジェットに表示するテキスト"
+
+#: inc/contact-section/contact-section.php:220
+#: inc/contact-section/customizer.php:274
+msgid "This will used to \"Contact Button\" widget."
+msgstr "このテキストはお問い合わせボタンウィジェットで使用されます。サイドバーでの利用を想定していますので少ない文字数で設定してください。"
+
+#: inc/contact-section/contact-section.php:224
+msgid "Advanced Setting"
+msgstr "高度な設定"
+
+#: inc/contact-section/contact-section.php:233
+#: inc/contact-section/customizer.php:299
+msgid "Inquiry Banner image"
+msgstr "お問い合わせバナー画像"
+
+#: inc/contact-section/contact-section.php:235
+msgid "Select Image"
+msgstr "画像を選択"
+
+#: inc/contact-section/contact-section.php:236
+#: inc/contact-section/customizer.php:289
+msgid "Display the image instead of the above inquiry information"
+msgstr "画像が登録されている場合は標準のお問い合わせ情報ではなく画像が表示されます。"
+
+#: inc/contact-section/contact-section.php:250
+#: inc/contact-section/customizer.php:362
+msgid "Display HTML message instead of the standard"
+msgstr "お問い合わせ情報として表示するHTML"
+
+#: inc/contact-section/contact-section.php:252
+#: inc/contact-section/customizer.php:354
+msgid "HTML takes precedence over image"
+msgstr "HTMLが登録されている場合は画像より優先されます。"
+
+#: inc/block-editor-panels/enqueue.php:459
+#: inc/contact-section/contact-section.php:390
+msgid "Display Contact Section"
+msgstr "お問い合わせ情報の表示"
+
+#: inc/contact-section/contact-section.php:617
+msgid "Contact Button"
+msgstr "お問い合わせボタン"
+
+#: inc/contact-section/contact-section.php:618
+msgid "Display contact button."
+msgstr "お問い合わせボタンを表示します。"
+
+#: inc/contact-section/contact-section.php:619
+#: inc/contact-section/contact-section.php:649
+#: inc/contact-section/contact-section.php:671
+msgid "It is necessary to set the \"%s\" -> \"Contact Information\" section in \"Main setting\" page."
+msgstr "「%s」\t 「メイン設定」ページで『お問い合わせ情報』を設定する必要があります。"
+
+#: inc/contact-section/contact-section.php:648
+msgid "Display contact button"
+msgstr "お問い合わせボタンを表示します。"
+
+#: inc/contact-section/contact-section.php:670
+msgid "Display Phone number and contact button etc."
+msgstr "電話番号とお問い合わせボタンなどを表示します。"
+
+#: inc/contact-section/contact-section.php:705
+msgid "*It is necessary to set the \"%s\" -> \"Contact Information\" section in \"Main setting\" page."
+msgstr "* 「%s」\t 「メイン設定」ページで『お問い合わせ情報』を設定する必要があります。"
+
+#: inc/contact-section/customizer.php:33
+msgid "Contact Settings"
+msgstr "お問い合わせ情報"
+
+#: inc/contact-section/customizer.php:292
+#: inc/contact-section/customizer.php:357
+msgid "It is not reflected in the header."
+msgstr "ヘッダーには反映されません。"
+
+#: inc/css-customize/css-customize-edit.php:8
+#: inc/css-customize/css-customize.php:58
+#: inc/css-customize/css-customize.php:72
+#: inc/css-customize/css-customize.php:73
+msgid "CSS Customize"
+msgstr "CSSカスタマイズ"
+
+#: inc/css-customize/css-customize-edit.php:11
+msgid "You can add custom CSS here."
+msgstr "デザインをカスタマイズする場合は下のテキストエリアにCSSを入力します"
+
+#: inc/css-customize/css-customize-edit.php:19
+msgid "Save CSS"
+msgstr "CSSを保存する"
+
+#: inc/css-customize/css-customize.php:132
+msgid "Error occured. Please try again."
+msgstr "何らかのエラー!! また試してみてください"
+
+#: inc/sns/widget-twitter.php:28
+msgid "Not recommended"
+msgstr "非推奨"
+
+#: inc/google_analytics/ga_admin.php:14 inc/google_analytics/ga_admin.php:18
+#: inc/google_analytics/google_analytics.php:24
+msgid "Google Analytics Settings"
+msgstr "Google Analytics設定"
+
+#: inc/google_analytics/ga_admin.php:20
+msgid "Please fill in the Google Analytics ID from the Analytics embed code used in the site."
+msgstr "このサイトで使用する Google アナリティクスの ID を入力して下さい。"
+
+#: inc/insert-ads.php:42 inc/insert-ads.php:228 veu-packages.php:344
+msgid "Insert ads"
+msgstr "広告の挿入"
+
+#: inc/insert-ads.php:238
+msgid "Google Auto ads"
+msgstr "Google自動広告"
+
+#: inc/insert-ads.php:243
+msgid "About Google Auto ads"
+msgstr "Google自動広告について"
+
+#: inc/insert-ads.php:246
+msgid "If you would like to set to Google Auto ads,Please fill in Publisher ID."
+msgstr "Google自動広告を設定する場合はチェックを入れて、サイト運営者IDを入力してください。"
+
+#: inc/insert-ads.php:248
+msgid "Enable Google Auto ads"
+msgstr "Google自動広告を有効にする"
+
+#: inc/insert-ads.php:250
+msgid "Publisher ID"
+msgstr "サイト運営者ID"
+
+#: inc/insert-ads.php:254
+msgid "Google AdSense dashboard"
+msgstr "Google AdSense 管理画面"
+
+#: inc/insert-ads.php:256
+msgid "Publisher ID is you can investigate from the %s > Account information page."
+msgstr "サイト運営者IDは %s > アカウント情報 から確認できます。"
+
+#: inc/insert-ads.php:259
+msgid "Designate anchor ads at the bottom."
+msgstr "アンカー広告を下部に指定する"
+
+#: inc/insert-ads.php:261
+msgid "The layout may collapse by inserting Google Auto ads, but the correspondence varies depending on the kind, specification, theme etc. of advertisement, so please write CSS according to your needs about the display collapse and correct it."
+msgstr "自動広告の挿入によりレイアウトが崩れる事がありますが、広告の種類・仕様・利用中のテーマなどにより対応は様々ですので、表示崩れについては各自必要に応じてCSSを書いて修正してください。"
+
+#: inc/insert-ads.php:269
+msgid "Insert ads to post."
+msgstr "投稿に広告を挿入"
+
+#: inc/insert-ads.php:271
+msgid "Insert ads to before content and more tag and after content."
+msgstr "記事の直前 / moreタグの直後 / 記事の最後に広告を挿入できます。"
+
+#: inc/insert-ads.php:271
+msgid "If you want to separate ads area, you fill two fields."
+msgstr "２つのフィールドに分けて挿入すると、横並び（col-md-6）に表示されます。"
+
+#: inc/insert-ads.php:273
+msgid "insert the ad [ before content ]"
+msgstr "広告を挿入 [ 記事の最初 ]"
+
+#: inc/insert-ads.php:281
+msgid "insert the ad [ more tag ]"
+msgstr "広告を挿入 [ moreタグ ]"
+
+#: inc/insert-ads.php:289
+msgid "insert the ad [ after content ]"
+msgstr "広告を挿入 [ 記事の最後 ]"
+
+#: inc/meta-description.php:26 inc/meta-description.php:37
+#: inc/meta-description.php:40
+msgid "Meta Description"
+msgstr "メタディスクリプション"
+
+#: inc/meta-description.php:43
+msgid "What you have to complete the \"excerpt\" column of the edit screen of each page will be reflected in the description of the meta tag."
+msgstr "各ページの編集画面の「抜粋」欄に記入した内容がmetaタグのディスクリプションに反映されます"
+
+#: inc/meta-description.php:45
+msgid "The meta description of the top page is subject to the catchphrase of the site. However, its contents will be reflected if the excerpt is entered in fixed page that was set on the top page."
+msgstr "トップページのメタディスクリプションにはサイトのキャッチフレーズが適用されます。しかし、トップページに設定した固定ページに抜粋が記入されている場合はその内容が反映されます。"
+
+#: inc/meta-description.php:46
+msgid "If \"excerpt\" column is not found, Click \"Display Option\" of page top at each article edit page, and check the expert column display."
+msgstr "抜粋欄が表示されていない場合は、編集画面の右上に「表示」というタブがありますので、そこをクリックすると「抜粋」欄を表示するチェックボックスが出てきますので、チェックして下さい。"
+
+#: inc/block-editor-panels/enqueue.php:431
+#: inc/noindex/class-veu-metabox-noindex.php:14
+msgid "Noindex setting"
+msgstr "noindex設定"
+
+#: inc/block-editor-panels/enqueue.php:442
+#: inc/noindex/class-veu-metabox-noindex.php:37
+msgid "Print noindex tag that to be do not display on search result."
+msgstr "検索結果に表示されないようにnoindexタグを出力する。"
+
+#: inc/other-widget/widget-3pr-area.php:26
+#: inc/other-widget/widget-3pr-area.php:176
+msgid "3PR area"
+msgstr "3PR エリア"
+
+#: inc/other-widget/widget-3pr-area.php:32
+msgid "Displays a 3PR area"
+msgstr "3PR エリアを表示します。"
+
+#: inc/other-widget/widget-3pr-area.php:37
+msgid "3PR area1 title"
+msgstr "3PR エリア1 タイトル"
+
+#: inc/other-widget/widget-3pr-area.php:45
+msgid "3PR area2 title"
+msgstr "3PR エリア2 タイトル"
+
+#: inc/other-widget/widget-3pr-area.php:53
+msgid "3PR area3 title"
+msgstr "3PR エリア3 タイトル"
+
+#: inc/other-widget/widget-3pr-area.php:71
+msgid "3PR area setting"
+msgstr "3PR エリア設定"
+
+#: inc/other-widget/widget-3pr-area.php:79
+msgid "Select image for PC:"
+msgstr "PC 用に表示される画像を選択（横 300px 程度推奨）"
+
+#: inc/other-widget/widget-3pr-area.php:89
+#: inc/other-widget/widget-3pr-area.php:107
+#: inc/other-widget/widget-banner.php:111
+#: inc/other-widget/widget-new-posts.php:376
+#: inc/other-widget/widget-pr-blocks.php:199
+#: inc/other-widget/widget-profile.php:89 inc/pagetop-btn/pagetop-btn.php:362
+#: inc/pagetop-btn/pagetop-btn.php:367
+msgid "Select image"
+msgstr "画像を選択"
+
+#: inc/other-widget/widget-3pr-area.php:90
+#: inc/other-widget/widget-3pr-area.php:108
+#: inc/other-widget/widget-banner.php:119
+#: inc/other-widget/widget-new-posts.php:377
+#: inc/other-widget/widget-pr-blocks.php:200
+#: inc/other-widget/widget-profile.php:90
+msgid "Clear image"
+msgstr "画像クリア"
+
+#: inc/other-widget/widget-3pr-area.php:97
+msgid "Select image for Mobile:"
+msgstr "スマホ用（ウィンドウサイズが 768px 以下の場合）に表示される画像を選択（橫 690px 以上推奨。空欄も可）"
+
+#: inc/other-widget/widget-3pr-area.php:119
+#: inc/other-widget/widget-pr-blocks.php:138
+msgid "Summary Text:"
+msgstr "概要となるテキスト"
+
+#: inc/other-widget/widget-3pr-area.php:125
+#: inc/other-widget/widget-pr-blocks.php:143
+msgid "Link URL:"
+msgstr "リンク先ページのURL"
+
+#: inc/other-widget/widget-3pr-area.php:133
+#: inc/other-widget/widget-banner.php:166
+#: inc/other-widget/widget-pr-blocks.php:147
+msgid "Open link new tab."
+msgstr "リンクを別ウィンドウで開く"
+
+#: inc/other-widget/widget-archives.php:29 veu-packages.php:452
+msgid "archive list"
+msgstr "アーカイブリスト"
+
+#: inc/other-widget/widget-archives.php:33 veu-packages.php:452
+msgid "Displays a list of archives. You can choose the post type and also to display archives by month or by year."
+msgstr "アーカイブの一覧を表示します。月ごともしくは年ごとでの表示。また、ポストタイプを選択できます。"
+
+#: inc/other-widget/widget-archives.php:108
+msgid "Monthly archives"
+msgstr "月別アーカイブ"
+
+#: inc/other-widget/widget-new-posts.php:344
+#: inc/other-widget/widget-new-posts.php:351
+msgid "Title"
+msgstr "タイトル"
+
+#: inc/other-widget/widget-archives.php:165
+msgid "Post type"
+msgstr "ポストタイプ"
+
+#: inc/other-widget/widget-archives.php:182
+msgid "Yearly"
+msgstr "年別"
+
+#: inc/noindex/noindex.php:197
+msgid "Archive"
+msgstr "アーカイブ"
+
+#: inc/other-widget/widget-banner.php:22
+msgid "Banner"
+msgstr "バナー"
+
+#: inc/other-widget/widget-banner.php:28
+msgid "You can easily set up a banner simply by registering images and link destinations."
+msgstr "画像とリンク先を登録するだけで簡単にバナーを設定できます。"
+
+#: inc/other-widget/widget-banner.php:134
+msgid "Alternative text"
+msgstr "代替テキスト（alt）"
+
+#: inc/block-editor-panels/enqueue.php:480
+#: inc/other-widget/widget-button.php:50
+msgid "Button"
+msgstr "ボタン"
+
+#: inc/other-widget/widget-button.php:56
+msgid "You can set buttons for arbitrary text."
+msgstr "任意のテキストのボタンを設定できます。"
+
+#: inc/other-widget/widget-button.php:155
+msgid "Main text(Required):"
+msgstr "ボタンテキスト(必須):"
+
+#: inc/other-widget/widget-button.php:173
+msgid "Sub text:"
+msgstr "サブテキスト:"
+
+#: inc/other-widget/widget-button.php:177
+msgid "Link URL(Required):"
+msgstr "リンク先ページのURL(必須):"
+
+#: inc/other-widget/widget-button.php:187
+msgid "Open with new tab"
+msgstr "リンクを別ウィンドウで開く"
+
+#: inc/other-widget/widget-button.php:190
+msgid "Size"
+msgstr "サイズ"
+
+#: inc/other-widget/widget-button.php:197
+msgid "Small"
+msgstr "小"
+
+#: inc/other-widget/widget-button.php:203
+msgid "Medium"
+msgstr "中"
+
+#: inc/other-widget/widget-button.php:209
+msgid "Large"
+msgstr "大"
+
+#: inc/other-widget/widget-button.php:213
+msgid "Button color:"
+msgstr "ボタンの色:"
+
+#: inc/other-widget/widget-button.php:255
+msgid "Key Color(.primary)"
+msgstr "キーカラー(.primary)"
+
+#: inc/other-widget/widget-button.php:256
+msgid "No paint(.default)"
+msgstr "塗りなし(.default)"
+
+#: inc/other-widget/widget-button.php:257
+msgid "Light green(.success)"
+msgstr "明るい緑(.success)"
+
+#: inc/other-widget/widget-button.php:258
+msgid "Light blue(.info)"
+msgstr "空色(.info)"
+
+#: inc/other-widget/widget-button.php:259
+msgid "Orange(.warning)"
+msgstr "オレンジ(.warning)"
+
+#: inc/other-widget/widget-button.php:260
+msgid "Red(.danger)"
+msgstr "赤(.danger)"
+
+#: inc/other-widget/widget-new-posts.php:32
+msgid "Displays a list of your most recent posts"
+msgstr "最新の投稿記事リストを表示します。"
+
+#: inc/other-widget/widget-new-posts.php:335
+msgid "Display Format"
+msgstr "表示形式"
+
+#: inc/other-widget/widget-new-posts.php:344
+#: inc/other-widget/widget-new-posts.php:351
+msgid "Date"
+msgstr "日付"
+
+#: inc/other-widget/widget-new-posts.php:351
+#: inc/other-widget/widget-taxonomies.php:40
+#: inc/other-widget/widget-taxonomies.php:107
+#: inc/other-widget/widget-taxonomies.php:108
+#: inc/other-widget/widget-taxonomies.php:109
+msgid "Category"
+msgstr "カテゴリー"
+
+#: inc/other-widget/widget-new-posts.php:366
+msgid "Default thumbnail image:"
+msgstr "デフォルトのサムネイル画像:"
+
+#: inc/other-widget/widget-new-posts.php:397
+msgid "Publish date"
+msgstr "公開日"
+
+#: inc/other-widget/widget-new-posts.php:404
+msgid "Modified date"
+msgstr "最終更新日"
+
+#: inc/other-widget/widget-new-posts.php:409
+#: inc/related_posts/related_posts.php:322
+msgid "Display count"
+msgstr "表示する記事数"
+
+#: inc/other-widget/widget-new-posts.php:415
+msgid "Slug for the custom type you want to display"
+msgstr "表示したい記事タイプ"
+
+#: inc/other-widget/widget-new-posts.php:436
+msgid "if empty this area, I will do not filtering."
+msgstr "空欄の場合はフィルタリングは行いません。"
+
+#: inc/other-widget/widget-new-posts.php:445
+msgid "Destination URL:"
+msgstr "リンク先URL:"
+
+#: inc/other-widget/widget-new-posts.php:448
+msgid "Notation text:"
+msgstr "表記テキスト:"
+
+#: inc/other-widget/widget-page.php:33
+msgid "Displays a page contents to widget."
+msgstr "選択したページの内容を表示します。"
+
+#: inc/other-widget/widget-page.php:158
+msgid "Display the entered title"
+msgstr "入力したタイトルを表示する"
+
+#: inc/other-widget/widget-page.php:162
+msgid "Display the title of page"
+msgstr "固定ページのタイトルを表示する"
+
+#: inc/other-widget/widget-page.php:166
+msgid "Do not display titles"
+msgstr "タイトルを表示しない"
+
+#: inc/block-editor-panels/enqueue.php:458 inc/other-widget/widget-page.php:198
+#: inc/page-list-ancestor/page-list-ancestor.php:118
+msgid "Display a page list from ancestor"
+msgstr "現在のページの先祖階層からの子ページリストを表示"
+
+#: inc/other-widget/widget-page.php:271
+msgid "Edit"
+msgstr "編集"
+
+#: inc/other-widget/widget-pr-blocks.php:37
+msgid "PR Blocks"
+msgstr "PR Blocks"
+
+#: inc/other-widget/widget-pr-blocks.php:43
+msgid "Displays a circle image or icon font for pr blocks"
+msgstr "丸抜きの画像やアイコンフォントをPRブロックに表示"
+
+#: inc/other-widget/widget-pr-blocks.php:70
+msgid "Recruit"
+msgstr "採用情報"
+
+#: inc/other-widget/widget-pr-blocks.php:105
+msgid "The choice of the number of columns:"
+msgstr "列の数"
+
+#: inc/other-widget/widget-pr-blocks.php:112
+msgid "3column"
+msgstr "3列"
+
+#: inc/other-widget/widget-pr-blocks.php:117
+msgid "4column"
+msgstr "4列"
+
+#: inc/other-widget/widget-pr-blocks.php:120
+msgid "If you change the number of columns, click to \"Save\" botton and exit the edit page. When restart the edit page, the column input form is increased or decreased."
+msgstr "列の数を変更する場合は「保存して公開」ボタンをクリックして編集画面を終了します。それから編集画面を再度開くと列の入力フォームが増減します。"
+
+#: inc/other-widget/widget-pr-blocks.php:130
+#: inc/other-widget/widget-pr-blocks.php:320
+msgid "PR Block"
+msgstr "PRブロック"
+
+#: inc/other-widget/widget-pr-blocks.php:153
+msgid "Icon"
+msgstr "アイコン"
+
+#: inc/other-widget/widget-pr-blocks.php:156
+msgid "Class name of the icon font you want to use:"
+msgstr "使用したいアイコンフォントのクラス名:"
+
+#: inc/other-widget/widget-pr-blocks.php:167
+#: inc/other-widget/widget-profile.php:187
+msgid "Icon color:"
+msgstr "アイコンの色:"
+
+#: inc/other-widget/widget-pr-blocks.php:171
+#: inc/other-widget/widget-profile.php:164
+msgid "Icon Background:"
+msgstr "アイコン背景:"
+
+#: inc/other-widget/widget-pr-blocks.php:179
+#: inc/other-widget/widget-profile.php:175 inc/sns/sns_admin.php:138
+#: inc/sns/sns_customizer.php:338
+msgid "No background"
+msgstr "背景なし"
+
+#: inc/other-widget/widget-pr-blocks.php:186
+msgid "PR Image"
+msgstr "画像"
+
+#: inc/other-widget/widget-pr-blocks.php:187
+msgid "When you have an image. Image is displayed with priority"
+msgstr "画像を設定するとアイコンフォントよりも画像が優先されます。"
+
+#: inc/other-widget/widget-profile.php:26
+#: inc/other-widget/widget-profile.php:49
+msgid "Profile"
+msgstr "プロフィール"
+
+#: inc/other-widget/widget-profile.php:30
+msgid "Displays a your profile"
+msgstr "ブログのサイドバーに運営者情報を表示したり、フッターに企業情報を表示します。"
+
+#: inc/other-widget/widget-profile.php:57
+msgid "Profile Text"
+msgstr "プロフィールテキスト"
+
+#: inc/other-widget/widget-profile.php:77
+msgid "Select Profile image:"
+msgstr "プロフィール用画像を選択"
+
+#: inc/other-widget/widget-profile.php:101
+msgid "Cut out round the image."
+msgstr "画像を丸く切り抜いて表示する"
+
+#: inc/other-widget/widget-profile.php:105
+msgid "Media size (Optional)"
+msgstr "画像の大きさ( 任意 )"
+
+#: inc/other-widget/widget-profile.php:122
+msgid "Text float to image."
+msgstr "テキストを画像に回りこませる"
+
+#: inc/other-widget/widget-profile.php:126
+msgid "Profile Text:"
+msgstr "プロフィールテキスト"
+
+#: inc/other-widget/widget-profile.php:140
+msgid "Email Address:"
+msgstr "Email リンク先ページのURL"
+
+#: inc/other-widget/widget-profile.php:150
+msgid "RSS URL:"
+msgstr "RSS リンク先ページのURL"
+
+#: inc/other-widget/widget-profile.php:155
+msgid "instagram URL:"
+msgstr "instagram リンク先ページのURL"
+
+#: inc/other-widget/widget-profile.php:159
+msgid "linkedin URL:"
+msgstr "linkedin リンク先ページのURL"
+
+#: inc/other-widget/widget-profile.php:183
+msgid "* When \"Icon Background: Fill\" is selected and \"Icon color\" is not specified, each brand color will be painted."
+msgstr "※ 「アイコン背景 : 塗りつぶし」を選択した場合で「アイコンの色」の指定がないときは各ブランドカラーで塗りつぶしされます。"
+
+#: inc/other-widget/widget-side-child-page-list.php:22
+msgid "child pages list"
+msgstr "子ページのリスト"
+
+#: inc/other-widget/widget-taxonomies.php:26
+msgid "Categories/Custom taxonomies list"
+msgstr "カテゴリー/カスタム分類リスト"
+
+#: inc/other-widget/widget-taxonomies.php:30
+msgid "Displays a categories and custom taxonomies list."
+msgstr "カテゴリーやカスタム分類のリストを表示します。"
+
+#: inc/other-widget/widget-archives.php:159
+#: inc/other-widget/widget-taxonomies.php:126
+msgid "Label to display"
+msgstr "表示するラベル"
+
+#: inc/other-widget/widget-taxonomies.php:164
+msgid "Do not display terms without posts"
+msgstr "投稿のない分類項目を表示しない"
+
+#: inc/other-widget/widget-taxonomies.php:184
+msgid "Blog"
+msgstr "ブログ"
+
+#: inc/other-widget/widget-taxonomies.php:189
+#: inc/template-tags/package/template-tags.php:195
+msgid "Archives"
+msgstr "アーカイブ"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:89
+#: inc/post-type-manager/package/class.post-type-manager.php:90
+#: inc/post-type-manager/package/class.post-type-manager.php:207
+msgid "Custom Post Type Setting"
+msgstr "カスタム投稿タイプ設定"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:256
+msgid "Post Type ID(Required)"
+msgstr "投稿タイプID（必須）"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:263
+msgid "title"
+msgstr "タイトル"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:264
+msgid "editor"
+msgstr "本文"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:265
+msgid "author"
+msgstr "投稿者"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:266
+msgid "thumbnail"
+msgstr "アイキャッチ画像"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:267
+msgid "excerpt"
+msgstr "抜粋"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:268
+msgid "comments"
+msgstr "コメント"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:269
+msgid "revisions"
+msgstr "リビジョン"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:313
+msgid "Menu position(optional)"
+msgstr "メニューの位置( 任意 )"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:314
+msgid "Please enter a number."
+msgstr "数字を入力してください。数字が小さいほど上に表示されます。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:446
+msgid "Custom taxonomies(optional)"
+msgstr "カスタム分類（任意）"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:449
+msgid "Custom taxonomy is like a category in post."
+msgstr "カスタム分類とは投稿で言うカテゴリーです。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:451
+msgid "For example, if you create a post type \"construction result\", Custom taxonomy will be \"construction type\", \"construction area\", etc."
+msgstr "例えば「施工実績」という投稿タイプを作成した場合、カスタム分類は「施工タイプ」「施工地域」等になります。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:484
+msgid "Custon taxonomy name (slug)"
+msgstr "カスタム分類名（スラッグ）"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:495
+msgid "Custon taxonomy label"
+msgstr "カスタム分類名（表示名）"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:502
+msgid "Hierarchy"
+msgstr "階層"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:503
+msgid "Make it a tag (do not hierarchize)"
+msgstr "タグにする（階層化しない）"
+
+#: inc/related_posts/related_posts.php:281
+msgid "Related Settings"
+msgstr "関連記事設定"
+
+#: inc/block-editor-panels/enqueue.php:432
+#: inc/sitemap-page/class-veu-metabox-sitemap.php:18
+msgid "Hide setting of HTML sitemap"
+msgstr "HTMLサイトマップの非表示設定"
+
+#: inc/sitemap-page/sitemap-page-admin-main-setting.php:61
+msgid "HTML Sitemap Settings"
+msgstr "HTMLサイトマップ設定"
+
+#: inc/block-editor-panels/enqueue.php:456
+#: inc/sitemap-page/sitemap-page.php:286
+msgid "Display a HTML sitemap"
+msgstr "HTMLサイトマップの表示"
+
+#: inc/block-editor-panels/enqueue.php:430
+#: inc/sns/class-veu-metabox-sns-button.php:18
+msgid "Hide setting of share button"
+msgstr "シェアボタンの非表示設定"
+
+#: inc/block-editor-panels/enqueue.php:440
+#: inc/sns/class-veu-metabox-sns-button.php:43
+msgid "Don't display share bottons."
+msgstr "ソーシャルボタンを表示しない"
+
+#: inc/block-editor-panels/enqueue.php:441
+#: inc/sns/class-veu-metabox-sns-title.php:18
+msgid "SNS Title"
+msgstr "OGPタイトル"
+
+#: inc/block-editor-panels/enqueue.php:462
+#: inc/sns/class-veu-metabox-sns-title.php:35
+msgid "if filled this area then override title of OGP and Twitter Card"
+msgstr "このエリアにタイトルを入力すると、このページのOGP,ツイッターカードに出力されるタイトルを上書きすることができます"
+
+#: inc/sns/function_follow.php:109
+msgid "Edit follow button"
+msgstr "Follow me box の編集"
+
+#: inc/sns/sns.php:47
+msgid "SNS"
+msgstr "SNS"
+
+#: inc/sns/sns.php:318
+msgctxt "facebook language code"
+msgid "en_US"
+msgstr "ja_JP"
+
+#: inc/sns/sns_admin.php:20 inc/sns/sns_customizer.php:44
+msgid "Post title custom for SNS"
+msgstr "OGPなどの投稿タイトルの変更"
+
+#: inc/sns/sns_admin.php:22 inc/sns/sns_customizer.php:66
+msgid "For SNS title be composed by post title only."
+msgstr "投稿タイトルだけにする（サイトタイトルなど含めない）。"
+
+#: inc/sns/sns_admin.php:26
+msgid "facebook application ID"
+msgstr "facebookアプリケーションID"
+
+#: inc/sns/sns_admin.php:28
+msgid "I will check and get the application ID"
+msgstr "アプリケーションIDを確認・取得する "
+
+#: inc/sns/sns_admin.php:29
+msgid "* If an application ID is not specified, neither a Like button nor the comment field displays and operates correctly."
+msgstr "※アプリケーションIDを入力しないとボタンやコメント欄が表示・正しく動作しません。"
+
+#: inc/sns/sns_admin.php:30
+msgid "Please search for terms as [get Facebook application ID] If you do not know much about how to get application ID for Facebook."
+msgstr "facebookのアプリケーションIDの取得方法についてよくわからない場合は「facebook アプリケーションID 取得」などで検索して下さい。"
+
+#: inc/sns/sns_admin.php:47 inc/sns/sns_customizer.php:151
+msgid "OG default image"
+msgstr "デフォルトのOGPイメージ"
+
+#: inc/sns/sns_admin.php:50
+msgid "If, for example someone pressed the Facebook [Like] button, this is the image that appears on the Facebook timeline."
+msgstr "Facebookの「いいね！」ボタンを押した際、ここで設定した画像が Facebook のタイムラインに表示されます。"
+
+#: inc/sns/sns_admin.php:51
+msgid "If a featured image is specified for the page, it takes precedence."
+msgstr "ページにアイキャッチ画像が指定されている場合は、アイキャッチ画像が優先されます。"
+
+#: inc/pagetop-btn/pagetop-btn.php:674 inc/sns/sns_admin.php:54
+msgid "Select an image"
+msgstr "画像を選択"
+
+#: inc/sns/sns_admin.php:56
+msgid "* Picture sizes are 1280x720 pixels or more and picture ratio 16:9 is recommended."
+msgstr "画像サイズ 橫 1280px 縦 720px 以上、画像比率 16:9 を推奨します。"
+
+#: inc/sns/sns_admin.php:65
+msgid "OG tags"
+msgstr "OGタグ"
+
+#: inc/sns/sns_admin.php:67 inc/sns/sns_customizer.php:192
+msgid "Print the OG tags"
+msgstr "OGタグを出力する"
+
+#: inc/sns/sns_admin.php:68 inc/sns/sns_customizer.php:196
+msgid "If other plug-ins are used for the OG, do not output the OG using this plugin."
+msgstr "OGタグの出力を選択して下さい。もし他のプラグインやテーマでOGタグを出力している場合は、このプラグインでの出力は必要ありません。"
+
+#: inc/sns/sns_customizer.php:263
+msgid "Print the Twitter Card tags"
+msgstr "Twitter カードタグを html head 内へ出力します。"
+
+#: inc/sns/sns_admin.php:86 inc/sns/sns_customizer.php:278
+msgid "Social bookmark buttons"
+msgstr "ソーシャルボタン"
+
+#: inc/sns/sns_customizer.php:301
+msgid "Print the social bookmark buttons"
+msgstr "ソーシャルブックマーク（シェアボタンやtweetボタン）を表示します。"
+
+#: inc/sns/sns_admin.php:90 inc/sns/sns_customizer.php:434
+msgid "Exclude Post Types"
+msgstr "シェアボタンを表示しない投稿タイプ"
+
+#: inc/sns/sns_admin.php:153 inc/sns/sns_customizer.php:525
+msgid "Share button for display"
+msgstr "表示するボタン"
+
+#: inc/sns/sns_admin.php:161
+msgid "Facebook"
+msgstr "Facebook"
+
+#: inc/sns/sns_customizer.php:566 inc/sns/widget-twitter.php:27
+msgid "Twitter"
+msgstr "Twitter"
+
+#: inc/sns/sns_admin.php:185 inc/sns/sns_customizer.php:630
+msgid "Hatena"
+msgstr "はてな"
+
+#: inc/sns/sns_admin.php:192 inc/sns/sns_customizer.php:650
+msgid "LINE (mobile only)"
+msgstr "LINE (mobile only)"
+
+#: inc/sns/sns_admin.php:204 inc/sns/sns_customizer.php:378
+msgid "Share button display Position"
+msgstr "シェアボタンの表示位置"
+
+#: inc/sns/sns_admin.php:212 inc/sns/sns_customizer.php:397
+msgid "Before content"
+msgstr "本文の前"
+
+#: inc/sns/sns_admin.php:218 inc/sns/sns_customizer.php:417
+msgid "After content"
+msgstr "本文の後"
+
+#: inc/sns/sns_admin.php:261 inc/sns/sns_customizer.php:687
+msgid "Follow me box"
+msgstr "Follow me box"
+
+#: inc/sns/sns_admin.php:262 inc/sns/sns_customizer.php:709
+msgid "Print the Follow me box"
+msgstr "Follow me ユニットを本文の下に表示する"
+
+#: inc/sns/sns_admin.php:264 inc/sns/sns_customizer.php:729
+msgid "Follow me box title"
+msgstr "Follow me box の見出しテキスト"
+
+#: inc/sns/sns_customizer.php:84
+msgid "Facebook Settings"
+msgstr "Facebook 設定"
+
+#: inc/sns/sns_customizer.php:107
+msgid "Facebook application ID"
+msgstr "facebookアプリケーションID"
+
+#: inc/sns/sns_customizer.php:154
+msgid "If, for example someone pressed the Facebook [Like] button, this is the image that appears on the Facebook timeline.<br>If a featured image is specified for the page, it takes precedence.<br>* Picture sizes are 1280x720 pixels or more and picture ratio 16:9 is recommended."
+msgstr "Facebookの「いいね！」ボタンを押した際、ここで設定した画像が Facebook のタイムラインに表示されます。<br>ページにアイキャッチ画像が指定されている場合は、アイキャッチ画像が優先されます。<br>画像サイズ 橫 1280px 縦 720px 以上、画像比率 16:9 程度を推奨します。"
+
+#: inc/sns/sns_customizer.php:169
+msgid "OG Settings"
+msgstr "OG 設定"
+
+#: inc/sns/sns_customizer.php:210
+msgid "Twitter Settings"
+msgstr "Twitter 設定"
+
+#: inc/sns/sns_admin.php:134 inc/sns/sns_customizer.php:318
+msgid "Social button style setting"
+msgstr "ソーシャルボタンのスタイル設定"
+
+#: inc/sns/sns_admin.php:141 inc/sns/sns_customizer.php:361
+msgid "Btn color"
+msgstr "ボタンの色:"
+
+#: inc/sns/widget-fb-page-plugin.php:19
+msgid "Displays a Facebook Page Plugin"
+msgstr "Facebook ページプラグインを表示します。"
+
+#: inc/sns/widget-fb-page-plugin.php:104
+msgid "Height"
+msgstr "高さ"
+
+#: inc/sns/widget-fb-page-plugin.php:109
+msgid "Show Friend's Faces"
+msgstr "アイコンを表示する"
+
+#: inc/sns/widget-fb-page-plugin.php:114
+msgid "Hide Cover Photo"
+msgstr "カバー画像を表示しない"
+
+#: inc/sns/widget-fb-page-plugin.php:119
+msgid "Show Page Posts"
+msgstr "タイムラインを表示"
+
+#: inc/sns/widget-twitter.php:33
+msgid "Display Twitter timeline."
+msgstr "Twitter のタイムラインを表示します。"
+
+#: inc/sns/widget-twitter.php:107
+msgid "Account:<br>Please enter your Twitter account."
+msgstr "アカウント：<br>Twitter アカウントを入力してください。"
+
+#: inc/sns/widget-twitter.php:108
+msgid "@"
+msgstr "@"
+
+#: inc/sns/widget-twitter.php:112
+msgid "Height:<br>Please enter an arbitrary number.(Example: 300)"
+msgstr "高さ：<br>任意の数値を入力してください(例：300)"
+
+#: inc/sns/widget-twitter.php:117
+msgid "Background color:"
+msgstr "背景の色:"
+
+#: inc/sns/widget-twitter.php:141
+msgid "Link color:"
+msgstr "リンクの色:"
+
+#: inc/template-tags/exunit-template-tags.php:301
+#: inc/template-tags/package/template-tags.php:156
+#: inc/template-tags/package/template-tags.php:246
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr "Y年"
+
+#: inc/template-tags/package/template-tags.php:165
+msgctxt "post format archive title"
+msgid "Galleries"
+msgstr "ギャラリー"
+
+#: inc/template-tags/package/template-tags.php:167
+msgctxt "post format archive title"
+msgid "Images"
+msgstr "画像"
+
+#: inc/template-tags/package/template-tags.php:171
+msgctxt "post format archive title"
+msgid "Quotes"
+msgstr "引用"
+
+#: inc/template-tags/package/template-tags.php:173
+msgctxt "post format archive title"
+msgid "Links"
+msgstr "リンク"
+
+#: inc/template-tags/package/template-tags.php:175
+msgctxt "post format archive title"
+msgid "Statuses"
+msgstr "ステータス"
+
+#: inc/template-tags/package/template-tags.php:179
+msgctxt "post format archive title"
+msgid "Chats"
+msgstr "チャット"
+
+#: inc/template-tags/exunit-template-tags.php:289
+#: inc/template-tags/exunit-template-tags.php:297
+#: inc/template-tags/package/template-tags.php:234
+#: inc/template-tags/package/template-tags.php:242
+msgid "About %s"
+msgstr "%s について"
+
+#: inc/template-tags/exunit-template-tags.php:302
+#: inc/template-tags/package/template-tags.php:247
+msgctxt "Yearly archive description"
+msgid "Article of %s."
+msgstr "%s の記事"
+
+#: inc/template-tags/exunit-template-tags.php:281
+#: inc/template-tags/exunit-template-tags.php:306
+#: inc/template-tags/exunit-template-tags.php:310
+#: inc/template-tags/exunit-template-tags.php:315
+#: inc/template-tags/package/template-tags.php:226
+#: inc/template-tags/package/template-tags.php:251
+#: inc/template-tags/package/template-tags.php:255
+#: inc/template-tags/package/template-tags.php:260
+msgctxt "Archive description"
+msgid "Article of %s."
+msgstr "%s の記事"
+
+#: inc/template-tags/exunit-template-tags.php:334
+#: inc/template-tags/package/template-tags.php:279
+#: inc/wp-title/package/wp-title.php:114
+msgid "Page of %s"
+msgstr "%sページ目"
+
+#: veu-packages.php:68 veu-packages.php:97 veu-packages.php:156
+#: veu-packages.php:197 veu-packages.php:289 veu-packages.php:325
+#: veu-packages.php:348 veu-packages.php:366 veu-packages.php:406
+#: veu-packages.php:426 veu-packages.php:562 veu-packages.php:599
+#: veu-packages.php:648 veu-packages.php:668
+msgid "Setting"
+msgstr "設定"
+
+#: inc/sns/sns.php:150 inc/wp-title/package/wp-title.php:98
+msgid "Search Results for : %s"
+msgstr "検索結果 : %s"
+
+#: inc/sns/sns.php:141 inc/sns/sns.php:143
+#: inc/wp-title/package/wp-title.php:104
+msgid "Not found"
+msgstr "見つかりません"
+
+#: inc/wp-title/package/wp-title.php:129
+msgid "title of the site"
+msgstr "サイトのタイトル"
+
+#: inc/wp-title/package/wp-title.php:130
+msgid "Normally \"%1$s\" is placed in the title tags of all the pages."
+msgstr "通常「%1$s」が全ページのタイトルタグに入ります。"
+
+#: inc/wp-title/package/wp-title.php:141
+msgid "Tagline"
+msgstr "キャッチフレーズ"
+
+#: inc/wp-title/package/wp-title.php:142
+msgid "In the top page will be output usually in the form of <br />&lt;title&gt;%1$s | %2$s&lt;/title&gt;"
+msgstr "トップページでは通常<br>&lt;title&gt;%1$s | %2$s&lt;/title&gt;<br>というような形式で出力されます。"
+
+#: inc/wp-title/package/wp-title.php:145
+msgid "However, it may be too long in the above format. If the input to the input field of the following, its contents will be reflected."
+msgstr "しかし、上記の形式では長くなりすぎる事があります。その場合は下記の入力欄に入力すれば、その内容が反映されます。"
+
+#: veu-packages.php:680
+msgid "Print link Font Awesome"
+msgstr "fontawesome link タグを出力"
+
+#: veu-packages.php:681
+msgid "Print Font Awesome link tag to html head."
+msgstr "fontawesome を読み込むための link タグを html head 内へ出力します。使用中のテーマやプラグインで fontawesome を既に読み込んでいる場合はチェックを外して下さい。"
+
+#: veu-packages.php:64
+msgid "Rewrite the title tag"
+msgstr "タイトルタグの書き換え"
+
+#: veu-packages.php:65
+msgid "Print is rewritten by its own rules to html head."
+msgstr "head title タグ内へ出力される内容を VK EX Unit のルールで出力します。 ( VK EX Unit 側で wp_title() をフィルターフックでカスタマイズ ) 使用中のテーマやプラグインで title タグの内容を出力する場合はチェックを外して下さい。"
+
+#: veu-packages.php:82
+msgid "Print meta description"
+msgstr "メタディスクリプションタグを出力"
+
+#: veu-packages.php:83
+msgid "Print meta description to html head."
+msgstr "投稿画面「抜粋」欄に入力されたテキストを meta description タグとして html head 内へ出力します。使用中のテーマやプラグインで meta description タグを出力している場合はチェックを外して下さい。"
+
+#: veu-packages.php:180
+msgid "Main setting page"
+msgstr "メイン設定画面"
+
+#: veu-packages.php:182
+msgid "Print og tags to html head."
+msgstr "OG タグを html head 内へ出力します。"
+
+#: veu-packages.php:184
+msgid "Print social bookmark buttons."
+msgstr "ソーシャルブックマークボタンを表示します。"
+
+#: veu-packages.php:186
+msgid "Print Follow me box to content bottom."
+msgstr "Follow me box を記事コンテンツ下のエリアへ表示します。"
+
+#. translators: %s: Setting page link.
+#: veu-packages.php:189
+msgid "* You can stop the function separately from the %s."
+msgstr "%s から個別に機能を停止する事ができます。"
+
+#: veu-packages.php:193
+msgid "Social media cooperation"
+msgstr "ソーシャルメディア連携"
+
+#: veu-packages.php:153
+msgid "Print Google Analytics tracking code."
+msgstr "Google アナリティクスのトラッキングコードを出力します。有効化した後「設定」のリンクより設定画面へすすみ Google アナリティクス ID を入力して下さい。使用中のテーマやプラグインで Google アナリティクスのトラッキングコードを埋め込む場合はチェックを外して下さい。"
+
+#: veu-packages.php:445
+msgid "You can use various widgets."
+msgstr "以下の機能を持ったウィジェットを追加します。各ウィジェットの設定は「外観」\t「ウィジェット」の設定画面より行って下さい。"
+
+#: veu-packages.php:447
+msgid "VK_Recent Posts - display the link text and the date of the latest article title."
+msgstr "VK_最新記事 - 最新記事タイトルのリンクテキストと日付を表示します。"
+
+#: veu-packages.php:448
+msgid "VK_Page content to widget - display the contents of the page to the widgets."
+msgstr "VK_固定ページ本文 - 固定ページのコンテンツ部分をウィジェットに表示します。"
+
+#: veu-packages.php:449
+msgid "VK_Profile - display the profile entered in the widget."
+msgstr "VK_プロフィール - ウィジェットに入力されたプロフィールを表示します。"
+
+#: veu-packages.php:450
+msgid "VK_3PR area - display the 3PR area."
+msgstr "VK_3PR エリア - 3PR エリアを表示します。"
+
+#: veu-packages.php:451
+msgid "categories/tags list"
+msgstr "カテゴリー/タグ リスト"
+
+#: veu-packages.php:451
+msgid "Displays a categories, tags or format list."
+msgstr "カテゴリ・タグまたは、フォーマットリストを表示します。"
+
+#: veu-packages.php:457
+msgid "Widgets"
+msgstr "ウィジェット"
+
+#: veu-packages.php:644
+msgid "CSS customize"
+msgstr "CSSカスタマイズ"
+
+#: veu-packages.php:645
+msgid "You can set Customize CSS."
+msgstr "テーマデザインをカスタマイズする CSS を管理画面より追加できるようになります。追加する CSS コードは「VK Ex Unit」\t「CSS カスタマイズ」の画面にて入力して下さい。"
+
+#: veu-packages.php:261
+msgid "Child page index"
+msgstr "子ページの一覧表示"
+
+#: veu-packages.php:273
+msgid "Page list from ancestor"
+msgstr "先祖階層からの子ページリスト表示"
+
+#: veu-packages.php:304
+msgid "Display HTML Site Map"
+msgstr "HTMLサイトマップの表示"
+
+#: veu-packages.php:330
+msgid "Contents setting"
+msgstr "CTA表示内容設定"
+
+#: veu-packages.php:345
+msgid "Insert ads to content."
+msgstr "記事に広告を挿入します"
+
+#: veu-packages.php:381
+msgid "Print Related posts lists to post content bottom."
+msgstr "関連記事を記事コンテンツ下のエリアへ表示します。"
+
+#: veu-packages.php:93
+msgid "Noindex additional function"
+msgstr "noindex 追加機能"
+
+#: veu-packages.php:691
+msgid "Disable ping back"
+msgstr "ping backを停止"
+
+#: veu-packages.php:692
+msgid "Disable xmlrpc ping back."
+msgstr "xmlrpcを停止"
+
+#: veu-packages.php:700 veu-packages.php:701
+msgid "Disable dashbord"
+msgstr "ダッシュボードに最新情報を表示しない"
+
+#: veu-packages.php:228
+msgid "Admin bar manu"
+msgstr "管理バーメニュー"
+
+#: veu-packages.php:229
+msgid "Add ExUnit menu to admin bar."
+msgstr "ExUnitのメニューを管理バーに表示する"
+
+#: veu-packages.php:558
+msgid "Post Type Manager"
+msgstr "カスタム投稿タイプマネージャー"
+
+#: veu-packages.php:559
+msgid "Add custom post types and custom taxonomies."
+msgstr "カスタム投稿タイプやカスタム分類を追加します。"
+
+#: inc/pagetop-btn/pagetop-btn.php:259 inc/pagetop-btn/pagetop-btn.php:600
+#: inc/pagetop-btn/pagetop-btn.php:626 inc/pagetop-btn/pagetop-btn.php:629
+#: veu-packages.php:420
+msgid "Page Top Button"
+msgstr "ページトップへ戻るボタン"
+
+#: veu-packages.php:421
+msgid "The page top button is displayed in the lower right corner of the screen."
+msgstr "ページトップへ戻るボタンは、画面の右下隅に表示されます。"
+
+#: inc/smooth-scroll/smooth-scroll.php:48
+#: inc/smooth-scroll/smooth-scroll.php:65 veu-packages.php:593
+msgid "Smooth scroll"
+msgstr "スムーススクロール"
+
+#: veu-packages.php:622
+msgid "Add body class"
+msgstr "Body class の追加"
+
+#: veu-packages.php:623
+msgid "Add \"Post type\", \"Page slug\" etc class name to the body class."
+msgstr "投稿タイプ名や固定ページのスラッグ名をbodyタグのクラスに追加します。"
+
+#: veu-packages.php:633
+msgid "Navi menu class custom"
+msgstr "ナビメニューclassの改変"
+
+#: veu-packages.php:634
+msgid "Current class tuning of navi menu."
+msgstr "メニューに投稿トップやカスタム投稿タイプアーカイブページが設定された時に、詳細ページや関連するカスタム分類ページを表示している時でも適切にcurrentクラスが追加されるように調整します。"
+
+#: veu-packages.php:392
+msgid "Display Eye Catch image at before content."
+msgstr "アイキャッチ画像を本文の最初に表示します。各記事毎に非表示にする事も出来ます。"
+
+#. Author URI of the plugin
+#: vkExUnit.php
+msgid "https://vektor-inc.co.jp"
+msgstr "https://vektor-inc.co.jp"
+
+#. Plugin Name of the plugin
+#: vkExUnit.php
+msgid "VK All in One Expansion Unit"
+msgstr "VK All in One Expansion Unit"
+
+#. Author of the plugin
+#: vkExUnit.php
+msgid "Vektor,Inc."
+msgstr "Vektor,Inc."
+
+#. Description of the plugin
+#: vkExUnit.php
+msgid "This plug-in is an integrated plug-in with a variety of features that make it powerful your web site. Many features can be stopped individually. Example Facebook Page Plugin,Social Bookmarks,Print OG Tags,Print Twitter Card Tags,Print Google Analytics tag,New post widget,Insert Related Posts and more!"
+msgstr "このプラグインは、Webサイトを強力にするさまざまな機能を備えた統合プラグインです。 多くの機能は個別に停止できます。 Facebookページプラグインやソーシャルブックマーク、OGタグ、Twitterカードタグ、Google Analyticsタグなどの出力や、最新記事投稿ウィジェット、関連する投稿の挿入、各種ブロックなどがあります。"
+
+#: inc/sns/sns_customizer.php:128
+msgid "Facebook Page URL"
+msgstr "Facebook ページ URL"
+
+#: inc/sns/sns_admin.php:34
+msgid "facebook page URL"
+msgstr "Facebook ページ URL"
+
+#: inc/sns/sns_customizer.php:235
+msgid "Twitter ID"
+msgstr "Twitter ID"
+
+#. Plugin URI of the plugin
+#: vkExUnit.php
+msgid "https://ex-unit.nagoya"
+msgstr "https://ex-unit.nagoya"
+
+#: inc/sns/sns_customizer.php:545
+msgid "Facebook "
+msgstr "Facebook"
+
+#: inc/sitemap-page/sitemap-page-admin-main-setting.php:12
+msgid "HTML Sitemap"
+msgstr "HTML サイトマップ"
+
+#: inc/template-tags/package/template-tags.php:169
+msgctxt "post format archive title"
+msgid "Videos"
+msgstr "動画"
+
+#: inc/other-widget/widget-3pr-area.php:73
+#: inc/other-widget/widget-new-posts.php:324
+#: inc/other-widget/widget-page.php:149
+#: inc/other-widget/widget-pr-blocks.php:134
+#: inc/other-widget/widget-profile.php:72
+#: inc/related_posts/related_posts.php:300 inc/sns/widget-fb-page-plugin.php:94
+#: inc/sns/widget-twitter.php:102
+msgid "Title:"
+msgstr "タイトル:"
+
+#: inc/other-widget/widget-new-posts.php:344
+msgid "Thumbnail"
+msgstr "サムネイル"
+
+#: inc/other-widget/widget-pr-blocks.php:175
+#: inc/other-widget/widget-profile.php:171
+msgid "Solid color"
+msgstr "単色"
+
+#: inc/default-thumbnail/default-thumbnail-admin.php:37
+msgid "Set image"
+msgstr "画像を設定"
+
+#: inc/other-widget/widget-pr-blocks.php:50
+msgid "Service"
+msgstr "サービス"
+
+#: admin/admin-active-setting-page.php:26
+#: admin/admin-active-setting-page.php:117
+#: inc/other-widget/template/admin_setting.php:16
+msgid "Select all"
+msgstr "すべて選択"
+
+#: inc/block-editor-panels/enqueue.php:476
+#: inc/call-to-action/package/class-vk-call-to-action.php:469
+msgid "Remove image"
+msgstr "画像の削除"
+
+#: inc/other-widget/widget-new-posts.php:28
+#: inc/other-widget/widget-new-posts.php:297
+msgid "Recent Posts"
+msgstr "最近の投稿"
+
+#: inc/child-page-index/child-page-index.php:89
+#: inc/other-widget/widget-3pr-area.php:211
+msgid "Read more"
+msgstr "続きを読む"
+
+#: inc/block-editor-panels/enqueue.php:400
+#: inc/call-to-action/package/block/index.php:137
+#: inc/call-to-action/package/class-veu-metabox-cta.php:43
+#: inc/call-to-action/package/class-vk-call-to-action.php:872
+#: inc/call-to-action/package/widget-call-to-action.php:86
+msgid "Random"
+msgstr "ランダム"
+
+#: inc/other-widget/widget-new-posts.php:388
+msgid "Order by"
+msgstr "並び順"
+
+#: inc/contact-section/contact-section.php:186
+#: inc/contact-section/customizer.php:183
+msgid "or"
+msgstr "または"
+
+#: inc/other-widget/widget-archives.php:181
+msgid "Monthly"
+msgstr "毎月"
+
+#: inc/other-widget/widget-profile.php:130
+msgid "Facebook URL:"
+msgstr "Facebook URL:"
+
+#: inc/template-tags/exunit-template-tags.php:305
+#: inc/template-tags/package/template-tags.php:158
+#: inc/template-tags/package/template-tags.php:250
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr "Y年n月"
+
+#: inc/template-tags/package/template-tags.php:160
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr "Y年n月j日"
+
+#: inc/block-editor-panels/enqueue.php:437
+#: inc/block-editor-panels/enqueue.php:447
+#: inc/css-customize/class-veu-metabox-css-customize.php:18
+msgid "Custom CSS"
+msgstr "カスタム CSS"
+
+#: inc/contact-section/contact-section.php:669 veu-packages.php:285
+msgid "Contact Section"
+msgstr "お問い合わせセクション"
+
+#: inc/contact-section/contact-section.php:114
+#: inc/contact-section/contact-section.php:146
+msgid "Contact Information"
+msgstr "連絡先情報"
+
+#: inc/other-widget/widget-pr-blocks.php:80
+msgid "Contact"
+msgstr "お問い合わせ"
+
+#: inc/other-widget/widget-pr-blocks.php:60
+msgid "Company"
+msgstr "会社"
+
+#: inc/block-editor-panels/enqueue.php:481
+#: inc/call-to-action/package/class-vk-call-to-action.php:483
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+#: inc/template-tags/package/template-tags.php:154
+msgid "Author: %s"
+msgstr "投稿者: %s"
+
+#: inc/template-tags/package/template-tags.php:177
+msgctxt "post format archive title"
+msgid "Audio"
+msgstr "音声"
+
+#: inc/template-tags/package/template-tags.php:163
+msgctxt "post format archive title"
+msgid "Asides"
+msgstr "アサイド"
+
+#: inc/other-widget/widget-profile.php:115
+msgid "Align left"
+msgstr "左寄せ"
+
+#: inc/other-widget/widget-profile.php:118
+msgid "Align center"
+msgstr "中央揃え"
+
+#: inc/other-widget/widget-profile.php:145
+msgid "Youtube URL:"
+msgstr "YouTube URL:"
+
+#: inc/css-customize/css-customize.php:129
+msgid "Your custom CSS was saved."
+msgstr "カスタム CSS が保存されました。"
+
+#: inc/sns/sns_customizer.php:259
+msgid "Twitter Card tags"
+msgstr "Twitter カードタグ"
+
+#: inc/other-widget/widget-new-posts.php:428
+msgid "taxonomy ID"
+msgstr "タクソノミー ID"
+
+#: inc/sns/sns_admin.php:7 inc/sns/sns_customizer.php:28
+msgid "SNS Settings"
+msgstr "SNS 設定"
+
+#: veu-packages.php:594
+msgid "Add smooth scroll at anchor link in same page."
+msgstr "同一ページ内のアンカーリンクをスムーススクロールにします。"
+
+#: admin/admin-post-metabox.php:81
+msgid "Close all"
+msgstr "すべて閉じる"
+
+#: inc/related_posts/related_posts.php:236 veu-packages.php:380
+msgid "Related posts"
+msgstr "関連記事"
+
+#: inc/other-widget/widget-page.php:27
+msgid "Page content to widget"
+msgstr "固定ページ本文"
+
+#: veu-packages.php:185
+msgid "VK_FB Page Plugin - display the Facebook Page Plugin widget."
+msgstr "VK_FB Page Plugin - Facebook ページプラグインを表示します。"
+
+#: inc/meta-description.php:44
+msgid "Description of meta tags in the search results screen of search sites such as Google, will be Displayed, such as the bottom of the site title. If the excerpt column is blank, is 240 characters than text beginning of a sentence has become a specification that is applied as a description."
+msgstr "Googleなどの検索サイトの検索結果画面では、メタタグの説明がサイトタイトルの下部などに表示されます。抜粋欄が空欄の場合、文頭のテキストより240文字以上が説明として適用される仕様となっております。"
+
+#: inc/wp-title/package/wp-title.php:133
+msgid "For example, it appears in the form of <br />&lt;title&gt;page title | %1$s&lt;/title&gt;<br /> if using a static page."
+msgstr "たとえば、固定ページを使用している場合は、<br />&lt;title&gt;ページ タイトル | %1$s&lt;/title&gt;<br /> の形式で表示されます。"
+
+#: inc/other-widget/widget-new-posts.php:434
+msgid "if you need filtering by term, add the term ID separate by \",\"."
+msgstr "タームによるフィルタリングが必要な場合は、\",\" で区切ってタームID を追加します。"
+
+#: inc/call-to-action/package/class-vk-call-to-action.php:489
+#: inc/other-widget/widget-button.php:161
+msgid "To choose your favorite icon, and enter the icon html."
+msgstr "アイコンフォントを選んでそのアイコンの HTML を入力してください。"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:276
+msgid "Supports(Required)"
+msgstr "サポート (必須)"
+
+#: inc/post-type-manager/package/class.post-type-manager.php:450
+msgid "However, it refers to the \"category\" itself, not to the \"item\" of the category."
+msgstr "しかし、カテゴリーの”項目”ではなく、”カテゴリー”そのものを指します。"
