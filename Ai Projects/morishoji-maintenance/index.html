@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社森商事 | 重機メンテナンス・整備のプロフェッショナル</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="埼玉県川口市を拠点に、重機・建設機械のメンテナンス・出張整備を行う株式会社森商事です。20代〜30代の働く女性やファミリー層にも選ばれる、誠実で高品質なサービスを提供します。">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="株式会社森商事">
+    <meta property="og:title" content="株式会社森商事 | 重機メンテナンス・整備のプロフェッショナル">
+    <meta property="og:description"
+        content="埼玉県川口市を拠点に、重機・建設機械のメンテナンス・出張整備を行う株式会社森商事です。20代〜30代の働く女性やファミリー層にも選ばれる、誠実で高品質なサービスを提供します。">
+    <meta property="og:image" content="https://morishoji-maintenance.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://morishoji-maintenance.happytry.org/img/eyecatch.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://morishoji-maintenance.happytry.org/img/favicon.png">
+    <link rel="apple-touch-icon" href="https://morishoji-maintenance.happytry.org/img/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Noto+Sans+JP:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,900;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#112D4E',
+                        secondary: '#C79E3C',
+                        accent: '#F9F7F7',
+                        text: '#1B262C',
+                    },
+                    spacing: {
+                        'section-sp': '70px',
+                        'section-pc': '70px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Breakpoints after 。 */
+        .break-period {
+            display: block;
+            height: 0;
+        }
+
+        /* Font size PC 16px, SP 14px */
+        body {
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                font-size: 14px;
+            }
+
+            .container {
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+        }
+
+        /* Right click & Copy disable */
+        body {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+
+        /* Section padding */
+        .section-container {
+            padding-top: 70px;
+            padding-bottom: 70px;
+        }
+
+        /* Section Title Redesign - Stylist Text Only */
+        .section-header {
+            background-color: transparent !important;
+            max-width: 100% !important;
+            text-align: center;
+            margin-bottom: 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .section-title {
+            position: static !important;
+            transform: none !important;
+            color: var(--primary) !important;
+            font-size: 2.5rem !important;
+            font-weight: 800 !important;
+            letter-spacing: 0.2em !important;
+            text-shadow: none !important;
+            position: relative !important;
+            display: inline-block;
+            margin-bottom: 10px !important;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: var(--secondary);
+            margin: 15px auto 0;
+        }
+
+        .section-subtitle {
+            font-size: 0.75rem;
+            color: var(--secondary);
+            font-weight: 700;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.75rem !important;
+            }
+
+            .section-header {
+                margin-bottom: 40px;
+            }
+        }
+
+        /* Prevent header h1 from having section title decoration */
+        header h1.section-title::after {
+            display: none !important;
+        }
+
+        /* Fade Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Marquee Linear Movement */
+        .marquee-swiper .swiper-wrapper {
+            transition-timing-function: linear !important;
+        }
+
+        /* Luminous Lightbox Centering & Styling */
+        .lum-lightbox {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            background: rgba(0, 0, 0, 0.9) !important;
+        }
+
+        .lum-lightbox-inner {
+            top: 50% !important;
+            left: 50% !important;
+            transform: translate(-50%, -50%) !important;
+            margin: 0 !important;
+            max-width: 90vw !important;
+            max-height: 90vh !important;
+        }
+
+        .lum-img {
+            max-width: 100% !important;
+            max-height: 80vh !important;
+            object-fit: contain !important;
+        }
+
+        /* Next/Prev Buttons */
+        .lum-next-button,
+        .lum-previous-button {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            transition: background 0.3s;
+            z-index: 1001;
+        }
+
+        .lum-next-button:hover,
+        .lum-previous-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .lum-previous-button {
+            left: 20px;
+        }
+
+        .lum-next-button {
+            right: 20px;
+        }
+
+        .lum-previous-button::after {
+            content: '←';
+        }
+
+        .lum-next-button::after {
+            content: '→';
+        }
+
+        /* Close Button - Only X */
+        .lum-close-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            color: #fff;
+            font-size: 30px;
+            line-height: 1;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        .lum-close-button::after {
+            content: '×';
+        }
+
+        /* Hide extra icons/elements */
+        .lum-gallery-caption {
+            color: #fff;
+            text-align: center;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        /* Hide default Luminous icons if they conflict */
+        .lum-lightbox-image-wrapper::before,
+        .lum-lightbox-image-wrapper::after {
+            display: none !important;
+        }
+    </style>
+    <script>
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('copy', e => e.preventDefault());
+    </script>
+</head>
+
+<body class="bg-accent text-text font-['Noto_Sans_JP']">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-4 scrolled">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="flex items-center">
+                <a href="#">
+                    <img src="img/logo.webp" alt="株式会社森商事"
+                        class="h-10 md:h-14 w-auto object-contain transition-all duration-300">
+                </a>
+            </h1>
+
+            <!-- PC Nav -->
+            <nav class="hidden md:block">
+                <ul class="flex space-x-10">
+                    <li><a href="#about" class="nav-link">ABOUT</a></li>
+                    <li><a href="#service" class="nav-link">SERVICE</a></li>
+                    <li><a href="#menu" class="nav-link">FEATURES</a></li>
+                    <li><a href="#gallery" class="nav-link">GALLERY</a></li>
+                    <li><a href="#voice" class="nav-link">VOICE</a></li>
+                    <li><a href="#contact" class="nav-link">CONTACT</a></li>
+                </ul>
+            </nav>
+
+            <div class="flex items-center space-x-6">
+                <a href="jump01.html" class="hidden md:block header-cta">WEB予約</a>
+
+                <!-- Hamburger Button -->
+                <button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 focus:outline-none z-[60]">
+                    <span class="w-6 h-0.5 bg-primary transition-all duration-300"></span>
+                    <span class="w-6 h-0.5 bg-primary transition-all duration-300"></span>
+                    <span class="w-6 h-0.5 bg-primary transition-all duration-300"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- First View (FV) -->
+    <section class="fv-section relative overflow-hidden h-screen flex items-center justify-center">
+        <!-- Background Video -->
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover scale-105">
+            <source src="img/video.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent"></div>
+
+        <!-- Main Content -->
+        <div class="container mx-auto px-4 relative z-10 text-white">
+            <div class="max-w-4xl">
+                <!-- Catchphrase -->
+                <div class="mb-4">
+                    <p class="text-sm md:text-lg font-bold tracking-[0.5em] text-secondary fade-in-up uppercase">Since
+                        2024 / Saitama Kawaguchi</p>
+                </div>
+                <div class="mb-8 md:mb-12">
+                    <h1 class="text-5xl md:text-8xl font-bold leading-[1.1] tracking-tighter fade-in-up"
+                        style="animation-delay: 0.2s;">
+                        現場を止めない、<br>
+                        <span class="text-secondary italic">信頼</span>の技術。
+                    </h1>
+                </div>
+
+                <!-- Feature Badges -->
+                <div class="flex flex-wrap gap-4 md:gap-8 fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="group flex items-center space-x-3">
+                        <span class="w-12 h-[1px] bg-secondary transition-all group-hover:w-16"></span>
+                        <span class="text-xs md:text-sm font-bold tracking-[0.2em] uppercase">全メーカー対応可能</span>
+                    </div>
+                    <div class="group flex items-center space-x-3">
+                        <span class="w-12 h-[1px] bg-secondary transition-all group-hover:w-16"></span>
+                        <span class="text-xs md:text-sm font-bold tracking-[0.2em] uppercase">全国出張・現場急行</span>
+                    </div>
+                </div>
+
+                <!-- Secondary Catchphrase -->
+                <div class="mt-12 md:mt-20 fade-in-up" style="animation-delay: 0.6s;">
+                    <div class="catchphrase-frame">
+                        <p class="text-lg md:text-2xl font-bold tracking-wider leading-relaxed">
+                            重機の修理・メンテナンスは、<br>
+                            <span class="text-secondary">森商事</span>に！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vertical Text Element -->
+        <div
+            class="absolute right-10 top-1/2 -translate-y-1/2 hidden lg:block text-white/20 select-none pointer-events-none origin-bottom -rotate-90">
+        </div>
+    </section>
+
+    <!-- SP Overlay Menu -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-primary z-[55] translate-x-full transition-transform duration-700 md:hidden flex flex-col items-center justify-center space-y-8 text-xl font-bold text-white">
+        <button id="close-btn" class="absolute top-6 right-6 text-white flex items-center space-x-2">
+            <span class="text-sm">×</span>
+        </button>
+        <a href="#about" class="sp-nav-link text-3xl tracking-widest">ABOUT</a>
+        <a href="#service" class="sp-nav-link text-3xl tracking-widest">SERVICE</a>
+        <a href="#menu" class="sp-nav-link text-3xl tracking-widest">FEATURES</a>
+        <a href="#gallery" class="sp-nav-link text-3xl tracking-widest">GALLERY</a>
+        <a href="#voice" class="sp-nav-link text-3xl tracking-widest">VOICE</a>
+        <a href="#contact" class="sp-nav-link text-3xl tracking-widest">CONTACT</a>
+        <div class="flex flex-col space-y-4 w-2/3 mt-8">
+            <a href="jump01.html"
+                class="bg-secondary text-white text-center py-5 rounded-sm tracking-widest uppercase text-sm font-bold">WEB
+                RESERVATION</a>
+        </div>
+    </div>
+
+
+
+    <!-- CTA Section -->
+    <section class="bg-primary py-12 md:py-16 text-white text-center">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col items-center gap-10">
+                <div class="text-center">
+                    <p class="text-lg md:text-xl font-bold mb-6 tracking-wider leading-relaxed">
+                        重機の修理・メンテナンス<br>
+                        お気軽にご相談ください。
+                    </p>
+                    <a href="tel:05054488103"
+                        class="text-3xl md:text-5xl font-bold hover:text-secondary transition-colors tracking-tighter">050-5448-8103</a>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                    <a href="jump01.html" class="cta-button bg-white text-primary hover:bg-secondary hover:text-white">
+                        <span>WEBで予約・問い合わせ</span>
+                    </a>
+                    <a href="jump02.html" class="cta-button bg-secondary text-white">
+                        <span>コラム記事を見る</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Menu / Features (Parallax) -->
+    <section id="menu"
+        class="parallax-section relative overflow-hidden flex items-center justify-center py-20 md:py-32">
+        <div class="parallax-bg" style="background-image: url('img/7.webp');"></div>
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div
+                class="bg-white p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 max-w-5xl mx-auto rounded-3xl shadow-2xl">
+                <div class="w-full md:w-1/3">
+                    <img src="img/7.webp" alt="推奨サービス"
+                        class="w-full object-cover aspect-square rounded-full border-4 border-primary">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-primary">「動かない」「異音がする」<br>そのトラブル、現場まで<br
+                            class="md:hidden">駆けつけます</h2>
+                    <p class="opacity-80 mb-8 text-sm leading-relaxed">
+                        重機の不調は、現場の工期に直結する死活問題です。<span
+                            class="break-period"></span>株式会社森商事は、多様なメーカーに対応する技術力と機動力で、お客様の現場を止めないための迅速なサポートをお約束します。<span
+                            class="break-period"></span>
+                    </p>
+                    <ul class="space-y-4 mb-8 text-sm font-medium">
+                        <li class="flex items-start">
+                            <span class="text-secondary mr-2">✔</span>
+                            <span>迅速な出張対応： 埼玉県内・関東圏を中心に、全国の現場へ急行いたします。<span class="break-period"></span></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-secondary mr-2">✔</span>
+                            <span>全メーカー対応： 特定のメーカーに縛られず、あらゆる重機の修理・整備が可能です。<span class="break-period"></span></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-secondary mr-2">✔</span>
+                            <span>事故・故障の未然防止： 定期点検により、突然のダウンタイムや修理コストの増大を防ぎます。<span class="break-period"></span></span>
+                        </li>
+                    </ul>
+                    <div
+                        class="pt-8 border-t border-gray-100 flex flex-col md:flex-row items-center justify-between gap-4">
+                        <div class="text-center md:text-left">
+                            <p class="text-[10px] text-gray-400">プロの整備士が丁寧に対応いたします</p>
+                            <a href="tel:05054488103"
+                                class="text-2xl font-bold text-primary tracking-tighter">050-5448-8103</a>
+                        </div>
+                        <div class="text-xs text-gray-500 text-right">
+                            <p>受付時間 8:30～17:15（土日定休）</p>
+                            <p>※現場作業は年中無休で対応</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- About Section -->
+    <section id="about" class="section-container parallax-section overflow-hidden fade-in relative">
+        <div class="parallax-bg" style="background-image: url('img/7.webp');"></div>
+        <div class="absolute inset-0 bg-primary/85 backdrop-blur-[1px]"></div>
+
+        <div class="container mx-auto px-4 relative z-20">
+            <div class="section-header !mb-20">
+                <span class="section-subtitle !text-secondary">Who We Are </span>
+                <h2 class="section-title !text-white !after:bg-secondary">ABOUT US</h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-16 md:gap-32">
+                <!-- Text Side -->
+                <div class="w-full md:w-[55%] relative z-20 order-2 md:order-1">
+                    <div
+                        class="bg-white/10 backdrop-blur-xl p-8 md:p-20 border-r-4 border-secondary shadow-2xl md:-mr-32 border border-white/5">
+                        <h2 class="text-3xl md:text-5xl font-extrabold mb-4 text-white leading-tight">埼玉・川口から全国の<br
+                                class="md:hidden">現場へ</h2>
+                        <h3 class="text-xl md:text-2xl font-bold mb-10 text-secondary tracking-widest">重機メンテナンスのプロ集団
+                        </h3>
+
+                        <p class="text-white/80 leading-loose text-sm md:text-base">
+                            埼玉県川口市に拠点を置く株式会社森商事は、建設機械・重機のメンテナンスを専門に手がけるプロフェッショナル集団です。<br><br>
+                            新井宿駅近くの営業所を軸に、少数精鋭ならではの機動力と質の高い技術力を提供。
+                            多様な重機メーカー様との信頼関係を築き、設立以来、インフラ整備の要となる機械の安全稼働を支え続けています。
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full md:w-[45%] relative z-10 order-1 md:order-2">
+                    <div class="img-hover-effect">
+                        <img src="img/2.webp" alt="株式会社森商事 チーム"
+                            class="w-full object-cover aspect-[4/5] shadow-2xl transition-all duration-[2000ms]">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="section-container bg-white fade-in">
+        <div class="section-header">
+            <span class="section-subtitle">Our Expertise</span>
+            <h2 class="section-title">SERVICE</h2>
+        </div>
+        <div class="container mx-auto px-4">
+            <!-- Point 1 -->
+            <div class="flex flex-col md:flex-row items-center gap-16 md:gap-32 mb-32 md:mb-48">
+                <div class="w-full md:w-[50%]">
+                    <div class="bg-accent p-8 md:p-12 border-l-4 border-secondary shadow-lg">
+                        <h3 class="text-3xl md:text-5xl font-bold mb-8 leading-tight text-primary">
+                            重機の安心・安全を守る<br>トータルメンテナンス</h3>
+                        <p class="text-text-muted leading-relaxed">
+                            定期点検を通じて現状を正確に把握し、消耗品の交換から異常時の修理まで幅広く対応します。<br><br>
+                            適切なメンテナンスを行うことで、突然の故障や事故のリスクを低減。
+                            機械の寿命を延ばすとともに、長期的な視点でのコスト削減に貢献し、お客様が常にベストコンディションで重機を運用できるようサポートします。
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full md:w-[50%] img-hover-effect">
+                    <img src="img/3.webp" alt="トータルメンテナンス" class="w-full object-cover aspect-video shadow-xl">
+                </div>
+            </div>
+
+            <!-- Point 2 -->
+            <div class="flex flex-col md:flex-row-reverse items-center gap-16 md:gap-32 mb-32 md:mb-48">
+                <div class="w-full md:w-[50%]">
+                    <div class="bg-accent p-8 md:p-12 border-r-4 border-secondary shadow-lg">
+                        <h3 class="text-3xl md:text-5xl font-bold mb-8 leading-tight text-primary">全国各地への<br>迅速な出張整備
+                        </h3>
+                        <p class="text-text-muted leading-relaxed">
+                            埼玉県内や関東圏を中心に、ご要望に応じて日本全国の現場へ直接お伺いいたします。<br><br>
+                            現場でのスムーズな作業を止めることのないよう、柔軟かつ迅速な対応を徹底。
+                            あらゆるトラブルに対して現場で的確な処置を施します。
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full md:w-[50%] img-hover-effect">
+                    <img src="img/4.webp" alt="出張整備" class="w-full object-cover aspect-video shadow-xl">
+                </div>
+            </div>
+
+            <!-- Point 3 -->
+            <div class="flex flex-col md:flex-row items-center gap-16 md:gap-32">
+                <div class="w-full md:w-[50%]">
+                    <div class="bg-accent p-8 md:p-12 border-l-4 border-secondary shadow-lg">
+                        <h3 class="text-3xl md:text-5xl font-bold mb-8 leading-tight text-primary">高度な技術による<br>自社工場・現場対応
+                        </h3>
+                        <p class="text-text-muted leading-relaxed">
+                            出張整備を基本としながら、ご希望や作業内容によっては自社工場内での精密な整備も承ります。<br><br>
+                            洗練された技術を持つ整備士が、各メーカーの特性を理解した上で作業にあたり、確かな安心をお届けします。
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full md:w-[50%] img-hover-effect">
+                    <img src="img/5.webp" alt="自社工場対応" class="w-full object-cover aspect-video shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA2 Section -->
+    <section class="bg-primary py-12 md:py-16 text-white text-center">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col items-center gap-10">
+                <div class="text-center">
+                    <p class="text-lg md:text-xl font-bold mb-6 tracking-wider leading-relaxed">
+                        重機の修理・メンテナンス<br>
+                        お気軽にご相談ください。
+                    </p>
+                    <a href="tel:05054488103"
+                        class="text-3xl md:text-5xl font-bold hover:text-secondary transition-colors tracking-tighter">050-5448-8103</a>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                    <a href="jump01.html" class="cta-button bg-white text-primary hover:bg-secondary hover:text-white">
+                        <span>WEBで予約・問い合わせ</span>
+                    </a>
+                    <a href="jump02.html" class="cta-button bg-secondary text-white">
+                        <span>コラム記事を見る</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-container bg-white fade-in overflow-hidden">
+        <div class="section-header">
+            <span class="section-subtitle">Moments</span>
+            <h2 class="section-title">GALLERY</h2>
+        </div>
+        <div class="w-full relative">
+            <div class="swiper marquee-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide !w-auto">
+                        <a href="img/10.webp" class="gallery-item block w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+                            <img src="img/10.webp" alt="Gallery 10"
+                                class="w-full h-full object-cover rounded-2xl shadow-md">
+                        </a>
+                    </div>
+                    <div class="swiper-slide !w-auto">
+                        <a href="img/11.webp" class="gallery-item block w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+                            <img src="img/11.webp" alt="Gallery 11"
+                                class="w-full h-full object-cover rounded-2xl shadow-md">
+                        </a>
+                    </div>
+                    <div class="swiper-slide !w-auto">
+                        <a href="img/12.webp" class="gallery-item block w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+                            <img src="img/12.webp" alt="Gallery 12"
+                                class="w-full h-full object-cover rounded-2xl shadow-md">
+                        </a>
+                    </div>
+                    <div class="swiper-slide !w-auto">
+                        <a href="img/13.webp" class="gallery-item block w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+                            <img src="img/13.webp" alt="Gallery 13"
+                                class="w-full h-full object-cover rounded-2xl shadow-md">
+                        </a>
+                    </div>
+                    <div class="swiper-slide !w-auto">
+                        <a href="img/14.webp" class="gallery-item block w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+                            <img src="img/14.webp" alt="Gallery 14"
+                                class="w-full h-full object-cover rounded-2xl shadow-md">
+                        </a>
+                    </div>
+                    <div class="swiper-slide !w-auto">
+                        <a href="img/15.webp" class="gallery-item block w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
+                            <img src="img/15.webp" alt="Gallery 15"
+                                class="w-full h-full object-cover rounded-2xl shadow-md">
+                        </a>
+                    </div>
+                    <!-- Duplicate for seamless scroll -->
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction (Discovery) -->
+    <section class="section-container bg-white overflow-hidden fade-in">
+        <div class="container mx-auto px-4 relative">
+            <div
+                class="absolute -top-10 -left-10 text-[20rem] font-black text-black/[0.02] select-none pointer-events-none leading-none">
+                01</div>
+            <div class="flex flex-col md:flex-row items-end gap-0 md:gap-20">
+                <div class="w-full md:w-[45%] relative z-10">
+                    <div class="img-hover-effect mb-8 md:mb-0">
+                        <img src="img/1.webp" alt="コラム紹介画像"
+                            class="w-full object-cover aspect-[3/4] shadow-[40px_40px_80px_rgba(0,0,0,0.1)]">
+                    </div>
+                </div>
+                <div class="w-full md:w-[55%] md:pb-20 relative z-20">
+                    <div
+                        class="md:-ml-32 bg-white/80 backdrop-blur-sm p-8 md:p-16 border-l-4 border-secondary shadow-xl">
+                        <span
+                            class="text-secondary font-bold mb-6 tracking-[0.5em] uppercase text-xs block">Discovery</span>
+                        <h2 class="text-4xl md:text-6xl font-bold mb-10 leading-[1.1] text-primary tracking-tighter">
+                            業界理解が深まる<br>コラム記事</h2>
+                        <p class="text-text-muted leading-relaxed mb-10 max-w-md">
+                            整備業界の動向や最新情報などをわかりやすい言葉でまとめ、掲載しておりますので、ご興味をお持ちの方はぜひ一度ご覧ください。<br><br>
+                            YouTubeチャンネルでも情報発信を行っております。
+                        </p>
+                        <div class="flex flex-wrap gap-10">
+                            <a href="jump03.html" target="_blank"
+                                class="group relative text-sm font-black tracking-widest text-primary pb-2 overflow-hidden block">
+                                <span>WATCH YOUTUBE</span>
+                                <span
+                                    class="absolute bottom-0 left-0 w-full h-[2px] bg-secondary -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></span>
+                            </a>
+                            <a href="jump02.html"
+                                class="group relative text-sm font-black tracking-widest text-primary pb-2 overflow-hidden block">
+                                <span>ALL COLUMNS</span>
+                                <span
+                                    class="absolute bottom-0 left-0 w-full h-[2px] bg-secondary -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice -->
+    <!-- Voice -->
+    <section id="voice" class="section-container bg-accent fade-in">
+        <div class="section-header">
+            <span class="section-subtitle">Testimonials / 05</span>
+            <h2 class="section-title">VOICE</h2>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="swiper voice-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Voice 1 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="voice-card">
+                            <div class="voice-card-header">
+                                <div class="flex text-secondary text-xs mb-3">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h3 class="voice-card-title">突然の故障にも、迅速な出張対応で救われました。</h3>
+                            </div>
+                            <p class="voice-card-body">
+                                現場で油圧系のトラブルが発生し作業が完全に止まってしまいましたが、連絡からわずか1時間で駆けつけてくれました。その場ですぐに原因を特定し、応急処置だけでなく本格的な修理まで提案していただき、翌日には作業を再開できました。
+                            </p>
+                            <div class="voice-card-footer">
+                                <span class="text-[10px] font-bold tracking-widest text-gray-400 uppercase">建設会社
+                                    現場責任者様</span>
+                                <div class="w-8 h-[1px] bg-secondary"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice 2 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="voice-card">
+                            <div class="voice-card-header">
+                                <div class="flex text-secondary text-xs mb-3">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h3 class="voice-card-title">他社で断られた古い重機も、確かな技術で現役です。</h3>
+                            </div>
+                            <p class="voice-card-body">
+                                部品の調達が難しい旧型の機械でしたが、森商事さんは各メーカーの知識が豊富で、代替部品の加工なども含めて対応してくれました。機械を買い替えることなく、今でも元気に稼働しています。技術力の高さには本当に信頼を置いています。
+                            </p>
+                            <div class="voice-card-footer">
+                                <span class="text-[10px] font-bold tracking-widest text-gray-400 uppercase">土木事業
+                                    経営者様</span>
+                                <div class="w-8 h-[1px] bg-secondary"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice 3 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="voice-card">
+                            <div class="voice-card-header">
+                                <div class="flex text-secondary text-xs mb-3">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h3 class="voice-card-title">誠実な説明と明朗な会計で、安心して任せられます。</h3>
+                            </div>
+                            <p class="voice-card-body">
+                                修理の必要性や工程を写真付きで細かく説明してくれるため、社内への報告もしやすく助かっています。見積もり後の追加費用もほとんどなく、常に誠実な対応をしてくれるので、長くお付き合いさせていただいています。
+                            </p>
+                            <div class="voice-card-footer">
+                                <span class="text-[10px] font-bold tracking-widest text-gray-400 uppercase">リース会社
+                                    担当者様</span>
+                                <div class="w-8 h-[1px] bg-secondary"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination !-bottom-12"></div>
+            </div>
+
+            <!-- View All Button -->
+            <div class="mt-24 text-center">
+                <a href="jump04.html" target="_blank"
+                    class="group relative inline-flex items-center space-x-4 bg-primary text-white px-12 py-6 overflow-hidden transition-all duration-500 hover:bg-secondary">
+                    <span class="text-xs font-bold tracking-[0.3em] uppercase relative z-10">Google クチコミをもっと見る</span>
+                    <i class="fab fa-google text-lg relative z-10"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message -->
+    <section id="message" class="section-container bg-white overflow-hidden fade-in">
+        <div class="section-header">
+            <span class="section-subtitle">Vision / 06</span>
+            <h2 class="section-title">MESSAGE</h2>
+        </div>
+
+        <div class="container mx-auto px-4 relative">
+            <div class="flex flex-col lg:flex-row items-center">
+                <!-- Vertical Text Decoration (Desktop) -->
+                <div class="hidden lg:block w-[100px] relative self-stretch">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span
+                            class="text-primary/5 text-[8rem] font-black tracking-[0.5em] [writing-mode:vertical-rl] select-none">VISIONARY</span>
+                    </div>
+                </div>
+
+                <!-- Main Content Area -->
+                <div class="flex-grow flex flex-col md:flex-row items-center gap-16 md:gap-0">
+                    <!-- Image Area -->
+                    <div class="w-full md:w-[45%] relative z-10">
+                        <div class="img-hover-effect">
+                            <img src="img/8.webp" alt="代表挨拶"
+                                class="w-full object-cover aspect-[4/5] shadow-[40px_40px_100px_rgba(0,0,0,0.15)]">
+                        </div>
+
+                    </div>
+
+                    <!-- Text Area -->
+                    <div class="w-full md:w-[65%] md:-ml-24 relative z-20">
+                        <div class="bg-primary p-8 md:p-20 shadow-2xl text-white">
+                            <div class="flex items-start gap-8 mb-12">
+                                <span class="hidden md:block text-secondary text-5xl font-serif italic">“</span>
+                                <h2 class="text-3xl md:text-5xl font-extrabold leading-tight">
+                                    未来の社長を育てる、<br>挑戦し続ける会社で<br class="md:hidden">ありたい</h2>
+                            </div>
+
+                            <div class="space-y-8 text-white/70 leading-loose md:text-lg">
+                                <p>
+                                    株式会社森商事は、技術力で信頼を築くとともに、10社のグループ会社を創出するという大きな目標を掲げています。
+                                </p>
+                                <p>
+                                    私たちが求めるのは、単に整備ができる人ではなく、自ら事業を動かしたいという熱い意志を持つ仲間です。
+                                </p>
+                                <p>
+                                    皆様が将来の夢を叶えるためのプラットフォームとして、この場所を存分に活用してください。ともに高みを目指し、新しい価値を創造していける方との出会いを楽しみにしています。
+                                </p>
+                            </div>
+
+                            <div class="mt-16 flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <div class="h-[1px] w-12 bg-secondary"></div>
+                                    <span
+                                        class="text-[10px] font-bold tracking-[0.4em] uppercase text-white/40">President
+                                        Message</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staff -->
+    <section id="staff" class="section-container parallax-section overflow-hidden fade-in relative">
+        <div class="parallax-bg" style="background-image: url('img/12.webp');"></div>
+        <div class="absolute inset-0 bg-primary/85 backdrop-blur-[2px]"></div>
+
+        <div class="container mx-auto px-4 relative z-20">
+            <div class="section-header !mb-20">
+                <span class="section-subtitle !text-secondary">Professionals / 07</span>
+                <h2 class="section-title !text-white !after:bg-secondary">STAFF</h2>
+            </div>
+
+            <div class="max-w-5xl mx-auto">
+                <div class="flex flex-col md:flex-row items-stretch bg-white shadow-2xl overflow-hidden rounded-sm">
+                    <!-- Profile Image -->
+                    <div class="w-full md:w-1/2 relative group">
+                        <img src="img/10.webp" alt="代表 森 優作"
+                            class="w-full h-full object-cover min-h-[500px] transition-transform duration-1000 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-8 left-8 text-white">
+                            <p class="text-xs tracking-[0.4em] mb-2 opacity-70 uppercase font-bold">代表</p>
+                            <h3 class="text-4xl font-extrabold mb-1">森 優作</h3>
+                            <p class="text-[10px] tracking-[0.5em] opacity-50 uppercase">Mori Yusaku</p>
+                        </div>
+                    </div>
+
+                    <!-- Profile Bio -->
+                    <div class="w-full md:w-1/2 bg-white p-8 md:p-16 flex flex-col justify-center">
+                        <div class="space-y-8 text-text-muted leading-loose md:text-lg">
+                            <p class="border-l-4 border-secondary pl-6 italic">
+                                「現場を止めない、信頼の技術を全国へ。次世代のリーダーを育てるプラットフォームでありたい。」
+                            </p>
+                            <p>
+                                株式会社森商事の森 優作です。<br>
+                                私たちは重機のメンテナンスを通じて、安全な現場づくりを支えています。<br>
+                                技術力の向上と人材育成を大切にし、未経験者でも成長できる環境を整えています。<br>
+                                努力が収入やキャリアに直結する職場であり、やる気と向上心があれば、誰でも活躍できるチャンスがあります。<br>
+                                共に成長し、未来を築いていきましょう。皆様の挑戦をお待ちしています！
+                            </p>
+                        </div>
+
+                        <div class="mt-16 pt-8 border-t border-gray-100 flex items-center justify-between">
+                            <div class="hidden md:block">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access / Contact -->
+    <section id="contact" class="section-container bg-accent py-20 md:py-32 fade-in">
+        <div class="section-header">
+            <span class="section-subtitle">Get in Touch</span>
+            <h2 class="section-title">ACCESS</h2>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-12 md:gap-20">
+                <div class="w-full md:w-[40%]">
+                    <h3 class="text-2xl font-bold mb-8">株式会社森商事</h3>
+                    <div class="space-y-6 text-sm">
+                        <p>
+                            <span class="block font-bold mb-1">住所</span>
+                            〒334-0071 <br>埼玉県川口市安行慈林６１６−２
+                        </p>
+                        <p>
+                            <span class="block font-bold mb-1">電話番号</span>
+                            <a href="tel:05054488103" class="text-xl font-bold text-primary">050-5448-8103</a>
+                        </p>
+                        <p>
+                            <span class="block font-bold mb-1">営業時間</span>
+                            8:30～17:15
+                        </p>
+                        <p>
+                            <span class="block font-bold mb-1">定休日</span>
+                            土、日（※現場作業は年中無休で対応）<span class="break-period"></span>
+                        </p>
+                    </div>
+                    <div class="mt-12 flex flex-col space-y-4">
+                        <a href="jump01.html"
+                            class="flex items-center justify-center space-x-2 bg-primary text-white py-4 px-6 rounded-full font-bold hover:bg-opacity-90 transition-all">
+                            <span>WEB予約・お問い合わせ</span>
+                        </a>
+                        <a href="jump02.html"
+                            class="flex items-center justify-center space-x-2 border-2 border-secondary text-secondary py-4 px-6 rounded-full font-bold hover:bg-secondary hover:text-white transition-all">
+                            <span>コラム記事を見る</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-[60%] transition-all duration-500">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3235.1568285579997!2d139.7561!3d35.8364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601893a!2z5qCq5byP5Lya56S-5qOu5ZWG5LqL!5e0!3m2!1sja!2sjp!4v1700000000000!5m2!1sja!2sjp"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-16 pb-32 md:pb-16">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-12">
+                <div class="max-w-xs">
+                    <img src="img/logo.webp" alt="株式会社森商事" class="h-12 w-auto mb-6 brightness-0 invert opacity-90">
+                    <p class="text-xs opacity-60 leading-relaxed">
+                        建設機械・重機のメンテナンスを通じて、インフラの安全とお客様の信頼を支えます。埼玉県川口市から全国へ。
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-16">
+                    <ul class="text-xs space-y-4 opacity-80">
+                        <li><a href="#about" class="hover:text-secondary">ABOUT US</a></li>
+                        <li><a href="#service" class="hover:text-secondary">SERVICE</a></li>
+                        <li><a href="#menu" class="hover:text-secondary">FEATURES</a></li>
+                    </ul>
+                    <ul class="text-xs space-y-4 opacity-80">
+                        <li><a href="#gallery" class="hover:text-secondary">GALLERY</a></li>
+                        <li><a href="#voice" class="hover:text-secondary">VOICE</a></li>
+                        <li><a href="#contact" class="hover:text-secondary">ACCESS</a></li>
+                    </ul>
+                    <ul class="text-xs space-y-4 opacity-80">
+                        <li><a href="jump02.html" class="hover:text-secondary">COLUMN</a></li>
+                        <li><a href="jump01.html" class="hover:text-secondary">RESERVATION</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white border-opacity-10 text-center">
+                <p class="text-[10px] opacity-40">&copy; 2026 株式会社森商事 All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating UI -->
+    <button id="back-to-top"
+        class="fixed bottom-24 right-6 md:bottom-8 md:right-8 w-14 h-14 bg-secondary text-white rounded-full flex items-center justify-center opacity-0 pointer-events-none transition-all duration-500 z-40 hover:scale-110 active:scale-95 shadow-2xl">
+        <span class="text-2xl font-bold">↑</span>
+    </button>
+
+    <!-- Fixed CTA (SP only) -->
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white md:hidden grid grid-cols-2 z-50 border-t border-gray-100 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+        <a href="tel:05054488103" class="flex flex-col items-center justify-center py-4 bg-primary text-white">
+            <i class="fas fa-phone-alt mb-2 text-secondary"></i>
+            <span class="text-[10px] opacity-70">お電話で相談</span>
+            <span class="font-bold">050-5448-8103</span>
+        </a>
+        <a href="jump01.html" class="flex flex-col items-center justify-center py-4 bg-secondary text-white">
+            <span class="text-[10px] opacity-70">24時間受付中</span>
+            <span class="font-bold">WEB予約</span>
+        </a>
+    </div>
+
+    <!-- Custom Lightbox -->
+    <div id="custom-lightbox"
+        class="fixed inset-0 bg-primary/90 backdrop-blur-xl z-[2000000] hidden flex-col items-center justify-center p-4 md:p-8 opacity-0 transition-all duration-500">
+        <!-- Close Button -->
+        <button id="lightbox-close"
+            class="absolute top-8 right-8 w-14 h-14 bg-white/10 hover:bg-secondary text-white rounded-full flex items-center justify-center z-[2000002] transition-all duration-300 group border border-white/20">
+            <span class="text-3xl group-hover:rotate-90 transition-transform duration-500">&times;</span>
+        </button>
+
+        <!-- Navigation -->
+        <button id="lightbox-prev"
+            class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 w-12 h-24 bg-white/5 hover:bg-white/10 text-white flex items-center justify-center z-[2000001] transition-all rounded-lg opacity-0 group-hover:opacity-100 border border-white/5">
+            <span class="text-2xl">←</span>
+        </button>
+        <button id="lightbox-next"
+            class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 w-12 h-24 bg-white/5 hover:bg-white/10 text-white flex items-center justify-center z-[2000001] transition-all rounded-lg opacity-0 group-hover:opacity-100 border border-white/5">
+            <span class="text-2xl">→</span>
+        </button>
+
+        <!-- Content Area -->
+        <div class="relative max-w-7xl max-h-[85vh] flex items-center justify-center group">
+            <div id="lightbox-loader" class="absolute inset-0 flex items-center justify-center z-10">
+                <div class="w-10 h-10 border-4 border-white/20 border-t-secondary rounded-full animate-spin"></div>
+            </div>
+            <img id="lightbox-img" src="" alt="Popup Image"
+                class="max-w-full max-h-full object-contain shadow-[0_50px_100px_rgba(0,0,0,0.5)] border-[8px] border-white scale-95 opacity-0 transition-all duration-500 rounded-sm">
+        </div>
+
+        <!-- Caption Area -->
+        <div class="mt-8 text-center">
+            <p id="lightbox-caption" class="text-white font-bold tracking-widest text-sm uppercase opacity-60"></p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

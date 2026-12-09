@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本酒と天ぷら 藤の猿</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="居酒屋以上、割烹未満 天ぷらと日本酒の大人時間">
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.jpg" type="image/x-icon">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <!-- OGP Tags -->
+    <meta property="og:site_name" content="日本酒と天ぷら 藤の猿">
+    <meta property="og:title" content="日本酒と天ぷら 藤の猿">
+    <meta property="og:description" content="居酒屋以上、割烹未満 天ぷらと日本酒の大人時間">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://okinawa-fujinoen.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://okinawa-fujinoen.happytry.org/img/eyecatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        texasRed: '#E60012',
+                        texasGreen: '#008D36',
+                        texasWood: '#4A2B12',
+                        texasBeige: '#F9F5F0',
+                    },
+                    fontFamily: {
+                        noto: ['"Noto Sans JP"', 'sans-serif'],
+                        serif: ['"Noto Serif JP"', 'serif'],
+                        cormorant: ['"Cormorant Garamond"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-noto text-texasWood bg-texasBeige leading-[1.8] tracking-[0.05em] overflow-x-hidden"
+    oncontextmenu="return false;" oncopy="return false;" onselectstart="return false;">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/95 transition-all duration-300">
+        <div class="w-full h-24 flex items-center justify-between pl-4 lg:pl-8 relative">
+            <div
+                class="text-2xl font-bold text-texasWood tracking-tighter h-full flex items-center absolute left-1/2 -translate-x-1/2 top-0 lg:relative lg:left-0 lg:translate-x-0">
+                <a href="index.html" class="flex items-center">
+                    <img src="img/logo.png" alt="日本酒と天ぷら 藤の猿" class="h-[60px] lg:h-14 w-auto object-contain">
+                </a>
+            </div>
+
+            <div class="flex items-center h-full ml-auto lg:ml-0">
+                <nav class="hidden lg:flex items-center space-x-6 font-medium mr-6">
+                    <a href="#about" class="text-[11px] font-bold text-texasWood hover:text-texasRed transition"
+                        data-i18n="nav-about">About</a>
+                    <a href="#service" class="text-[11px] font-bold text-texasWood hover:text-texasRed transition"
+                        data-i18n="nav-service">Service</a>
+                    <a href="#menu" class="text-[11px] font-bold text-texasWood hover:text-texasRed transition"
+                        data-i18n="nav-menu">Menu</a>
+                    <a href="#gallery" class="text-[11px] font-bold text-texasWood hover:text-texasRed transition"
+                        data-i18n="nav-gallery">Gallery</a>
+                    <a href="#access" class="text-[11px] font-bold text-texasWood hover:text-texasRed transition"
+                        data-i18n="nav-access">Access</a>
+                </nav>
+
+                <!-- Language Switcher (Shared) -->
+                <div class="relative group h-full items-center lg:px-4 hidden">
+                    <div
+                        class="flex items-center space-x-1 cursor-pointer text-[10px] font-bold tracking-tighter uppercase text-texasWood/80 hover:text-texasRed transition-colors">
+                        <span>Language</span>
+                        <svg class="w-3 h-3 opacity-60 group-hover:opacity-100" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <!-- Dropdown Menu -->
+                    <div
+                        class="absolute right-0 top-20 w-32 bg-white shadow-2xl rounded-sm py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-[60] border border-texasWood/5">
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] font-bold text-texasRed hover:bg-texasBeige transition-colors"
+                            data-lang="ja">JP / 日本語</a>
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] text-texasWood hover:bg-texasBeige transition-colors"
+                            data-lang="en">EN / English</a>
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] text-texasWood hover:bg-texasBeige transition-colors"
+                            data-lang="zh">CH / 中文</a>
+                        <a href="#"
+                            class="lang-link block px-4 py-2 text-[11px] text-texasWood hover:bg-texasBeige transition-colors"
+                            data-lang="ko">KR / 한국어</a>
+                    </div>
+                </div>
+
+                <div class="hidden lg:flex h-full">
+                    <a href="jump03.html" target="_blank"
+                        class="bg-[#4a2b12] text-white px-10 h-full flex items-center justify-center hover:bg-opacity-90 transition text-sm font-bold tracking-widest">ご予約</a>
+                </div>
+
+                <button id="menu-open"
+                    class="lg:hidden flex flex-col justify-center gap-[5px] w-12 h-full px-3 border-l border-texasWood/10 ml-4">
+                    <span class="w-full h-[2px] bg-texasWood"></span>
+                    <span class="w-full h-[2px] bg-texasWood"></span>
+                    <span class="w-full h-[2px] bg-texasWood"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SP Menu -->
+    <div id="sp-menu" class="fixed inset-0 transform translate-x-full transition-transform duration-500 ease-in-out">
+        <div class="flex flex-col h-full">
+            <button id="menu-close" class="text-white flex items-center">
+                <span class="text-2xl">×</span>
+            </button>
+            <nav class="flex flex-col items-center justify-center flex-grow space-y-4 text-white">
+                <a href="#about" class="sp-link">About</a>
+                <a href="#service" class="sp-link">Service</a>
+                <a href="#menu" class="sp-link">Menu</a>
+                <a href="#gallery" class="sp-link">Gallery</a>
+                <a href="#access" class="sp-link">Access</a>
+
+                <div class="pt-2 w-full flex flex-col gap-3 items-center justify-center">
+                    <a href="jump03.html" target="_blank"
+                        class="bg-white text-texasRed px-8 py-3 w-56 text-center rounded-full font-bold shadow-2xl hover:scale-105 transition-transform">
+                        ご予約
+                    </a>
+
+                    <a href="jump01.html" target="_blank"
+                        class="bg-white text-texasRed px-8 py-3 w-56 text-center rounded-full font-bold shadow-2xl hover:scale-105 transition-transform">
+                        @okinawa_fujinoen
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="bg-white text-texasRed px-8 py-3 w-56 text-center rounded-full font-bold shadow-2xl hover:scale-105 transition-transform">
+                        Threads
+                    </a>
+                </div>
+
+                <!-- Language Switcher (SP) -->
+                <div
+                    class="flex items-center space-x-8 text-white/60 text-sm mt-4 pt-4 border-t border-white/10 w-full justify-center">
+                    <a href="#" class="lang-link text-white font-bold" data-lang="ja">JP</a>
+                    <a href="#" class="lang-link hover:text-white transition" data-lang="en">EN</a>
+                    <a href="#" class="lang-link hover:text-white transition" data-lang="zh">CH</a>
+                    <a href="#" class="lang-link hover:text-white transition" data-lang="ko">KR</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero (FV) Section -->
+        <section class="hero flex flex-col lg:flex-row w-full mt-24" id="hero">
+            <!-- Left Side (Image Area) -->
+            <div class="w-full h-[60vh] lg:w-[85%] lg:h-[calc(100vh-80px)] relative overflow-hidden" id="left-fv-area">
+                <!-- Fullscreen Background Layers -->
+                <div id="fs-layers"></div>
+            </div>
+
+            <!-- Right Side (White Panel like Karyon) -->
+            <div
+                class="hidden lg:flex w-[15%] h-full bg-[#fcfaf8] flex-col items-center py-10 relative z-10 shadow-[-10px_0_20px_rgba(0,0,0,0.02)] border-l border-texasWood/5">
+
+                <!-- TOP: Shop Name -->
+                <div class="mt-8 mb-4 w-full flex justify-center">
+                    <img src="img/logo.png" alt="藤の猿" class="w-[38px] xl:w-[90px] h-auto object-contain">
+                </div>
+
+                <!-- CENTER: Sub texts -->
+                <div class="flex-1 flex flex-col items-center justify-center gap-12"
+                    style="-webkit-writing-mode: vertical-rl; writing-mode: vertical-rl;">
+                    <div class="text-texasWood font-serif text-[16px] xl:text-[18px] tracking-[0.4em] leading-[1.8]">
+                        <span class="block font-bold">居酒屋以上<span
+                                class="inline-block my-[-0.2em] tracking-normal">、</span>割烹未満。</span>
+                        <span class="block font-bold">天ぷらと日本酒の大人時間</span>
+                    </div>
+                </div>
+
+                <!-- BOTTOM: Texts & Buttons -->
+                <div
+                    class="w-full px-2 xl:px-4 mb-8 text-center text-texasWood/80 font-serif text-[10px] xl:text-[11px] tracking-[0.15em] leading-[2.2]">
+                    美栄橋駅より徒歩3分<br>
+                    唎酒師厳選の銘酒<br>
+                    津本式公認の熟成魚
+                </div>
+                <div class="flex flex-col gap-4 w-full px-6 xl:px-8 mb-4">
+                    <a href="jump03.html" target="_blank"
+                        class="bg-[#4a2b12] px-2 py-3 text-white text-[10px] tracking-widest hover:opacity-80 transition whitespace-nowrap text-center block">ご予約</a>
+                    <a href="jump01.html" target="_blank"
+                        class="bg-[#4a2b12] px-2 py-3 text-white text-[10px] tracking-widest hover:opacity-80 transition whitespace-nowrap text-center block">instagram</a>
+                    <a href="jump02.html" target="_blank"
+                        class="bg-[#4a2b12] px-2 py-3 text-white text-[10px] tracking-widest hover:opacity-80 transition whitespace-nowrap text-center block">Threads</a>
+                </div>
+            </div>
+
+            <!-- SP Hero Copy (Below Image on SP) -->
+            <div
+                class="lg:hidden w-full bg-[#fcfaf8] flex flex-col justify-center px-8 py-12 text-texasWood relative z-20">
+                <h1
+                    class="font-serif text-2xl md:text-3xl font-bold leading-snug tracking-wider mb-8 text-texasWood text-center">
+                    居酒屋以上、割烹未満。<br>天ぷらと日本酒の大人時間</h1>
+                <div
+                    class="w-full mb-8 text-center text-texasWood/80 font-serif text-[13px] tracking-[0.15em] leading-[2.2]">
+                    美栄橋駅より徒歩3分<br>
+                    唎酒師厳選の銘酒<br>
+                    津本式公認の熟成魚
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4 w-full">
+                    <a href="jump03.html" target="_blank"
+                        class="bg-[#4a2b12] text-white px-6 py-4 text-[12px] font-bold tracking-widest text-center w-full block hover:opacity-80 transition">ご予約</a>
+                    <a href="jump01.html" target="_blank"
+                        class="bg-[#4a2b12] text-white px-6 py-4 text-[12px] font-bold tracking-widest text-center w-full block hover:opacity-80 transition">instagram</a>
+                    <a href="jump02.html" target="_blank"
+                        class="bg-[#4a2b12] text-white px-6 py-4 text-[12px] font-bold tracking-widest text-center w-full block hover:opacity-80 transition">Threads</a>
+                </div>
+            </div>
+
+
+
+
+
+            <!-- SP Slider -->
+            <div class="sp-fv" id="spFv">
+                <div class="sp-slide active"><img src="img/FV1.png" alt="SP1">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-slide"><img src="img/FV2.png" alt="SP2">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-slide"><img src="img/FV3.png" alt="SP3">
+                    <div class="sp-overlay"></div>
+                </div>
+                <div class="sp-slide"><img src="img/AA.jpg" alt="SP4">
+                    <div class="sp-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TV (Introduction) / Concept Section -->
+        <section id="intro" class="flex flex-col md:flex-row w-full bg-[#ebece6] overflow-hidden">
+            <!-- Left: Image -->
+            <div class="w-full md:w-1/2 h-[50vh] md:h-auto min-h-[60vh] lg:min-h-[80vh] relative">
+                <img src="img/1.jpg" alt="Introduction" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+
+            <!-- Right: Content -->
+            <div
+                class="w-full md:w-1/2 p-10 md:p-16 lg:p-24 flex flex-col justify-between relative min-h-[60vh] lg:min-h-[80vh]">
+                <!-- Top Label -->
+                <div
+                    class="text-texasWood font-serif text-sm md:text-lg tracking-widest flex items-center gap-4 reveal-up">
+                    <span>INTRODUCTION</span>
+                    <span class="w-20 h-[1px] bg-texasWood/40"></span>
+                </div>
+
+                <!-- Center Vertical Text -->
+                <div class="my-16 mx-auto flex flex-row-reverse gap-6 lg:gap-10 text-texasWood reveal-up delay-200"
+                    style="writing-mode: vertical-rl;">
+                    <div
+                        class="font-bold text-[15px] md:text-2xl lg:text-3xl tracking-[0.25em] md:tracking-[0.4em] leading-[2.2] md:leading-[2.5]">
+                        那覇市久茂地に佇む、<br>和風隠れ家居酒屋
+                    </div>
+                </div>
+
+                <!-- Bottom Horizontal Paragraph -->
+                <div
+                    class="text-[14px] md:text-[16px] text-texasWood/90 leading-[2.2] tracking-wider max-w-md space-y-4 reveal-up delay-400">
+                    <p>沖縄・那覇市久茂地に佇む「藤の猿」は、厳選した海鮮料理と銘酒を楽しめる和風隠れ家居酒屋です。</p>
+                    <p>木の温もりを感じる落ち着いた空間で、デートや接待、特別な夜のお食事まで幅広くご利用いただいています。</p>
+                    <p>大阪で高い評価をいただいた味わいを、新天地の沖縄でもそのままにお届けいたします。<br>喧騒から離れた心地よい空間で、豊かな時間をご提供いたします。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="w-full bg-[#fcfaf8] flex flex-col md:flex-row items-stretch">
+            <!-- Left: Image -->
+            <div class="w-full md:w-1/2 relative min-h-[300px] lg:min-h-[350px] order-2 md:order-1">
+                <img src="img/5.png" alt="CTA Image" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+
+            <!-- Right: Content -->
+            <div
+                class="w-full md:w-1/2 bg-black flex flex-col items-center justify-center p-4 lg:p-8 text-white order-1 md:order-2">
+                <img src="img/logo.png" alt="藤の猿" class="h-24 w-auto mb-2 invert">
+
+                <a href="tel:05057953530"
+                    class="flex items-center gap-3 text-2xl lg:text-3xl font-bold mb-0 hover:text-texasRed transition text-white">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                    050-5795-3530
+                </a>
+
+                <div class="text-[14px] lg:text-[16px] leading-[2.5] tracking-[0.2em] text-center text-white/80 mb-2">
+                    【営業時間】17:00〜23:00 【定休日】水
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full max-w-sm">
+                    <a href="jump03.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        ご予約 <span class="text-xs">▶</span>
+                    </a>
+                    <a href="jump01.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        instagram <span class="text-xs">▶</span>
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        Threads <span class="text-xs">▶</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="flex flex-col md:flex-row w-full bg-[#f2f0ea] overflow-hidden">
+            <!-- Left: Content -->
+            <div
+                class="w-full md:w-1/2 p-10 md:p-16 lg:p-24 flex flex-col justify-between relative min-h-[60vh] lg:min-h-[80vh] order-2 md:order-1">
+                <!-- Top Label -->
+                <div
+                    class="text-texasWood font-serif text-sm md:text-lg tracking-widest flex items-center justify-center gap-4 reveal-up">
+                    <span>ABOUT US</span>
+                    <span class="w-20 h-[1px] bg-texasWood/40"></span>
+                </div>
+
+                <!-- Center Vertical Text -->
+                <div class="mx-auto text-texasWood reveal-up delay-200 my-16"
+                    style="-webkit-writing-mode: vertical-rl; writing-mode: vertical-rl;">
+                    <!-- Large text -->
+                    <div
+                        class="font-bold text-[15px] md:text-2xl lg:text-3xl tracking-[0.25em] md:tracking-[0.4em] leading-[2.2] md:leading-[2.5]">
+                        沖縄・那覇で特別な時間を<br>過ごしたい方へ
+                    </div>
+                </div>
+
+                <!-- Bottom Horizontal Bullet Points -->
+                <div
+                    class="font-serif text-[13px] lg:text-[15px] tracking-[0.2em] leading-[2] opacity-90 text-texasWood mx-auto reveal-up delay-400 space-y-1">
+                    <p>・落ち着いた大人の空間でお食事をしたい方</p>
+                    <p>・上質な料理をアラカルトで<br class="md:hidden">気軽に楽しみたい方</p>
+                    <p>・唎酒師の提案で新しいお酒に出会いたい方</p>
+                    <p>・こだわりの熟成魚を味わってみたい方</p>
+                </div>
+            </div>
+
+            <!-- Right: Image -->
+            <div class="w-full md:w-1/2 h-[50vh] md:h-auto min-h-[60vh] lg:min-h-[80vh] relative order-1 md:order-2">
+                <img src="img/about2.jpg" alt="About Us" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+        </section>
+
+
+
+        <!-- Service Section -->
+        <section id="service" class="w-full bg-[#fcfaf8] py-24 overflow-hidden">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <!-- Section Title -->
+                <div class="flex items-center justify-center gap-4 mb-20 reveal-up">
+                    <h2 class="text-2xl font-serif text-[#4a2b12] font-bold tracking-widest" data-i18n="service-label">
+                        Service</h2>
+                    <span class="w-48 h-[1px] bg-[#4a2b12]/30"></span>
+                </div>
+
+                <!-- Point 01 -->
+                <div class="mb-24 reveal-up">
+                    <div class="w-full h-48 md:h-[300px] mb-6">
+                        <img src="img/3.jpg" alt="Service 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="text-[#4a2b12] tracking-wider">
+                        <h3 class="text-lg md:text-xl font-serif font-bold mb-3">美栄橋駅徒歩3分の、大人の隠れ家空間</h3>
+                        <p class="text-[14px] md:text-[16px] leading-[2.2] text-[#4a2b12]/90">
+                            喧騒を離れた路地裏に佇む落ち着いた和空間をご用意しています。
+                            カウンター越しに楽しめる天ぷらの臨場感と、ゆったり会話を楽しめる空気感が魅力です。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 02 -->
+                <div class="mb-24 reveal-up delay-100">
+                    <div class="flex flex-row gap-2 mb-6">
+                        <div class="w-[35%] h-48 md:h-[300px]">
+                            <img src="img/4.jpg" alt="Service Detail 2" class="w-full h-full object-cover">
+                        </div>
+                        <div class="w-[65%] h-48 md:h-[300px]">
+                            <img src="img/5.png" alt="Service 2" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="text-[#4a2b12] tracking-wider">
+                        <h3 class="text-lg md:text-xl font-serif font-bold mb-3">ソムリエが提案する、お食事に合う一杯</h3>
+                        <p class="text-[14px] md:text-[16px] leading-[2.2] text-[#4a2b12]/90">
+                            オーナーシェフは、専門資格である「酒匠」および「日本酒唎酒師」を保有しています。
+                            初めての方にも親しみやすく、お料理の味わいをさらに引き立てる最高の一杯をご提案いたします。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 03 -->
+                <div class="mb-24 reveal-up delay-200">
+                    <div class="w-full h-48 md:h-[300px] mb-6">
+                        <img src="img/6.png" alt="Service 3" class="w-full h-full object-cover">
+                    </div>
+                    <div class="text-[#4a2b12] tracking-wider">
+                        <h3 class="text-lg md:text-xl font-serif font-bold mb-3">津本式公認店が提供する、<br
+                                class="md:hidden">こだわりの熟成魚</h3>
+                        <p class="text-[14px] md:text-[16px] leading-[2.2] text-[#4a2b12]/90">
+                            「究極の血抜き・津本式」の二つ星公認店として、直接仕入れたポテンシャルの高い魚を使用しています。
+                            丁寧に熟成させ、素材の旨みを最大限に引き出したこだわりの海鮮をお召し上がりください。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Menu Section -->
+        <section id="menu" class="w-full bg-[#f2f0ea] py-24 overflow-hidden">
+            <div class="container mx-auto px-4 max-w-5xl">
+                <!-- Section Title -->
+                <div class="flex items-center justify-center gap-4 mb-4 reveal-up">
+                    <h2 class="text-2xl md:text-3xl font-serif text-[#4a2b12] font-bold tracking-widest">Menu</h2>
+                    <span class="w-48 h-[1px] bg-[#4a2b12]/30"></span>
+                </div>
+                <div class="text-center text-[10px] tracking-widest text-[#4a2b12]/70 mb-24 reveal-up">
+                    ※仕入れによりメニューが変わります。
+                </div>
+
+                <!-- Menu Item 1 -->
+                <div class="flex flex-col md:flex-row items-center gap-12 mb-32 reveal-up">
+                    <!-- Images -->
+                    <div class="w-full md:w-1/2 flex gap-4">
+                        <div class="flex flex-col gap-4 w-2/3">
+                            <img src="img/7.jpg" class="w-full h-64 object-cover">
+                            <img src="img/menu4.jpg" class="w-full h-40 object-cover">
+                        </div>
+                        <div class="flex flex-col gap-4 w-1/3 pt-12">
+                            <img src="img/menu9.jpg" class="w-full h-64 object-cover">
+                            <img src="img/menu5.jpg" class="w-full h-40 object-cover">
+                        </div>
+                    </div>
+                    <!-- Text -->
+                    <div class="w-full md:w-1/2 flex flex-col items-center text-center text-[#4a2b12]">
+                        <h3 class="text-xl md:text-2xl font-bold tracking-widest mb-2 font-serif">おまかせコース
+                        </h3>
+                        <p class="text-[10px] tracking-widest mb-6">お通し<br>
+                            酒肴籠盛り8種<br>
+                            お造り盛合せ<br>
+                            おまかせ天ぷら6〜8品<br>
+                            デザート</p>
+                        <p class="text-lg md:text-xl font-bold tracking-widest mb-12">¥7,700税込</p>
+
+
+                    </div>
+                </div>
+
+
+
+        </section>
+
+        <!-- CTA Section -->
+        <section class="w-full bg-[#fcfaf8] flex flex-col md:flex-row items-stretch">
+            <!-- Left: Image -->
+            <div class="w-full md:w-1/2 relative min-h-[300px] lg:min-h-[350px] order-2 md:order-1">
+                <img src="img/5.png" alt="CTA Image" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+
+            <!-- Right: Content -->
+            <div
+                class="w-full md:w-1/2 bg-black flex flex-col items-center justify-center p-4 lg:p-8 text-white order-1 md:order-2">
+                <img src="img/logo.png" alt="藤の猿" class="h-24 w-auto mb-2 invert">
+
+                <a href="tel:05057953530"
+                    class="flex items-center gap-3 text-2xl lg:text-3xl font-bold mb-0 hover:text-texasRed transition text-white">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                    050-5795-3530
+                </a>
+
+                <div class="text-[14px] lg:text-[16px] leading-[2.5] tracking-[0.2em] text-center text-white/80 mb-2">
+                    【営業時間】17:00〜23:00 【定休日】水
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full max-w-sm">
+                    <a href="jump03.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        ご予約 <span class="text-xs">▶</span>
+                    </a>
+                    <a href="jump01.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        instagram <span class="text-xs">▶</span>
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        Threads <span class="text-xs">▶</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="w-full bg-[#fcfaf8] py-24 overflow-hidden">
+            <div class="container mx-auto px-4 max-w-5xl">
+                <!-- Section Title -->
+                <div class="flex items-center justify-center gap-4 mb-16 reveal-up">
+                    <h2 class="text-2xl font-serif text-[#4a2b12] font-bold tracking-widest" data-i18n="gallery-label">
+                        Gallery</h2>
+                    <span class="w-48 h-[1px] bg-[#4a2b12]/30"></span>
+                </div>
+
+                <!-- Gallery Slider -->
+                <div class="max-w-6xl mx-auto relative reveal-up delay-100">
+                    <div class="swiper gallery-swiper pb-12">
+                        <div class="swiper-wrapper">
+                            <!-- Image 13 -->
+                            <div class="swiper-slide h-[300px] md:h-[400px]">
+                                <a href="img/13.jpg" class="gallery-link block w-full h-full overflow-hidden">
+                                    <img src="img/13.jpg" alt="Gallery 13"
+                                        class="w-full h-full object-cover transition-transform duration-1000 hover:scale-110">
+                                </a>
+                            </div>
+                            <!-- Image 14 -->
+                            <div class="swiper-slide h-[300px] md:h-[400px]">
+                                <a href="img/14.webp" class="gallery-link block w-full h-full overflow-hidden">
+                                    <img src="img/14.webp" alt="Gallery 14"
+                                        class="w-full h-full object-cover transition-transform duration-1000 hover:scale-110">
+                                </a>
+                            </div>
+
+                            <!-- Image 16 -->
+                            <div class="swiper-slide h-[300px] md:h-[400px]">
+                                <a href="img/16.jpg" class="gallery-link block w-full h-full overflow-hidden">
+                                    <img src="img/16.jpg" alt="Gallery 16"
+                                        class="w-full h-full object-cover transition-transform duration-1000 hover:scale-110">
+                                </a>
+                            </div>
+                            <!-- Image 17 -->
+                            <div class="swiper-slide h-[300px] md:h-[400px]">
+                                <a href="img/17.jpg" class="gallery-link block w-full h-full overflow-hidden">
+                                    <img src="img/17.jpg" alt="Gallery 17"
+                                        class="w-full h-full object-cover transition-transform duration-1000 hover:scale-110">
+                                </a>
+                            </div>
+                            <!-- Image 18 -->
+                            <div class="swiper-slide h-[300px] md:h-[400px]">
+                                <a href="img/18.jpg" class="gallery-link block w-full h-full overflow-hidden">
+                                    <img src="img/18.jpg" alt="Gallery 18"
+                                        class="w-full h-full object-cover transition-transform duration-1000 hover:scale-110">
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Swiper Pagination -->
+                        <div class="swiper-pagination"></div>
+                    </div>
+
+                    <!-- Swiper Navigation -->
+                    <div class="hidden md:block">
+                        <div
+                            class="swiper-button-next !text-[#4a2b12] after:!text-2xl transition-transform hover:scale-110">
+                        </div>
+                        <div
+                            class="swiper-button-prev !text-[#4a2b12] after:!text-2xl transition-transform hover:scale-110">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section class="hidden section- relative overflow-hidden bg-fixed bg-cover bg-center"
+            style="background-image: url('img/g8.jpg');">
+            <!-- Dark Overlay -->
+            <div class="absolute inset-0 bg-texasWood/80 backdrop-blur-sm z-0"></div>
+
+            <div class="container mx-auto px-4 relative z-10 py-20">
+                <div class="text-center mb-16">
+                    <div class="sec-lbl text-texasRed" data-i18n="voice-label">VOICE</div>
+                    <h2 class="styled-title text-white" data-i18n="voice-title"><em>お客様からの温かいお声</em></h2>
+                </div>
+
+                <div class="max-w-6xl mx-auto relative group">
+                    <div class="swiper voice-swiper pb-12 px-4">
+                        <div class="swiper-wrapper">
+                            <!-- Card 1 -->
+                            <div class="swiper-slide h-auto">
+                                <div class="bg-white p-6 rounded-md shadow-2xl h-full flex flex-col">
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-texasRed text-white flex items-center justify-center font-bold text-lg">
+                                                K
+                                            </div>
+                                            <div>
+                                                <div class="font-bold text-sm">koo</div>
+                                                <div class="text-[10px] text-gray-400">5 件のクチコミ · 3 件の評価
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.48 10.92v3.28h4.74c-.2 1.22-.97 2.22-2.02 2.92v2.42h3.27c1.91-1.75 3.01-4.33 3.01-7.42 0-.62-.05-1.22-.16-1.79H12.48z"
+                                                fill="#4285F4" />
+                                            <path
+                                                d="M12 21c2.43 0 4.47-.8 5.96-2.18l-3.27-2.42c-.9.6-2.05.96-3.32.96-2.55 0-4.72-1.73-5.5-4.07H2.49v2.51C3.98 18.73 7.74 21 12 21z"
+                                                fill="#34A853" />
+                                            <path
+                                                d="M6.5 13.29a5.39 5.39 0 0 1 0-3.58V7.2H2.49a8.98 8.98 0 0 0 0 9.6l4.01-3.51z"
+                                                fill="#FBBC05" />
+                                            <path
+                                                d="M12 5.38c1.32 0 2.5.45 3.44 1.35l2.58-2.58C16.47 2.53 14.43 1.5 12 1.5c-4.26 0-8.02 2.27-9.51 5.7L6.5 9.71c.78-2.34 2.95-4.07 5.5-4.07z"
+                                                fill="#EA4335" />
+                                        </svg>
+                                    </div>
+                                    <div class="flex text-yellow-400 text-xs mb-3 space-x-0.5">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed text-gray-700 flex-grow" data-i18n="voice-1">
+                                        お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。
+                                    </p>
+
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="swiper-slide h-auto">
+                                <div class="bg-white p-6 rounded-md shadow-2xl h-full flex flex-col">
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-texasGreen text-white flex items-center justify-center font-bold text-lg">
+                                                N
+                                            </div>
+                                            <div>
+                                                <div class="font-bold text-sm">nabe samrai</div>
+                                                <div class="text-[10px] text-gray-400">ローカルガイド·20 件のクチコミ·5 枚の写真</div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.48 10.92v3.28h4.74c-.2 1.22-.97 2.22-2.02 2.92v2.42h3.27c1.91-1.75 3.01-4.33 3.01-7.42 0-.62-.05-1.22-.16-1.79H12.48z"
+                                                fill="#4285F4" />
+                                            <path
+                                                d="M12 21c2.43 0 4.47-.8 5.96-2.18l-3.27-2.42c-.9.6-2.05.96-3.32.96-2.55 0-4.72-1.73-5.5-4.07H2.49v2.51C3.98 18.73 7.74 21 12 21z"
+                                                fill="#34A853" />
+                                            <path
+                                                d="M6.5 13.29a5.39 5.39 0 0 1 0-3.58V7.2H2.49a8.98 8.98 0 0 0 0 9.6l4.01-3.51z"
+                                                fill="#FBBC05" />
+                                            <path
+                                                d="M12 5.38c1.32 0 2.5.45 3.44 1.35l2.58-2.58C16.47 2.53 14.43 1.5 12 1.5c-4.26 0-8.02 2.27-9.51 5.7L6.5 9.71c.78-2.34 2.95-4.07 5.5-4.07z"
+                                                fill="#EA4335" />
+                                        </svg>
+                                    </div>
+                                    <div class="flex text-yellow-400 text-xs mb-3 space-x-0.5">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed text-gray-700 flex-grow" data-i18n="voice-2">
+                                        お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。
+                                    </p>
+
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="swiper-slide h-auto">
+                                <div class="bg-white p-6 rounded-md shadow-2xl h-full flex flex-col">
+                                    <div class="flex justify-between items-start mb-4">
+                                        <div class="flex items-center gap-3">
+                                            <div
+                                                class="w-10 h-10 rounded-full bg-texasWood text-white flex items-center justify-center font-bold text-lg">
+                                                叶
+                                            </div>
+                                            <div>
+                                                <div class="font-bold text-sm">叶馨 </div>
+                                                <div class="text-[10px] text-gray-400">3 件のクチコミ · 1 件の評価</div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.48 10.92v3.28h4.74c-.2 1.22-.97 2.22-2.02 2.92v2.42h3.27c1.91-1.75 3.01-4.33 3.01-7.42 0-.62-.05-1.22-.16-1.79H12.48z"
+                                                fill="#4285F4" />
+                                            <path
+                                                d="M12 21c2.43 0 4.47-.8 5.96-2.18l-3.27-2.42c-.9.6-2.05.96-3.32.96-2.55 0-4.72-1.73-5.5-4.07H2.49v2.51C3.98 18.73 7.74 21 12 21z"
+                                                fill="#34A853" />
+                                            <path
+                                                d="M6.5 13.29a5.39 5.39 0 0 1 0-3.58V7.2H2.49a8.98 8.98 0 0 0 0 9.6l4.01-3.51z"
+                                                fill="#FBBC05" />
+                                            <path
+                                                d="M12 5.38c1.32 0 2.5.45 3.44 1.35l2.58-2.58C16.47 2.53 14.43 1.5 12 1.5c-4.26 0-8.02 2.27-9.51 5.7L6.5 9.71c.78-2.34 2.95-4.07 5.5-4.07z"
+                                                fill="#EA4335" />
+                                        </svg>
+                                    </div>
+                                    <div class="flex text-yellow-400 text-xs mb-3 space-x-0.5">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <p class="text-[13px] leading-relaxed text-gray-700 flex-grow" data-i18n="voice-3">
+                                        お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。お客様の声のダミーテキストです。
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Swiper Pagination -->
+                        <div class="swiper-pagination !bottom-0"></div>
+                    </div>
+
+                    <!-- Swiper Navigation -->
+                    <div class="hidden md:block">
+                        <div
+                            class="swiper-button-next !text-white after:!text-2xl transition-transform hover:scale-110">
+                        </div>
+                        <div
+                            class="swiper-button-prev !text-white after:!text-2xl transition-transform hover:scale-110">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Voice CTA -->
+                <div class="mt-20 text-center relative z-10">
+                    <a href="jump01.html" target="_blank" class="inline-flex items-center gap-4 group">
+                        <span
+                            class="text-lg font-bold border-b-2 border-texasRed pb-1 text-white group-hover:text-texasRed transition-colors">すべての口コミを見る</span>
+                        <span
+                            class="w-10 h-10 rounded-full bg-texasRed text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="flex flex-col md:flex-row w-full bg-[#f2f0ea] overflow-hidden">
+            <!-- Right: Image -->
+            <div class="w-full md:w-1/2 h-[50vh] md:h-auto min-h-[60vh] lg:min-h-[80vh] relative order-1 md:order-2">
+                <img src="img/10.jpg" alt="Owner Message" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+
+            <!-- Left: Content -->
+            <div
+                class="w-full md:w-1/2 p-10 md:p-16 lg:p-24 flex flex-col justify-between relative min-h-[60vh] lg:min-h-[80vh] order-2 md:order-1">
+                <!-- Top Label -->
+                <div
+                    class="text-[#4a2b12] font-serif text-sm md:text-lg tracking-widest flex items-center gap-4 reveal-up">
+                    <span data-i18n="message-label">MESSAGE</span>
+                    <span class="w-20 h-[1px] bg-[#4a2b12]/40"></span>
+                </div>
+
+                <!-- Center Vertical Text -->
+                <div class="my-16 mx-auto flex flex-row-reverse gap-6 lg:gap-10 text-black reveal-up delay-200"
+                    style="-webkit-writing-mode: vertical-rl; writing-mode: vertical-rl;">
+                    <div class="font-bold text-[15px] md:text-2xl lg:text-3xl tracking-[0.25em] md:tracking-[0.4em] leading-[2.2] md:leading-[2.5]"
+                        data-i18n="message-sub">大阪で培った実績を<br>那覇市久茂地で</div>
+                </div>
+
+                <!-- Bottom Horizontal Paragraph -->
+                <div class="text-[14px] md:text-[16px] text-[#4a2b12]/90 leading-[2.5] tracking-[0.1em] max-w-md space-y-4 reveal-up delay-400"
+                    data-i18n="message-text">
+                    <p>大阪の店舗では「食べログ3.61」という高い評価を頂戴し、多くのお客様にご愛顧いただきました。</p>
+                    <p>この度、沖縄県那覇市久茂地にて新たにオープンする運びとなりました。</p>
+                    <p>培ってきた確かな技術と「津本式」を取り入れた厳選食材、そして心尽くしのおもてなしで、皆様のご来店をお待ち申し上げております。</p>
+                </div><br><br>
+                <p class="text-[10px] tracking-widest font-serif italic opacity-80">Chef 山田康平</p>
+
+
+            </div>
+
+
+        </section>
+
+        <!-- CTA Section -->
+        <section class="w-full bg-[#fcfaf8] flex flex-col md:flex-row items-stretch">
+            <!-- Left: Image -->
+            <div class="w-full md:w-1/2 relative min-h-[300px] lg:min-h-[350px] order-2 md:order-1">
+                <img src="img/5.png" alt="CTA Image" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+
+            <!-- Right: Content -->
+            <div
+                class="w-full md:w-1/2 bg-black flex flex-col items-center justify-center p-4 lg:p-8 text-white order-1 md:order-2">
+                <img src="img/logo.png" alt="藤の猿" class="h-24 w-auto mb-2 invert">
+
+                <a href="tel:05057953530"
+                    class="flex items-center gap-3 text-2xl lg:text-3xl font-bold mb-0 hover:text-texasRed transition text-white">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                    050-5795-3530
+                </a>
+
+                <div class="text-[14px] lg:text-[16px] leading-[2.5] tracking-[0.2em] text-center text-white/80 mb-2">
+                    【営業時間】17:00〜23:00 【定休日】水
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full max-w-sm">
+
+                    <a href="jump03.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        ご予約 <span class="text-xs">▶</span>
+                    </a>
+                    <a href="jump01.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        instagram <span class="text-xs">▶</span>
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="flex-1 bg-[#4a2b12] text-white py-3 text-[10px] tracking-widest hover:opacity-80 transition text-center flex items-center justify-center gap-2">
+                        Threads <span class="text-xs">▶</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Access Section -->
+        <section id="access" class="w-full bg-[#f2f0ea] pt-24 pb-0 overflow-hidden">
+            <div class="container mx-auto px-4 max-w-4xl text-center text-[#4a2b12] mb-16 reveal-up">
+
+                <!-- Logo placeholder -->
+                <div class="mb-12 flex justify-center">
+                    <img src="img/logo.png" alt="藤の猿" class="h-24 w-auto">
+                </div>
+
+                <div class="text-[14px] md:text-[16px] leading-[2.8] tracking-[0.2em] space-y-1">
+                    <p class="font-bold mb-4 font-serif text-sm md:text-base" data-i18n="shop-name">日本酒と天ぷら 藤の猿</p>
+                    <p data-i18n="shop-address">沖縄県那覇市久茂地2-20-1</p>
+                    <p><a href="tel:05057953530" data-i18n="shop-phone"
+                            class="hover:opacity-70 transition-opacity">050-5795-3530</a></p>
+                    <p data-i18n="shop-hours">【営業時間】17:00〜23:00 【定休日】水</p>
+                </div>
+            </div>
+
+            <!-- Full Width Map -->
+            <div class="w-full h-[400px] md:h-[500px] reveal-up delay-100">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.313862765539!2d127.6830464!3d26.2189895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e56900487e1edf%3A0x32573fb1bd842902!2z5pel5pys6YWS44Go5aSp44G344KJIOiXpOOBrueMvw!5e0!3m2!1sja!2sjp!4v1782986471415!5m2!1sja!2sjp"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+
+
+        <!-- Footer / SNS Icons -->
+        <footer class="bg-[#f2f0ea] py-16">
+            <div class="container mx-auto px-4 text-center flex flex-col items-center">
+                <div class="flex items-center justify-center gap-10 mb-12">
+                    <!-- Home Icon -->
+                    <a href="#" class="text-[#4a2b12] hover:opacity-70 transition-opacity">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                        </svg>
+                    </a>
+
+                    <!-- Instagram Icon -->
+                    <a href="https://www.instagram.com/okinawa_fujinoen" target="_blank"
+                        class="hover:scale-110 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none">
+                            <rect width="24" height="24" rx="5" fill="url(#ig-grad)" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M12 16.5C14.4853 16.5 16.5 14.4853 16.5 12C16.5 9.51472 14.4853 7.5 12 7.5C9.51472 7.5 7.5 9.51472 7.5 12C7.5 14.4853 9.51472 16.5 12 16.5ZM12 14.5C13.3807 14.5 14.5 13.3807 14.5 12C14.5 10.6193 13.3807 9.5 12 9.5C10.6193 9.5 9.5 10.6193 9.5 12C9.5 13.3807 10.6193 14.5 12 14.5Z"
+                                fill="white" />
+                            <path
+                                d="M17.5 7.5C17.7761 7.5 18 7.27614 18 7C18 6.72386 17.7761 6.5 17.5 6.5C17.2239 6.5 17 6.72386 17 7C17 7.27614 17.2239 7.5 17.5 7.5Z"
+                                fill="white" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M7 4C5.34315 4 4 5.34315 4 7V17C4 18.6569 5.34315 20 7 20H17C18.6569 20 20 18.6569 20 17V7C20 5.34315 18.6569 4 17 4H7ZM6 7C6 6.44772 6.44772 6 7 6H17C17.5523 6 18 6.44772 18 7V17C18 17.5523 17.5523 18 17 18H7C6.44772 18 6 17.5523 6 17V7Z"
+                                fill="white" />
+                            <defs>
+                                <linearGradient id="ig-grad" x1="2" y1="22" x2="22" y2="2"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#FEE411" />
+                                    <stop offset="0.1" stop-color="#FDF497" />
+                                    <stop offset="0.5" stop-color="#FD5949" />
+                                    <stop offset="0.8" stop-color="#D6249F" />
+                                    <stop offset="1" stop-color="#285AEB" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </a>
+
+                    <!-- Threads Icon -->
+                    <a href="jump02.html" target="_blank" class="text-[#4a2b12] hover:opacity-70 transition-opacity">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M14.647 11.39c.046-.232.068-.475.068-.727 0-2.316-1.572-4.075-3.953-4.075-2.736 0-4.814 2.16-4.814 5.342 0 3.167 2.062 5.313 4.864 5.313 1.637 0 3.018-.62 3.966-1.74l-1.636-1.57c-.558.62-1.332.96-2.285.96-1.782 0-2.99-1.224-3.12-3.033h6.91v-.47zm-5.49-1.928c.17-1.42 1.348-2.484 2.842-2.484 1.48 0 2.593.99 2.766 2.484h-5.608zm8.683 2.538c0 5.485-4.464 9.943-9.98 9.943-5.516 0-9.98-4.458-9.98-9.943S7.876 2 13.392 2c2.723 0 5.183 1.096 7.006 2.88l-1.602 1.6c-1.442-1.43-3.395-2.31-5.404-2.31-4.32 0-7.81 3.496-7.81 7.83 0 4.333 3.49 7.83 7.81 7.83 4.32 0 7.81-3.497 7.81-7.83v-1.89h-2.17v1.89z" />
+                        </svg>
+                    </a>
+
+                    <!-- X (Twitter) Icon -->
+                    <a href="#" target="_blank" class="text-[#4a2b12] hover:opacity-70 transition-opacity">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="text-[10px] text-[#4a2b12]/50 tracking-widest">&copy; 2026 合同会社藤の猿. All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+
+        <!-- Fixed Bottom CTA (SP) -->
+        <div id="sp-fixed-cta"
+            class="lg:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[95%] max-w-md z-50 sp-fixed-cta">
+            <div class="bg-black/80 backdrop-blur-lg rounded-full shadow-2xl flex p-1.5 gap-1.5 border border-white/10">
+                <a href="tel:05057953530"
+                    class="flex-1 bg-white/10 text-white flex flex-col items-center justify-center py-2.5 rounded-full">
+                    <span class="text-sm font-bold" data-i18n="cta-tel">050-5795-3530</span>
+                </a>
+                <a href="jump03.html" target="_blank"
+                    class="flex-1 bg-texasRed text-white flex flex-col items-center justify-center py-2.5 rounded-full shadow-lg">
+
+                    <span class="text-sm font-bold" data-i18n="cta-reserve-btn">ご予約</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll to Top -->
+        <button id="scroll-top"
+            class="fixed bottom-24 right-6 z-40 bg-texasWood text-white w-12 h-12 rounded-full shadow-2xl opacity-0 translate-y-10 transition-all duration-300 flex items-center justify-center">
+            <span class="block transform rotate-180">▼</span>
+        </button>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+        <script src="Js/main.js"></script>
+
+        <!-- Auto line break after Japanese period in paragraphs -->
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const pTags = document.querySelectorAll('p');
+                pTags.forEach(p => {
+                    // Iterate over child nodes to safely replace text nodes
+                    const walk = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, null, false);
+                    const nodes = [];
+                    let n;
+                    while (n = walk.nextNode()) nodes.push(n);
+
+                    nodes.forEach(node => {
+                        if (node.nodeValue.includes('。')) {
+                            const span = document.createElement('span');
+                            span.innerHTML = node.nodeValue.replace(/。/g, '。<br>');
+                            node.replaceWith(span);
+                        }
+                    });
+                });
+            });
+        </script>
+</body>
+
+</html>

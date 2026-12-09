@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+
+    <!-- SEO & OGP -->
+    <title>NAIL BLISS | 旭川市のプライベートネイルサロン・ネイルスクール</title>
+    <meta name="description" content="旭川市のプライベートネイルサロン「NAIL BLISS」。健康的な爪づくりをモットーに、ネイルと同日にセルフホワイトニングなども可能。ネイルスクールも開講中。">
+
+    <meta property="og:site_name" content="NAIL BLISS">
+    <meta property="og:title" content="NAIL BLISS | 旭川市のプライベートネイルサロン">
+    <meta property="og:description" content="旭川市のプライベートネイルサロン「NAIL BLISS」。健康的な爪づくりをモットーに、ネイルと同日にセルフホワイトニングなども可能。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/">
+    <meta property="og:image" content="https://nailbliss.happytry.org/img/eyecatch.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NAIL BLISS | 旭川市のプライベートネイルサロン">
+    <meta name="twitter:description" content="旭川市のプライベートネイルサロン「NAIL BLISS」。健康的な爪づくりをモットーに、ネイルと同日にセルフホワイトニングなども可能。">
+    <meta name="twitter:image" content="https://nailbliss.happytry.org/img/eyecatch.jpg">
+
+    <link rel="icon" href="https://nailbliss.happytry.org/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://nailbliss.happytry.org/img/favicon.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mint: {
+                            lighter: '#f5faf8',
+                            light: '#e8f6f1',
+                            soft: '#dcf0e8',
+                            DEFAULT: '#98cbb4',
+                            dark: '#6aa38b',
+                            deep: '#4a7a67',
+                        },
+                        text: {
+                            DEFAULT: '#333333',
+                            light: '#555555',
+                            muted: '#777777',
+                            white: '#ffffff'
+                        }
+                    },
+                    fontFamily: {
+                        'sans': ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="font-sans text-text leading-relaxed tracking-wider" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header class="sticky top-0 w-full bg-white/90 backdrop-blur-md z-50 transition-all duration-300 shadow-sm"
+        id="header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold tracking-widest text-mint-dark uppercase">NAIL BLISS</a>
+                </div>
+                <!-- PC Nav -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-text hover:text-mint-dark transition-colors font-medium">About</a>
+                    <a href="#service" class="text-text hover:text-mint-dark transition-colors font-medium">Service</a>
+                    <a href="#menu" class="text-text hover:text-mint-dark transition-colors font-medium">Menu</a>
+                    <a href="#gallery" class="text-text hover:text-mint-dark transition-colors font-medium">Gallery</a>
+                    <a href="#contact" class="text-text hover:text-mint-dark transition-colors font-medium">Contact</a>
+                </nav>
+                <!-- PC CTA -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="https://nailbliss.happytry.org/jumpo.html" target="_blank"
+                        class="bg-mint-dark text-white px-6 py-2 hover:bg-opacity-80 transition-colors font-bold tracking-widest text-sm">WEB予約</a>
+                    <a href="tel:050-5448-4881"
+                        class="border border-mint-dark text-mint-dark px-6 py-2 hover:bg-mint-light transition-colors font-bold tracking-wider text-sm">TEL</a>
+                </div>
+                <!-- SP Hamburger -->
+                <div class="md:hidden flex items-center">
+                    <button id="hamburger-btn"
+                        class="text-text focus:outline-none z-50 relative w-8 h-8 flex flex-col justify-center items-center gap-1.5">
+                        <span class="block w-6 h-0.5 bg-text transition-transform duration-300"></span>
+                        <span class="block w-6 h-0.5 bg-text transition-opacity duration-300"></span>
+                        <span class="block w-6 h-0.5 bg-text transition-transform duration-300"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SP Fullscreen Menu -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-[70] hidden flex-col justify-center items-center opacity-0 transition-opacity duration-300 ease-in-out">
+        <div class="absolute top-6 right-6">
+            <button id="close-menu-text"
+                class="text-base p-2 font-bold tracking-widest text-text cursor-pointer hover:text-mint-dark">×
+                閉じる</button>
+        </div>
+        <nav
+            class="flex flex-col items-center space-y-6 sm:space-y-8 text-lg sm:text-xl tracking-widest font-medium overflow-y-auto max-h-screen py-16 w-full">
+            <a href="#fv" class="mobile-link text-text hover:text-mint-dark">TOP</a>
+            <a href="#about" class="mobile-link text-text hover:text-mint-dark">About</a>
+            <a href="#service" class="mobile-link text-text hover:text-mint-dark">Service</a>
+            <a href="#menu" class="mobile-link text-text hover:text-mint-dark">Menu</a>
+            <a href="#gallery" class="mobile-link text-text hover:text-mint-dark">Gallery</a>
+            <a href="#voice" class="mobile-link text-text hover:text-mint-dark">Voice</a>
+            <a href="#contact" class="mobile-link text-text hover:text-mint-dark">Contact</a>
+
+            <div class="flex flex-col gap-4 w-64 mt-8">
+                <a href="https://nailbliss.happytry.org/jumpo.html" target="_blank"
+                    class="mobile-link bg-mint-dark text-white text-center py-3 font-bold">WEB予約</a>
+                <a href="https://nailbliss.happytry.org/jumpo2.html" target="_blank"
+                    class="mobile-link bg-[#06C755] text-white text-center py-3 font-bold">
+                    <i class="fa-brands fa-line mr-2"></i>LINE登録
+                </a>
+                <a href="tel:050-5448-4881"
+                    class="mobile-link bg-transparent border border-mint-dark text-mint-dark text-center py-3 font-bold font-sans">
+                    <i class="fa-solid fa-phone mr-2"></i>050-5448-4881
+                </a>
+            </div>
+        </nav>
+    </div>
+
+    <main class="w-full overflow-hidden">
+        <!-- FV -->
+        <section id="fv" class="relative w-full fv-container">
+            <div class="swiper fv-swiper w-full">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide w-full">
+                        <picture class="block w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv01.jpg">
+                            <img src="img/pcfv01.jpg" alt="NAIL BLISS Image 1" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide w-full">
+                        <picture class="block w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv02.jpg">
+                            <img src="img/pcfv02.jpg" alt="NAIL BLISS Image 2" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide w-full">
+                        <picture class="block w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv03.jpg">
+                            <img src="img/pcfv03.jpg" alt="NAIL BLISS Image 3" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+
+        </section>
+
+        <!-- CTA 1 -->
+        <section class="w-full bg-gradient-to-r from-mint-light to-mint-soft py-10 px-4">
+            <div
+                class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6 js-reveal">
+                <a href="https://nailbliss.happytry.org/jumpo.html" target="_blank"
+                    class="w-full sm:w-auto flex-1 bg-mint-dark text-white text-center py-4 px-6 font-bold tracking-widest hover:bg-mint-deep transition-all duration-300">WEB予約はこちら</a>
+                <a href="https://nailbliss.happytry.org/jumpo2.html" target="_blank"
+                    class="w-full sm:w-auto flex-1 bg-[#06C755] text-white text-center py-4 px-6 font-bold tracking-widest hover:opacity-90 transition-opacity flex items-center justify-center">
+                    <i class="fa-brands fa-line text-xl mr-2"></i> LINE公式アカウント
+                </a>
+                <a href="tel:050-5448-4881"
+                    class="w-full sm:w-auto flex-1 bg-white/50 backdrop-blur-sm border border-mint-dark text-mint-dark text-center py-4 px-6 font-bold tracking-widest hover:bg-white transition-colors">
+                    <i class="fa-solid fa-phone mr-2"></i> 050-5448-4881
+                </a>
+            </div>
+        </section>
+
+        <!-- TV (Third View) -->
+        <section id="features" class="section-wrapper bg-mint-lighter" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-6xl mx-auto px-4 js-reveal">
+                <!-- Heading -->
+                <div class="text-center mb-12 sm:mb-20">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        CONCERN
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-12 md:gap-20 items-center">
+                    <!-- Single Prominent Image -->
+                    <div class="w-full md:w-[45%] flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <img src="img/A.jpg" alt="お悩み" class="w-full aspect-[4/5] object-cover shadow-lg">
+                            <div class="absolute inset-0 border border-white/40 m-4 pointer-events-none"></div>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-[55%] flex flex-col justify-center">
+                        <h3
+                            class="text-xl sm:text-2xl font-medium tracking-widest mb-8 text-mint-deep border-b border-mint-soft pb-4">
+                            こんなお悩みありませんか？</h3>
+                        <ul class="space-y-6 text-text/80 text-sm sm:text-base px-2 sm:px-0">
+                            <li
+                                class="pl-4 relative before:content-[''] before:absolute before:left-0 before:top-[12px] before:w-1.5 before:h-1.5 before:bg-mint-dark uppercase">
+                                オーダーしたのに、イメージ通りの<br class="block sm:hidden">デザインにならずサロン迷子になっている</li>
+                            <li
+                                class="pl-4 relative before:content-[''] before:absolute before:left-0 before:top-[12px] before:w-1.5 before:h-1.5 before:bg-mint-dark uppercase">
+                                ネイルを続けるうちに、<br class="block sm:hidden">爪のダメージが気になってきた</li>
+                            <li
+                                class="pl-4 relative before:content-[''] before:absolute before:left-0 before:top-[12px] before:w-1.5 before:h-1.5 before:bg-mint-dark uppercase">
+                                すぐ浮いてしまう、<br class="block sm:hidden">モチが悪くて困っている</li>
+                            <li
+                                class="pl-4 relative before:content-[''] before:absolute before:left-0 before:top-[12px] before:w-1.5 before:h-1.5 before:bg-mint-dark uppercase">
+                                大手サロンは人目が気になって<br class="block sm:hidden">落ち着かない</li>
+                            <li
+                                class="pl-4 relative before:content-[''] before:absolute before:left-0 before:top-[12px] before:w-1.5 before:h-1.5 before:bg-mint-dark uppercase">
+                                巻き爪でネイルをあきらめている</li>
+                        </ul>
+                        <p
+                            class="text-sm sm:text-base font-bold text-mint-dark mt-8 leading-relaxed text-center sm:text-left">
+                            ひとつでも当てはまる方は、<br class="block sm:hidden">ぜひ一度ご相談ください。</p>
+                    </div>
+                </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section-wrapper bg-white" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-6xl mx-auto px-4 relative js-reveal">
+                <div class="text-center mb-12 sm:mb-20">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        About
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-col-reverse md:flex-row relative z-10 items-center">
+                    <!-- Text Content (Reverted/Simplified Style) -->
+                    <div
+                        class="w-full md:w-[60%] bg-mint-lighter/80 backdrop-blur-md p-6 md:p-12 md:-mr-16 z-20 mt-[-40px] md:mt-0 relative">
+                        <h3 class="text-xl sm:text-2xl font-medium tracking-widest text-mint-deep mb-6">
+                            アットホームな癒し空間で、<br>健康的な爪づくりを。</h3>
+                        <div class="space-y-6 text-text-light leading-loose text-justify">
+                            <p>旭川市にある、プライベートネイルサロン。<br>自宅の一室でマンツーマン施術を行い、ゆったりと落ち着いて過ごせる空間をご用意しています。</p>
+                            <p>「健康的な爪づくり」をモットーに、ダメージを与える施術ではなく、続けるほど元気になれるネイルをご提案。<br>ちょっとおしゃれなお家に遊びに来るようなアットホームなサロンです。<br>
+                            </p>
+                            <p>サロンには3匹の猫がいるので、まるで猫カフェのような癒しの雰囲気の中で、リラックスしながらネイルを楽しめます。<br></p>
+                        </div>
+                    </div>
+
+                    <!-- Image Stack (AB.jpg and OUT.jpg) -->
+                    <div class="w-full md:w-1/2 flex flex-col gap-12 md:gap-20 mt-16 md:mt-0 self-start px-4 md:px-0">
+                        <!-- Top Image (AB.jpg) - Salon Interior -->
+                        <div class="relative z-10 w-[95%] shadow-xl js-reveal">
+                            <img src="img/AB.jpg" alt="サロン内観"
+                                class="w-full h-auto object-cover aspect-[16/10] shadow-md">
+                        </div>
+                        <!-- Bottom Image (OUT.jpg) - Nail Samples, shifted right -->
+                        <div class="relative z-10 w-[80%] self-end shadow-2xl js-reveal">
+                            <img src="img/out.jpg" alt="ネイルサンプル"
+                                class="w-full h-auto object-cover aspect-[4/3] border-8 border-white shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service -->
+        <section id="service" class="section-wrapper bg-mint-soft/20" style="padding-top: 70px; padding-bottom: 110px;">
+            <div class="max-w-6xl mx-auto px-4 js-reveal">
+                <div class="text-center mb-16 sm:mb-24">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        Service
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-col space-y-24 md:space-y-40">
+                    <!-- Point 1: Image Left, Text Right (Nail Tech) -->
+                    <div class="flex flex-col md:flex-row items-center gap-12 md:gap-24 js-reveal">
+                        <div class="w-full md:w-1/2 relative">
+                            <!-- Main Image (D) -->
+                            <div class="relative z-10 w-[85%] mx-auto md:ml-0">
+                                <img src="img/D.jpg" alt="認定講師による高品質施術"
+                                    class="w-full object-cover aspect-[4/3] shadow-md hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <!-- Overlapping Sub Image (A) -->
+
+                        </div>
+                        <div class="w-full md:w-1/2 pl-0 md:pl-8">
+                            <span
+                                class="text-mint-dark/20 font-bold text-6xl sm:text-7xl mb-4 block tracking-tighter leading-none">01</span>
+                            <h3
+                                class="text-2xl font-medium tracking-widest mb-6 border-b border-mint-soft pb-4 uppercase">
+                                認定講師による高品質施術</h3>
+                            <p class="leading-loose text-text-light text-justify">
+                                認定講師が直接施術。理論に基づいた技術で、ネイルの持ちの良さ、美しく見えるフォルム、デザインの再現力まで追求した、満足度の高い仕上がりをご提供します。
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Point 2: Text Left, Image Right (Total Beauty - 3 Image Collage) -->
+                    <div class="flex flex-col-reverse md:flex-row items-center gap-12 md:gap-24 js-reveal"
+                        style="padding-top: 70px; padding-bottom: 0px;">
+                        <div class="w-full md:w-[40%] pr-0 md:pr-8">
+                            <span
+                                class="text-mint-dark/20 font-bold text-6xl sm:text-7xl mb-4 block tracking-tighter leading-none">02</span>
+                            <h3
+                                class="text-2xl font-medium tracking-widest mb-6 border-b border-mint-soft pb-4 uppercase">
+                                トータルビューティーが叶う</h3>
+                            <p class="leading-loose text-text-light text-justify">
+                                ネイルと同日に、セルフホワイトニングやホームケア対応のスキンケアセルフエステも可能。<br>まとめてキレイを整えられます。
+                            </p>
+                        </div>
+                        <div
+                            class="w-full md:w-[60%] relative pl-0 md:pl-8 flex items-start justify-center md:justify-start py-12">
+                            <!-- Left: Image C1 with Overlapping C2 -->
+                            <div class="relative w-[55%] z-10">
+                                <img src="img/C1.jpeg" alt="トータルビューティー メイン"
+                                    class="w-full object-cover aspect-[4/3] shadow-md">
+                                <!-- Overlapping Image (C2) - Aligned to match right image bottom -->
+                                <div class="absolute -bottom-44 right-0 w-[75%] z-20 shadow-xl">
+                                    <img src="img/C2.png" alt="セルフホワイトニング Before After"
+                                        class="w-full h-auto object-contain border-4 border-white">
+                                </div>
+                            </div>
+                            <!-- Right: New Image (02.jpg) - Increased Width to 42% -->
+                            <div class="w-[42%] ml-auto z-10 shadow-2xl">
+                                <img src="img/02.jpg" alt="ホワイトニング機材イメージ"
+                                    class="w-full aspect-[9/16] object-cover border-8 border-white shadow-inner">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nail School Section (Glassmorphism Style) -->
+        <section id="school" class="section-wrapper relative overflow-hidden py-20 sm:py-32">
+            <!-- Parallax Background -->
+            <div class="absolute inset-0 z-0">
+                <img src="img/Bg.jpg" alt="背景" class="w-full h-full object-cover opacity-30">
+            </div>
+
+            <div class="max-w-6xl mx-auto px-4 relative z-10 js-reveal">
+                <div class="bg-white/60 backdrop-blur-xl border border-white/40 p-8 md:p-16 shadow-2xl rounded-sm">
+                    <div class="flex flex-col md:flex-row items-center gap-12 md:gap-24">
+                        <div class="w-full md:w-1/2 relative">
+                            <!-- Main Image (E) -->
+                            <div class="relative z-10 w-11/12 ml-0">
+                                <img src="img/E.jpg" alt="ネイルスクール メイン"
+                                    class="w-full object-cover aspect-[4/3] shadow-md">
+                            </div>
+                            <!-- Overlapping Image (F) at bottom right -->
+                            <div class="absolute -bottom-8 right-0 w-[43%] z-20 shadow-xl">
+                                <img src="img/F.png" alt="ネイルスクール サブ"
+                                    class="w-full h-auto object-contain border-4 border-white">
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2">
+                            <div class="mb-4">
+                                <span
+                                    class="bg-mint-dark text-white px-3 py-1 text-sm font-bold tracking-widest uppercase">Nail
+                                    School</span>
+                            </div>
+                            <h3
+                                class="text-2xl sm:text-3xl font-medium tracking-widest mb-6 border-b border-mint-soft pb-4 uppercase">
+                                ネイルスクール・開業サポート</h3>
+                            <div class="leading-loose text-text-light text-justify mb-10">
+                                <p>
+                                    ネイリストを目指す方に向けて、ネイルスクールやプライベートレッスンを随時開催しています。検定取得からサロン開業まで、認定講師がマンツーマンで直接指導。技術はもちろん、収入につながる基盤づくりまでしっかりサポートします。
+                                </p>
+                            </div>
+                            <a href="https://nailbliss.happytry.org/jumpo3.html" target="_blank"
+                                class="inline-flex items-center justify-center bg-mint-dark text-white py-4 px-10 font-bold tracking-widest hover:bg-mint-deep transition-all duration-300 group shadow-lg">
+                                <i
+                                    class="fa-brands fa-instagram text-2xl mr-3 group-hover:scale-110 transition-transform"></i>
+                                Instagram(School)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA 2 -->
+        <section class="section-wrapper w-full bg-mint-deep px-4" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-4xl mx-auto text-center mb-10 js-reveal">
+                <p class="text-lg md:text-xl font-medium tracking-[0.2em] text-white">ご予約・ご相談はお気軽にどうぞ</p>
+            </div>
+            <div
+                class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6 js-reveal">
+                <a href="https://nailbliss.happytry.org/jumpo.html" target="_blank"
+                    class="w-full sm:w-auto flex-1 bg-white text-mint-deep text-center py-5 px-6 font-bold tracking-widest hover:bg-mint-lighter transition-all duration-300 shadow-lg">WEB予約はこちら</a>
+                <a href="https://nailbliss.happytry.org/jumpo2.html" target="_blank"
+                    class="w-full sm:w-auto flex-1 bg-[#06C755] text-white text-center py-5 px-6 font-bold tracking-widest hover:opacity-90 transition-opacity flex items-center justify-center shadow-lg">
+                    <i class="fa-brands fa-line text-2xl mr-2"></i> LINE公式アカウント
+                </a>
+                <a href="tel:050-5448-4881"
+                    class="w-full sm:w-auto flex-1 bg-transparent border border-white/50 text-white text-center py-5 px-6 font-bold tracking-widest hover:bg-white/10 transition-colors">
+                    <i class="fa-solid fa-phone mr-2"></i> 050-5448-4881
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend (Parallax) -->
+        <section id="menu" class="section-wrapper mb-0">
+            <div class="text-center py-12 sm:pt-20 px-4 bg-white">
+                <h2
+                    class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                    Recommend
+                    <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                </h2>
+            </div>
+
+            <div class="w-full py-24 sm:py-32 relative flex items-center parallax-bg"
+                style="background-image: url('img/menu_rec_bg.webp'); background-attachment: fixed; background-size: cover; background-position: center;">
+                <div class="absolute inset-0 bg-mint-deep/60"></div>
+
+                <div class="max-w-6xl mx-auto px-4 w-full relative z-10">
+                    <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                        <!-- Image Grid -->
+                        <div class="w-full lg:w-1/2 grid grid-cols-2 gap-4 relative">
+                            <!-- Main Large Image -->
+                            <div class="col-span-2 relative group overflow-hidden bg-white/5">
+                                <img src="img/新A.jpg" alt="オススメメニュー1"
+                                    class="w-full aspect-[16/9] object-contain transform group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute inset-0 border border-white/20 m-4 pointer-events-none"></div>
+                            </div>
+                            <!-- Side Image 1 -->
+                            <div class="relative group overflow-hidden bg-white/5">
+                                <img src="img/新B.jpg" alt="オススメメニュー2"
+                                    class="w-full aspect-square object-contain transform group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute inset-0 border border-white/20 m-2 pointer-events-none"></div>
+                            </div>
+                            <!-- Side Image 2 -->
+                            <div class="relative group overflow-hidden bg-white/5">
+                                <img src="img/新C.jpg" alt="オススメメニュー3"
+                                    class="w-full aspect-square object-contain transform group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute inset-0 border border-white/20 m-2 pointer-events-none"></div>
+                            </div>
+
+                            <!-- Floating Decorative Element -->
+                            <div
+                                class="absolute -top-6 -right-6 w-24 h-24 bg-white/10 backdrop-blur-sm border border-white/20 -z-10 animate-pulse">
+                            </div>
+                        </div>
+
+                        <!-- Content Block -->
+                        <div
+                            class="w-full lg:w-1/2 bg-white/10 backdrop-blur-xl p-8 sm:p-12 border border-white/20 relative">
+                            <div
+                                class="absolute -top-10 -left-10 text-white/5 text-8xl font-bold font-serif pointer-events-none italic select-none">
+                                Special</div>
+                            <span
+                                class="block text-mint-lighter font-medium tracking-widest mb-2 text-sm">オススメメニュー</span>
+                            <div
+                                class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-white/30 pb-4 mb-6 gap-2">
+                                <h3 class="text-xl sm:text-2xl font-medium tracking-wider text-white">手肌にやさしいジェルネイル</h3>
+                                <div class="flex items-baseline gap-1 text-white">
+                                    <span class="text-2xl sm:text-2xl font-bold">6,000</span>
+                                    <span class="text-sm">円</span>
+                                </div>
+                            </div>
+                            <p class="leading-loose text-white/90 text-justify mb-8">
+                                爪への負担を抑えた施術で、健康を守りながらネイルを楽しめる人気メニュー。<br>ダメージが気になる方や、長くネイルを続けたい方におすすめです。<br>当サロン自慢の高品質な仕上がりをご体験ください。
+                            </p>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price -->
+        <section class="section-wrapper bg-white" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-5xl mx-auto px-4 js-reveal">
+                <div class="text-center mb-16">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        Price
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+
+                <div class="flex justify-center bg-mint-lighter p-8 sm:p-16 relative overflow-hidden">
+                    <!-- Background Decoration -->
+                    <div class="absolute -top-10 -right-10 w-40 h-40 border border-mint-dark/10 -z-0"></div>
+
+                    <!-- Image Content (Centered & Prominent) -->
+                    <div class="w-full max-w-lg relative z-10">
+                        <div class="relative group">
+                            <!-- Aesthetic Frame/Shadow -->
+                            <div
+                                class="absolute inset-0 bg-mint-dark/5 translate-x-4 translate-y-4 -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500">
+                            </div>
+
+                            <!-- Main Large Menu Image -->
+                            <div class="relative border-[1px] border-mint-soft shadow-xl overflow-hidden bg-white">
+                                <img src="img/menu.jpg" alt="料金・メニュー詳細"
+                                    class="w-full h-auto object-contain scale-[1.01] group-hover:scale-100 transition-transform duration-700 modal-trigger cursor-zoom-in">
+                                <!-- Inner subtle glass-line -->
+                                <div class="absolute inset-0 border-[12px] border-white/20 pointer-events-none"></div>
+                                <div class="absolute inset-0 border-[1px] border-mint-light/30 m-3 pointer-events-none">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section-wrapper bg-mint-light/40" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-6xl mx-auto px-4 js-reveal">
+                <div class="text-center mb-16">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        Gallery
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="w-full overflow-hidden">
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <!-- Set 1 -->
+                        <div class="marquee-item">
+                            <img src="img/新D.jpg" alt="ギャラリー1" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_02.png" alt="ギャラリー2" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_03.png" alt="ギャラリー3" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/新E.jpg" alt="ギャラリー4" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_05.jpg" alt="ギャラリー5" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_06.jpg" alt="ギャラリー6" class="modal-trigger">
+                        </div>
+                        <!-- Set 2 (Duplicate for seamless loop) -->
+                        <div class="marquee-item">
+                            <img src="img/新D.jpg" alt="ギャラリー1" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_02.png" alt="ギャラリー2" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_03.png" alt="ギャラリー3" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/新E.jpg" alt="ギャラリー4" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_05.jpg" alt="ギャラリー5" class="modal-trigger">
+                        </div>
+                        <div class="marquee-item">
+                            <img src="img/gallery_img_06.jpg" alt="ギャラリー6" class="modal-trigger">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice -->
+        <section id="voice" class="section-wrapper w-full bg-mint-soft"
+            style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-6xl mx-auto px-4 js-reveal">
+                <div class="text-center mb-16">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        Voice
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="w-full px-4 sm:px-8">
+                <div class="swiper voice-swiper py-8">
+                    <div class="swiper-wrapper">
+                        <!-- Review Card 1 -->
+                        <div class="swiper-slide h-auto">
+                            <div class="bg-white p-6 sm:p-8 h-full border border-gray-100 flex flex-col">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <div class="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-gray-100">
+                                        <img src="img/voice_icon_01.webp" alt="icon" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <p class="font-bold">To wa 様</p>
+                                        <div class="text-yellow-400 text-sm"><i class="fa-solid fa-star"></i><i
+                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    </div>
+                                </div>
+                                <div class="text-sm leading-relaxed text-text-light flex-grow">
+                                    <p class="mb-2">毎回わがままなデザインのお願いにも笑顔で応えてくださり、想像以上に素敵なネイルに仕上げてくれます♪
+                                        施術中のおしゃべりも楽しくてネイルだけでなく心まで元気にしてくれるサロンです❤︎
+                                        かわいい猫ちゃんもお出迎えしてくれて猫好きにはたまらない癒し空間！</p>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 2 -->
+                        <div class="swiper-slide h-auto">
+                            <div class="bg-white p-6 sm:p-8 h-full border border-gray-100 flex flex-col">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <div class="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-gray-100">
+                                        <img src="img/voice_icon_02.webp" alt="icon" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <p class="font-bold">あ 様</p>
+                                        <div class="text-yellow-400 text-sm"><i class="fa-solid fa-star"></i><i
+                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-sm leading-relaxed text-text-light flex-grow">
+                                    <p>旭川に越してきたばかりでしたが、いいネイルサロンに出会えました！お任せでお願いしましたが、パーツや配色がとても好みでした！<br>
+                                        セルフホワイトニングも気になってるので近々やってみようと思います！<br>
+                                        <span class="text-[10px] text-mint-dark mt-2 block">サービス：ネイルデザイン, ジェルネイル</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 3 -->
+                        <div class="swiper-slide h-auto">
+                            <div class="bg-white p-6 sm:p-8 h-full border border-gray-100 flex flex-col">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <div class="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-gray-100">
+                                        <img src="img/voice_icon_03.webp" alt="icon" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <p class="font-bold">美香 様</p>
+                                        <div class="text-yellow-400 text-sm"><i class="fa-solid fa-star"></i><i
+                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    </div>
+                                </div>
+                                <div class="text-sm leading-relaxed text-text-light flex-grow">
+                                    <p>いつも通わせていただいてます！<br>
+                                        持ち込み画像に+αでわたし好みに可愛くしてくれます！何か困った時には対処法なども親身に教えてくれありがとうございます。<br>
+                                        これからもよろしくお願いします！
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Google Review Button -->
+                <div class="mt-12 text-center">
+                    <a href="https://www.google.com/search?q=NAIL+BLISS+%E5%8C%97%E6%B5%B7%E9%81%93%E6%97%AD%E5%B7%9D&sca_esv=89aaa52b873f06b6&rlz=1C1TMBY_jaJP1190JP1190&biw=2133&bih=1012&sxsrf=ANbL-n5M9nsLrobL8Vugwmv9dJihU-Kw7g%3A1770334358385&ei=liiFaeuaF7721e8Pn-3lcQ&ved=0ahUKEwjrvcK0wcOSAxU-e_UHHZ92OQ4Q4dUDCBM&uact=5&oq=NAIL+BLISS+%E5%8C%97%E6%B5%B7%E9%81%93%E6%97%AD%E5%B7%9D&gs_lp=Egxnd3Mtd2l6LXNlcnAiGk5BSUwgQkxJU1Mg5YyX5rW36YGT5pet5bedMgUQIRigAUiQE1DYBViUEXABeACQAQCYAYMBoAGECKoBAzYuNLgBA8gBAPgBAZgCCKAC9QXCAgsQABiABBiwAxiiBMICCBAAGLADGO8FwgIIEAAYgAQYogTCAgUQABjvBZgDAIgGAZAGBJIHAzQuNKAHnBGyBwMzLjS4B_MFwgcDNS4zyAcIgAgA&sclient=gws-wiz-serp#lrd=0x5f0ce5b12c81d9fd:0xed225dd3d9133a82,1,,,,"
+                        target="_blank"
+                        class="inline-flex items-center gap-2 bg-white border border-mint-dark text-mint-dark px-8 py-4 font-bold tracking-widest hover:bg-mint-dark hover:text-white transition-all duration-300 shadow-sm">
+                        <i class="fa-brands fa-google"></i>
+                        Googleで口コミをもっと見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message -->
+        <section class="section-wrapper bg-white" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-6xl mx-auto px-4 js-reveal">
+                <div class="text-center mb-16">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        Message
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-col-reverse md:flex-row items-center gap-12 md:gap-20">
+                    <!-- Text Content (Reverted/Simplified Style) -->
+                    <div class="w-full md:w-1/2 flex flex-col justify-center">
+                        <div class="mb-4">
+                            <span class="text-mint-dark font-bold tracking-widest text-sm uppercase">Owner
+                                Message</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-medium tracking-widest mb-8 leading-relaxed text-mint-deep">
+                            理想以上の仕上がりと、<br>長く活躍できる環境づくりを。</h3>
+                        <div class="space-y-6 leading-loose text-text-light text-justify">
+                            <p>日本ネイリスト協会認定講師が、カウンセリングから施術まで丁寧に担当いたします。<br>お客様のご希望をしっかり汲み取り、似合わせ力と高い再現性で“理想以上”の仕上がりを目指しています。<br>
+                            </p>
+                            <p>スクールでは、検定取得から開業・集客まで一貫サポート。<br>確かな資格と自信を持ち、長く活躍できるネイリストを育てることを大切にしています。<br></p>
+                        </div>
+                    </div>
+
+                    <!-- Single Prominent Image (H) -->
+                    <div class="w-full md:w-1/2 flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <img src="img/MESSAGE.jpg" alt="代表メッセージ"
+                                class="w-full h-auto object-cover aspect-[3/4] shadow-lg">
+                            <div class="absolute inset-0 border border-white/30 m-4 pointer-events-none"></div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Contact/Access -->
+        <section id="contact" class="section-wrapper bg-mint-lighter" style="padding-top: 70px; padding-bottom: 70px;">
+            <div class="max-w-6xl mx-auto px-4 js-reveal">
+                <div class="text-center mb-16">
+                    <h2
+                        class="inline-block text-3xl sm:text-4xl font-light tracking-[0.25em] text-mint-dark uppercase pb-4 border-b border-mint-light relative">
+                        Access
+                        <span class="absolute -bottom-[1px] left-1/2 -translate-x-1/2 w-12 h-[1px] bg-mint-dark"></span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12">
+                    <div class="w-full lg:w-[45%] flex flex-col justify-center space-y-6">
+                        <h3 class="text-xl font-bold tracking-widest border-b border-mint-dark pb-4">NAIL BLISS<br><span
+                                class="text-base font-normal">〜private room〜<br>旭川ネイルサロン/ネイルスクール</span></h3>
+
+                        <dl class="space-y-4 text-sm sm:text-base">
+                            <div class="flex">
+                                <dt class="w-24 shrink-0 font-bold">住所</dt>
+                                <dd>〒071-8136<br>北海道旭川市末広6条4丁目6-5</dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 shrink-0 font-bold">電話番号</dt>
+                                <dd><a href="tel:050-5448-4881"
+                                        class="hover:text-mint-dark transition-colors transition-all">050-5448-4881</a>
+                                </dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 shrink-0 font-bold">営業時間</dt>
+                                <dd>平日 10:00〜17:00<br>土曜日 10:00〜18:00</dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 shrink-0 font-bold">定休日</dt>
+                                <dd>日曜日、祝日、年末年始、お盆、他</dd>
+                            </div>
+                        </dl>
+
+                        <div class="pt-6">
+                            <p class="font-bold mb-4 text-sm md:text-left text-center">SNS・ご予約</p>
+                            <div class="flex flex-col sm:flex-row sm:justify-start justify-center items-center gap-4">
+                                <a href="https://nailbliss.happytry.org/jumpo4.html" target="_blank"
+                                    class="flex items-center gap-2 text-text hover:text-pink-600 transition-colors">
+                                    <i class="fa-brands fa-instagram text-xl"></i>
+                                    <span class="font-medium text-sm tracking-wider">Instagram(Salon)</span>
+                                </a>
+                                <a href="https://www.instagram.com/online.nailschool.bliss?igsh=dDZzeWg1NTh6enNw"
+                                    target="_blank"
+                                    class="flex items-center gap-2 text-text hover:text-pink-600 transition-colors">
+                                    <i class="fa-brands fa-instagram text-xl"></i>
+                                    <span class="font-medium text-sm tracking-wider">Instagram(School)</span>
+                                </a>
+                            </div>
+                            <div class="flex justify-center sm:justify-start mt-4">
+                                <a href="https://nailbliss.happytry.org/jumpo.html" target="_blank"
+                                    class="flex items-center gap-2 text-text hover:text-mint-dark transition-colors">
+                                    <i class="fa-solid fa-book-open text-xl"></i>
+                                    <span class="font-medium text-sm tracking-wider">Nailbook</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full lg:w-[55%] h-[400px] lg:h-auto min-h-[400px]">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2878.9457390418365!2d142.3741173!3d43.8154849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0ce5b12c81d9fd%3A0xed225dd3d9133a82!2zTkFJTCBCTElTUyDjgJxwcml2YXRlIHJvb23jgJw!5e0!3m2!1sja!2sjp!4v1772170834134!5m2!1sja!2sjp"
+                            class="w-full h-full border-0 shadow-sm" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-text text-white py-12 pb-24 sm:pb-12 text-center text-sm">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col items-center">
+            <h2 class="text-xl font-bold tracking-widest text-mint-light mb-8">NAIL BLISS</h2>
+            <nav class="flex flex-wrap justify-center gap-6 mb-8 tracking-wider">
+                <a href="#fv" class="hover:text-mint-light transition-colors">Top</a>
+                <a href="#about" class="hover:text-mint-light transition-colors">About</a>
+                <a href="#service" class="hover:text-mint-light transition-colors">Service</a>
+                <a href="#menu" class="hover:text-mint-light transition-colors">Menu</a>
+                <a href="#gallery" class="hover:text-mint-light transition-colors">Gallery</a>
+                <a href="#contact" class="hover:text-mint-light transition-colors">Contact</a>
+            </nav>
+            <p class="text-xs text-gray-400 tracking-widest">&copy; NAIL BLISS All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SP Fixed Bottom CTA -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-40 bg-white flex shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+        <a href="tel:09052251320"
+            class="flex-1 py-3 flex justify-center items-center text-mint-dark font-bold text-sm border-r border-gray-200">
+            <i class="fa-solid fa-phone mr-1"></i> TEL
+        </a>
+        <a href="https://nailbliss.happytry.org/jumpo.html"
+            class="flex-1 py-3 bg-mint-dark text-white flex justify-center items-center font-bold text-sm">
+            WEB予約
+        </a>
+    </div>
+
+    <!-- Pagetop Button -->
+    <a href="#" id="pagetop"
+        class="fixed bottom-20 sm:bottom-10 right-4 sm:right-10 w-12 h-12 bg-mint-dark text-white rounded-full flex items-center justify-center z-30 opacity-0 invisible transition-all duration-300 shadow-md">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[100] bg-black/95 hidden flex items-center justify-center opacity-0 transition-all duration-300">
+        <!-- Close Button -->
+        <button id="lightbox-close"
+            class="absolute top-6 right-6 text-white text-5xl hover:text-mint-light focus:outline-none z-[110] leading-none">&times;</button>
+
+        <!-- Navigation Buttons -->
+        <button id="lightbox-prev"
+            class="absolute left-4 top-1/2 -translate-y-1/2 text-white text-4xl p-4 hover:text-mint-light transition-colors z-[110]">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="lightbox-next"
+            class="absolute right-4 top-1/2 -translate-y-1/2 text-white text-4xl p-4 hover:text-mint-light transition-colors z-[110]">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!-- Image Container -->
+        <div class="relative w-full h-full flex items-center justify-center p-4 sm:p-12 pointer-events-none">
+            <img id="lightbox-img" src="" alt="拡大画像"
+                class="max-h-full max-w-full object-contain shadow-2xl pointer-events-auto">
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

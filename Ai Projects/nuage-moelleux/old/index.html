@@ -1,0 +1,675 @@
+﻿<!DOCTYPE html>
+<html lang="ja" style="overflow-x: hidden;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秋田市山王のカフェ Ｃａｆｅ　Ｎｕａｇｅ　Ｍｏｅｌｌｅｕｘ | ふわふわスフレパンケーキとキッズスペース</title>
+    <meta name="description"
+        content="秋田市山王エリアにある、ふわふわのスフレパンケーキが楽しめるファミリー向けカフェ「Ｃａｆｅ　Ｎｕａージュ・モワルー（ヌアージュ・モワルー）」。キッズスペースやおむつ替え設備完備で、お子様連れでも安心してゆっくりお過ごしいただけます。">
+
+    <!-- Open Graph Protocol -->
+    <meta property="og:title" content="Ｃａｆｅ　Ｎｕａｇｅ　Ｍｏｅｌｌｅｕｘ | 秋田市山王のファミリーカフェ">
+    <meta property="og:description" content="ふわふわのスフレパンケーキと、親子で楽しめる温かな空間。キッズスペース完備で、パパ・ママもゆったり。">
+    <meta property="og:image" content="https://nuage-moelleux.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nuage-moelleux.happytry.org/jumpo.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://nuage-moelleux.happytry.org/img/favicon.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CDN Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/luminous-lightbox@2.3.2/dist/luminous-basic.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FFB300',
+                        accent: '#FF5722',
+                        base: '#FFFBF0',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-base text-gray-800 overflow-x-hidden">
+
+    <!-- Side Social Bar (PC Only) -->
+    <div class="side-social hidden lg:block">
+
+        <div class="side-sns-icons">
+            <a href="https://nuage-moelleux.happytry.org/jumpo.html"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-[100] flex flex-col items-center justify-center p-8 lg:hidden">
+        <button id="menu-close" class="absolute top-6 right-6 text-3xl">&times; 閉じる</button>
+        <nav class="flex flex-col gap-6 text-xl font-bold text-center">
+            <a href="#about">About</a>
+            <a href="#service">Service</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#voice">Voice</a>
+            <a href="#access">Access</a>
+            <div class="mt-8 flex flex-col gap-4">
+                <a href="https://nuage-moelleux.happytry.org/jumpo.html?igsh=djdvYzNiMDZra3I5&utm_source=qr"
+                    class="btn-accent px-10">Instagram予約</a>
+                <a href="tel:05054487524" class="btn-primary px-10">電話でお問い合わせ</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Premium Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white lg:bg-transparent transition-all duration-300">
+        <div class="container-custom">
+            <!-- Mobile Header -->
+            <div class="flex lg:hidden items-center justify-between py-4">
+                <div class="w-[60px]">
+                    <img src="img/logo.jpg" alt="Logo">
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://nuage-moelleux.happytry.org/jumpo.html" class="text-accent text-2xl">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <button id="menu-toggle" class="flex flex-col gap-1.5 ml-2">
+                        <span class="w-6 h-0.5 bg-gray-800"></span>
+                        <span class="w-6 h-0.5 bg-gray-800"></span>
+                        <span class="w-6 h-0.5 bg-gray-800"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Desktop Premium Navbar -->
+            <div class="hidden lg:flex items-center justify-center gap-4 py-2 border-b border-gray-100">
+                <nav class="flex items-center">
+                    <a href="#about" class="nav-item">
+                        <i class="fa-regular fa-heart text-accent text-xl"></i>
+                        <span>私たちの想い</span>
+                    </a>
+                    <a href="#service" class="nav-item border-l border-gray-100">
+                        <i class="fa-regular fa-star text-accent text-xl"></i>
+                        <span>サービスの特徴</span>
+                    </a>
+                    <a href="#menu" class="nav-item border-l border-gray-100">
+                        <i class="fa-solid fa-yen-sign text-accent text-xl"></i>
+                        <span>メニュー料金</span>
+                    </a>
+
+                    <!-- Logo in Center -->
+                    <div class="px-8 flex-shrink-0">
+                        <img src="img/logo.jpg" alt="Logo" class="w-24 h-auto">
+                    </div>
+
+                    <a href="#gallery" class="nav-item border-l border-gray-100">
+                        <i class="fa-solid fa-arrow-right-to-bracket text-accent text-xl"></i>
+                        <span>店内の様子</span>
+                    </a>
+                    <a href="#access" class="nav-item border-l border-gray-100">
+                        <i class="fa-solid fa-location-dot text-accent text-xl"></i>
+                        <span>アクセス</span>
+                    </a>
+                    <a href="https://nuage-moelleux.happytry.org/jumpo.html" class="nav-item border-l border-gray-100">
+                        <i class="fa-brands fa-instagram text-accent text-2xl mb-1"></i>
+                        <span>Instagram</span>
+                    </a>
+                </nav>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- New Premium FV -->
+    <section id="fv" class="bg-[#fdf8f3] mt-[92px] lg:mt-0 pt-6 lg:pt-32 lg:pb-12">
+
+
+        <div class="relative">
+
+            <div class="fv-container relative lg:mt-5">
+
+                <!-- Vertical Pagination numbers (visible on PC) -->
+                <div class="fv-pagination">
+                    <span class="pag-num">1</span>
+                    <span class="pag-num active">2</span>
+                    <span class="pag-num">3</span>
+                    <div class="w-2 h-20 bg-primary/20 relative">
+                        <div class="absolute top-1/3 left-0 w-full h-1/3 bg-primary"></div>
+                    </div>
+                </div>
+
+                <!-- Rounded Frame for Slider -->
+                <div class="fv-frame">
+                    <div class="swiper fv-swiper h-full">
+                        <div class="swiper-wrapper h-full">
+                            <div class="swiper-slide relative h-full">
+                                <img src="img/about_interior.jpg" alt="Main 1" class="w-full h-full object-cover">
+                                <div class="fv-slide-content">
+                                    <h2 class="fv-title-en">Ｃａｆｅ　Ｎｕａｇｅ<br>　Ｍｏｅｌｌｅｕｘ</h2>
+                                    <p class="fv-title-jp">ふわっと雲のような、<br class="lg:hidden">幸せなひとときをスフレパンケーキで。<br></p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide relative h-full">
+                                <img src="img/menu_pancake_brule.jpg" alt="Main 2" class="w-full h-full object-cover">
+                                <div class="fv-slide-content">
+                                    <h2 class="fv-title-en">Ｃａｆｅ　Ｎｕａｇｅ<br>　Ｍｏｅｌｌｅｕｘ</h2>
+                                    <p class="fv-title-jp">ふわっと雲のような、<br class="lg:hidden">幸せなひとときをスフレパンケーキで。<br></p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide relative h-full">
+                                <img src="img/service_kids_space.jpg" alt="Main 3" class="w-full h-full object-cover">
+                                <div class="fv-slide-content">
+                                    <h2 class="fv-title-en">Ｃａｆｅ　Ｎｕａｇｅ<br>　Ｍｏｅｌｌｅｕｘ</h2>
+                                    <p class="fv-title-jp">ふわっと雲のような、<br class="lg:hidden">幸せなひとときをスフレパンケーキで。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Circle Button -->
+                <a href="https://nuage-moelleux.happytry.org/jumpo.html" class="floating-res">
+                    <i class="fa-regular fa-calendar-days text-3xl mb-1"></i>
+                    <br>Instagram<br>予約
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 1 -->
+    <div class="bg-[#fff5f2] py-[20px] fade-in">
+        <div class="container-custom text-center">
+            <div class="mb-10">
+                <h3 class="text-3xl font-bold text-accent mb-4">Ｃａｆｅ　Ｎｕａｇｅ<br>　Ｍｏｅｌｌｅｕｘ</h3>
+                <p class="text-gray-600 font-bold">営業時間 10:00〜18:00（Lo:17:00）</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="https://nuage-moelleux.happytry.org/jumpo.html?igsh=djdvYzNiMDZra3I5&utm_source=qr"
+                    class="btn-accent flex items-center gap-2 px-12">
+                    <span>InstagramでWEB予約</span>
+                </a>
+                <a href="tel:05054487524" class="btn-primary flex items-center gap-2 px-12">
+                    <span>電話でお問い合わせ</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- TV (Third View) -->
+    <section id="tv" class="fade-in bg-[rgba(255,87,34,0.03)]">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">CONCERNS</span>
+                こんなお悩み<br class="md:hidden">ありませんか？
+
+            </h2>
+
+        </div>
+        <div class="container-custom flex flex-col lg:flex-row items-center gap-12">
+            <div class="w-full lg:w-2/5 tv-img-wrap">
+                <img src="img/tv_children.jpg" alt="お子様の笑顔">
+            </div>
+            <div class="w-full lg:w-3/5 space-y-4">
+                <ul class="space-y-4 text-lg lg:pl-8">
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>子どもが小さくて、<br class="lg:hidden">カフェに行くのを諦めている</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>子どもがちゃんと食べてくれるか不安</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>おむつ替えや荷物の多さが心配</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>せっかくなら写真映えする<br class="lg:hidden">スイーツも楽しみたい</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-in bg-[#fdf8f3]">
+        <!-- Neon Background Elements -->
+        <div class="about-neon-container">
+            <div class="neon-blob bg-primary top-[-50px] left-[-50px]"></div>
+            <div class="neon-blob bg-accent bottom-[-80px] right-[-20px] animation-delay-2000"></div>
+            <div class="neon-blob bg-[#ffecd2] top-[40%] left-[60%]"></div>
+        </div>
+
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">ABOUT US</span>
+                私たちについて
+            </h2>
+        </div>
+        <div class="container-custom flex flex-col lg:flex-row items-center gap-20">
+            <div class="w-full lg:asymmetric-col-40 about-img-wrap">
+                <img src="img/about_interior.jpg" alt="店内の様子">
+            </div>
+            <div class="w-full lg:asymmetric-col-60">
+
+                <h3 class="text-2xl font-bold text-accent mb-6 leading-relaxed">ふわふわのパンケーキと<br>家族の笑顔があふれる場所</h3>
+                <div class="space-y-6 text-gray-700">
+                    <p>秋田市の中心地・山王エリアにある、ふわふわのスフレパンケーキが楽しめるファミリー向けカフェです。<br></p>
+                    <p>店内は、子どもたちの笑い声と家族の笑顔であふれる、あたたかな空間。<br>ファミリーもちろん、カップルやご夫婦でも、ゆったりとした特別な時間をお過ごしいただけます。<br></p>
+                    <p>小さなお子様連れでも安心してご来店いただけるよう、キッズスペースやおむつ替え設備なども充実。<br>「子どもがいても行きやすいカフェ」として、気軽に楽しめる場所を目指しています。<br></p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="bg-[rgba(255,179,0,0.05)]">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">SERVICE POINT</span>
+                サービスポイント
+            </h2>
+        </div>
+
+        <div class="container-custom space-y-12">
+            <!-- Point 1 -->
+            <div class="flex flex-col lg:flex-row items-center gap-12 fade-in">
+                <div class="w-full lg:w-3/5">
+                    <p
+                        class="inline-block bg-accent text-white px-4 py-1 rounded-sm text-sm font-bold mb-4 tracking-widest">
+                        POINT 1</p>
+                    <h3 class="text-2xl font-bold mb-6 pt-2"><span class="marker-yellow">ふわふわ食感が楽しめる<br
+                                class="lg:hidden">スフレパンケーキ</span></h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        型を使わず、銅板でじっくり焼き上げるスフレパンケーキをご提供しています。<br>ふわふわのやさしい食感と、見た目にも楽しい一皿は、お子様連れはもちろん、大人のカフェタイムにもぴったりです。<br>
+                    </p>
+                </div>
+                <div class="w-full lg:w-2/5 service-img-wrap">
+                    <img src="img/menu_pancake_brule.jpg" alt="スフレパンケーキ">
+                </div>
+            </div>
+
+            <!-- Point 2 -->
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-12 fade-in">
+                <div class="w-full lg:w-3/5">
+                    <p
+                        class="inline-block bg-accent text-white px-4 py-1 rounded-sm text-sm font-bold mb-4 tracking-widest">
+                        POINT 2</p>
+                    <h3 class="text-2xl font-bold mb-6 pt-2"><span class="marker-yellow">お子様連れでも安心の<br
+                                class="lg:hidden">キッズスペース</span></h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        席から目の届く場所に、広々としたキッズスペースをご用意しています。<br>絵本や塗り絵、おままごと、トミカ、ぬいぐるみのほか、アニメの放映もあり、楽しく過ごせる空間です。<br>さらに、トランポリンやジャングルジム、ボールプールなど、体を動かして遊べる設備も揃えています。<br>
+                    </p>
+                </div>
+                <div class="w-full lg:w-2/5 service-img-wrap">
+                    <img src="img/service_kids_space.jpg" alt="キッズスペース">
+                </div>
+            </div>
+
+            <!-- Point 3 -->
+            <div class="flex flex-col lg:flex-row items-center gap-12 fade-in">
+                <div class="w-full lg:w-3/5">
+                    <p
+                        class="inline-block bg-accent text-white px-4 py-1 rounded-sm text-sm font-bold mb-4 tracking-widest">
+                        POINT 3</p>
+                    <h3 class="text-2xl font-bold mb-6 pt-2"><span class="marker-yellow">ママ・パパにうれしい<br
+                                class="lg:hidden">充実した設備</span></h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        トイレにはおむつ替え台を設置し、テープS・パンツM・Lのおむつ、おしりふき、おむつ用ゴミ箱もご用意しています。<br>おしりふきはウォーマーで温めてあるため、小さなお子様にもやさしく使えます。<br>また、店内はカーペット敷きで、ベビーカー入店やキッズチェアにも対応。<br>2階店舗ならではの不安に配慮し、キッズゲートも設置しています。<br>
+                    </p>
+                </div>
+                <div class="w-full lg:w-2/5 service-img-wrap">
+                    <img src="img/service_facilities.jpg" alt="充実の設備">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 2 -->
+    <div class="bg-[#fff5f2] py-[20px] fade-in">
+        <div class="container-custom text-center">
+            <div class="mb-10">
+                <h3 class="text-3xl font-bold text-accent mb-4">Ｃａｆｅ　Ｎｕａｇｅ<br>　Ｍｏｅｌｌｅｕｘ</h3>
+                <p class="text-gray-600 font-bold">営業時間 10:00〜18:00（Lo:17:00）</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="https://nuage-moelleux.happytry.org/jumpo.html?igsh=djdvYzNiMDZra3I5&utm_source=qr"
+                    class="btn-accent flex items-center gap-2 px-12">
+                    <span>InstagramでWEB予約</span>
+                </a>
+                <a href="tel:05054487524" class="btn-primary flex items-center gap-2 px-12">
+                    <span>電話でお問い合わせ</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Recommend (Parallax) -->
+    <section id="recommend">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">RECOMMEND</span>
+                おすすめメニュー
+            </h2>
+        </div>
+
+        <div class="relative w-full overflow-hidden">
+            <!-- Parallax Background Layer -->
+            <div class="parallax-bg min-h-[400px] py-12 flex items-center justify-center"
+                style="background-image: url('img/recommend_bg.jpg');">
+                <div
+                    class="bg-white/95 px-[10px] py-8 lg:p-12 shadow-xl max-w-4xl mx-[10px] flex flex-col md:flex-row gap-8 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <img src="img/menu_pancake_brule.jpg" alt="おすすめメニュー" class="w-full shadow-none">
+                    </div>
+                    <div class="w-full md:w-1/2 flex flex-col justify-center">
+                        <div class="flex flex-wrap justify-between items-baseline gap-2 mb-4">
+                            <h3 class="text-2xl font-bold">スフレパンケーキ ブリュレ</h3>
+                            <span
+                                class="text-xl lg:text-2xl font-bold text-accent whitespace-nowrap ml-auto">2,000円</span>
+
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            ふわふわのスフレパンケーキに特製カスタードをかけ、バーナーで香ばしくブリュレ。<br>さらにバナナのブリュレをトッピングした贅沢な一皿です。<br></p>
+                        <p class="text-gray-700 leading-relaxed">カリッとした表面と、ふわっとした食感の組み合わせがクセになります。<br></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Price -->
+    <section id="menu" class="bg-[#fef3c7]/20">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">OTHER MENU</span>
+                その他のメニュー
+            </h2>
+        </div>
+
+        <div class="container-custom">
+            <div class="flex flex-col lg:flex-row items-center gap-12 fade-in">
+                <div class="w-full lg:w-1/2">
+                    <img src="img/menu_other_toast.jpg" alt="その他のメニュー" class="shadow-none">
+                </div>
+                <div class="w-full lg:w-1/2 text-center">
+                    <h3 class="text-2xl font-bold mb-6">Menu List</h3>
+                    <div class="space-y-6 text-gray-600 max-w-md mx-auto text-left">
+                        <div class="pb-3 border-b border-dashed border-primary/40 flex justify-between items-end gap-2">
+                            <span class="font-bold">スフレパンケーキ<br class="lg:hidden"> プレーン</span>
+                            <span class="flex-shrink-0 text-accent font-bold">1,500円<span
+                                    class="text-xs font-normal text-gray-400">（税込）</span></span>
+                        </div>
+                        <div class="pb-3 border-b border-dashed border-primary/40 flex justify-between items-end gap-2">
+                            <span class="font-bold">スフレパンケーキ<br class="lg:hidden"> チョコバナナ</span>
+                            <span class="flex-shrink-0 text-accent font-bold">1,800円<span
+                                    class="text-xs font-normal text-gray-400">（税込）</span></span>
+                        </div>
+                        <div class="pb-3 border-b border-dashed border-primary/40 flex justify-between items-end gap-2">
+                            <span class="font-bold">フレンチトースト</span>
+                            <span class="flex-shrink-0 text-accent font-bold">1,100円<span
+                                    class="text-xs font-normal text-gray-400">（税込）</span></span>
+                        </div>
+                        <div class="pb-3 border-b border-dashed border-primary/40 flex justify-between items-end gap-2">
+                            <span class="font-bold">キッズプレート</span>
+                            <span class="flex-shrink-0 text-accent font-bold">500円<span
+                                    class="text-xs font-normal text-gray-400">（税込）</span></span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 flex justify-center">
+                        <a href="https://www.instagram.com/cafe_nuage_moelleux_akita" target="_blank"
+                            class="inline-flex items-center gap-4 px-10 py-4 bg-accent text-white font-bold rounded-full hover:bg-primary transition-all shadow-md">
+                            <span>その他メニューはこちら</span>
+                            <i class="fa-brands fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery (Marquee Style) -->
+    <section id="gallery" class="fade-in">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">GALLERY</span>
+                ギャラリー
+            </h2>
+        </div>
+
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <!-- Set 1 -->
+                <div class="marquee-item"><a href="img/gallery_kids_space_2.jpg" class="gallery-link"><img
+                            src="img/gallery_kids_space_2.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_tv_anime.jpg" class="gallery-link"><img
+                            src="img/gallery_tv_anime.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_toys.jpg" class="gallery-link"><img
+                            src="img/gallery_toys.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_ball_pool.jpg" class="gallery-link"><img
+                            src="img/gallery_ball_pool.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_stairs.jpg" class="gallery-link"><img
+                            src="img/gallery_stairs.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/menu_kids_plate.jpg" class="gallery-link"><img
+                            src="img/menu_kids_plate.jpg" alt=""></a></div>
+                <!-- Duplicate for Seamless Loop -->
+                <div class="marquee-item"><a href="img/gallery_kids_space_2.jpg" class="gallery-link"><img
+                            src="img/gallery_kids_space_2.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_tv_anime.jpg" class="gallery-link"><img
+                            src="img/gallery_tv_anime.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_toys.jpg" class="gallery-link"><img
+                            src="img/gallery_toys.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_ball_pool.jpg" class="gallery-link"><img
+                            src="img/gallery_ball_pool.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/gallery_stairs.jpg" class="gallery-link"><img
+                            src="img/gallery_stairs.jpg" alt=""></a></div>
+                <div class="marquee-item"><a href="img/menu_kids_plate.jpg" class="gallery-link"><img
+                            src="img/menu_kids_plate.jpg" alt=""></a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice -->
+    <section id="voice" class="fade-in bg-[rgba(255,179,0,0.1)]">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">VOICE</span>
+                お客様の声 <span class="text-lg font-normal opacity-70"></span>
+            </h2>
+        </div>
+
+        <div class="container-custom flex justify-center">
+            <div
+                class="voice-card max-w-2xl border border-gray-100 shadow-sm bg-white px-[10px] lg:px-8 py-12 rounded-xl">
+
+                <div class="flex items-center gap-4 mb-8">
+
+                </div>
+                <div class="text-gray-600 leading-relaxed text-sm space-y-4">
+                    <p>
+                        休日に2名で利用しました。先客は1組、我々が帰る頃に1組来店していました。<br>
+                        (現段階では予め予約が必要そうです)<br>
+                        店内はとても清潔感があり広く、キッズスペースもありました。<br>
+                        注文はテーブルでモバイルオーダー形式です。
+                    </p>
+                    <p>
+                        テーブルへ案内いただいた際に、「パンケーキは提供まで30分ほどかかる」と言った説明をいただいていたので、先客もいたし最長1時間は待つ心持ちでブリュレパンケーキを注文しました。ドリンクはカフェオレホットに。
+                    </p>
+                    <p>
+                        10分くらいでカフェオレ？(ラテだったかもしれないです)が到着。味がかなりあっさりしていて、エスプレッソではない気がしたのでオレかもです。
+                    </p>
+                    <p>
+                        そのちょうど30分後くらいにパンケーキが到着しました。パンケーキは思ったほどスフレ感はなく、ブリュレしていたからか、イギリススタイルのパンケーキっぽさを感じました。この生地ならベーコンと目玉焼きを乗せた方がより合いそうな味でした。
+                    </p>
+                    <p>
+                        ドリンクの量は少ない方だと思うので、食事前に飲み切ってしまいそうで危なかったです。
+                    </p>
+                    <p>
+                        まだできたばかりのお店とのことで、これからオペレーションの改善や料理もどんどんよくなっていくと思うので、少し時間を置いてからまた行ってみたいと思います。
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-custom">
+            <div class="flex justify-center mt-12 mb-8">
+                <a href="https://www.google.com/search?sca_esv=fd1ead0a846bd609&rlz=1C1TMBY_jaJP1190JP1190&sxsrf=ANbL-n4sPL9oO9j6tZkOxfkMqu86L_-Kng:1774588872063&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOfXPK3uKi_nque0FdtaAAgU9_AEWKj2hsKdOui1K98cnTzGcbRoWme8LUi_ei2SdM3PpqULYJe6gkT9zvO0o1r8A9verQTHvOOt5r_EyucNh-AuZjA%3D%3D&q=Caf%C3%A9+Nuage+Moelleux+%E3%82%AF%E3%83%81%E3%82%B3%E3%83%9F&sa=X&ved=2ahUKEwjNxd3aqr-TAxWmqFYBHc6JH7EQ0bkNegQIIBAF&biw=1920&bih=911&dpr=1"
+                    target="_blank"
+                    class="bg-white border-2 border-primary text-primary font-bold px-10 py-3 rounded-full hover:bg-primary hover:text-white transition-all shadow-md flex items-center gap-2">
+                    <i class="fa-solid fa-message"></i>
+                    もっと見る
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Message -->
+    <section id="message" class="fade-in bg-[#fef3c7]/30">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">MESSAGE</span>
+                代表メッセージ
+            </h2>
+        </div>
+
+        <div class="container-custom flex flex-col lg:flex-row items-center gap-12">
+            <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                <h3 class="text-2xl font-bold text-accent mb-6">たまにはカフェで、<br>深呼吸する時間を。</h3>
+                <div class="space-y-6 text-gray-700 leading-offset">
+                    <p>ぱぱ・まま、毎日お仕事に家事に育児お疲れ様です。<br>たまにはカフェでゆっくりくつろぎたい時、ありませんか？</p>
+                    <p>そんな時はCafé Nuage Moelleuxへ☕️<br>広々キッズスペースで子供たちが遊んでいる間、ふわふわのスフレパンケーキでゆっくりとくつろぎのひと時をお過ごし下さい！</p>
+                </div>
+            </div>
+            <div class="w-full lg:w-2/5 order-1 lg:order-2 message-img-wrap">
+                <img src="img/about_interior.jpg" alt="オーナーメッセージ">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Access -->
+    <section id="access" class="fade-in bg-white">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">ACCESS</span>
+                アクセス
+            </h2>
+        </div>
+
+        <!-- Address and Map Unified Container -->
+        <div
+            class="container-custom flex flex-col lg:flex-row gap-0 items-stretch bg-white shadow-xl rounded-2xl overflow-hidden mb-12">
+            <div class="w-full lg:w-1/2 px-[10px] py-10 lg:p-16 flex flex-col justify-center">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-8 text-accent">Ｃａｆｅ　Ｎｕａｇｅ<br>　Ｍｏｅｌｌｅｕｘ</h3>
+                        <dl class="space-y-6">
+                            <div class="flex pb-6 border-b border-gray-100">
+                                <dt class="w-24 font-bold text-gray-400">住所</dt>
+                                <dd class="flex-grow">〒010-0951<br> 秋田県秋田市<br class="lg:hidden">山王１丁目１２−４ 2階</dd>
+
+                            </div>
+                            <div class="flex pb-6 border-b border-gray-100">
+                                <dt class="w-24 font-bold text-gray-400">電話番号</dt>
+                                <dd class="flex-grow font-bold"><a href="tel:05054487524"
+                                        class="hover:text-primary transition-colors">050-5448-7524</a></dd>
+                            </div>
+                            <div class="flex pb-6 border-b border-gray-100">
+                                <dt class="w-24 font-bold text-gray-400">営業時間</dt>
+                                <dd class="flex-grow">10:00〜18:00（Lo:17:00）</dd>
+                            </div>
+                            <div class="flex pb-6">
+                                <dt class="w-24 font-bold text-gray-400">定休日</dt>
+                                <dd class="flex-grow">火曜日</dd>
+                            </div>
+                        </dl>
+                        <div class="mt-8">
+                            <a href="https://nuage-moelleux.happytry.org/jumpo.html" target="_blank"
+                                class="inline-flex items-center gap-2 px-8 py-3 bg-accent text-white font-bold rounded-full hover:bg-primary transition-all shadow-md">
+                                <i class="fa-brands fa-instagram text-xl"></i>
+                                Instagram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full lg:w-1/2 h-[300px] lg:h-auto">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3068.8106619088107!2d140.1041494!3d39.7214376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8fc3d0cc3bd10d%3A0x71a73738fde0e74c!2sCaf%C3%A9%20Nuage%20Moelleux!5e0!3m2!1sja!2sjp!4v1774412498626!5m2!1sja!2sjp"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-accent text-white py-16">
+        <div class="container-custom">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="w-48">
+                    <img src="img/footer logo.jpg" alt="Logo">
+                </div>
+                <nav class="flex flex-wrap justify-center gap-6 text-sm font-bold">
+                    <a href="#about" class="hover:opacity-80 transition-opacity">About</a>
+                    <a href="#service" class="hover:opacity-80 transition-opacity">Service</a>
+                    <a href="#menu" class="hover:opacity-80 transition-opacity">Menu</a>
+                    <a href="#gallery" class="hover:opacity-80 transition-opacity">Gallery</a>
+                    <a href="#access" class="hover:opacity-80 transition-opacity">Access</a>
+                </nav>
+            </div>
+            <p class="text-center opacity-70 text-sm">&copy; 2026 Ｃａｆｅ　Ｎｕａｇｅ　Ｍｏｅｌｌｅｕｘ All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Scroll to Top -->
+    <button id="top-btn"
+        class="fixed bottom-24 right-6 w-12 h-12 bg-accent text-white flex items-center justify-center rounded-full shadow-lg z-40 opacity-0 pointer-events-none transition-opacity duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Mobile Fixed CTA -->
+    <div class="fixed-cta">
+        <a href="tel:05054487524" class="fixed-cta-tel flex items-center justify-center gap-2">
+            <span>電話で問合せ</span>
+        </a>
+        <a href="https://nuage-moelleux.happytry.org/jumpo.html?igsh=djdvYzNiMDZra3I5&utm_source=qr"
+            class="fixed-cta-insta flex items-center justify-center gap-2">
+            <span>WEB予約</span>
+        </a>
+    </div>
+
+    <!-- Script Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/luminous-lightbox@2.3.2/dist/luminous.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

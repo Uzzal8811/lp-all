@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="横浜・戸部エリアのネイルサロン「Nail salon &M.」。自爪を美しく育む、落ち着いた空間での施術を提供します。">
+    <title>Nail salon &M. | 横浜・戸部 ネイルサロン</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Favicon & OGP Tags -->
+    <link rel="icon" href="https://nail-andm.happytry.org/img/favicon.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="https://nail-andm.happytry.org/img/favicon.jpg">
+    <meta property="og:site_name" content="Nail salon &M.">
+    <meta property="og:title" content="Nail salon &M. | 横浜・戸部 ネイルサロン">
+    <meta property="og:description" content="横浜・戸部エリアのネイルサロン「Nail salon &M.」。自爪を美しく育む、落ち着いた空間での施術を提供します。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:image" content="https://nail-andm.happytry.org/img/eyecatch.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://nail-andm.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        theme: {
+                            bg: '#000000',
+                            primary: '#E5B2B8',
+                            secondary: '#CBAE91',
+                            text: '#FFFFFF',
+                            light: '#FFFFFF',
+                            dark: '#FFFFFF'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="font-sans text-theme-text bg-theme-bg leading-loose tracking-wider antialiased"
+    oncontextmenu="return false;">
+
+    <!-- Type 17 Header -->
+    <header class="site-header" id="siteHeader">
+
+        <!-- Left nav -->
+        <ul class="nav-group left">
+            <li>
+                <a href="#about">
+                    <div class="nav-icon">
+                        <!-- ABOUT: heart -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <path
+                                d="M12 21C12 21 3 14.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.93 12 5C12.09 3.93 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 14.5 12 21 12 21Z" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">ABOUT</span>
+                </a>
+            </li>
+            <li>
+                <a href="#service">
+                    <div class="nav-icon">
+                        <!-- SERVICE: star -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">SERVICE</span>
+                </a>
+            </li>
+            <li>
+                <a href="#menu">
+                    <div class="nav-icon">
+                        <!-- MENU: price -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="M9 8l3 4 3-4" />
+                            <line x1="9" y1="12" x2="15" y2="12" />
+                            <line x1="9" y1="15" x2="15" y2="15" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">MENU</span>
+                </a>
+            </li>
+        </ul>
+
+        <!-- Center logo -->
+        <a href="#" class="header-logo">
+            <img src="img/favicon.jpg" alt="Nail salon &M." class="h-10 lg:h-[70px] w-auto object-contain">
+        </a>
+
+        <!-- Right nav -->
+        <ul class="nav-group right">
+            <li>
+                <a href="#gallery">
+                    <div class="nav-icon">
+                        <!-- GALLERY: image -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">GALLERY</span>
+                </a>
+            </li>
+            <li>
+                <a href="#voice">
+                    <div class="nav-icon">
+                        <!-- VOICE: bubble -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                            <line x1="9" y1="9" x2="15" y2="9" />
+                            <line x1="9" y1="13" x2="13" y2="13" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">VOICE</span>
+                </a>
+            </li>
+            <li>
+                <a href="#contact">
+                    <div class="nav-icon">
+                        <!-- ACCESS: map pin -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                            <circle cx="12" cy="9" r="2.5" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">ACCESS</span>
+                </a>
+            </li>
+        </ul>
+
+        <!-- SP: ハンバーガー -->
+        <button class="hamburger" id="spHamburger" aria-label="メニューを開く">
+            <span></span><span></span><span></span>
+        </button>
+
+    </header>
+
+    <!-- Type 17 SP Drawer -->
+    <div class="sp-drawer" id="spDrawer">
+        <div class="sp-drawer-overlay" id="spDrawerOverlay"></div>
+        <div class="sp-drawer-panel">
+
+            <div class="sp-drawer-head">
+                <a href="#" class="sp-drawer-logo">
+                    <img src="img/favicon.jpg" alt="Nail salon &M." class="h-10 w-auto object-contain">
+                </a>
+                <button class="sp-drawer-close" id="spDrawerClose">✕</button>
+            </div>
+
+            <ul class="sp-drawer-nav">
+                <li><a href="#about">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 21C12 21 3 14.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.93 12 5C12.09 3.93 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 14.5 12 21 12 21Z" />
+                        </svg>
+                        ABOUT
+                    </a></li>
+                <li><a href="#service">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        SERVICE
+                    </a></li>
+                <li><a href="#menu">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="M9 8l3 4 3-4" />
+                            <line x1="9" y1="12" x2="15" y2="12" />
+                            <line x1="9" y1="15" x2="15" y2="15" />
+                        </svg>
+                        MENU
+                    </a></li>
+                <li><a href="#gallery">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                        GALLERY
+                    </a></li>
+                <li><a href="#voice">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                            <line x1="9" y1="9" x2="15" y2="9" />
+                            <line x1="9" y1="13" x2="13" y2="13" />
+                        </svg>
+                        VOICE
+                    </a></li>
+                <li><a href="#contact">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                            <circle cx="12" cy="9" r="2.5" />
+                        </svg>
+                        ACCESS
+                    </a></li>
+            </ul>
+
+            <div class="sp-drawer-sep"></div>
+
+            <div class="sp-drawer-actions">
+                <a href="tel:05054484895" class="dact-tel" style="background:var(--text-mid);">
+                    <svg viewBox="0 0 24 24" fill="#fff">
+                        <path
+                            d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                    </svg>
+                    050-5448-4895
+                </a>
+                <a href="./jump01.html" target="_blank" class="dact-hp" style="background:var(--orange);">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z" />
+                        <path d="M9 21V12h6v9" />
+                    </svg>
+                    WEB予約
+                </a>
+            </div>
+
+            <div class="sp-drawer-sns">
+                <a href="./jump03.html" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- First View (FV Type 17) -->
+    <section class="fv-type17" id="fv">
+        <!-- Slide counter (left of image) -->
+        <div class="slide-counter-wrap hidden lg:flex">
+            <span class="counter-current" id="curNum">1</span>
+            <div class="counter-sep"></div>
+            <span class="counter-total">3</span>
+            <div class="counter-dots">
+                <button class="cdot active" onclick="goTo(0)"></button>
+                <button class="cdot" onclick="goTo(1)"></button>
+                <button class="cdot" onclick="goTo(2)"></button>
+            </div>
+        </div>
+
+        <!-- Image stage -->
+        <div class="fv-stage">
+            <div class="fv-stage-inner">
+
+                <div class="slide slide-1 active">
+                    <div class="slide-bg" style="background-image:url('img/1.jpg')"></div>
+                </div>
+                <div class="slide slide-2">
+                    <div class="slide-bg" style="background-image:url('img/2.jpg')"></div>
+                </div>
+                <div class="slide slide-3">
+                    <div class="slide-bg" style="background-image:url('img/3.jpg')"></div>
+                </div>
+
+                <!-- Catchcopy overlaid on image bottom -->
+                <div class="fv-copy">
+                    <div class="copy-main">自爪を育成<br>美しい指先を叶える<br class="lg:hidden">ネイルサロン</div>
+                    <div class="copy-divider"></div>
+                    <p class="copy-sub">300色以上のカラー<br>マグネットカラー地域最多<br>1ヶ月続く高い密着力</p>
+                </div>
+
+            </div><!-- /fv-stage-inner -->
+        </div>
+        <!-- /fv-stage -->
+
+        <!-- WEB予約ボタン (PC Only) -->
+        <a href="./jump01.html" target="_blank" class="blog-btn hidden lg:flex">
+            <div class="blog-inner">
+                <div class="blog-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="28" height="28">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                        <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" />
+                    </svg>
+                </div>
+                <span class="blog-ja">WEBから予約</span>
+            </div>
+        </a>
+    </section>
+
+    <!-- Main Content -->
+    <main class="w-full">
+
+        <!-- CTA Section 1 -->
+        <section class="w-full py-12 section-spacing">
+            <div class="section-inner max-w-5xl mx-auto flex flex-wrap justify-center gap-4 lg:gap-8 fade-in">
+                <a href="./jump01.html" target="_blank" class="cta-btn bg-theme-secondary text-white">WEB予約</a>
+                <a href="./jump02.html" target="_blank" class="cta-btn bg-[#e4342e] text-white">Hotpepper</a>
+                <a href="./jump03.html" target="_blank"
+                    class="cta-btn border-2 border-theme-text text-theme-text hover:bg-theme-text hover:text-white">Instagram</a>
+                <a href="tel:05054484895"
+                    class="cta-btn border-2 border-theme-text text-theme-text hover:bg-theme-text hover:text-white">050-5448-4895</a>
+            </div>
+        </section>
+
+        <!-- TV Section -->
+        <section class="section-spacing radbg2" id="tv">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">
+                    PROBLEM</h2>
+                <span class="block text-sm font-noto-serif tracking-widest mt-2">お悩み</span>
+            </div>
+            <div class="section-inner fade-in px-4 lg:px-0">
+                <div
+                    class="flex flex-col lg:flex-row items-stretch gap-0 bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 rounded-2xl overflow-hidden backdrop-blur-md shadow-2xl">
+                    <!-- Image -->
+                    <div class="w-full lg:w-[45%]">
+                        <img src="img/4.jpg" alt="ネイルケア" class="w-full h-full object-cover min-h-[300px]">
+                    </div>
+                    <!-- Text Content -->
+                    <div class="w-full lg:w-[55%] p-8 lg:p-14 flex flex-col justify-center">
+                        <h3 class="text-2xl lg:text-3xl font-bold mb-6 leading-relaxed font-noto-serif text-white">
+                            爪の弱さやジェルの持ちに<br>お悩みではありませんか？</h3>
+                        <p class="mb-8 leading-loose opacity-90">
+                        </p>
+                        <ul class="space-y-4 mb-8">
+                            <li
+                                class="flex items-center gap-4 bg-white/5 p-4 rounded-lg border border-white/10 tv-list-item">
+                                <svg class="w-6 h-6 text-theme-secondary shrink-0" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="tracking-widest text-white">自爪育成や深爪のケアをしたい方</span>
+                            </li>
+                            <li
+                                class="flex items-center gap-4 bg-white/5 p-4 rounded-lg border border-white/10 tv-list-item">
+                                <svg class="w-6 h-6 text-theme-secondary shrink-0" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="tracking-widest text-white">ジェルが取れやすく持ちを<br class="lg:hidden">良くしたい方</span>
+                            </li>
+                            <li
+                                class="flex items-center gap-4 bg-white/5 p-4 rounded-lg border border-white/10 tv-list-item">
+                                <svg class="w-6 h-6 text-theme-secondary shrink-0" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="tracking-widest text-white">豊富なカラーから自分に<br
+                                        class="lg:hidden">合う色を選びたい方</span>
+                            </li>
+                            <li
+                                class="flex items-center gap-4 bg-white/5 p-4 rounded-lg border border-white/10 tv-list-item">
+                                <svg class="w-6 h-6 text-theme-secondary shrink-0" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="tracking-widest text-white">落ち着いた環境で施術を受けたい方</span>
+                            </li>
+                        </ul>
+                        <p class="leading-loose font-bold text-lg text-white border-l-4 border-theme-primary pl-4">
+                            爪のお悩みをケアしながら、<br>理想の指先を一緒に目指しましょう。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section-spacing radbg2" id="about">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">ABOUT</h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-white mt-2">サロンについて</span>
+            </div>
+            <div class="section-inner relative fade-in">
+                <div class="flex flex-col lg:flex-row-reverse items-center justify-between gap-10 lg:gap-0">
+                    <!-- Image first on SP (source order), but on PC we use flex-row-reverse to put image right -->
+                    <div class="w-full lg:w-[60%]">
+                        <img src="img/5.jpg" alt="サロンの様子"
+                            class="w-full h-auto object-cover aspect-[4/3] rounded-2xl shadow-2xl">
+                    </div>
+                    <!-- Text -->
+                    <div
+                        class="w-full lg:w-[50%] lg:absolute lg:left-0 lg:z-10 p-8 lg:p-14 bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 backdrop-blur-md rounded-2xl shadow-2xl">
+                        <h3 class="text-2xl lg:text-3xl font-bold mb-6 leading-relaxed font-noto-serif text-white">
+                            横浜の戸部エリアで<br>自爪を美しく育む<br class="lg:hidden">ネイルサロン<br>
+                        </h3>
+                        <p class="leading-loose opacity-90">
+                            横浜・戸部エリアでネイルサロンをしています。<br>
+                            自爪を育成させて美しい指先を目指せるサロンとして、たくさんの方のお悩みに合わせた施術をさせていただきます。<br><br>
+                            ご自宅でゆっくりしているようなリラックスしてお時間を過ごしていただけるような店内、接客を心がけております。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section class="section-spacing radbg2" id="service">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">SERVICE</h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-white mt-2">サービス</span>
+            </div>
+            <div class="section-inner flex flex-col gap-12 lg:gap-16">
+
+                <!-- Point 1 -->
+                <div
+                    class="flex flex-col lg:flex-row-reverse items-stretch gap-0 bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 rounded-2xl overflow-hidden backdrop-blur-md shadow-2xl fade-in">
+                    <!-- Image -->
+                    <div class="w-full lg:w-1/2">
+                        <img src="img/6.jpg" alt="ジェルネイル" class="w-full h-full object-cover min-h-[300px]">
+                    </div>
+                    <!-- Text Content -->
+                    <div class="w-full lg:w-1/2 p-8 lg:p-14 flex flex-col justify-center">
+                        <span
+                            class="bg-theme-secondary text-white font-bold text-xs tracking-widest px-4 py-1.5 rounded-full mb-4 inline-block w-max self-start uppercase">POINT
+                            1</span>
+                        <h3 class="text-2xl lg:text-3xl font-bold mb-6 font-noto-serif text-white leading-relaxed">
+                            お悩みに合わせたジェルで<br>健やかな爪をサポート</h3>
+                        <p class="leading-loose opacity-90 text-white">
+                            ひとりひとりのお悩みに合ったジェルを使用し、しっかりと経過を確認させていただきながら施術を行います。<br>
+                            自爪を育成させ、美しい指先を目指したい方のご要望に寄り添います。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 2 -->
+                <div
+                    class="flex flex-col lg:flex-row items-stretch gap-0 bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 rounded-2xl overflow-hidden backdrop-blur-md shadow-2xl fade-in">
+                    <!-- Image -->
+                    <div class="w-full lg:w-1/2">
+                        <img src="img/7.jpg" alt="密着力" class="w-full h-full object-cover min-h-[300px]">
+                    </div>
+                    <!-- Text Content -->
+                    <div class="w-full lg:w-1/2 p-8 lg:p-14 flex flex-col justify-center">
+                        <span
+                            class="bg-theme-secondary text-white font-bold text-xs tracking-widest px-4 py-1.5 rounded-full mb-4 inline-block w-max self-start uppercase">POINT
+                            2</span>
+                        <h3 class="text-2xl lg:text-3xl font-bold mb-6 font-noto-serif text-white leading-relaxed">
+                            1ヶ月浮かない密着力で<br>美しい仕上がりを維持</h3>
+                        <p class="leading-loose opacity-90 text-white">
+                            1ヶ月浮かない、取れない、高い密着力を追求しています。<br>
+                            自爪が弱ってしまった方やジェルが取れやすいと感じていた方でも、安心してネイルを続けていただける技術を提供します。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div
+                    class="flex flex-col lg:flex-row-reverse items-stretch gap-0 bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 rounded-2xl overflow-hidden backdrop-blur-md shadow-2xl fade-in">
+                    <!-- Image -->
+                    <div class="w-full lg:w-1/2">
+                        <img src="img/service3.jpg" alt="リラックス空間" class="w-full h-full object-cover min-h-[300px]">
+                    </div>
+                    <!-- Text Content -->
+                    <div class="w-full lg:w-1/2 p-8 lg:p-14 flex flex-col justify-center">
+                        <span
+                            class="bg-theme-secondary text-white font-bold text-xs tracking-widest px-4 py-1.5 rounded-full mb-4 inline-block w-max self-start uppercase">POINT
+                            3</span>
+                        <h3 class="text-2xl lg:text-3xl font-bold mb-6 font-noto-serif text-white leading-relaxed">
+                            落ち着いた空間で<br>心からリラックスできる時間</h3>
+                        <p class="leading-loose opacity-90 text-white">
+                            一息ついてリラックスしていただけるよう、落ち着いた空間作りを徹底しています。<br>
+                            ご自宅にいるような感覚で、ゆったりとした時間をお過ごしいただけます。<br>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA Section 2 -->
+        <section class="w-full py-12 section-spacing">
+            <div class="section-inner max-w-5xl mx-auto flex flex-wrap justify-center gap-4 lg:gap-8 fade-in">
+                <a href="./jump01.html" target="_blank" class="cta-btn bg-theme-secondary text-white">WEB予約</a>
+                <a href="./jump02.html" target="_blank" class="cta-btn bg-[#e4342e] text-white">Hotpepper</a>
+                <a href="./jump03.html" target="_blank"
+                    class="cta-btn border-2 border-theme-text text-theme-text hover:bg-theme-text hover:text-white">Instagram</a>
+                <a href="tel:05054484895"
+                    class="cta-btn border-2 border-theme-text text-theme-text hover:bg-theme-text hover:text-white">050-5448-4895</a>
+            </div>
+        </section>
+
+        <!-- Menu / Recommend -->
+        <section id="recommend" class="overflow-hidden">
+            <div class="flex flex-col lg:flex-row min-h-[560px]">
+
+                <!-- Left: Full-bleed image with price badge -->
+                <div class="relative w-full lg:w-1/2 h-72 lg:h-auto overflow-hidden">
+                    <!-- Recommend Swiper Slider -->
+                    <div class="swiper recommend-swiper absolute inset-0 w-full h-full">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide w-full h-full">
+                                <img src="img/9.jpg" alt="ワンカラー 1" class="w-full h-full object-cover object-center">
+                            </div>
+                            <div class="swiper-slide w-full h-full">
+                                <img src="img/10.jpg" alt="ワンカラー 2" class="w-full h-full object-cover object-center">
+                            </div>
+                            <div class="swiper-slide w-full h-full">
+                                <img src="img/11.jpg" alt="ワンカラー 3" class="w-full h-full object-cover object-center">
+                            </div>
+                            <div class="swiper-slide w-full h-full">
+                                <img src="img/12.jpg" alt="ワンカラー 4" class="w-full h-full object-cover object-center">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Dark overlay -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent z-10 pointer-events-none">
+                    </div>
+                    <!-- RECOMMEND label top-left -->
+                    <div class="absolute top-6 left-6 z-10">
+                        <span
+                            class="bg-white/20 backdrop-blur-sm text-white text-xs tracking-[0.3em] px-4 py-1.5 rounded-full border border-white/30 uppercase">Recommend</span>
+                    </div>
+                </div>
+
+                <!-- Right: Editorial text panel -->
+                <div
+                    class="w-full lg:w-1/2 bg-[#1a0d0e] flex items-center px-8 py-14 lg:px-16 lg:py-20 relative overflow-hidden fade-in">
+
+                    <!-- Decorative large background text -->
+                    <span
+                        class="absolute -right-4 bottom-4 font-bodoni text-[120px] lg:text-[160px] leading-none text-white/5 select-none pointer-events-none tracking-widest">NAIL</span>
+
+                    <div class="relative z-10 max-w-lg">
+                        <!-- Section label -->
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="block w-8 h-px bg-theme-secondary"></span>
+                            <span
+                                class="text-xs font-noto-serif tracking-[0.3em] text-theme-secondary uppercase">Recommend
+                                Menu</span>
+                        </div>
+
+                        <!-- Menu name -->
+                        <h2 class="font-bodoni text-3xl lg:text-4xl leading-snug mb-2 text-white tracking-wide">
+                            こだわりの
+                        </h2>
+                        <h2 class="font-bodoni text-3xl lg:text-4xl leading-snug mb-8 text-theme-primary tracking-wide">
+                            ワンカラー
+                        </h2>
+
+                        <!-- Decorative divider -->
+                        <div class="w-12 h-0.5 bg-theme-secondary mb-6 rounded-full"></div>
+
+                        <!-- Price -->
+                        <div class="flex items-baseline gap-3 mb-6">
+                            <span
+                                class="text-xs tracking-[0.3em] text-theme-secondary uppercase font-medium">Price</span>
+                            <span class="block w-4 h-px bg-theme-secondary/50"></span>
+                            <span
+                                class="font-bodoni text-3xl lg:text-4xl text-white font-bold tracking-wide">¥6,000</span>
+                            <span class="text-gray-400 text-sm">（税込）</span>
+                        </div>
+
+                        <!-- Body text -->
+                        <p class="text-sm lg:text-base leading-loose text-gray-300 mb-10">
+                            300色以上の豊富なカラーからお好みの色をお選びいただけます。<br>
+                            リピーター率90％以上の技術をぜひご体験ください。
+                        </p>
+
+                        <!-- CTA Button -->
+                        <a href="./jump01.html" target="_blank"
+                            class="w-full md:w-auto justify-center inline-flex items-center gap-3 px-8 py-3.5 bg-theme-secondary text-white text-sm tracking-widest font-medium hover:bg-theme-primary transition-all duration-300 group rounded-full">
+                            <span>今すぐ予約する</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Menu / Price -->
+        <section class="section-spacing radbg2" id="menu">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">MENU</h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-white mt-2">メニュー / 料金</span>
+            </div>
+            <div class="section-inner fade-in px-4 lg:px-0">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+
+                    <!-- HAND CARD -->
+                    <div
+                        class="bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 backdrop-blur-md rounded-2xl overflow-hidden shadow-2xl flex flex-col hover:border-[#E5B2B8]/60 transition-all duration-300">
+                        <div class="relative h-[240px] overflow-hidden">
+                            <img src="img/13.jpg"
+                                class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
+                                alt="ハンドネイル">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-6">
+                                <div>
+                                    <h4 class="text-2xl font-bold font-noto-serif text-white tracking-widest">HAND</h4>
+                                    <p class="text-sm text-theme-primary mt-1 font-noto-serif">ハンドネイル</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 lg:p-8 flex-1 flex flex-col justify-between">
+                            <ul class="space-y-4 text-white text-[15px]">
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>クリア</span><span class="font-bold text-theme-primary">5,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>ワンカラー</span><span class="font-bold text-theme-primary">N 5,500円 / R
+                                        6,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>グラデーション</span><span class="font-bold text-theme-primary">N 5,800円 / R
+                                        6,300円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>シンプルアート定額</span><span class="font-bold text-theme-primary">N 6,500円 / R
+                                        7,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>トレンドアート定額</span><span class="font-bold text-theme-primary price-long">N 7,500円
+                                        / R
+                                        8,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>マグネットアート<br class="lg:hidden">定額</span><span
+                                        class="font-bold text-theme-primary">N 7,000円 / R
+                                        7,500円</span>
+                                </li>
+
+
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>マグネットネイル</span><span class="font-bold text-theme-primary">N 6,500円 / R
+                                        6,800円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>シンプルワン<br class="lg:hidden">ホンネイル</span><span
+                                        class="font-bold text-theme-primary">N 6,400円 / R
+                                        6,900円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>ミラーネイル</span><span class="font-bold text-theme-primary">6,800円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>スカルプワンカラー</span><span class="font-bold text-theme-primary">13,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>スカルプ
+                                        グラデーション</span><span class="font-bold text-theme-primary">13,300円</span></li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>スカルプ
+                                        定額アート</span><span class="font-bold text-theme-primary">14,000円</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- FOOT CARD -->
+                    <div
+                        class="bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 backdrop-blur-md rounded-2xl overflow-hidden shadow-2xl flex flex-col hover:border-[#E5B2B8]/60 transition-all duration-300">
+                        <div class="relative h-[240px] overflow-hidden">
+                            <img src="img/14.jpg"
+                                class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
+                                alt="フットネイル">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-6">
+                                <div>
+                                    <h4 class="text-2xl font-bold font-noto-serif text-white tracking-widest">FOOT</h4>
+                                    <p class="text-sm text-theme-primary mt-1 font-noto-serif">フットネイル</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 lg:p-8 flex-1 flex flex-col justify-between">
+                            <ul class="space-y-4 text-white text-[15px]">
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>ワンカラー</span><span class="font-bold text-theme-primary">N 6,000円 / R
+                                        6,400円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>シンプルアート定額</span><span class="font-bold text-theme-primary">N 6,800円 / R
+                                        7,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>トレンドアート定額</span><span class="font-bold text-theme-primary price-long">N 7,800円
+                                        / R
+                                        8,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>マグネットネイル</span><span class="font-bold text-theme-primary">6,900円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>ミラーネイル</span><span class="font-bold text-theme-primary">6,900円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>親指アート定額</span><span class="font-bold text-theme-primary">6,900円</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- CARE CARD -->
+                    <div
+                        class="bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 backdrop-blur-md rounded-2xl overflow-hidden shadow-2xl flex flex-col hover:border-[#E5B2B8]/60 transition-all duration-300">
+                        <div class="relative h-[240px] overflow-hidden">
+                            <img src="img/care.jpg"
+                                class="w-full h-full object-cover object-bottom transform hover:scale-105 transition-transform duration-500"
+                                alt="ケアメニュー">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-6">
+                                <div>
+                                    <h4 class="text-2xl font-bold font-noto-serif text-white tracking-widest">CARE</h4>
+                                    <p class="text-sm text-theme-primary mt-1 font-noto-serif">ケアメニュー</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 lg:p-8 flex-1 flex flex-col justify-between">
+                            <ul class="space-y-4 text-white text-[15px]">
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>ハンド
+                                        ケアコース</span><span class="font-bold text-theme-primary">4,000円</span></li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>フット
+                                        ケアコース</span><span class="font-bold text-theme-primary">3,000円</span></li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>親指
+                                        巻き爪ケア</span><span class="font-bold text-theme-primary">4,000円</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- OTHER CARD -->
+                    <div
+                        class="bg-[#E5B2B8]/10 border border-[#E5B2B8]/30 backdrop-blur-md rounded-2xl overflow-hidden shadow-2xl flex flex-col hover:border-[#E5B2B8]/60 transition-all duration-300">
+                        <div class="relative h-[240px] overflow-hidden">
+                            <img src="img/16.jpg"
+                                class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
+                                alt="その他">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex items-end p-6">
+                                <div>
+                                    <h4 class="text-2xl font-bold font-noto-serif text-white tracking-widest">OTHER</h4>
+                                    <p class="text-sm text-theme-primary mt-1 font-noto-serif">その他</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 lg:p-8 flex-1 flex flex-col justify-between">
+                            <ul class="space-y-4 text-white text-[15px]">
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>ハード、アクリル、<br class="lg:hidden">チップ付け替えオフ</span><span
+                                        class="font-bold text-theme-primary">2,000円</span>
+                                </li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>リピーター様
+                                        他店オフ</span><span class="font-bold text-theme-primary">1,000円</span></li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2"><span>ソフトジェル
+                                        オフのみ</span><span class="font-bold text-theme-primary">4,000円</span></li>
+                                <li class="flex justify-between items-center border-b border-white/10 pb-2">
+                                    <span>ハード、アクリル、チップ オフのみ</span><span
+                                        class="font-bold text-theme-primary">6,000円</span>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-8 text-center">
+                    <p class="opacity-70 text-white text-sm">※すべて税込みの金額です。<br></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery (Marquee) -->
+        <section class="section-spacing radbg2 overflow-hidden" id="gallery">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">GALLERY</h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-white mt-2">ギャラリー</span>
+            </div>
+            <div class="w-full fade-in">
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <!-- Group 1 -->
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/17.jpg" alt="Gallery 1" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/18.jpg" alt="Gallery 2" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/19.jpg" alt="Gallery 3" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/20.jpg" alt="Gallery 4" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/21.jpg" alt="Gallery 5" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/22.jpg" alt="Gallery 6" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/23.jpg" alt="Gallery 7" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/24.jpg" alt="Gallery 8" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/25.jpg" alt="Gallery 9" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/26.jpg" alt="Gallery 10" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/27.jpg" alt="Gallery 11" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/28.jpg" alt="Gallery 12" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/29.jpg" alt="Gallery 13" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/30.jpg" alt="Gallery 14" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/31.jpg" alt="Gallery 15" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/32.jpg" alt="Gallery 16" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="gallery-item w-[250px] lg:w-[300px] cursor-pointer" onclick="openModal(this)">
+                            <img src="img/33.jpg" alt="Gallery 17" class="w-full h-auto aspect-square object-cover">
+                        </div>
+
+                        <!-- Group 2 (Duplicate for seamless loop) -->
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/17.jpg" alt="Gallery 1" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/18.jpg" alt="Gallery 2" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/19.jpg" alt="Gallery 3" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/20.jpg" alt="Gallery 4" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/21.jpg" alt="Gallery 5" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/22.jpg" alt="Gallery 6" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/23.jpg" alt="Gallery 7" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/24.jpg" alt="Gallery 8" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/25.jpg" alt="Gallery 9" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/26.jpg" alt="Gallery 10" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/27.jpg" alt="Gallery 11" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/28.jpg" alt="Gallery 12" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/29.jpg" alt="Gallery 13" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/30.jpg" alt="Gallery 14" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/31.jpg" alt="Gallery 15" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/32.jpg" alt="Gallery 16" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                        <div class="w-[250px] lg:w-[300px] cursor-pointer gallery-item" onclick="openModal(this)">
+                            <img src="img/33.jpg" alt="Gallery 17" class="w-full h-auto aspect-square object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice -->
+        <section class="section-spacing radbg2" id="voice">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">VOICE</h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-white mt-2">お客様の声</span>
+            </div>
+            <div class="section-inner overflow-hidden fade-in">
+                <div class="swiper voice-swiper py-8">
+                    <div class="swiper-wrapper">
+                        <!-- Card 1 -->
+                        <div
+                            class="swiper-slide p-6 flex flex-col items-center text-center bg-white rounded-2xl shadow-md text-gray-800">
+                            <div
+                                class="w-16 h-16 bg-theme-primary rounded-full flex items-center justify-center text-white text-xl font-bold mb-4">
+                                A</div>
+                            <h4 class="font-bold mb-2">Ada May 様</h4>
+                            <div class="text-yellow-400 mb-4 text-xl">★★★★★</div>
+                            <p class="leading-relaxed text-left">
+                                オーナーさんがとても親切でフレンドリーです。<br>ネイルの知識がとても豊富で、いつも丁寧に説明してくれます。<br>お店も清潔で居心地がよく、リラックスできます。<br>お客様のことを大切にしているのが伝わります。<br>毎回きれいなネイルに仕上げてくれて、大満足です。
+                            </p>
+                        </div>
+                        <!-- Card 2 -->
+                        <div
+                            class="swiper-slide p-6 flex flex-col items-center text-center bg-white rounded-2xl shadow-md text-gray-800">
+                            <div
+                                class="w-16 h-16 bg-theme-secondary rounded-full flex items-center justify-center text-white text-xl font-bold mb-4">
+                                K</div>
+                            <h4 class="font-bold mb-2">K.I 様</h4>
+                            <div class="text-yellow-400 mb-4 text-xl">★★★★★</div>
+                            <p class="leading-relaxed text-left">
+                                お店の雰囲気が温かくていつも丁寧でスピーディーに施術して下さりありがとうございます！毎回帰りについ爪をながめちゃいます♪ </p>
+                        </div>
+                        <!-- Card 3 -->
+                        <div
+                            class="swiper-slide p-6 flex flex-col items-center text-center bg-white rounded-2xl shadow-md text-gray-800">
+                            <div
+                                class="w-16 h-16 bg-gray-400 rounded-full flex items-center justify-center text-white text-xl font-bold mb-4">
+                                b</div>
+                            <h4 class="font-bold mb-2">bell 様</h4>
+                            <div class="text-yellow-400 mb-4 text-xl">★★★★★</div>
+                            <p class="leading-relaxed text-left">
+                                いつもデザインを丁寧に確認してくれるので安心です。<br>そして施術がとても早いので、ありがたいです。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination !relative !bottom-0 mt-8"></div>
+                </div>
+            </div>
+
+            <!-- Google Review CTA Button -->
+            <div class="text-center mt-10 fade-in">
+                <a href="./jump04.html" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-3 px-8 py-4 bg-white text-gray-800 font-bold tracking-wider hover:bg-gray-100 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 rounded-full group">
+                    <!-- Google "G" Color Logo -->
+                    <svg viewBox="0 0 24 24" class="w-5 h-5 shrink-0" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                            fill="#4285F4" />
+                        <path
+                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                            fill="#34A853" />
+                        <path
+                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"
+                            fill="#FBBC05" />
+                        <path
+                            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                            fill="#EA4335" />
+                    </svg>
+                    <span class="text-sm lg:text-base">Googleのクチコミをもっと見る</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Message -->
+        <section id="message" class="overflow-hidden">
+            <div class="flex flex-col lg:flex-row min-h-[600px] lg:min-h-[640px]">
+
+                <!-- Left: Full-bleed image panel with overlay -->
+                <div class="relative w-full lg:w-1/2 h-72 lg:h-auto overflow-hidden">
+                    <img src="img/34.jpg" alt="代表挨拶"
+                        class="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-[2000ms]">
+                    <!-- Soft pink gradient overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#E5B2B8]/40 via-transparent to-transparent">
+                    </div>
+                    <!-- Bottom fade into the right panel on desktop -->
+                    <div
+                        class="absolute inset-0 lg:bg-gradient-to-r lg:from-transparent lg:via-transparent lg:to-[#fdf6f7] pointer-events-none hidden lg:block">
+                    </div>
+                </div>
+
+                <!-- Right: Editorial text panel -->
+                <div
+                    class="w-full lg:w-1/2 bg-[#fdf6f7] flex items-center px-8 py-14 lg:px-16 lg:py-20 relative overflow-hidden fade-in">
+
+                    <!-- Large decorative quote mark -->
+                    <span
+                        class="absolute top-6 left-8 font-bodoni text-[120px] lg:text-[160px] leading-none text-theme-primary/10 select-none pointer-events-none">&ldquo;</span>
+
+                    <div class="relative z-10 max-w-lg">
+                        <!-- Section label -->
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="block w-8 h-px bg-theme-secondary"></span>
+                            <span
+                                class="text-xs font-noto-serif tracking-[0.3em] text-theme-secondary uppercase">Message</span>
+                        </div>
+
+                        <!-- Headline -->
+                        <h2 class="font-bodoni text-3xl lg:text-4xl leading-snug mb-2 text-[#cbae91] tracking-wide">
+                            爪のお悩みに寄り添い
+                        </h2>
+                        <h2
+                            class="font-bodoni text-3xl lg:text-4xl leading-snug mb-8 text-theme-secondary tracking-wide">
+                            美しさを引き出す
+                        </h2>
+
+                        <!-- Decorative divider -->
+                        <div class="w-12 h-0.5 bg-theme-primary mb-8 rounded-full"></div>
+
+                        <!-- Body text -->
+                        <p class="text-sm lg:text-base leading-loose text-gray-600 mb-10">
+                            横浜・戸部エリアで、自爪を育てることを大切にした施術を行っています。<br>
+                            爪が弱い、ジェルが取れやすいといったお悩みを抱える方へ、最適なケアを提案いたします。<br>
+                            リラックスできる空間で、指先から自信を持てるようお手伝いさせていただきます。
+                        </p>
+
+                        <!-- CTA Button -->
+                        <a href="#contact"
+                            class="w-full md:w-auto justify-center inline-flex items-center gap-3 px-8 py-3.5 border border-theme-secondary text-theme-secondary text-sm tracking-widest font-medium hover:bg-theme-secondary hover:text-white transition-all duration-300 group">
+                            <span>ご予約・お問い合わせ</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round"
+                                class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Staff -->
+        <section class="section-spacing bg-[#fdf6f7]" id="staff">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-theme-secondary">STAFF
+                </h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-gray-500 mt-2">スタッフ</span>
+            </div>
+            <div class="section-inner fade-in">
+                <div
+                    class="max-w-[53rem] mx-auto p-8 lg:p-12 flex flex-col md:flex-row items-center gap-8 bg-white rounded-2xl shadow-sm border border-theme-primary/20">
+                    <div
+                        class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shrink-0 ring-4 ring-theme-primary/30">
+                        <img src="img/35.jpg" alt="鈴木 舞" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <div class="mb-4 text-center md:text-left">
+                            <span class="text-sm text-theme-secondary font-bold block mb-1">ネイリスト</span>
+                            <h4 class="text-xl font-bold text-gray-800">鈴木 舞 <span
+                                    class="text-sm font-normal ml-2 text-gray-500">（歴７年）</span></h4>
+                        </div>
+                        <p class="font-bold mb-3 text-center md:text-left text-gray-700">一緒に素敵な指先を目指していきましょう♪<br></p>
+                        <p class="leading-relaxed text-gray-600">
+                            お爪のお悩みやデザインの相談などしっかりカウンセリングさせて頂き、素敵な時間を一緒に過ごして頂けるよう施術させて頂きます☆<br>
+                            落ち着いた空間でゆっくりとお過ごしください☆<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Access -->
+        <section class="section-spacing radbg2" id="contact">
+            <div class="text-center mb-10 lg:mb-16 fade-in">
+                <h2 class="font-bodoni text-4xl lg:text-5xl tracking-[0.2em] uppercase mb-4 text-white">ACCESS</h2>
+                <span class="block text-sm font-noto-serif tracking-widest text-white mt-2">アクセス</span>
+            </div>
+            <div class="section-inner flex flex-col lg:flex-row gap-10 lg:gap-16 fade-in">
+                <!-- Info -->
+                <div class="w-full lg:w-1/2">
+                    <h3 class="text-xl font-bold mb-6">Nail salon &M.</h3>
+                    <div class="space-y-4 mb-8">
+                        <p class="border-b border-dashed border-white/30 pb-4"><strong>【住所】</strong><br>
+                            〒220-0051<br>
+                            神奈川県横浜市西区<br class="lg:hidden">中央１丁目１８−２２ 秀亜ビル 208<br>
+                        </p>
+                        <p class="border-b border-dashed border-white/30 pb-4"><strong>【電話番号】</strong><br>
+                            <a href="tel:05054484895"
+                                class="hover:text-theme-secondary transition-colors">050-5448-4895</a><br>
+                            <span class="text-xs opacity-70">※お電話にてお問い合わせの場合、施術中は対応できない場合がございます。<br></span>
+                        </p>
+                        <p class="border-b border-dashed border-white/30 pb-4"><strong>【営業時間】</strong><br>
+                            月曜日～土曜日 11:00-21:00<br>
+                            日曜日祝日 11:00-20:00<br>
+                        </p>
+                        <p class="border-b border-dashed border-white/30 pb-4"><strong>【定休日】</strong><br>不定休<br></p>
+                        <p class="pb-4"><strong>【支払い方法】</strong><br>Visa／Mastercard／JCB／American
+                            Express／各種QR、バーコード決済OK<br></p>
+                    </div>
+                    <!-- SNS Buttons -->
+                    <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                        <a href="./jump01.html" target="_blank"
+                            class="px-6 py-2 bg-theme-secondary text-white hover:opacity-80 transition-opacity">WEB予約</a>
+                        <a href="./jump02.html" target="_blank"
+                            class="px-6 py-2 bg-[#e4342e] text-white hover:opacity-80 transition-opacity">Hotpepper</a>
+                        <a href="./jump03.html" target="_blank"
+                            class="px-6 py-2 bg-gradient-to-r from-[#f09433] via-[#e6683c] to-[#bc1888] text-white hover:opacity-80 transition-opacity">Instagram</a>
+                    </div>
+                </div>
+                <!-- Map -->
+                <div class="w-full lg:w-1/2 h-[300px] lg:h-auto min-h-[300px]">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3249.9752483517905!2d139.6161219!3d35.455407199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185dc62367f3a1%3A0xea2802a930fa0545!2sNail%20salon%20%26M.!5e0!3m2!1sja!2sjp!4v1779082453037!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Floating Right Buttons (PC Only) -->
+        <div class="float-right hidden lg:flex">
+            <a href="tel:05054484895" class="float-btn float-btn--tel">
+                <div class="float-btn-icon">
+                    <svg viewBox="0 0 24 24" fill="#fff" width="20" height="20">
+                        <path
+                            d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                    </svg>
+                </div>
+                <span class="float-btn-text">電話から予約</span>
+            </a>
+            <a href="./jump02.html" target="_blank" class="float-btn float-btn--hp" style="background: #e4342e;">
+                <div class="float-btn-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="20" height="20">
+                        <path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z" />
+                        <path d="M9 21V12h6v9" />
+                    </svg>
+                </div>
+                <span class="float-btn-text">ホットペッパー</span>
+            </a>
+            <div class="float-sns">
+                <a href="./jump03.html" target="_blank" class="float-sns-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="bg-black/50 border-t border-white/20 text-white py-12 text-center tracking-widest pb-[100px] lg:pb-12">
+        <div class="mb-8 flex flex-wrap justify-center gap-6 px-4">
+            <a href="#about" class="hover:text-theme-secondary transition-colors">ABOUT</a>
+            <a href="#service" class="hover:text-theme-secondary transition-colors">SERVICE</a>
+            <a href="#menu" class="hover:text-theme-secondary transition-colors">MENU</a>
+            <a href="#gallery" class="hover:text-theme-secondary transition-colors">GALLERY</a>
+            <a href="#voice" class="hover:text-theme-secondary transition-colors">VOICE</a>
+            <a href="#contact" class="hover:text-theme-secondary transition-colors">CONTACT</a>
+        </div>
+        <p>&copy; Nail salon &M. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Fixed CTA (SP Only) -->
+    <div class="fixed bottom-0 left-0 w-full z-40 lg:hidden flex shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054484895"
+            class="flex-1 bg-white text-[#cbae91] py-4 text-center font-bold border-t border-r border-gray-200">
+            電話をかける
+        </a>
+        <a href="./jump01.html" target="_blank" class="flex-1 bg-theme-secondary text-white py-4 text-center font-bold">
+            WEB予約
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed right-4 lg:right-8 bottom-24 lg:bottom-8 w-12 h-12 bg-theme-text/80 text-white flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 z-30 hover:bg-theme-secondary">
+        <span class="block transform -rotate-90">➔</span>
+    </button>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[110] bg-black/95 hidden flex flex-col items-center justify-center backdrop-blur-md">
+        <!-- Close Button (Premium SVG Close Icon) -->
+        <button id="lightbox-close"
+            class="absolute top-6 right-6 text-white hover:text-theme-secondary transition-colors duration-200 z-30 p-2 focus:outline-none"
+            aria-label="閉じる">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" class="w-8 h-8">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="relative w-full h-full flex items-center justify-center px-16">
+            <!-- Prev Button (Circular glassmorphic arrow) -->
+            <button id="lightbox-prev"
+                class="absolute left-6 top-1/2 -translate-y-1/2 w-12 h-12 lg:w-14 lg:h-14 bg-black/40 hover:bg-black/70 text-white rounded-full flex items-center justify-center transition-all duration-300 z-20 border border-white/20 select-none focus:outline-none"
+                aria-label="前へ">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" class="w-5 h-5 lg:w-6 lg:h-6">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+
+            <!-- Image -->
+            <img id="lightbox-img" src="" alt="拡大画像"
+                class="max-w-[85vw] max-h-[80vh] object-contain shadow-2xl rounded-lg border border-white/10">
+
+            <!-- Next Button (Circular glassmorphic arrow) -->
+            <button id="lightbox-next"
+                class="absolute right-6 top-1/2 -translate-y-1/2 w-12 h-12 lg:w-14 lg:h-14 bg-black/40 hover:bg-black/70 text-white rounded-full flex items-center justify-center transition-all duration-300 z-20 border border-white/20 select-none focus:outline-none"
+                aria-label="次へ">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" class="w-5 h-5 lg:w-6 lg:h-6">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

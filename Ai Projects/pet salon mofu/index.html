@@ -1,0 +1,1477 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO対策: 差し替え可能なキャッチコピーとディスクリプション -->
+  <title>福岡市南区のトリミングサロン | pet salon mofu（ペットサロンモフ）</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+
+  <meta name="description"
+    content="福岡市南区にある温かいトリミングサロン「pet salon mofu（ペットサロンモフ）」。トリマー歴8年のオーナーが,愛犬・愛猫に合わせた優しいトリミングをご提案。セルフシャンプーコースや完全予約制プライベート空間で安心です。">
+  <meta name="keywords" content="トリミングサロン, 福岡市南区, セルフシャンプー, ドッグサロン, ペットサロン, 犬のカット, 猫のシャンプー, pet salon mofu, ペットサロンモフ">
+
+  <!-- FAVICON ICON & EYECATCHY (OGP) 実際の画像に基づく実装 -->
+  <link rel="icon" href="https://mofu-petsalon.happytry.org/img/favicon.webp" type="image/webp">
+  <link rel="shortcut icon" href="img/favicon.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="https://mofu-petsalon.happytry.org/img/favicon.webp">
+
+  <!-- OGP Meta Tags -->
+  <meta property="og:site_name" content="pet salon mofu">
+  <meta property="og:title" content="福岡市南区のトリミングサロン | pet salon mofu（ペットサロンモフ）">
+  <meta property="og:description"
+    content="福岡市南区にある温かいトリミングサロン「pet salon mofu（ペットサロンモフ）」。トリマー歴8年のオーナーが,愛犬・愛猫に合わせた優しいトリミングをご提案。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mofu-petsalon.happytry.org/">
+  <meta property="og:image" content="https://mofu-petsalon.happytry.org/img/eyecatch.png">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="福岡市南区のトリミングサロン | pet salon mofu（ペットサロンモフ）">
+  <meta name="twitter:description"
+    content="福岡市南区にある温かいトリミングサロン「pet salon mofu（ペットサロンモフ）」。トリマー歴8年のオーナーが,愛犬・愛猫に合わせた優しいトリミングをご提案。">
+  <meta name="twitter:image" content="https://mofu-petsalon.happytry.org/img/eyecatch.png">
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mofu: {
+              bg: '#F9F6F0',          /* メインの極薄ベージュ */
+              light: '#F3EDE2',       /* 少し濃い目のベージュ */
+              accent: '#C5A880',      /* ゴールドベージュ */
+              dark: '#4A3E3D',        /* 高級感のあるダークブラウン */
+              muted: '#8C7E7C',       /* くすんだブラウン */
+              'white-bg': '#FAF9F6',  /* 白に近いベージュ */
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Swiper.js (CDN CSS) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- 自作カスタムCSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-mofu-bg text-mofu-dark font-sans leading-relaxed tracking-wider">
+
+  <!-- ==========================================
+       HEADER (固定)
+       ========================================== -->
+  <header
+    class="fixed top-0 left-0 w-full bg-mofu-bg bg-opacity-85 backdrop-blur-md border-b border-mofu-light z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- ロゴ -->
+      <a href="#" class="flex items-center">
+        <img src="img/logo.webp" alt="pet salon mofu" class="h-10 w-auto object-contain">
+      </a>
+
+      <!-- ナビゲーション (PC時表示) -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-mofu-dark">
+        <a href="#about" class="hover-line">サロンについて</a>
+        <a href="#service" class="hover-line">こだわり</a>
+        <a href="#menu" class="hover-line">メニュー</a>
+        <a href="#gallery" class="hover-line">ギャラリー</a>
+        <a href="#voice" class="hover-line">お客様の声</a>
+        <a href="#message" class="hover-line">代表挨拶</a>
+        <a href="#access" class="hover-line">アクセス</a>
+      </nav>
+
+      <!-- 予約ボタン (PC時表示) -->
+      <div class="hidden md:block">
+        <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+          class="bg-mofu-accent text-white px-6 py-3 text-sm font-semibold tracking-wider hover:bg-opacity-90 transition-all duration-300 inline-block">
+          Web予約はこちら
+        </a>
+      </div>
+
+      <!-- ハンバーガーアイコン (SP時表示) -->
+      <button id="menu-trigger"
+        class="flex flex-col items-center justify-center md:hidden text-mofu-dark focus:outline-none"
+        aria-label="メニューを開く">
+        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ハンバーガー展開メニュー (headerの外に配置) -->
+  <div id="sp-menu"
+    class="fixed top-0 right-0 w-full h-full bg-mofu-bg z-[100] transform translate-x-full transition-transform duration-500 ease-out flex flex-col justify-between p-8">
+    <div class="flex items-center justify-between">
+      <img src="img/logo.webp" alt="pet salon mofu" class="h-10 w-auto object-contain">
+      <!-- 閉じるボタン -->
+      <button id="menu-close"
+        class="text-mofu-dark focus:outline-none text-sm tracking-widest flex items-center space-x-1"
+        aria-label="メニューを閉じる">
+        <span class="text-lg">&times;</span> <span>閉じる</span>
+      </button>
+    </div>
+
+    <nav class="flex flex-col items-center space-y-6 text-lg font-medium text-mofu-dark my-auto">
+      <a href="#about" class="hover:text-mofu-accent transition-colors">サロンについて</a>
+      <a href="#service" class="hover:text-mofu-accent transition-colors">こだわり</a>
+      <a href="#menu" class="hover:text-mofu-accent transition-colors">メニュー</a>
+      <a href="#gallery" class="hover:text-mofu-accent transition-colors">ギャラリー</a>
+      <a href="#voice" class="hover:text-mofu-accent transition-colors">お客様の声</a>
+      <a href="#message" class="hover:text-mofu-accent transition-colors">代表挨拶</a>
+      <a href="#access" class="hover:text-mofu-accent transition-colors">アクセス</a>
+    </nav>
+
+    <div class="w-full space-y-4">
+      <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+        class="block w-full text-center bg-mofu-accent text-white py-4 font-semibold tracking-wider hover:bg-opacity-90 transition-all duration-300">
+        Web予約はこちら
+      </a>
+      <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+        class="block w-full text-center bg-[#06C755] text-white py-4 font-semibold tracking-wider hover:bg-opacity-90 transition-all duration-300">
+        LINEで相談する
+      </a>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       FV (First View)
+       オーバーラップデザイン（Repos dog salonインスパイア ＆ プレミアムスライダー）
+       ========================================== -->
+  <div class="fv-container relative flex flex-col lg:flex-row bg-[#f3ede2] overflow-hidden"
+    style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234A7F6E' opacity='0.04'%3E%3Cpath d='M12,14 C10.5,14 8,15.5 8,18.5 C8,21.5 10,22 12,22 C14,22 16,21.5 16,18.5 C16,15.5 13.5,14 12,14 Z'/%3E%3Ccircle cx='7' cy='11' r='2'/%3E%3Ccircle cx='10' cy='8' r='2'/%3E%3Ccircle cx='14' cy='8' r='2'/%3E%3Ccircle cx='17' cy='11' r='2'/%3E%3C/svg%3E&quot;); background-size: 80px 80px; background-repeat: repeat;">
+    <!-- 左側: 本物の写真画像スライダー (PC時は幅80%を占有) -->
+    <div class="w-full lg:w-[80%] h-[50vh] lg:h-full relative overflow-hidden bg-black flex-shrink-0 z-10">
+      <div class="swiper fv-swiper w-full h-full">
+        <div class="swiper-wrapper">
+          <!-- スライド1 -->
+
+          <div class="swiper-slide w-full h-full">
+            <img src="img/fv7.webp" alt="pet salon mofu 1" class="w-full h-full object-cover">
+          </div>
+          <div class="swiper-slide w-full h-full">
+            <img src="img/FV4.jpg" alt="pet salon mofu 1" class="w-full h-full object-cover">
+          </div>
+
+          <!-- スライド2 -->
+
+          <div class="swiper-slide w-full h-full">
+            <img src="img/FV5.jpg" alt="pet salon mofu 2" class="w-full h-full object-cover">
+          </div>
+          <!-- スライド3 -->
+
+          <div class="swiper-slide w-full h-full">
+            <img src="img/FV6.jpg" alt="pet salon mofu 3" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- イラスト風の可愛いあしらい (ハサミ・コームなどをSVGで絶対配置) -->
+      <!-- ハサミのイラスト (左下) -->
+      <div class="absolute bottom-8 left-8 z-10 text-white opacity-85 select-none pointer-events-none drop-shadow-md">
+        <svg class="w-20 h-20 stroke-current" fill="none" stroke-width="1.5" viewBox="0 0 64 64" stroke-linecap="round"
+          stroke-linejoin="round">
+          <circle cx="32" cy="32" r="2" fill="currentColor" />
+          <path d="M32 32 L56 16 C57.2 15.2 57.8 16.2 57 17.2 L38 38" />
+          <path d="M32 32 L20 44" />
+          <circle cx="15" cy="49" r="6" />
+          <path d="M11 53 C9 53 7 51 9 49" />
+          <path d="M32 32 L56 48 C57.2 48.8 57.8 47.8 57 46.8 L38 26" />
+          <path d="M32 32 L20 20" />
+          <circle cx="15" cy="15" r="6" />
+        </svg>
+      </div>
+      <!-- コームのイラスト (右上) -->
+      <div class="absolute top-8 right-8 z-10 text-white opacity-85 select-none pointer-events-none drop-shadow-md">
+        <svg class="w-20 h-20 stroke-current" fill="none" stroke-width="1.5" viewBox="0 0 64 64" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M6 16 H58 C60 16 61 17 61 19 V24 C61 25 60 26 58 26 H6 C4 26 3 25 3 24 V19 C3 17 4 16 6 16 Z"
+            fill="currentColor" fill-opacity="0.1" />
+          <line x1="8" y1="26" x2="8" y2="48" stroke-width="1.5" />
+          <line x1="13" y1="26" x2="13" y2="48" stroke-width="1.5" />
+          <line x1="18" y1="26" x2="18" y2="48" stroke-width="1.5" />
+          <line x1="23" y1="26" x2="23" y2="48" stroke-width="1.5" />
+          <line x1="28" y1="26" x2="28" y2="48" stroke-width="1.5" />
+          <line x1="33" y1="26" x2="33" y2="48" stroke-width="1.5" />
+          <line x1="38" y1="26" x2="38" y2="48" stroke-width="1.5" />
+          <line x1="43" y1="26" x2="43" y2="48" stroke-width="1.5" />
+          <line x1="48" y1="26" x2="48" y2="48" stroke-width="1.5" />
+          <line x1="53" y1="26" x2="53" y2="48" stroke-width="1.5" />
+          <line x1="58" y1="26" x2="58" y2="48" stroke-width="1.5" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- 右側ベージュの背景部分に、トリミングツールのイラスト（コーム、ブラシ、ハサミ）を絶対配置 -->
+    <!-- 右上の手書き風ブラッシュイラスト -->
+    <div
+      class="absolute top-10 right-10 z-0 text-mofu-accent opacity-25 hidden lg:block select-none pointer-events-none transform -rotate-12">
+      <svg class="w-32 h-32 stroke-current" fill="none" stroke-width="1.5" viewBox="0 0 64 64" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="12" y="10" width="40" height="26" rx="6" fill="currentColor" fill-opacity="0.15" />
+        <path d="M32 36 L32 54 C32 57 30 58 28 58 C26 58 24 57 24 54 L24 36" />
+        <path d="M28 36 C30 34 34 34 36 36" />
+        <line x1="18" y1="16" x2="18" y2="20" stroke-width="2" />
+        <line x1="25" y1="16" x2="25" y2="20" stroke-width="2" />
+        <line x1="32" y1="16" x2="32" y2="20" stroke-width="2" />
+        <line x1="39" y1="16" x2="39" y2="20" stroke-width="2" />
+        <line x1="46" y1="16" x2="46" y2="20" stroke-width="2" />
+        <line x1="18" y1="24" x2="18" y2="28" stroke-width="2" />
+        <line x1="25" y1="24" x2="25" y2="28" stroke-width="2" />
+        <line x1="32" y1="24" x2="32" y2="28" stroke-width="2" />
+        <line x1="39" y1="24" x2="39" y2="28" stroke-width="2" />
+        <line x1="46" y1="24" x2="46" y2="28" stroke-width="2" />
+      </svg>
+    </div>
+    <!-- 右下の手書き風ハサミイラスト -->
+    <div
+      class="absolute bottom-10 right-12 z-0 text-mofu-accent opacity-20 hidden lg:block select-none pointer-events-none transform rotate-45">
+      <svg class="w-36 h-36 stroke-current" fill="none" stroke-width="1.5" viewBox="0 0 64 64" stroke-linecap="round"
+        stroke-linejoin="round">
+        <circle cx="32" cy="32" r="2" fill="currentColor" />
+        <path d="M32 32 L56 16 C57.2 15.2 57.8 16.2 57 17.2 L38 38" />
+        <path d="M32 32 L20 44" />
+        <circle cx="15" cy="49" r="6" />
+        <path d="M11 53 C9 53 7 51 9 49" />
+        <path d="M32 32 L56 48 C57.2 48.8 57.8 47.8 57 46.8 L38 26" />
+        <path d="M32 32 L20 20" />
+        <circle cx="15" cy="15" r="6" />
+      </svg>
+    </div>
+
+    <!-- 右側: 白を基調とした極上テキストコンテンツ (PC時は画像の上に20%重なるように絶対配置) -->
+    <div
+      class="w-full lg:w-[35%] bg-white px-6 py-12 lg:px-10 lg:py-16 flex flex-col justify-center items-center text-center z-20 shadow-xl border border-mofu-light border-opacity-30 lg:absolute lg:right-12 lg:top-1/2 lg:-translate-y-1/2 lg:max-w-md">
+      <div class="w-full space-y-6 lg:space-y-8">
+        <!-- サブタイトル -->
+        <div class="space-y-1.5">
+          <span
+            class="text-xs md:text-sm font-bold tracking-[0.25em] text-mofu-accent uppercase block">福岡市南区のペットサロン</span>
+          <span class="text-xs text-mofu-muted tracking-[0.15em] block">愛犬とご家族に寄り添うアットホームな空間</span>
+        </div>
+
+        <!-- メインロゴ・店名 -->
+        <div class="py-3 flex justify-center bg-transparent">
+          <h1 class="w-full"><img src="img/logo.webp" alt="pet salon mofu" class="w-full h-auto object-contain"></h1>
+        </div>
+
+        <!-- キャッチコピー・初回来店特典 -->
+        <div class="bg-[#F9F6F0] p-5 border border-mofu-light shadow-sm rounded-sm">
+          <span class="text-xs font-bold text-mofu-accent tracking-widest block mb-1">FIRST VISIT CAMPAIGN</span>
+          <h2 class="text-base lg:text-lg font-bold tracking-widest text-mofu-dark">
+            初回来店トリミング <span class="text-red-500 font-extrabold text-xl lg:text-2xl block mt-1">20%OFF</span>
+          </h2>
+        </div>
+
+        <!-- 3つの淡いグリーンの丸い特徴バッジ -->
+        <div class="flex items-center justify-center gap-3 pt-2">
+          <!-- バッジ 1 -->
+          <div
+            class="w-20 h-20 lg:w-24 lg:h-24 rounded-full bg-[#E5F3EE] flex flex-col items-center justify-center text-center shadow-sm hover:scale-105 transition-transform duration-300">
+            <span class="text-[10px] lg:text-xs font-bold text-[#4A7F6E] leading-relaxed">安心の<br>完全予約制</span>
+          </div>
+          <!-- バッジ 2 -->
+          <div
+            class="w-20 h-20 lg:w-24 lg:h-24 rounded-full bg-[#E5F3EE] flex flex-col items-center justify-center text-center shadow-sm hover:scale-105 transition-transform duration-300">
+            <span class="text-[10px] lg:text-xs font-bold text-[#4A7F6E] leading-relaxed">自由な<br>ゲージフリー</span>
+          </div>
+          <!-- バッジ 3 -->
+          <div
+            class="w-20 h-20 lg:w-24 lg:h-24 rounded-full bg-[#E5F3EE] flex flex-col items-center justify-center text-center shadow-sm hover:scale-105 transition-transform duration-300">
+            <span class="text-[10px] lg:text-xs font-bold text-[#4A7F6E] leading-relaxed">シニア犬<br>にも対応</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- スクロールを促すあしらい -->
+    <div class="scroll-indicator hidden lg:flex z-30">
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       CTA SECTION
+       ========================================== -->
+  <div class="bg-mofu-light py-12 w-full border-t border-b border-mofu-accent border-opacity-10 cta-section">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <!-- テキストを上部（top）へ配置 -->
+      <span class="block text-sm font-bold tracking-widest text-mofu-dark mb-8">ご予約・お問い合わせはこちら</span>
+
+      <!-- ボタンたちを同じサイズ（Grid）で配置 -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+        <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center bg-mofu-accent text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          Web予約
+        </a>
+        <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center bg-[#E1306C] text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          Instagram予約
+        </a>
+        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center bg-[#06C755] text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          LINE公式アカウント
+        </a>
+        <a href="tel:050-5448-9608"
+          class="flex items-center justify-center bg-mofu-dark text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          電話問い合わせ
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       TV (Third View)
+       実際の画像 (tv.jpg) を使用
+       ========================================== -->
+  <section id="tv" class="w-full relative py-20 lg:py-32 bg-cover bg-center bg-no-repeat"
+    style="background-image: url('img/ab.jpg'); background-attachment: fixed;">
+    <!-- 統一感を高め、文字の可読性を確保する半透明のオーバーレイ -->
+    <div class="absolute inset-0 bg-[#F9F6F0] bg-opacity-90 z-0"></div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Problems</span>
+        <h2 class="stylish-title-ja">愛犬のお悩み</h2>
+      </div>
+
+      <!-- 2カラムレイアウト (SP時は画像が上、PC時は画像左・テキスト右) -->
+      <div class="grid grid-cols-1 md:grid-cols-10 gap-12 items-center">
+        <!-- 画像 (40%) - SP時上 -->
+        <div class="md:col-span-4 order-1 md:order-1 fade-in-left">
+          <img src="img/B2.jpg" alt="愛犬のトリミング悩み" class="img-style-tv aspect-[4/5] object-cover">
+        </div>
+
+        <!-- テキスト (60%) - SP時下 -->
+        <div class="md:col-span-6 order-2 md:order-2 space-y-6 fade-in-right">
+          <h3
+            class="text-xl md:text-2xl font-semibold leading-snug tracking-wider text-mofu-dark text-center md:text-left">
+            愛犬のトリミングで<br>お悩みはありませんか？
+          </h3>
+
+          <ul class="space-y-4 text-mofu-dark border-l-2 border-mofu-accent pl-2 text-sm md:text-base">
+            <li class="flex items-start">
+              <span class="text-mofu-accent mr-2">・</span>
+              <span>シニア犬だけどトリミングできるかな。<br></span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-mofu-accent mr-2">・</span>
+              <span>噛み癖があるけど大丈夫かな。<br></span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-mofu-accent mr-2">・</span>
+              <span>自宅でシャンプーしてるけど<br class="inline sm:hidden">家でやると大変だな。<br></span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-mofu-accent mr-2">・</span>
+              <span>他の子が苦手だけど大丈夫かな。<br></span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-mofu-accent mr-2">・</span>
+              <span>皮膚が弱いけど低刺激の<br class="inline sm:hidden">シャンプー使ってるかな。<br></span>
+            </li>
+          </ul>
+
+          <p class="body-text text-mofu-dark font-medium leading-loose pt-4">
+            過去にトリミングを断られてしまった経験がある子も、<br class="hidden sm:inline">
+            まずは一度お気軽にご相談ください。<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       ABOUT (店舗紹介)
+       実際の画像 (about.jpg) を使用
+       ========================================== -->
+  <section id="about" class="bg-mofu-light w-full">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">About Us</span>
+        <h2 class="stylish-title-ja">サロンについて</h2>
+      </div>
+
+      <!-- 2カラム (SP時は画像が上、PC時はテキスト左・画像右) -->
+      <div class="grid grid-cols-1 md:grid-cols-10 gap-12 items-stretch broken-grid">
+        <!-- 画像 (40%) - SP時上 -->
+        <div class="md:col-span-4 order-1 md:order-2 fade-in-right h-full">
+          <div class="img-style-about-wrap h-full">
+            <img src="img/A.jpg" alt="店内の様子" class="img-style-about w-full h-full object-cover">
+          </div>
+        </div>
+
+        <!-- テキスト (60%) - SP時下 -->
+        <div
+          class="md:col-span-6 order-2 md:order-1 broken-grid-content space-y-6 bg-white bg-opacity-70 p-8 md:p-12 fade-in-left">
+          <h3 class="text-xl md:text-2xl font-semibold text-mofu-dark leading-snug text-center md:text-left">
+            福岡市南区で<br>
+            安心のトリミングサロン
+          </h3>
+          <p class="body-text text-mofu-dark leading-loose">
+            福岡市南区にある当トリミングサロンは、大切な家族であるワンちゃんや猫ちゃんに、ほっと安心できる時間をお届けする場所です。<br>
+          </p>
+          <p class="body-text text-mofu-dark leading-loose">
+            過去に他店でトリミングを断られてしまった経験があるシニア犬や噛み癖のある子、人見知りや怖がりな子も、どなたにとっても安心して通える暖かいサロンづくりを大切にしています。<br>
+          </p>
+          <p class="body-text text-mofu-dark font-medium leading-loose">
+            まずは一度お気軽にご相談ください。<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SERVICE (こだわり)
+       実際の画像 (service1.webp, service2.webp, service3.jpg) を使用
+       ========================================== -->
+  <section id="service" class="w-full relative bg-[#F9F6F0] py-20 lg:py-32"
+    style="background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234A7F6E' opacity='0.06'%3E%3Cpath d='M12,14 C10.5,14 8,15.5 8,18.5 C8,21.5 10,22 12,22 C14,22 16,21.5 16,18.5 C16,15.5 13.5,14 12,14 Z'/%3E%3Ccircle cx='7' cy='11' r='2'/%3E%3Ccircle cx='10' cy='8' r='2'/%3E%3Ccircle cx='14' cy='8' r='2'/%3E%3Ccircle cx='17' cy='11' r='2'/%3E%3C/svg%3E&quot;); background-size: 80px 80px; background-repeat: repeat; background-attachment: fixed;">
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Services</span>
+        <h2 class="stylish-title-ja">３つのこだわり</h2>
+      </div>
+
+      <div class="space-y-24">
+        <!-- POINT 1: SP時画像上 -->
+        <div class="grid grid-cols-1 md:grid-cols-10 gap-12 items-center">
+          <!-- 画像 - SP時上 -->
+          <div class="md:col-span-5 order-1 md:order-2 fade-in-right">
+            <img src="img/B.jpg" alt="セルフシャンプーの様子" class="img-style-service-01 w-full aspect-[4/3] object-cover">
+          </div>
+          <!-- テキスト - SP時下 -->
+          <div class="md:col-span-5 space-y-6 order-2 md:order-1 fade-in-left">
+            <div
+              class="block md:inline-block bg-mofu-accent text-white px-3 py-1 text-xs font-bold tracking-widest w-fit mx-auto md:mx-0">
+              POINT 01
+            </div>
+            <h3 class="text-xl md:text-2xl font-semibold text-mofu-dark text-center md:text-left">
+              時間制限なしで手ぶらの<br class="inline sm:hidden">セルフシャンプー
+            </h3>
+            <p class="body-text text-mofu-muted leading-loose">
+              飼い主様ご自身でシャンプーができるセルフコースをご用意しています。<br>
+              シャンプーやタオル、ドライヤー、ブラシなどの必要な道具はすべて揃っており、手ぶらでお越しいただけます。<br>
+              時間制ではないため、愛犬・愛猫のペースに合わせてゆっくりとケアを行っていただける環境です。<br>
+            </p>
+          </div>
+        </div>
+
+        <!-- POINT 2: SP時画像上 -->
+        <div class="grid grid-cols-1 md:grid-cols-10 gap-12 items-center">
+          <!-- 画像 - SP時上 -->
+          <div class="md:col-span-5 order-1 md:order-1 fade-in-left">
+            <img src="img/C.jpg" alt="トリマーによるカット" class="img-style-service-02 w-full aspect-[4/3] object-cover">
+          </div>
+          <!-- テキスト - SP時下 -->
+          <div class="md:col-span-5 space-y-6 order-2 md:order-2 fade-in-right">
+            <div
+              class="block md:inline-block bg-mofu-accent text-white px-3 py-1 text-xs font-bold tracking-widest w-fit mx-auto md:mx-0">
+              POINT 02
+            </div>
+            <h3 class="text-xl md:text-2xl font-semibold text-mofu-dark text-center md:text-left">
+              トリマー歴８年のカットと肌に<br>合う３種のシャンプー
+            </h3>
+            <p class="body-text text-mofu-muted leading-loose">
+              トリマー歴8年のオーナーが、毛質や毛量、生活スタイルなどを考慮しながら、一匹一匹に合わせたカットを丁寧に行います。<br>
+              さらに普通肌用・敏感肌用・脂肌用の3種類のシャンプーを取り揃えており、その子の皮膚の状態に合わせて使い分け、一頭一頭しっかりコミュニケーションを取ってその子に合った美容を心掛けています。<br>
+            </p>
+          </div>
+        </div>
+
+        <!-- POINT 3: SP時画像上 -->
+        <div class="grid grid-cols-1 md:grid-cols-10 gap-12 items-center">
+          <!-- 画像 - SP時上 -->
+          <div class="md:col-span-5 order-1 md:order-2 fade-in-right">
+            <img src="img/D.jpg" alt="プライベート空間" class="img-style-service-03 w-full aspect-[4/3] object-cover">
+          </div>
+          <!-- テキスト - SP時下 -->
+          <div class="md:col-span-5 space-y-6 order-2 md:order-1 fade-in-left">
+            <div
+              class="block md:inline-block bg-mofu-accent text-white px-3 py-1 text-xs font-bold tracking-widest w-fit mx-auto md:mx-0">
+              POINT 03
+            </div>
+            <h3 class="text-xl md:text-2xl font-semibold text-mofu-dark text-center md:text-left">
+              ストレスを抑える<br class="inline sm:hidden">完全予約入替制の空間
+            </h3>
+            <p class="body-text text-mofu-muted leading-loose">
+              完全予約制・入れ替え制を採用しているため、ほかの子と接触することがなく、人見知りや怖がりな子でも気兼ねなくお越しいただけます。<br>
+              ケージフリーの空間にて、ストレスをできる限り抑えた施術を目指しており、お気に入りの好きな場所でリラックスして過ごしていただける安心の環境を整えています。<br>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       CTA SECTION
+       ========================================== -->
+  <div class="bg-mofu-light py-12 w-full border-t border-b border-mofu-accent border-opacity-10">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <!-- テキストを上部（top）へ配置 -->
+      <span class="block text-sm font-bold tracking-widest text-mofu-dark mb-8">ご予約・お問い合わせはこちら</span>
+
+      <!-- ボタンたちを同じサイズ（Grid）で配置 -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+        <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center bg-mofu-accent text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          Web予約
+        </a>
+        <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center bg-[#E1306C] text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          Instagram予約
+        </a>
+        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+          class="flex items-center justify-center bg-[#06C755] text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          LINE公式アカウント
+        </a>
+        <a href="tel:050-5448-9608"
+          class="flex items-center justify-center bg-mofu-dark text-white py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-opacity-95 hover:shadow-md transition-all duration-300">
+          電話問い合わせ
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       MENU/RECOMMEND (固定背景おすすめメニュー)
+       実際の画像 (ab.jpg) ＆ パララックス背景 (33960978_m.jpg) を使用
+       ========================================== -->
+  <section id="recommend" class="parallax-section w-full py-20 lg:py-32 relative bg-cover bg-center"
+    style="background-image: url('img/13.webp');">
+    <!-- 固定背景パララックス用の半透明オーバーレイ (ベージュベース) -->
+    <div class="absolute inset-0 bg-[#f3ede2] bg-opacity-80"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Recommend</span>
+        <h2 class="stylish-title-ja">来店特典</h2>
+      </div>
+
+      <!-- 2カラム (SP時画像上) -->
+      <div class="grid grid-cols-1 lg:grid-cols-10 gap-12 items-center bg-white bg-opacity-90 p-8 lg:p-16">
+        <!-- 画像 (40%) - SP時上 -->
+        <div class="lg:col-span-4 order-1 lg:order-1 zoom-in-el">
+          <img src="img/E.jpg" alt="来店特典イメージ" class="img-style-recommend aspect-square object-cover">
+        </div>
+
+        <!-- テキスト (60%) - SP時下 -->
+        <div class="lg:col-span-6 order-2 lg:order-2 space-y-6 fade-in-right">
+          <h3
+            class="text-xl md:text-2xl font-bold text-mofu-dark border-b border-mofu-light pb-4 text-center md:text-left">
+            ご新規様 来店特典</h3>
+
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-dashed border-mofu-light pb-2">
+              <span class="text-sm md:text-base font-medium">初回ご来店</span>
+              <span class="text-sm md:text-lg font-bold text-mofu-accent text-right">トリミング 20％ OFF</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-dashed border-mofu-light pb-2">
+              <span class="text-sm md:text-base font-medium">2回目ご来店</span>
+              <span class="text-sm md:text-lg font-bold text-mofu-accent text-right">トリミング 10％ OFF</span>
+            </div>
+            <div class="flex items-center justify-between border-b border-dashed border-mofu-light pb-2">
+              <span class="text-sm md:text-base font-medium">3回目ご来店</span>
+              <span class="text-sm md:text-lg font-bold text-mofu-accent text-right">ハミガキ or 肉球マッサージ サービス</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       MENU/PRICE (通常メニュー・料金)
+       実際の画像 (about2.webp) を使用
+       ========================================== -->
+  <section id="menu" class="bg-mofu-light w-full">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Menu & Price</span>
+        <h2 class="stylish-title-ja">メニュー・料金</h2>
+      </div>
+
+      <!-- 2カラム (SP時は画像が上、PC時は画像左・テキスト右) -->
+      <div class="grid grid-cols-1 lg:grid-cols-10 gap-12">
+        <!-- 画像 (40%) - SP時上 -->
+        <div class="lg:col-span-4 order-1 lg:order-1 fade-in-left">
+          <div class="lg:sticky lg:top-28">
+            <img src="img/F.jpg" alt="料金表イメージ" class="img-style-price aspect-[4/5] object-cover">
+          </div>
+        </div>
+
+        <!-- テキスト (60% - 中央揃え) - SP時下 -->
+        <div class="lg:col-span-6 order-2 lg:order-2 space-y-12 text-center fade-in-right">
+          <div>
+            <span class="text-xs font-bold tracking-widest text-mofu-accent uppercase">DOG MENU</span>
+            <h3 class="text-xl md:text-2xl font-bold tracking-widest text-mofu-dark mt-2 mb-8">トリミング料金表</h3>
+
+            <div class="space-y-4 max-w-xl mx-auto text-sm">
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">スムースチワワ</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 3,500円〜 / カット: 5,000円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">チワワ</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 3,900円〜 / カット: 5,500円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">スムースミニチュアダックス</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 4,000円〜 / カット: 5,400円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ミニチュアダックス</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 4,400円〜 / カット: 5,900円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">パピヨン</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 4,500円〜 / カット: 6,000円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ポメラニアン ／ マルチーズ</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 5,000円〜 / カット: 7,000円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ヨークシャテリア</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 4,700円〜 / カット: 6,700円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">シーズー</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 5,200円〜 / カット: 7,200円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">パグ</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 4,600円〜 / カット: 6,100円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">トイプードル</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 5,500円〜 / カット: 7,700円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">フレンチブルドッグ ／ ボストン</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 4,700円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ビションフリーゼ</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 6,400円〜 / カット: 8,400円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">キャバリア</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 5,700円〜 / カット: 7,900円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">柴犬 ／ コーギー</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 6,000円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ミニチュアシュナウザー</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 6,700円〜 / カット: 8,700円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">シェットランドシープドッグ</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 7,700円〜 / カット: 9,700円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">アメリカンコッカー</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 7,900円〜 / カット: 9,900円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ラブラドールレトリバー</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 8,200円〜</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ゴールデンレトリバー</p>
+                <p class="text-mofu-muted mt-1">シャンプー: 9,200円〜 / カット: 12,200円〜</p>
+              </div>
+            </div>
+
+            <p class="body-text font-medium mt-6 text-mofu-dark">
+              上記に記載のない犬種も受け付けておりますので<br>
+              お気軽にお問い合わせ下さい。<br>
+            </p>
+            <p class="text-xs text-red-500 mt-2 font-medium">
+              ※ネコちゃんはオプションのみ受け付けております。<br>ご了承ください。<br>
+            </p>
+          </div>
+
+          <!-- オプション -->
+          <div>
+            <span class="text-xs font-bold tracking-widest text-mofu-accent uppercase">OPTION MENU</span>
+            <h3 class="text-xl md:text-2xl font-bold tracking-widest text-mofu-dark mt-2 mb-8">オプション料金</h3>
+
+            <div class="space-y-4 max-w-xl mx-auto text-sm">
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">爪切り</p>
+                <p class="text-mofu-muted mt-1">猫: 800円 / 小型犬: 800円 / 中型犬: 900円 /<br class="inline sm:hidden"> 大型犬:
+                  1,000円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">足まわりのカット</p>
+                <p class="text-mofu-muted mt-1">猫: 800円 / 小型犬: 800円 / 中型犬: 900円 / <br class="inline sm:hidden">大型犬:
+                  1,000円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">耳そうじ</p>
+                <p class="text-mofu-muted mt-1">猫: 700円 / 小型犬: 700 / 中型犬: 800円 / <br class="inline sm:hidden">大型犬: 900円
+                </p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">肛門腺しぼり</p>
+                <p class="text-mofu-muted mt-1">猫: 700円 / 小型犬: 700 / 中型犬: 800円 / <br class="inline sm:hidden">大型犬: 900円
+                </p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">足先バリカン</p>
+                <p class="text-mofu-muted mt-1">小型犬: 1,000円 / 中型犬: 1,500円 /<br class="inline sm:hidden"> 大型犬: 2,000円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">顔・耳カット</p>
+                <p class="text-mofu-muted mt-1">小型犬: 1,000円 / 中型犬: 1,500円 /<br class="inline sm:hidden"> 大型犬: 2,000円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">部分カット</p>
+                <p class="text-mofu-muted mt-1">猫: 800円 / 小型犬: 800円 / 中型犬: 900円 / <br class="inline sm:hidden">大型犬:
+                  1,000円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ハミガキ</p>
+                <p class="text-mofu-muted mt-1">小型犬: 700円 / 中型犬: 700円 / 大型犬: 700円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">肉球マッサージ</p>
+                <p class="text-mofu-muted mt-1">小型犬: 500円 / 中型犬: 500円 / 大型犬: 500円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">ハーブパック</p>
+                <p class="text-mofu-muted mt-1">小型犬: 1,500円 / 中型犬: 2,000円 / 大型犬: 2,500円</p>
+              </div>
+              <div class="border-b border-mofu-light pb-3">
+                <p class="font-bold text-base">炭酸泉</p>
+                <p class="text-mofu-muted mt-1">小型犬: 900円 / 中型犬: 1,100円 / 大型犬: 1,300円</p>
+              </div>
+            </div>
+
+            <p class="text-xs text-mofu-muted mt-6 max-w-md mx-auto leading-relaxed">
+              ※ハミガキ、肉球マッサージ、ハーブパック、<br class="inline sm:hidden">炭酸泉はシャンプーコースorカットコース<br
+                class="inline sm:hidden">ご利用のお客様のみオプションの追加ができます。<br>
+            </p>
+          </div>
+
+          <!-- セルフコース -->
+          <div class="bg-white bg-opacity-60 p-8 border border-mofu-light">
+            <span class="text-xs font-bold tracking-widest text-mofu-accent uppercase">SELF COURSE</span>
+            <h3 class="text-xl font-bold tracking-widest text-mofu-dark mt-2 mb-6">セルフコース料金</h3>
+
+            <div class="space-y-3 max-w-xs mx-auto text-sm mb-6">
+              <div class="flex justify-between border-b border-mofu-light pb-2">
+                <span class="font-medium">猫</span>
+                <span class="font-bold">3,000円</span>
+              </div>
+              <div class="flex justify-between border-b border-mofu-light pb-2">
+                <span class="font-medium">小型犬</span>
+                <span class="font-bold">3,000円</span>
+              </div>
+              <div class="flex justify-between border-b border-mofu-light pb-2">
+                <span class="font-medium">中型犬</span>
+                <span class="font-bold">4,000円</span>
+              </div>
+              <div class="flex justify-between border-b border-mofu-light pb-2">
+                <span class="font-medium">大型犬</span>
+                <span class="font-bold">5,000円</span>
+              </div>
+            </div>
+
+            <p class="body-text text-mofu-dark leading-loose mb-4">
+              道具は全て貸し出ししておりますので、<br>
+              ワンちゃんネコちゃんと一緒に<br class="inline sm:hidden">ご来店するだけでOK！<br>
+            </p>
+
+            <p class="text-xs text-red-500 font-medium">
+              ※セルフコースも完全予約制になっております。<br>ご注意ください。<br>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ビデオギャラリーセクション (全幅・テキスト無し・インライン動画サムネイル) -->
+      <div class="border-t border-mofu-accent border-opacity-20 pt-16 mt-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- 動画カード 1 -->
+          <div
+            class="border border-mofu-light hover-scale fade-in-el shadow-sm relative overflow-hidden cursor-pointer video-trigger group aspect-video bg-black"
+            data-video-src="img/vid1.mp4">
+            <video src="img/vid1.mp4"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" muted
+              playsinline loop autoplay></video>
+            <!-- 再生ボタンオーバーレイ -->
+            <div
+              class="absolute inset-0 bg-black bg-opacity-20 flex items-center justify-center transition-opacity duration-300 group-hover:bg-opacity-30">
+              <div
+                class="w-12 h-12 rounded-full bg-mofu-accent bg-opacity-90 flex items-center justify-center text-white transform transition-transform duration-300 group-hover:scale-110 shadow-md">
+                <svg class="w-5 h-5 fill-current ml-1" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- 動画カード 2 -->
+          <div
+            class="border border-mofu-light hover-scale fade-in-el shadow-sm relative overflow-hidden cursor-pointer video-trigger group aspect-video bg-black"
+            data-video-src="img/vid2.mp4">
+            <video src="img/vid2.mp4"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" muted
+              playsinline loop autoplay></video>
+            <!-- 再生ボタンオーバーレイ -->
+            <div
+              class="absolute inset-0 bg-black bg-opacity-20 flex items-center justify-center transition-opacity duration-300 group-hover:bg-opacity-30">
+              <div
+                class="w-12 h-12 rounded-full bg-mofu-accent bg-opacity-90 flex items-center justify-center text-white transform transition-transform duration-300 group-hover:scale-110 shadow-md">
+                <svg class="w-5 h-5 fill-current ml-1" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- 動画カード 3 -->
+          <div
+            class="border border-mofu-light hover-scale fade-in-el shadow-sm relative overflow-hidden cursor-pointer video-trigger group aspect-video bg-black"
+            data-video-src="img/vid3.mp4">
+            <video src="img/vid3.mp4"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" muted
+              playsinline loop autoplay></video>
+            <!-- 再生ボタンオーバーレイ -->
+            <div
+              class="absolute inset-0 bg-black bg-opacity-20 flex items-center justify-center transition-opacity duration-300 group-hover:bg-opacity-30">
+              <div
+                class="w-12 h-12 rounded-full bg-mofu-accent bg-opacity-90 flex items-center justify-center text-white transform transition-transform duration-300 group-hover:scale-110 shadow-md">
+                <svg class="w-5 h-5 fill-current ml-1" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- 動画カード 4 -->
+          <div
+            class="border border-mofu-light hover-scale fade-in-el shadow-sm relative overflow-hidden cursor-pointer video-trigger group aspect-video bg-black"
+            data-video-src="img/vid4.mp4">
+            <video src="img/vid4.mp4"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" muted
+              playsinline loop autoplay></video>
+            <!-- 再生ボタンオーバーレイ -->
+            <div
+              class="absolute inset-0 bg-black bg-opacity-20 flex items-center justify-center transition-opacity duration-300 group-hover:bg-opacity-30">
+              <div
+                class="w-12 h-12 rounded-full bg-mofu-accent bg-opacity-90 flex items-center justify-center text-white transform transition-transform duration-300 group-hover:scale-110 shadow-md">
+                <svg class="w-5 h-5 fill-current ml-1" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       GALLERY (無限シームレススクロール - 実際の画像 g1.jpg 〜 g12.jpg を使用)
+       ========================================== -->
+  <section id="gallery" class="bg-mofu-white-bg w-full">
+    <!-- スタイリッシュテキスト見出し -->
+    <div class="stylish-title">
+      <span class="stylish-title-en">Gallery</span>
+      <h2 class="stylish-title-ja">ギャラリー</h2>
+    </div>
+
+    <!-- 完全に止まらないシームレス無限マーキー -->
+    <div class="marquee-container py-4">
+      <div class="marquee-track">
+        <!-- 1組目 (17枚) -->
+        <div class="marquee-item">
+          <img src="img/B2.jpg" alt="ギャラリー画像 1" class="marquee-img gallery-image-trigger" data-index="0"
+            data-large-src="img/B2.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/C.jpg" alt="ギャラリー画像 2" class="marquee-img gallery-image-trigger" data-index="1"
+            data-large-src="img/C.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/D.jpg" alt="ギャラリー画像 3" class="marquee-img gallery-image-trigger" data-index="2"
+            data-large-src="img/D.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/E.jpg" alt="ギャラリー画像 4" class="marquee-img gallery-image-trigger" data-index="3"
+            data-large-src="img/E.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/F.jpg" alt="ギャラリー画像 5" class="marquee-img gallery-image-trigger" data-index="4"
+            data-large-src="img/F.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g1.jpg" alt="ギャラリー画像 6" class="marquee-img gallery-image-trigger" data-index="5"
+            data-large-src="img/g1.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g2.jpg" alt="ギャラリー画像 7" class="marquee-img gallery-image-trigger" data-index="6"
+            data-large-src="img/g2.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g3.jpg" alt="ギャラリー画像 8" class="marquee-img gallery-image-trigger" data-index="7"
+            data-large-src="img/g3.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g4.jpg" alt="ギャラリー画像 9" class="marquee-img gallery-image-trigger" data-index="8"
+            data-large-src="img/g4.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g5.jpg" alt="ギャラリー画像 10" class="marquee-img gallery-image-trigger" data-index="9"
+            data-large-src="img/g5.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g6.jpg" alt="ギャラリー画像 11" class="marquee-img gallery-image-trigger" data-index="10"
+            data-large-src="img/g6.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g7.jpg" alt="ギャラリー画像 12" class="marquee-img gallery-image-trigger" data-index="11"
+            data-large-src="img/g7.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g8.jpg" alt="ギャラリー画像 13" class="marquee-img gallery-image-trigger" data-index="12"
+            data-large-src="img/g8.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g9.jpg" alt="ギャラリー画像 14" class="marquee-img gallery-image-trigger" data-index="13"
+            data-large-src="img/g9.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g10.jpg" alt="ギャラリー画像 15" class="marquee-img gallery-image-trigger" data-index="14"
+            data-large-src="img/g10.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g11.jpg" alt="ギャラリー画像 16" class="marquee-img gallery-image-trigger" data-index="15"
+            data-large-src="img/g11.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g12.jpg" alt="ギャラリー画像 17" class="marquee-img gallery-image-trigger" data-index="16"
+            data-large-src="img/g12.jpg">
+        </div>
+        <!-- 2組目 (シームレス接続用リピート) -->
+        <div class="marquee-item">
+          <img src="img/g1.jpg" alt="ギャラリー画像 6" class="marquee-img gallery-image-trigger" data-index="5"
+            data-large-src="img/g1.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g2.jpg" alt="ギャラリー画像 7" class="marquee-img gallery-image-trigger" data-index="6"
+            data-large-src="img/g2.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g3.jpg" alt="ギャラリー画像 8" class="marquee-img gallery-image-trigger" data-index="7"
+            data-large-src="img/g3.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g4.jpg" alt="ギャラリー画像 9" class="marquee-img gallery-image-trigger" data-index="8"
+            data-large-src="img/g4.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g5.jpg" alt="ギャラリー画像 10" class="marquee-img gallery-image-trigger" data-index="9"
+            data-large-src="img/g5.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g6.jpg" alt="ギャラリー画像 11" class="marquee-img gallery-image-trigger" data-index="10"
+            data-large-src="img/g6.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g7.jpg" alt="ギャラリー画像 12" class="marquee-img gallery-image-trigger" data-index="11"
+            data-large-src="img/g7.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g8.jpg" alt="ギャラリー画像 13" class="marquee-img gallery-image-trigger" data-index="12"
+            data-large-src="img/g8.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g9.jpg" alt="ギャラリー画像 14" class="marquee-img gallery-image-trigger" data-index="13"
+            data-large-src="img/g9.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g10.jpg" alt="ギャラリー画像 15" class="marquee-img gallery-image-trigger" data-index="14"
+            data-large-src="img/g10.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g11.jpg" alt="ギャラリー画像 16" class="marquee-img gallery-image-trigger" data-index="15"
+            data-large-src="img/g11.jpg">
+        </div>
+        <div class="marquee-item">
+          <img src="img/g12.jpg" alt="ギャラリー画像 17" class="marquee-img gallery-image-trigger" data-index="16"
+            data-large-src="img/g12.jpg">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- プロフェッショナル自作モーダル -->
+  <div id="gallery-modal" class="modal">
+    <div class="modal-wrapper">
+      <span class="modal-close">&times;</span>
+      <div class="modal-btn modal-prev">&#10094;</div>
+      <img class="modal-content" id="modal-img" src="" alt="拡大画像">
+      <div class="modal-btn modal-next">&#10095;</div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       VOICE (お客様の声)
+       ========================================== -->
+  <section id="voice" class="bg-mofu-bg w-full">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Voice</span>
+        <h2 class="stylish-title-ja">お客様の声</h2>
+      </div>
+
+      <!-- カルーセルスライドショー -->
+      <div class="relative fade-in-right">
+        <div class="swiper voice-swiper overflow-hidden">
+          <div class="swiper-wrapper">
+            <!-- 口コミカード 1 -->
+            <div class="swiper-slide bg-white p-6 md:p-8 flex flex-col justify-between h-auto">
+              <div class="space-y-4">
+                <div class="flex items-center space-x-1 text-yellow-500">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="body-text text-mofu-dark leading-loose">
+                  店内の雰囲気がとても素敵なトリミングサロンに行ってきました！初めて利用しましたが、丁寧なカットでうちのワンちゃんも大満足の様子。トリマーさんも優しくて、飼い主のリクエストもしっかりと聞いてくれるのが嬉しかったです。お店の中も清潔感があり、安心して預けられる感じがしました。また次回もぜひお願いしたいと思います。みなさんもぜひ足を運んでみてください！
+                </p>
+              </div>
+              <div class="flex items-center space-x-3 mt-6 pt-4 border-t border-mofu-light">
+                <div class="w-10 h-10 bg-mofu-accent text-white flex items-center justify-center font-bold">fai</div>
+                <div>
+                  <p class="text-sm font-semibold">fai_yo tana 様</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 口コミカード 2 -->
+            <div class="swiper-slide bg-white p-6 md:p-8 flex flex-col justify-between h-auto">
+              <div class="space-y-4">
+                <div class="flex items-center space-x-1 text-yellow-500">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="body-text text-mofu-dark leading-loose">
+                  東京から高宮に来て１年間
+                  高宮のペットサロンは、ほとんど予約の取れない店舗が多く
+                  2カ月に一度東京の決まったお店でトリミング
+                  仕事も忙しくなかなかカットが出来ずに困ってる所、こちらのお店に出会いました。
+                  当日の予約でも、すぐに了承してくださり
+                  毛玉が多くて大変な状態の我が子のトリミング
+                  丁寧に仕上げて頂き
+                  ビッキーちゃん帰って大喜びで
+                  感謝しています。
+                  これからも宜しくお願い致します🙇
+                </p>
+              </div>
+              <div class="flex items-center space-x-3 mt-6 pt-4 border-t border-mofu-light">
+                <div class="w-10 h-10 bg-mofu-accent text-white flex items-center justify-center font-bold">O</div>
+                <div>
+                  <p class="text-sm font-semibold">Ocean 様</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 口コミカード 3 -->
+            <div class="swiper-slide bg-white p-6 md:p-8 flex flex-col justify-between h-auto">
+              <div class="space-y-4">
+                <div class="flex items-center space-x-1 text-yellow-500">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="body-text text-mofu-dark leading-loose">
+                  完全貸し切りのような空間なので,人見知りで他の犬が苦手なうちの子でも全く緊張せずに過ごせていました。<br>
+                  トリマーさんも丁寧にお話しを聞いてくださり,仕上がりもイメージ通りで大満足です！<br>
+                </p>
+              </div>
+              <div class="flex items-center space-x-3 mt-6 pt-4 border-t border-mofu-light">
+                <div class="w-10 h-10 bg-mofu-accent text-white flex items-center justify-center font-bold">Y</div>
+                <div>
+                  <p class="text-sm font-semibold">Y.S 様</p>
+                  <p class="text-xs text-mofu-muted">チワワ飼い主様（仮）</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- ページネーション -->
+        <div class="swiper-pagination voice-swiper-pagination mt-6"></div>
+
+        <!-- Googleクチコミはこちらボタン -->
+        <div class="text-center mt-10">
+          <a href="https://www.google.com/search?sca_esv=5bbe9f5d2f922049&rlz=1C1TMBY_jaJP1190JP1190&biw=1560&bih=855&sxsrf=ANbL-n4ZHVs2vsuzMrkh3LcskzUsklCHKg:1779147648005&kgmid=/g/11z2gw2pbs&q=pet+salon+mofu&shem=rimspwouoe&shndl=30&source=sh/x/loc/uni/m1/1&kgs=9f371d10bd4edf76&utm_source=rimspwouoe,sh/x/loc/uni/m1/1#lrd=0x3541913575fbe6d1:0xe1ed71cdb93c6dbd,1,,,,"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-block bg-mofu-accent text-white px-10 py-4 text-xs md:text-sm font-bold tracking-widest hover:bg-mofu-dark hover:shadow-md transition-all duration-300">
+            Googleでクチコミをもっと見る
+          </a>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       BLOG SECTION (固定背景パララックス・実際の画像 12.jpg を使用)
+       ========================================== -->
+  <section class="parallax-section w-full py-20" style="background-image: url('img/12.jpg');">
+    <!-- 固定背景パララックス用の半透明オーバーレイ -->
+    <div class="absolute inset-0 bg-[#F9F6F0] bg-opacity-80"></div>
+
+    <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+      <div class="bg-white p-8 md:p-12 border border-mofu-light shadow-md fade-in-el max-w-3xl mx-auto">
+        <span class="text-xs font-bold tracking-widest text-mofu-accent uppercase">BLOG</span>
+        <h3 class="text-lg md:text-xl font-bold text-mofu-dark mt-2 mb-4">お役立ち情報・ブログ</h3>
+        <p class="body-text text-mofu-muted leading-loose mb-8">
+          日々のケアに役立つ内容を<br class="inline sm:hidden">定期的に発信しています。<br>
+        </p>
+        <a href="jump04.html" target="_blank" rel="noopener noreferrer"
+          class="inline-block border border-mofu-accent text-mofu-accent px-8 py-3 text-sm font-bold tracking-widest hover:bg-mofu-accent hover:text-white transition-all duration-300">
+          ブログを見る
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       MESSAGE (代表挨拶)
+       実際の画像 (ab2.jpg) を使用
+       ========================================== -->
+  <section id="message" class="bg-[#EAE3D2] w-full">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Message</span>
+        <h2 class="stylish-title-ja">代表挨拶</h2>
+      </div>
+
+      <!-- 2カラム (SP時は画像が上、PC時はテキスト左・画像右) -->
+      <div class="grid grid-cols-1 md:grid-cols-10 gap-12 items-center">
+        <!-- 画像 (40%) - SP時上 -->
+        <div class="md:col-span-4 order-1 md:order-2 zoom-in-el">
+          <img src="img/13.webp" alt="代表トリマー" class="img-style-message aspect-[4/5] object-cover">
+        </div>
+
+        <!-- テキスト (60%) - SP時下 -->
+        <div class="md:col-span-6 order-2 md:order-1 space-y-6 fade-in-left">
+          <h3 class="text-lg md:text-xl font-bold tracking-wider text-mofu-dark text-center md:text-left">
+            愛犬や愛猫のペースに<br class="inline sm:hidden">合わせた優しい美容
+          </h3>
+
+          <p class="body-text text-mofu-dark leading-loose">
+            ワンちゃん・ネコちゃんが大好きなので,皆様に会えるのを心から楽しみにしています。<br>
+            当サロンでは,一頭一頭しっかりとコミュニケーションを取ることを何よりも大切にしています。<br>
+          </p>
+
+          <p class="body-text text-mofu-dark leading-loose">
+            お預かりする大切なご家族のストレスをできる限り抑え,その子に合った美容を提供いたします。<br>
+            どなたにとっても安心して通える温かい場所でありたいという想いでお待ちしております。<br>
+          </p>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       CONTACT / ACCESS (店舗情報・地図)
+       ========================================== -->
+  <section id="access" class="bg-mofu-white-bg w-full">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- スタイリッシュテキスト見出し -->
+      <div class="stylish-title">
+        <span class="stylish-title-en">Access & Contact</span>
+        <h2 class="stylish-title-ja">アクセス・お問い合わせ</h2>
+      </div>
+
+      <!-- ロゴ画像 (中央揃え) -->
+      <div class="flex justify-center mb-10">
+        <img src="img/logo.webp" alt="pet salon mofu" class="h-16 w-auto object-contain">
+      </div>
+
+      <!-- 2カラム (左店舗情報 : 右地図) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- 左: 店舗情報・SNS -->
+        <div class="space-y-8 fade-in-left">
+          <div>
+            <h3 class="text-xl md:text-2xl font-bold tracking-widest text-mofu-dark mb-4">pet salon mofu</h3>
+
+          </div>
+
+          <div class="space-y-4 text-sm text-mofu-dark">
+            <div class="flex border-b border-mofu-light pb-2">
+              <span class="font-bold w-24">住所</span>
+              <span>〒811-1362 <br>福岡県福岡市南区長住１丁目１−５５ <br>RESIDENCE大池通り 101</span>
+            </div>
+            <div class="flex border-b border-mofu-light pb-2">
+              <span class="font-bold w-24">電話番号</span>
+              <a href="tel:050-5448-9608" class="hover:text-mofu-accent transition-colors">050-5448-9608</a>
+            </div>
+            <div class="flex border-b border-mofu-light pb-2">
+              <span class="font-bold w-24">営業時間</span>
+              <span>10:00〜18:30</span>
+            </div>
+            <div class="flex border-b border-mofu-light pb-2">
+              <span class="font-bold w-24">定休日</span>
+              <span>木曜日（不定休）</span>
+            </div>
+          </div>
+
+          <!-- 第一種動物取扱業の登録表記 -->
+          <div class="space-y-2 text-xs text-mofu-muted">
+            <div class="flex">
+              <span class="w-36 shrink-0">第一種取扱業の種別</span>
+              <span>保管</span>
+            </div>
+            <div class="flex">
+              <span class="w-36 shrink-0">登録番号</span>
+              <span>E0701073</span>
+            </div>
+            <div class="flex">
+              <span class="w-36 shrink-0">登録年月日</span>
+              <span>2026年3月3日</span>
+            </div>
+            <div class="flex">
+              <span class="w-36 shrink-0">登録の有効期限末日</span>
+              <span>2031年3月2日</span>
+            </div>
+            <div class="flex">
+              <span class="w-36 shrink-0">動物取扱責任者</span>
+              <span>明永未依菜</span>
+            </div>
+          </div>
+
+          <!-- PC用 SNS/ご予約リンク -->
+          <div class="hidden md:flex flex-wrap gap-4 pt-2">
+            <!-- Web予約 -->
+            <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+              class="flex items-center space-x-2.5 bg-mofu-accent text-white px-6 py-3.5 text-xs font-bold tracking-widest hover:bg-mofu-dark hover:shadow-md transition-all duration-300 rounded-sm">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Web予約</span>
+            </a>
+            <!-- Instagram -->
+            <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+              class="flex items-center space-x-2.5 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white px-6 py-3.5 text-xs font-bold tracking-widest hover:shadow-md hover:bg-opacity-95 transition-all duration-300 rounded-sm">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram予約</span>
+            </a>
+            <!-- LINE公式 -->
+            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+              class="flex items-center space-x-2.5 bg-[#06C755] text-white px-6 py-3.5 text-xs font-bold tracking-widest hover:bg-opacity-90 hover:shadow-md transition-all duration-300 rounded-sm">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 10.3c0-4.6-5.4-8.3-12-8.3S0 5.7 0 10.3c0 4.1 4.3 7.6 10.1 8.2l-1.3 4c-.1.3.1.6.4.5l4.8-2.9c3.1.6 6.3.3 8.3-1.8 1.1-1.2 1.7-2.6 1.7-4zm-14.7 2.1H7.8v-4.1c0-.3-.3-.6-.6-.6s-.6.3-.6.6v4.7c0 .3.3.6.6.6h2.1c.3 0 .6-.3.6-.6s-.3-.6-.6-.6zm3.3 0h-1.5v-4.1c0-.3-.3-.6-.6-.6s-.6.3-.6.6v4.7c0 .3.3.6.6.6h2.1c.3 0 .6-.3.6-.6s-.3-.6-.6-.6zm2.4-4.1c0-.3-.3-.6-.6-.6s-.6.3-.6.6v4.1c0 .3.3.6.6.6s.6-.3.6-.6v-4.1zm5.1 0h-2.1c-.3 0-.6.3-.6.6v4.1c0 .3.3.6.6.6h2.1c.3 0 .6-.3.6-.6s-.3-.6-.6-.6h-1.5V11h1.5c.3 0 .6-.3.6-.6s-.3-.6-.6-.6h-1.5v-.5h1.5c.3 0 .6-.3.6-.6s-.3-.6-.6-.6z" />
+              </svg>
+              <span>LINE公式アカウント</span>
+            </a>
+          </div>
+
+          <!-- SP用 SNSボタン -->
+          <div class="flex md:hidden flex-col items-center space-y-4 pt-2">
+            <!-- LINE公式 -->
+            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+              class="flex items-center justify-center space-x-3 bg-[#06C755] text-white w-full max-w-sm py-3 px-6 hover:bg-opacity-90 transition-all duration-300">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 10.3c0-4.6-5.4-8.3-12-8.3S0 5.7 0 10.3c0 4.1 4.3 7.6 10.1 8.2l-1.3 4c-.1.3.1.6.4.5l4.8-2.9c3.1.6 6.3.3 8.3-1.8 1.1-1.2 1.7-2.6 1.7-4zm-14.7 2.1H7.8v-4.1c0-.3-.3-.6-.6-.6s-.6.3-.6.6v4.7c0 .3.3.6.6.6h2.1c.3 0 .6-.3.6-.6s-.3-.6-.6-.6zm3.3 0h-1.5v-4.1c0-.3-.3-.6-.6-.6s-.6.3-.6.6v4.7c0 .3.3.6.6.6h2.1c.3 0 .6-.3.6-.6s-.3-.6-.6-.6zm2.4-4.1c0-.3-.3-.6-.6-.6s-.6.3-.6.6v4.1c0 .3.3.6.6.6s.6-.3.6-.6v-4.1zm5.1 0h-2.1c-.3 0-.6.3-.6.6v4.1c0 .3.3.6.6.6h2.1c.3 0 .6-.3.6-.6s-.3-.6-.6-.6h-1.5V11h1.5c.3 0 .6-.3.6-.6s-.3-.6-.6-.6h-1.5v-.5h1.5c.3 0 .6-.3.6-.6s-.3-.6-.6-.6z" />
+              </svg>
+              <span class="text-sm font-bold tracking-wider">LINE公式アカウントで相談</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+              class="flex items-center justify-center space-x-3 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white w-full max-w-sm py-3 px-6 hover:bg-opacity-90 transition-all duration-300">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span class="text-sm font-bold tracking-wider">Instagramで予約する</span>
+            </a>
+
+            <!-- Web予約 -->
+            <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+              class="flex items-center justify-center space-x-3 bg-mofu-accent text-white w-full max-w-sm py-3 px-6 hover:bg-opacity-90 transition-all duration-300">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span class="text-sm font-bold tracking-wider">Web予約システムを開く</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 右: 地図埋め込み -->
+        <div class="w-full h-[300px] lg:h-[450px] zoom-in-el">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3325.001813851691!2d130.4027097!3d33.5533292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3541913575fbe6d1%3A0xe1ed71cdb93c6dbd!2spet%20salon%20mofu!5e0!3m2!1sja!2sjp!4v1779172678365!5m2!1sja!2sjp"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" class="w-full h-full block"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="bg-mofu-dark text-white py-12 w-full">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 border-b border-mofu-muted pb-8 mb-8 text-center md:text-left">
+        <!-- フッターロゴ -->
+        <div class="space-y-4">
+          <span class="text-xl font-bold tracking-widest block">pet salon mofu</span>
+        </div>
+
+        <!-- サイト内リンク -->
+        <div class="space-y-4">
+
+          <div class="grid grid-cols-2 gap-2 text-xs text-mofu-light">
+            <a href="#about" class="hover:text-mofu-accent transition-colors">当サロンについて</a>
+            <a href="#service" class="hover:text-mofu-accent transition-colors">３つのこだわり</a>
+            <a href="#menu" class="hover:text-mofu-accent transition-colors">メニュー・料金</a>
+            <a href="#gallery" class="hover:text-mofu-accent transition-colors">ギャラリー</a>
+            <a href="#voice" class="hover:text-mofu-accent transition-colors">お客様の声</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="text-xs text-mofu-light text-center">
+        <p>&copy; 2026 pet salon mofu. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================
+       SP時 画面下部 固定追従CTA
+       ========================================== -->
+  <div class="sp-fixed-cta md:hidden grid grid-cols-2 w-full">
+    <!-- 電話問い合わせ -->
+    <a href="tel:050-5448-9608"
+      class="flex items-center justify-center bg-mofu-dark text-white py-4 text-sm font-bold tracking-wider hover:bg-opacity-95 transition-all">
+      <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.824-1.802-5.122-4.1-6.924-6.924l1.293-.97a1.125 1.125 0 00.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+      </svg>
+      <span>電話で相談</span>
+    </a>
+    <!-- Web予約 -->
+    <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+      class="flex items-center justify-center bg-mofu-accent text-white py-4 text-sm font-bold tracking-wider hover:bg-opacity-95 transition-all">
+      <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+      <span>Web予約する</span>
+    </a>
+  </div>
+
+
+  <!-- ==========================================
+       TOPへ戻るボタン (右下固定)
+       ========================================== -->
+  <button id="totop-btn" aria-label="ページトップに戻る">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <!-- プロフェッショナル自作ビデオモーダル -->
+  <div id="video-modal" class="modal bg-black bg-opacity-90 z-[200]">
+    <div class="modal-wrapper max-w-4xl w-full px-4 relative flex flex-col items-center justify-center">
+      <span
+        class="video-modal-close text-white text-4xl absolute -top-12 right-4 cursor-pointer hover:text-mofu-accent transition-colors">&times;</span>
+      <div class="w-full aspect-video bg-black shadow-2xl relative">
+        <video id="modal-video" class="w-full h-full block" controls autoplay muted playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- 自作イメージポップアップモーダル (G.pngなど) -->
+  <div id="image-popup-modal" class="modal bg-black bg-opacity-90 z-[2000]">
+    <div class="modal-wrapper max-w-4xl w-full px-4 relative flex flex-col items-center justify-center">
+      <span
+        class="image-modal-close text-white text-4xl absolute -top-12 right-4 cursor-pointer hover:text-mofu-accent transition-colors">&times;</span>
+      <img id="popup-modal-img" class="max-h-[80vh] max-w-full object-contain shadow-2xl bg-transparent" src=""
+        alt="拡大画像">
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       JAVASCRIPT LIBRARIES & CUSTOM SCRIPT
+       ========================================== -->
+  <!-- Swiper.js (CDN JS) -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- 自作JS -->
+  <script src="Js/main.js"></script>
+</body>
+
+</html>

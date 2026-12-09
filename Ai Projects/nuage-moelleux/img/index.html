@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>KANTA｜ライブ感覚のフレンチレストラン</title>
+  <meta name="description" content="隠れ家のような空間で、シェフとの距離が近いライブ感覚のフレンチレストラン「KANTA」。旬の食材と厳選ワインで紡ぐ贅沢なひとときを。">
+  <meta property="og:title" content="KANTA｜ライブ感覚のフレンチレストラン">
+  <meta property="og:description" content="隠れ家のような空間で、シェフとの距離が近いライブ感覚のフレンチレストラン「KANTA」。旬の食材と厳選ワインで紡ぐ贅沢なひとときを。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kanta-restaurant.happytry.org/img/ogp.jpg">
+  <meta property="og:url" content="https://kanta-restaurant.happytry.org"> <!-- URLが決定したら適宜修正してください -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Serif+JP:wght@300;400;500&family=Cinzel:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+</head>
+
+<body>
+
+  <!-- ====================== SP全画面メニュー ====================== -->
+  <div id="sp-menu" role="dialog" aria-modal="true" aria-label="メニュー">
+    <button class="sp-menu-close" id="sp-menu-close" aria-label="メニューを閉じる">× 閉じる</button>
+    <nav>
+      <a href="#concept">Concept</a>
+      <a href="#service">Service</a>
+      <a href="#menu">Menu</a>
+      <a href="#voice">Voice</a>
+
+      <a href="#message">Message</a>
+      <a href="#reserve">Access</a>
+    </nav>
+  </div>
+
+  <!-- ====================== HEADER ====================== -->
+  <header id="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#" class="site-logo" aria-label="KANTA トップへ">
+        KANTA
+        <span>INNOVATIVE CUISINE</span>
+      </a>
+      <div class="header-actions">
+        <nav class="pc-nav" role="navigation" aria-label="メインナビゲーション">
+          <a href="#concept">Concept</a>
+          <a href="#service">Service</a>
+          <a href="#menu">Menu</a>
+          <a href="#voice">Voice</a>
+
+          <a href="#message">Message</a>
+          <a href="#reserve">Access</a>
+        </nav>
+        <a href="https://kanta-restaurant.happytry.org/jump01.html" target="_blank" rel="noopener"
+          class="btn-header-reserve" aria-label="Web予約">
+          <svg width="11" height="11" fill="currentColor" viewBox="0 0 24 24"
+            style="vertical-align:middle;margin-right:4px;">
+            <path
+              d="M21 5h-18a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 2v.5l-9 5.5-9-5.5V7h18zm-18 12V9.87l9 5.5 9-5.5V19H3z" />
+          </svg>
+          Web予約
+        </a>
+      </div>
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================== FV ====================== -->
+    <section id="fv" aria-label="ファーストビュー">
+      <div class="fv-bg-slider" role="img" aria-label="KANTA アイキャッチ">
+        <div class="fv-bg-slide" style="background-image: url('img/fv01.jpg');"></div>
+        <div class="fv-bg-slide" style="background-image: url('img/fv02.jpg');"></div>
+        <div class="fv-bg-slide" style="background-image: url('img/fv03.jpg');"></div>
+      </div>
+      <div class="fv-content">
+        <p class="fv-eyebrow">An intimate 6-seat counter hideaway</p>
+        <h1 class="fv-title">
+          <em>KANTA</em>
+        </h1>
+        <div class="fv-divider"></div>
+        <p class="fv-sub">
+          和・洋・中の最高峰を渡り歩いた技と、<br>
+          鹿児島の滋味
+        </p>
+        <div class="fv-cta-row">
+          <a href="https://kanta-restaurant.happytry.org/jump01.html" target="_blank" rel="noopener"
+            class="btn-gold">Web予約はこちら</a>
+        </div>
+      </div>
+      <div class="fv-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="fv-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ====================== CONCEPT ====================== -->
+    <section id="concept" aria-labelledby="concept-heading">
+      <div class="section-wrap">
+        <div class="concept-grid">
+          <div class="concept-image-wrap reveal-left">
+            <img src="img/about_image.jpg" alt="Bistro Concept">
+          </div>
+          <div class="concept-text reveal-right">
+            <span class="section-label">Concept</span>
+            <h2 id="concept-heading">
+              世田谷の静寂に佇む、<br>美食の隠れ家
+            </h2>
+            <div class="accent-line accent-line-left"></div>
+            <p>
+              東急世田谷線の閑静な住宅街に佇む、カウンター6席の隠れ家。
+            </p>
+            <p>
+              店主は京都での3年を皮切りに、日本を代表するフレンチで6年、独創的な中国料理の旗手のもとで2年、さらに池尻大橋や西麻布の第一線で腕を磨き、独立へと至りました。<br>
+              和・洋・中の技法を自在に操る確かな系譜を礎に、自身のルーツである鹿児島の滋味豊かな食材を織り交ぜ、ジャンルを超越した「心も身体も満たされる料理」を追求。
+            </p>
+            <p>
+              一流の技術を惜しみなく注ぎ込みながらも、リラックスして美食を愉しめる世田谷の新たな拠点として、皆様に驚きと幸福感に満ちたひとときをお届けいたします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================== CTA BAND ====================== -->
+    <div class="cta-band">
+      <div class="cta-band-inner reveal">
+        <span class="section-label">Reservation</span>
+        <h2>ご予約・お問い合わせ</h2>
+        <p class="cta-hours">平日：19:00〜23:00 / 土日祝：18:00〜23:00<br>定休日：月曜日・不定休</p>
+        <div class="cta-buttons">
+          <a href="https://kanta-restaurant.happytry.org/jump01.html" target="_blank" rel="noopener"
+            class="btn-tel">Web予約はこちら →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================== SERVICE ====================== -->
+    <section id="service" aria-labelledby="service-heading" style="background-image: url('img/serback.jpg');">
+      <div class="section-wrap">
+        <div style="text-align:center;margin-bottom:52px;" class="reveal">
+          <span class="section-label">Service</span>
+          <h2 id="service-heading" class="service-heading">こだわりの<br class="sp-only">食材と技術</h2>
+          <p class="service-sub">
+            季節ごとに変わる、最高の素材だけを。
+          </p>
+          <div class="accent-line"></div>
+        </div>
+
+        <div class="service-grid">
+          <!-- Card 1 -->
+          <div class="service-card reveal">
+            <div class="service-card-img">
+              <img src="img/service_01.jpg" alt="唯一無二のクロスオーバー料理">
+            </div>
+            <div class="service-card-body">
+              <div class="service-num">01</div>
+              <h3>唯一無二のクロスオーバー料理</h3>
+              <p>
+                和食、フレンチ、中華の最高峰で培った10年超の確かな技術を融合。<br>
+                ジャンルを超越した自由な発想で、地元の厳選素材を「最高に美味しい一皿」へと昇華させます。
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card reveal" style="transition-delay:.12s">
+            <div class="service-card-img">
+              <img src="img/service_02.jpg" alt="心ゆくまで堪能できる「締め」の醍醐味">
+            </div>
+            <div class="service-card-body">
+              <div class="service-num">02</div>
+              <h3>心ゆくまで堪能できる「締め」の醍醐味</h3>
+              <p>
+                美食家を飽きさせない圧倒的な満足感が魅力。<br>
+                コースの最後を飾る3種の炭水化物は、ゲストが自ら分量を選べるスタイルで、心身ともに満たされる食体験を約束します。
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card reveal" style="transition-delay:.24s">
+            <div class="service-card-img">
+              <img src="img/service_03.jpg" alt="五感を刺激する、温かな特等席">
+            </div>
+            <div class="service-card-body">
+              <div class="service-num">03</div>
+              <h3>五感を刺激する、温かな特等席</h3>
+              <p>
+                わずか6席のカウンター越しに繰り広げられる、シェフの鮮やかな職人技。<br>
+                一流の洗練を纏いながらも、会話が弾む和やかな空気の中で、至福のひとときを過ごせます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ====================== MENU ====================== -->
+    <section id="menu" aria-labelledby="menu-heading">
+      <div class="section-wrap">
+        <div class="menu-grid">
+
+          <!-- 追従（Sticky）のためのラッパーを設置 -->
+          <div class="menu-image-wrapper reveal-left" style="min-width: 0;">
+            <div class="menu-image">
+              <div class="swiper menu-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide"><img src="img/price_01.jpg" alt="Menu 1" loading="lazy"></div>
+                  <div class="swiper-slide"><img src="img/price_02.jpg" alt="Menu 2" loading="lazy"></div>
+                  <div class="swiper-slide"><img src="img/price_03.jpg" alt="Menu 3" loading="lazy"></div>
+                  <div class="swiper-slide"><img src="img/price_04.jpg" alt="Menu 4" loading="lazy"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="menu-content reveal-right">
+            <span class="section-label">Menu</span>
+            <h2 id="menu-heading">
+              洗練と驚きが織りなす、<br>
+              <em style="font-style:italic;color:var(--wine);">唯一無二の美食体験</em>
+            </h2>
+            <div class="accent-line accent-line-left"></div>
+            <p>ジャンルを超えた技術と、厳選された旬の素材。<br>その時々で最も輝く食材を、シェフ自らが仕立てる渾身の一打。</p>
+
+            <p class="menu-note">※ 表示価格はすべて税込です。</p>
+
+            <!-- Omakase Course -->
+            <div class="menu-card">
+              <div class="menu-card-badge">Omakase</div>
+              <h3>おまかせコース</h3>
+              <div class="menu-price">¥16,500<sub>（税込）</sub></div>
+              <div class="menu-tax">おひとり様</div>
+              <div class="menu-divider"></div>
+              <p
+                style="font-size: clamp(.78rem, 1vw, .9rem); line-height: 2.2; color: var(--text-mid); font-weight: 300;">
+                全10品前後のコースです。<br>
+                <span style="font-size: 0.85em;">※ 品数、内容は時期によって異なります。</span><br>
+                <span style="font-size: 0.85em;">※ 消費税、サービス料が含まれます。</span>
+              </p>
+            </div>
+
+            <!-- Service Info -->
+            <div class="menu-info-card">
+              <h4 class="info-title">サービス情報</h4>
+              <table class="info-table">
+                <tr>
+                  <th>来店時間</th>
+                  <td>コース開始時間の5分前までにお越しください。</td>
+                </tr>
+                <tr>
+                  <th>アレルギー対応</th>
+                  <td>予約時にアレルギー情報を記載してください。<br>当日対応はできかねます。</td>
+                </tr>
+                <tr>
+                  <th>ドレスコード</th>
+                  <td>なし</td>
+                </tr>
+                <tr>
+                  <th>お子様の来店</th>
+                  <td>不可</td>
+                </tr>
+                <tr>
+                  <th>お酒の持ち込み</th>
+                  <td>1本あたり￥3,300</td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="menu-cta-wrap">
+              <a href="https://kanta-restaurant.happytry.org/jump01.html" target="_blank" rel="noopener"
+                class="btn-wine">Web予約はこちら →</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /section-wrap -->
+
+      <!-- MARQUEE -->
+      <div class="menu-marquee">
+        <div class="marquee-inner">
+          <span>KANTA</span><span>Innovative Cuisine</span><span>・</span>
+          <span>KANTA</span><span>Innovative Cuisine</span><span>・</span>
+          <span>KANTA</span><span>Innovative Cuisine</span><span>・</span>
+          <!-- Duplicate for seamless loop -->
+          <span>KANTA</span><span>Innovative Cuisine</span><span>・</span>
+          <span>KANTA</span><span>Innovative Cuisine</span><span>・</span>
+          <span>KANTA</span><span>Innovative Cuisine</span><span>・</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== VOICE ====================== -->
+    <section id="voice" aria-labelledby="voice-heading">
+      <div class="section-wrap" style="padding-top: clamp(30px, 5vw, 60px);">
+        <div class="voice-heading-wrap reveal">
+          <span class="section-label">Customer Voice</span>
+          <h2 id="voice-heading">お客様の声</h2>
+          <p class="voice-sub">皆様からいただいた温かいお声を一部ご紹介します</p>
+          <div class="accent-line"></div>
+        </div>
+
+        <div class="voice-grid">
+          <!-- Voice 1: yo ak -->
+          <div class="voice-card reveal">
+            <div class="voice-header">
+              <div class="voice-info">
+                <span class="voice-name">yo ak 様</span>
+                <div class="voice-stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="voice-content">
+              <p class="voice-text">
+                松陰神社前の路地にひっそり佇む、カウンター中心の「うまいもん屋」。NARISAWAやわさで研鑽を積んだ若きシェフが、和・洋・中のがを超えた“わんぱくガストロノミー”をおまかせコースで繰り出します。鹿児島をはじめとした旬食材を豪快かつ繊細に料理し、パスタやメのご飯ものまで、ジャンルレスな一皿一皿に遊び心と技術が共存。ライブ感のあるキッチンと温かな接客に包まれながら、しっかり食べてしっかり満たされる、世田谷の新たな名店！！
+              </p>
+              <button class="voice-more-btn">続きを読む</button>
+            </div>
+          </div>
+
+          <!-- Voice 2: GENN -->
+          <div class="voice-card reveal" style="transition-delay:.1s">
+            <div class="voice-header">
+              <div class="voice-info">
+                <span class="voice-name">GENN 様</span>
+                <div class="voice-stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="voice-content">
+              <p class="voice-text">わさやNARISAWAで修行したシェフの中華。中華といってもパスタも出るし鶏飯も出る。そう、ここは中華がベースだが、ジャンルレスでいろんな料理が出てきます。
+                そのどれもが手が込んでいて美味しい。大きなシェフが繊細な仕事をしています。</p>
+              <button class="voice-more-btn">続きを読む</button>
+            </div>
+          </div>
+
+          <!-- Voice 3: T -->
+          <div class="voice-card reveal" style="transition-delay:.2s">
+            <div class="voice-header">
+              <div class="voice-info">
+                <span class="voice-name">T 様</span>
+                <div class="voice-stars">★★★★★</div>
+              </div>
+            </div>
+            <div class="voice-content">
+              <p class="voice-text">10月にオープンしてから既に予約困難店となっているKANTAさん。連れてきていただきました。
+                コース16,500円。
+                このお値段でこの内容は凄すぎます。
+                どれも本当に美味しくて、お腹いっぱいになりすぎる幸せ。
+                またすぐに伺いたいお店です！！</p>
+              <button class="voice-more-btn">続きを読む</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="voice-cta-wrap reveal" style="margin-top: 48px; text-align: center;">
+          <a href="https://www.google.com/search?q=KANTA%25E3%2580%2580%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3#lrd=0x6018f3abedc76e4f:0x8f87b371581d6296,1,,,,"
+            target="_blank" rel="noopener" class="btn-outline-gold" style="padding: 0 44px;">その他口コミはこちら →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== MESSAGE / CHEF ====================== -->
+    <section id="message" aria-labelledby="message-heading">
+      <div class="message-bg" style="background-image: url('img/message_image.jpg');"></div>
+      <div class="message-inner reveal">
+        <span class="section-label">Message</span>
+        <h2 id="message-heading">
+          誠実に向き合い、<br>心まで満たす一皿を
+        </h2>
+        <p>
+          私の根底にあるのは、<br class="pc-only">師匠から受け継いだ「お客様とのつながりを大切に」という教えです。<br>
+          <br>
+          KANTAの料理は、“うまいもんをまっすぐに、誠実につくる” ことを<br class="pc-only">何よりの軸としています。<br>
+          ただ美味しいだけでなく、お客様のその日の気分や、<br class="pc-only">大切な方と過ごす時間にまで想いを馳せて。<br><br>
+          胃袋だけでなく、心まで満たされる一皿を。<br>
+          今日も誠実に向き合い、皆さまをお待ちしております。
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================== RESERVE / CONTACT ====================== -->
+    <section id="reserve" aria-labelledby="reserve-heading">
+      <div class="section-wrap">
+        <div class="reveal" style="text-align:center;margin-bottom:clamp(40px,6vw,64px);">
+          <span class="section-label">Reservation &amp; Access</span>
+          <h2 id="reserve-heading"
+            style="font-family:var(--font-display);font-size:clamp(1.6rem,3.5vw,2.6rem);font-weight:300;letter-spacing:.08em;">
+            ご予約・アクセス</h2>
+          <div class="accent-line"></div>
+        </div>
+        <div class="reserve-grid">
+          <!-- Info + Web Form -->
+          <div class="reveal-left">
+            <address style="font-style:normal;margin-bottom:28px;">
+              <p class="contact-info-label">住所</p>
+              <p class="contact-info-value">〒154-0017<br>東京都世田谷区世田谷４丁目６−１２ <br class="sp-only">松陰スクエア １Ｆ Ａ</p>
+
+              <p class="contact-info-label">営業時間</p>
+              <p class="contact-info-value">
+                平日：19:00〜23:00<br>
+                土日祝：18:00〜23:00
+              </p>
+              <p class="contact-info-label">定休日</p>
+              <p class="contact-info-value">月曜日・不定休</p>
+              <p class="contact-info-label">支払い方法</p>
+              <p class="contact-info-value">現金可、クレジットカード可</p>
+            </address>
+
+            <div class="web-reserve-form">
+              <h3>Web予約</h3>
+              <a href="https://kanta-restaurant.happytry.org/jump01.html" target="_blank" rel="noopener"
+                class="form-submit"
+                style="display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;height:52px;">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M21 5h-18a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 2v.5l-9 5.5-9-5.5V7h18zm-18 12V9.87l9 5.5 9-5.5V19H3z" />
+                </svg>
+                Web予約サイトへ
+              </a>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="reveal-right">
+            <div class="map-wrap">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242.3620854516853!2d139.65293929999999!3d35.643449700000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f3abedc76e4f%3A0x8f87b371581d6296!2sKANTA!5e0!3m2!1sja!2sjp!4v1776658075496!5m2!1sja!2sjp"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="insta-box">
+              <span class="insta-label">Instagram</span>
+              <p class="insta-text">
+                料理の様子・旬の食材・ワインセラーなど、<br>
+                日々の情報を発信しています。
+              </p>
+              <a href="https://kanta-restaurant.happytry.org/jump02.html" target="_blank" rel="noopener"
+                class="btn-insta">
+                @kanta_syouin
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#" class="footer-logo">
+          KANTA
+          <small>INNOVATIVE CUISINE</small>
+        </a>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="#concept">Concept</a>
+          <a href="#service">Service</a>
+          <a href="#menu">Menu</a>
+          <a href="#voice">Voice</a>
+
+          <a href="#message">Message</a>
+          <a href="#reserve">Access</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 KANTA. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ====================== SP固定CTA ====================== -->
+  <div id="sp-fixed-cta" aria-label="スマートフォン固定CTA">
+    <a href="https://kanta-restaurant.happytry.org/jump01.html" target="_blank" rel="noopener" class="cta-phone"
+      aria-label="Web予約">
+      <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24">
+        <path
+          d="M21 5h-18a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 2v.5l-9 5.5-9-5.5V7h18zm-18 12V9.87l9 5.5 9-5.5V19H3z" />
+      </svg>
+      Web予約
+    </a>
+  </div>
+
+  <!-- ====================== TOPへ戻る ====================== -->
+  <button id="scroll-top" aria-label="ページトップへ戻る">
+    <svg viewBox="0 0 24 24">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="Js/script.js"></script>
+</body>
+
+</html>
