@@ -1,0 +1,1315 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あるえっと | 小田急相模原の昼カラオケ・コンカフェ</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="小田急相模原駅北口から徒歩5分。お昼はカラオケ、夜は可愛いメイドたちがお給仕するコンカフェ「あるえっと」。一つの店舗で二つの異なる楽しみ方をご提供します。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://alouette.happytry.org/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://alouette.happytry.org/img/favicon.jpg">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="あるえっと">
+    <meta property="og:title" content="あるえっと | 小田急相模原の昼カラオケ・コンカフェ">
+    <meta property="og:description" content="小田急相模原駅北口から徒歩5分。お昼はカラオケ、夜は可愛いメイドたちがお給仕するコンカフェ「あるえっと」。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://alouette.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://alouette.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff8eb3', // 上品なピンク
+                        accent: '#ff4d8d',
+                        light: '#fff5f8',
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes heartFloat {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        @keyframes dollFloat {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-12px) rotate(4deg);
+            }
+        }
+
+        .animate-doll-float {
+            animation: dollFloat 6s ease-in-out infinite;
+        }
+
+        @keyframes neonPulse {
+
+            0%,
+            100% {
+                text-shadow: 0 0 8px #ff8eb3, 0 0 20px #ff4d8d, 0 0 40px #ff4d8d;
+                filter: drop-shadow(0 0 2px rgba(255, 77, 141, 0.4));
+            }
+
+            50% {
+                text-shadow: 0 0 15px #ff8eb3, 0 0 30px #ff4d8d, 0 0 60px #ff4d8d;
+                filter: drop-shadow(0 0 8px rgba(255, 77, 141, 0.7));
+            }
+        }
+
+        @keyframes neonFlickerStart {
+            0% {
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 0.5;
+            }
+
+            15% {
+                opacity: 0.2;
+            }
+
+            20% {
+                opacity: 0.8;
+            }
+
+            25% {
+                opacity: 0.3;
+            }
+
+            30% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        .animate-fade-up {
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        .animate-neon-pulse {
+            animation: neonFlickerStart 1.5s cubic-bezier(0.16, 1, 0.3, 1) both, neonPulse 3s ease-in-out infinite 1.5s;
+        }
+
+        .animate-heart-float-1 {
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both, heartFloat 4s ease-in-out infinite 1.6s;
+        }
+
+        .animate-heart-float-2 {
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both, heartFloat 4.2s ease-in-out infinite 1.8s;
+        }
+
+        .animate-heart-float-3 {
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) 1s both, heartFloat 4.4s ease-in-out infinite 2s;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 font-['Noto_Sans_JP']"
+    style="background-image: url('img/bodybg.jpg'); background-attachment: fixed; background-size: cover; background-position: center;">
+
+    <!-- Header -->
+    <header
+        class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300"
+        id="main-header">
+        <div class="container mx-auto px-4 h-24 flex items-center justify-between">
+            <!-- Logo -->
+            <h1 class="text-2xl font-bold">
+                <a href="#" class="flex items-center group" style="text-decoration: none;">
+                    <img src="img/logo.png" alt="あるえっと"
+                        class="h-16 md:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+                </a>
+            </h1>
+
+            <!-- PC Navigation -->
+            <nav class="hidden h-full lg:flex items-center gap-10">
+                <ul class="flex items-center gap-8 font-medium">
+                    <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
+                    <li><a href="#service" class="hover:text-primary transition-colors">Service</a></li>
+                    <li><a href="#recommend" class="hover:text-primary transition-colors">Recommend</a></li>
+                    <li><a href="#price" class="hover:text-primary transition-colors">Menu</a></li>
+                    <li><a href="#gallery" class="hover:text-primary transition-colors">Gallery</a></li>
+                    <li><a href="#access" class="hover:text-primary transition-colors">Access</a></li>
+                </ul>
+                <div class="flex items-center gap-3">
+                    <!-- Instagram Button -->
+                    <a href="jump01.html" target="_blank"
+                        class="flex items-center justify-center w-10 h-10 rounded-full text-white transition-all transform hover:scale-110"
+                        style="background: linear-gradient(135deg, #f09433, #dc2743, #bc1888); box-shadow: 0 0 12px rgba(188,24,136,0.5), 0 0 24px rgba(240,148,51,0.3);"
+                        onmouseover="this.style.boxShadow='0 0 20px rgba(188,24,136,0.8), 0 0 40px rgba(240,148,51,0.5)'"
+                        onmouseout="this.style.boxShadow='0 0 12px rgba(188,24,136,0.5), 0 0 24px rgba(240,148,51,0.3)'"
+                        aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <!-- Phone / Reserve Button -->
+                    <a href="tel:050-5795-3567"
+                        class="bg-primary text-white px-7 py-3 rounded-full font-bold transition-all transform hover:-translate-y-0.5 hover:bg-accent text-sm"
+                        style="box-shadow: 0 0 14px rgba(255,142,179,0.6), 0 0 28px rgba(255,77,141,0.3);"
+                        onmouseover="this.style.boxShadow='0 0 22px rgba(255,142,179,0.9), 0 0 44px rgba(255,77,141,0.6)'"
+                        onmouseout="this.style.boxShadow='0 0 14px rgba(255,142,179,0.6), 0 0 28px rgba(255,77,141,0.3)'">
+                        予約電話
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Hamburger Button (SP) -->
+            <button class="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5 z-[60]"
+                id="menu-toggle" aria-label="メニューを開く">
+                <span class="w-7 h-0.5 bg-gray-800 transition-all origin-center"></span>
+                <span class="w-7 h-0.5 bg-gray-800 transition-all origin-center"></span>
+                <span class="w-7 h-0.5 bg-gray-800 transition-all origin-center"></span>
+            </button>
+        </div>
+    </header>
+
+
+
+    <main class="pt-24">
+        <!-- FV Section -->
+        <section id="fv"
+            class="relative w-full h-auto lg:h-[calc(100dvh-6rem)] lg:min-h-[600px] flex flex-col overflow-hidden bg-pink-50">
+            <div class="swiper fv-swiper relative lg:absolute inset-0 w-full h-[50dvh] min-h-[350px] lg:h-full z-0">
+                <div class="swiper-wrapper h-full">
+                    <div class="swiper-slide h-full">
+                        <picture class="w-full h-full">
+                            <source srcset="img/fv1.png" media="(max-width: 768px)">
+                            <img src="img/fv1.png" alt="First View 01" class="w-full h-full object-cover">
+                        </picture>
+                    </div>
+                    <div class="swiper-slide h-full">
+                        <picture class="w-full h-full">
+                            <source srcset="img/fv2.png" media="(max-width: 768px)">
+                            <img src="img/fv2.png" alt="First View 02" class="w-full h-full object-cover">
+                        </picture>
+                    </div>
+                    <div class="swiper-slide h-full">
+                        <picture class="w-full h-full">
+                            <source srcset="img/fv3.png" media="(max-width: 768px)">
+                            <img src="img/fv3.png" alt="First View 03" class="w-full h-full object-cover">
+                        </picture>
+                    </div>
+                </div>
+                <!-- Overlay to ensure text readability -->
+                <div class="absolute inset-0 bg-black/40 md:bg-black/30 z-10 pointer-events-none"></div>
+            </div>
+
+            <!-- Super Design Text Overlay -->
+            <div
+                class="relative z-20 container mx-auto px-0 md:px-12 flex justify-start items-center h-auto lg:h-full pointer-events-none">
+                <div
+                    class="p-6 md:p-8 text-left transform transition-all duration-700 hover:translate-x-2 pointer-events-auto max-w-2xl w-full flex flex-col items-start bg-[#1d0e14]/90 backdrop-blur-md rounded-t-[2rem] -mt-6 lg:-mt-0 lg:bg-transparent lg:backdrop-blur-none lg:rounded-none">
+
+                    <div class="mb-5 space-y-3 pl-2 animate-fade-up" style="animation-delay: 0.1s;">
+                        <p
+                            class="text-lg md:text-2xl font-bold text-white tracking-widest drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+                            歌とメイドで</p>
+                        <h2
+                            class="text-2xl md:text-4xl font-black text-white tracking-[0.15em] drop-shadow-[0_4px_6px_rgba(0,0,0,0.8)]">
+                            日常を忘れる癒しのカフェ</h2>
+                    </div>
+
+                    <div class="my-6 relative w-full flex flex-col items-start gap-2.5 pl-2 animate-fade-up"
+                        style="animation-delay: 0.3s;">
+                        <!-- Elegant Subtitle -->
+                        <div class="flex items-center gap-3 select-none">
+                            <span
+                                class="h-[1.5px] w-8 bg-gradient-to-r from-transparent to-[#ff8eb3] opacity-80"></span>
+                            <span
+                                class="text-sm md:text-base lg:text-lg font-black tracking-[0.3em] uppercase text-[#ffb3c6] drop-shadow-[0_0_8px_rgba(255,142,179,0.8)] font-sans">
+                                Cafe & Bar
+                            </span>
+                            <span
+                                class="h-[1.5px] w-8 bg-gradient-to-l from-transparent to-[#ff8eb3] opacity-80"></span>
+                        </div>
+                        <!-- Main Title -->
+                        <h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-transparent tracking-wider py-1 font-['Noto_Serif_JP'] animate-neon-pulse"
+                            style="-webkit-text-stroke: 1.5px #ffffff; text-shadow: 0 0 8px #ff8eb3, 0 0 20px #ff4d8d, 0 0 40px #ff4d8d;">
+                            あるえっと
+                        </h1>
+                    </div>
+
+                    <!-- SVG Defs for Heart Clip Path -->
+                    <svg class="absolute w-0 h-0" aria-hidden="true" focusable="false">
+                        <defs>
+                            <clipPath id="heart-clip" clipPathUnits="objectBoundingBox">
+                                <path
+                                    d="M0.5,0.89 L0.44,0.83 C0.22,0.64 0.08,0.51 0.08,0.35 C0.08,0.23 0.18,0.12 0.31,0.12 C0.38,0.12 0.45,0.15 0.5,0.21 C0.55,0.15 0.61,0.12 0.69,0.12 C0.82,0.12 0.92,0.23 0.92,0.35 C0.92,0.51 0.78,0.64 0.56,0.83 L0.5,0.89 Z" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+
+                    <div
+                        class="mt-6 flex flex-row flex-wrap md:flex-nowrap gap-4 w-full pl-2 justify-center lg:justify-start items-center">
+                        <!-- Heart 1 -->
+                        <div class="animate-heart-float-1">
+                            <div
+                                class="relative w-[180px] h-[160px] md:w-[220px] md:h-[200px] flex items-center justify-center group select-none transition-transform duration-300 hover:scale-105">
+                                <!-- Heart Glassmorphic Background -->
+                                <div class="absolute inset-0 bg-black/40 backdrop-blur-sm"
+                                    style="clip-path: url(#heart-clip);"></div>
+                                <!-- Heart Glowing Border SVG -->
+                                <svg class="absolute inset-0 w-full h-full text-transparent fill-none stroke-[#ff8eb3] stroke-[0.5px] filter drop-shadow-[0_0_8px_rgba(255,142,179,0.7)] group-hover:stroke-pink-300 group-hover:drop-shadow-[0_0_12px_rgba(255,142,179,0.9)]"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                <span
+                                    class="relative z-10 text-white text-xs md:text-sm font-bold tracking-widest drop-shadow-md text-center px-4 mt-[-6px] pointer-events-none leading-tight">
+                                    カラオケ1500円<br>歌い放題
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Heart 2 -->
+                        <div class="animate-heart-float-2">
+                            <div
+                                class="relative w-[180px] h-[160px] md:w-[220px] md:h-[200px] flex items-center justify-center group select-none transition-transform duration-300 hover:scale-105">
+                                <!-- Heart Glassmorphic Background -->
+                                <div class="absolute inset-0 bg-black/40 backdrop-blur-sm"
+                                    style="clip-path: url(#heart-clip);"></div>
+                                <!-- Heart Glowing Border SVG -->
+                                <svg class="absolute inset-0 w-full h-full text-transparent fill-none stroke-[#ff4d8d] stroke-[0.5px] filter drop-shadow-[0_0_8px_rgba(255,77,141,0.7)] group-hover:stroke-pink-300 group-hover:drop-shadow-[0_0_12px_rgba(255,77,141,0.9)]"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                <span
+                                    class="relative z-10 text-white text-xs md:text-sm font-bold tracking-widest drop-shadow-md text-center px-4 mt-[-6px] pointer-events-none leading-normal">
+                                    コンカフェ60分<br>2500円〜<br><span
+                                        class="text-[10px] md:text-xs font-medium text-pink-200">（女性）</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Heart 3 -->
+                        <div class="animate-heart-float-3">
+                            <div
+                                class="relative w-[180px] h-[160px] md:w-[220px] md:h-[200px] flex items-center justify-center group select-none transition-transform duration-300 hover:scale-105">
+                                <!-- Heart Glassmorphic Background -->
+                                <div class="absolute inset-0 bg-black/40 backdrop-blur-sm"
+                                    style="clip-path: url(#heart-clip);"></div>
+                                <!-- Heart Glowing Border SVG -->
+                                <svg class="absolute inset-0 w-full h-full text-transparent fill-none stroke-[#ffffff] stroke-[0.5px] filter drop-shadow-[0_0_8px_rgba(255,255,255,0.7)] group-hover:stroke-pink-300 group-hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.9)]"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                                </svg>
+                                <span
+                                    class="relative z-10 text-white text-xs md:text-sm font-bold tracking-widest drop-shadow-md text-center px-4 mt-[-6px] pointer-events-none leading-tight">
+                                    駅北口から<br>徒歩5分
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section (Top) -->
+        <section class="section-container bg-white/45 backdrop-blur-sm">
+            <div class="container mx-auto px-4 max-w-5xl">
+                <div class="flex flex-col md:flex-row gap-6 items-center justify-center">
+                    <a href="jump01.html" target="_blank"
+                        class="w-full md:w-[320px] flex items-center justify-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] text-white px-10 py-5 rounded-xl font-bold transition-all transform hover:-translate-y-1"
+                        style="box-shadow: 0 0 18px rgba(240,148,51,0.5), 0 0 35px rgba(188,24,136,0.3); transition: box-shadow 0.3s, transform 0.3s;"
+                        onmouseover="this.style.boxShadow='0 0 28px rgba(240,148,51,0.8), 0 0 55px rgba(188,24,136,0.5)'"
+                        onmouseout="this.style.boxShadow='0 0 18px rgba(240,148,51,0.5), 0 0 35px rgba(188,24,136,0.3)'">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="w-6 h-6">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        Instagram
+                    </a>
+                    <a href="tel:050-5795-3567"
+                        class="w-full md:w-[320px] flex items-center justify-center gap-3 bg-primary text-white px-10 py-5 rounded-xl font-bold transition-all transform hover:-translate-y-1"
+                        style="box-shadow: 0 0 18px rgba(255,142,179,0.6), 0 0 35px rgba(255,77,141,0.3); transition: box-shadow 0.3s, transform 0.3s;"
+                        onmouseover="this.style.boxShadow='0 0 28px rgba(255,142,179,0.9), 0 0 55px rgba(255,77,141,0.6)'"
+                        onmouseout="this.style.boxShadow='0 0 18px rgba(255,142,179,0.6), 0 0 35px rgba(255,77,141,0.3)'">
+                        <span class="text-2xl">📞</span>
+                        電話でお問い合わせ
+                    </a>
+                    <a href="jump02.html" target="_blank"
+                        class="w-full md:w-[320px] flex items-center justify-center gap-3 bg-black text-white px-10 py-5 rounded-xl font-bold transition-all transform hover:-translate-y-1 shadow-[0_4px_15px_rgba(0,0,0,0.2)] hover:shadow-[0_0_20px_#000]">
+                        <span class="text-xl">𝕏</span>
+                        公式X (Twitter)
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                            class="ml-1">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Greeting Section (Before About) -->
+        <section id="greeting" class="section-container fade-in relative"
+            style="background-image: url('img/2.jpg'); background-attachment: fixed; background-size: cover; background-position: center;">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-pink-50/85 backdrop-blur-[2px]"></div>
+
+            <div class="relative z-10 container mx-auto px-4 max-w-4xl text-center">
+                <h2 class="text-2xl md:text-3xl font-bold text-primary mb-8 leading-relaxed drop-shadow-sm">
+                    日常の疲れを癒やし<br>楽しみたい方へ
+                </h2>
+                <div
+                    class="relative inline-block text-left text-gray-800 font-bold text-base md:text-lg space-y-4 mb-8 border border-primary/30 bg-white/70 backdrop-blur-md p-8 md:p-10 rounded-3xl shadow-xl transform transition-transform hover:scale-105 duration-300">
+                    <!-- Floating doll2 Mascot -->
+                    <div class="absolute hidden sm:block -left-32 md:-left-48 top-1/2 -translate-y-1/2 w-36 md:w-56 z-20 pointer-events-none animate-doll-float"
+                        style="animation-delay: -3s;">
+                        <img src="img/doll2.png" alt="Mascot Doll 2" class="w-full h-auto">
+                    </div>
+                    <p class="flex items-center gap-3"><span class="text-accent text-xl">✨</span>お昼にリーズナブルに歌いたい方</p>
+                    <p class="flex items-center gap-3"><span class="text-accent text-xl">✨</span>お仕事帰りに楽しく飲みたい方</p>
+                    <p class="flex items-center gap-3"><span class="text-accent text-xl">✨</span>明るい女の子と会話を楽しみたい方</p>
+                    <p class="flex items-center gap-3"><span class="text-accent text-xl">✨</span>初めてコンカフェに行ってみたい方</p>
+                </div>
+                <p class="text-xl md:text-2xl font-bold text-gray-800 leading-relaxed mt-4 drop-shadow-md">
+                    当店で、あなただけの<br class="md:hidden">特等席を見つけてみませんか。
+                </p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-container fade-in relative">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-white/85 backdrop-blur-[2px]"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text">About</h2>
+                <span class="section-title-sub">お屋敷について</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-7xl relative z-10">
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-24">
+                    <div class="w-full md:w-[60%] order-2 md:order-1">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-8 leading-relaxed text-primary">
+                            小田急相模原の<br>昼カラオケと夜カフェ</h3>
+                        <div class="space-y-6 text-gray-700 leading-loose">
+                            <p>小田急相模原駅北口から徒歩5分の場所に位置する当店は、お昼の13時から17時まではカラオケのお店として、18時以降は明るく可愛い女の子たちがお給仕するメイドコンカフェとして営業しております。
+                            </p>
+                            <p>一つの店舗で二つの異なる楽しみ方をご提供し、地域の皆様や初めてご来店される方にも気軽にお立ち寄りいただける場所を目指しております。</p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[40%] order-1 md:order-2">
+                        <div class="relative group">
+                            <!-- Background Decoration -->
+                            <div
+                                class="absolute -inset-4 bg-primary/10 rounded-[2rem] transform -rotate-3 transition-transform group-hover:rotate-0 duration-500">
+                            </div>
+                            <!-- Image Wrapper -->
+                            <div class="relative overflow-hidden rounded-[2rem] shadow-2xl border-4 border-white">
+                                <img src="img/A.jpg" alt="あるえっとの内装"
+                                    class="w-full aspect-[4/5] object-cover object-top transform transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                            <!-- Accent Decor -->
+                            <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-accent/20 rounded-full blur-2xl"></div>
+                            <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary/20 rounded-full blur-3xl"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section-container fade-in relative"
+            style="background-image: url('img/service bg.jpg'); background-attachment: fixed; background-size: cover; background-position: center;">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 backdrop-blur-[2px]" style="background-color: #fdf2f86e;"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text">Service</h2>
+                <span class="section-title-sub">サービス内容</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-7xl space-y-24 md:space-y-40 relative z-10">
+                <!-- Point 1 (Originally Point 2) -->
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-24">
+                    <div class="w-full md:w-[55%]">
+                        <div class="relative inline-block mb-4">
+                            <!-- Floating doll1 Mascot above Point 01 (Centering wrapper + animation wrapper) -->
+                            <div class="absolute bottom-full left-1/2 -translate-x-1/2 w-20 md:w-28 z-20 pointer-events-none"
+                                style="margin-bottom: -4px;">
+                                <div class="animate-doll-float" style="animation-delay: -1.5s;">
+                                    <img src="img/doll1.png" alt="Mascot Doll 1" class="w-full h-auto">
+                                </div>
+                            </div>
+                            <div class="px-4 py-1 bg-primary text-white text-sm font-bold uppercase tracking-widest">
+                                Point 01</div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 text-primary">ピンクを基調とした<br
+                                class="md:hidden">お洒落な店内空間</h3>
+                        <p class="text-gray-700 leading-loose">
+                            店内はピンクを基調とした落ち着いたおしゃれな空間となっており、日常を忘れてゆったりとお過ごしいただけるあなただけの「特等席」をご用意しております。<br>
+                            夜の部では豊富なドリンクメニューをご提供し、フードの持ち込みも可能となっております。
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[45%] flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <!-- Geometric Accent -->
+                            <div
+                                class="absolute -top-4 -left-4 w-full h-full border-2 border-primary rounded-2xl z-0 shadow-[0_0_20px_#ff8eb3] opacity-40">
+                            </div>
+                            <!-- Image Wrapper -->
+                            <div class="relative z-10 overflow-hidden rounded-2xl shadow-2xl border-4 border-white">
+                                <img src="img/img06.jpg" alt="お洒落な店内"
+                                    class="w-full aspect-[3/4] object-cover hover:scale-110 transition-transform duration-700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 2 (Originally Point 1) -->
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12 lg:gap-24">
+                    <div class="w-full md:w-[55%]">
+                        <div class="relative inline-block mb-4">
+                            <!-- Floating doll2 Mascot above Point 02 (Centering wrapper + animation wrapper) -->
+                            <div class="absolute bottom-full left-1/2 -translate-x-1/2 w-20 md:w-28 z-20 pointer-events-none"
+                                style="margin-bottom: -4px;">
+                                <div class="animate-doll-float" style="animation-delay: -2s;">
+                                    <img src="img/doll2.png" alt="Mascot Doll 2" class="w-full h-auto">
+                                </div>
+                            </div>
+                            <div class="px-4 py-1 bg-primary text-white text-sm font-bold uppercase tracking-widest">
+                                Point 02</div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 text-primary">カラオケ<br>１３時からは<br
+                                class="md:hidden">昼カラオケで歌い放題
+                        </h3>
+                        <div class="space-y-6">
+                            <p class="text-gray-700 leading-loose">
+                                13時から17時までは、1,500円でカラオケがフリーで歌い放題となる昼カラオケとして営業しております。<br>
+                                ワンドリンクとお菓子がセットになっており、アルコールやソフトドリンクを片手に、ご友人同士やお一人様でもゆったりとした時間をお楽しみいただけます。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[45%] flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <!-- Geometric Accent -->
+                            <div
+                                class="absolute -top-4 -right-4 w-full h-full border-2 border-primary rounded-2xl z-0 shadow-[0_0_20px_#ff8eb3] opacity-40">
+                            </div>
+                            <!-- Image Wrapper (Vertical - C.png) -->
+                            <div class="relative z-10 overflow-hidden rounded-2xl shadow-2xl border-4 border-white">
+                                <img src="img/point2.jpg" alt="昼カラオケ"
+                                    class="w-full aspect-[3/4] object-cover hover:scale-110 transition-transform duration-700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-24">
+                    <div class="w-full md:w-[55%]">
+                        <div class="relative inline-block mb-4">
+                            <!-- Floating doll1 Mascot above Point 03 (Centering wrapper + animation wrapper) -->
+                            <div class="absolute bottom-full left-1/2 -translate-x-1/2 w-20 md:w-28 z-20 pointer-events-none"
+                                style="margin-bottom: -4px;">
+                                <div class="animate-doll-float" style="animation-delay: -0.5s;">
+                                    <img src="img/doll1.png" alt="Mascot Doll 1" class="w-full h-auto">
+                                </div>
+                            </div>
+                            <div class="px-4 py-1 bg-primary text-white text-sm font-bold uppercase tracking-widest">
+                                Point 03</div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 text-primary">コンカフェ<br>１８時からは癒しの<br
+                                class="md:hidden">メイドコンカフェ
+                        </h3>
+                        <p class="text-gray-700 leading-loose">
+                            18時からのコンカフェ営業では、明るくて話しやすいメイドたちがご主人様やお嬢様をお迎えし、楽しい時間を演出します。<br>
+                            お仕事帰りやご友人との飲み会など、様々なシーンで気軽にお話しできる空間として、初めての方も安心してご利用いただけます。
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[45%] flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <!-- Geometric Accent -->
+                            <div
+                                class="absolute -top-4 -left-4 w-full h-full border-2 border-primary rounded-2xl z-0 shadow-[0_0_20px_#ff8eb3] opacity-40">
+                            </div>
+                            <!-- Image Wrapper (Vertical Full Body - D.jpeg) -->
+                            <div class="relative z-10 overflow-hidden rounded-2xl shadow-2xl border-4 border-white">
+                                <img src="img/mai.jpg" alt="コンカフェ空間"
+                                    class="w-full aspect-[3/4] object-cover hover:scale-110 transition-transform duration-700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section (Middle) -->
+        <section class="section-container bg-white/45 backdrop-blur-sm">
+            <div class="container mx-auto px-4 max-w-5xl">
+                <div class="flex flex-col md:flex-row gap-6 items-center justify-center">
+                    <a href="jump01.html" target="_blank"
+                        class="w-full md:w-[320px] flex items-center justify-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] text-white px-10 py-5 rounded-xl font-bold transition-all transform hover:-translate-y-1"
+                        style="box-shadow: 0 0 18px rgba(240,148,51,0.5), 0 0 35px rgba(188,24,136,0.3); transition: box-shadow 0.3s, transform 0.3s;"
+                        onmouseover="this.style.boxShadow='0 0 28px rgba(240,148,51,0.8), 0 0 55px rgba(188,24,136,0.5)'"
+                        onmouseout="this.style.boxShadow='0 0 18px rgba(240,148,51,0.5), 0 0 35px rgba(188,24,136,0.3)'">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="w-6 h-6">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        Instagram
+                    </a>
+                    <a href="tel:050-5795-3567"
+                        class="w-full md:w-[320px] flex items-center justify-center gap-3 bg-primary text-white px-10 py-5 rounded-xl font-bold transition-all transform hover:-translate-y-1"
+                        style="box-shadow: 0 0 18px rgba(255,142,179,0.6), 0 0 35px rgba(255,77,141,0.3); transition: box-shadow 0.3s, transform 0.3s;"
+                        onmouseover="this.style.boxShadow='0 0 28px rgba(255,142,179,0.9), 0 0 55px rgba(255,77,141,0.6)'"
+                        onmouseout="this.style.boxShadow='0 0 18px rgba(255,142,179,0.6), 0 0 35px rgba(255,77,141,0.3)'">
+                        <span class="text-2xl">📞</span>
+                        電話でお問い合わせ
+                    </a>
+                    <a href="jump03.html" target="_blank"
+                        class="w-full md:w-[320px] flex items-center justify-center gap-3 bg-[#06C755] text-white px-10 py-5 rounded-xl font-bold transition-all transform hover:-translate-y-1 shadow-[0_4px_15px_rgba(6,199,85,0.2)] hover:shadow-[0_0_20px_#06C755]">
+                        <span class="text-2xl">💬</span>
+                        LINEで予約・相談
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommend Section -->
+        <section id="recommend"
+            class="relative overflow-hidden section-container min-h-[600px] flex items-center fade-in">
+            <div class="absolute inset-0 z-0">
+                <div class="w-full h-full bg-fixed bg-cover bg-center" style="background-image: url('img/img03.jpg');">
+                </div>
+                <div class="absolute inset-0 bg-black/40"></div>
+            </div>
+
+            <div class="container mx-auto px-4 z-10 relative">
+                <div class="section-title-wrap mb-12 md:mb-16">
+                    <h2 class="section-title-text !text-white">Recommend</h2>
+                    <span class="section-title-sub !text-white opacity-70">おすすめ</span>
+                </div>
+
+                <div
+                    class="relative max-w-6xl mx-auto bg-white/95 backdrop-blur-md p-8 md:p-16 flex flex-col md:flex-row gap-12 items-center">
+                    <!-- Floating doll1 Mascot -->
+                    <div
+                        class="absolute -top-24 -left-16 md:-top-40 md:-left-28 w-44 md:w-64 z-20 pointer-events-none animate-doll-float">
+                        <img src="img/doll1.png" alt="Mascot Doll 1" class="w-full h-auto">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <div class="relative group mx-auto max-w-md">
+                            <!-- Polaroid Background -->
+                            <div
+                                class="absolute inset-0 bg-white shadow-xl transform group-hover:rotate-3 transition-transform duration-500">
+                            </div>
+                            <!-- Image -->
+                            <div
+                                class="relative p-3 bg-white shadow-2xl transform transition-transform group-hover:-rotate-3 duration-500">
+                                <img src="img/1mg.jpg" alt="おすすめメニュー"
+                                    class="w-full aspect-square object-cover object-top">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 bg-white/90 p-8 rounded-2xl">
+                        <h3 class="text-3xl font-bold mb-4 text-primary">昼と夜で異なる<br>二つのメニュー</h3>
+                        <p class="text-lg mb-8 font-medium text-gray-800">当店では、時間帯に合わせて最適な料金システムとメニューをご用意しております。</p>
+                        <div class="space-y-6 text-gray-700 leading-relaxed font-medium">
+                            <p>昼の部はワンドリンク付きの歌い放題、<br>夜の部は飲み放題制となります。</p>
+                            <p>お客様のスタイルに合わせて<br>お好きな時間帯をお選びください。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu / Price Section -->
+        <section id="price" class="section-container fade-in relative">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-pink-50/85 backdrop-blur-[2px]"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text">Menu</h2>
+                <span class="section-title-sub">メニューリスト</span>
+                <p class="text-xs md:text-sm text-gray-500 mt-4 font-medium">※メニュー内容は予告なく変更する場合がございますご了承ください</p>
+            </div>
+
+            <div class="container mx-auto px-4 max-w-7xl relative z-10">
+                <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-24">
+                    <div class="w-full md:w-[40%]">
+                        <div class="relative group pb-12">
+                            <!-- Standard Decoration Overlay -->
+                            <div
+                                class="absolute -inset-2 bg-primary/10 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+                            <!-- Standard Simplified within Rectangle (B1, B3 Only) -->
+                            <div
+                                class="relative rounded-2xl overflow-hidden border-4 border-white shadow-2xl bg-pink-50 flex flex-col">
+                                <!-- Top: B1 -->
+                                <div class="w-full overflow-hidden">
+                                    <img src="img/img09.png" alt="プランイメージ1"
+                                        class="w-full aspect-[4/3] object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                                <!-- Bottom: B3 Full width -->
+                                <div class="w-full overflow-hidden p-1 bg-white">
+                                    <img src="img/A.png" alt="プランイメージ3"
+                                        class="w-full h-auto object-cover hover:scale-105 transition-transform duration-500">
+                                </div>
+                            </div>
+                            <!-- Accent Decor -->
+                            <div class="absolute -bottom-2 -right-4 w-16 h-16 bg-primary/20 rounded-full blur-2xl">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[60%] text-center">
+                        <div class="space-y-8 text-left">
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg border-l-4 border-primary pl-3 mb-6">昼カラオケメニュー（１３時〜１７時）
+                                </h4>
+                                <div class="bg-pink-50 p-4 rounded-xl mb-4">
+                                    <p class="font-bold text-primary mb-2">■料金システム</p>
+                                    <p class="font-bold text-lg">1,500円</p>
+                                    <p class="text-sm text-gray-600">（カラオケ歌い放題・ワンドリンク・お菓子付き）</p>
+                                </div>
+                                <div class="mb-4">
+                                    <p class="font-bold text-primary mb-2">■ソフトドリンク</p>
+                                    <p class="text-sm text-gray-700 leading-relaxed">ホットコーヒー / 紅茶 / アイスコーヒー / アイスティー /
+                                        アイスウーロン茶 / アイス緑茶 / コーラ</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-primary mb-2">■アルコール</p>
+                                    <p class="text-sm text-gray-700 leading-relaxed">生ビール / レモンサワー / 角ハイボール / ウーロンハイ /
+                                        緑茶ハイ / 焼酎（芋・米・麦） / 梅酒</p>
+                                </div>
+                            </div>
+
+                            <hr class="my-8 border-primary/20">
+
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg border-l-4 border-primary pl-3 mb-6">コンカフェメニュー（１８時以降）</h4>
+                                <div class="bg-pink-50 p-4 rounded-xl mb-4">
+                                    <p class="font-bold text-primary mb-2">■料金システム（60分飲み放題・自動延長制）</p>
+                                    <p class="font-bold text-lg">男性 3,000円 / 女性 2,500円</p>
+                                </div>
+                                <div class="mb-4">
+                                    <p class="font-bold text-primary mb-2">■ドリンク</p>
+                                    <p class="text-sm text-gray-700 leading-relaxed">アルコール系：生ビール（プラス200円） / ハイボール /
+                                        各種サワー・カクテル<br>
+                                        ノンアルコール系：ウーロン茶 / 緑茶 / ジャスミン茶 / コーラ / ジンジャーエール</p>
+                                </div>
+                                <div class="mb-4">
+                                    <p class="font-bold text-primary mb-2">■フード（ALL 600円〜 / 持ち込みOK）</p>
+                                    <p class="text-sm text-gray-700 leading-relaxed">枝豆 / ポテトフライ / たこわさ / ミックスナッツ / かきぴー
+                                        / チーズ / お菓子・チョコレート盛り合わせ</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-primary mb-2">■オプション</p>
+                                    <p class="text-sm text-gray-700 leading-relaxed">キャストドリンク：1,000円 / チェキ：1,000円</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="mt-12 bg-pink-50 p-6 md:p-8 rounded-2xl shadow-sm border border-primary/10 text-left">
+                            <h4 class="font-bold text-lg text-primary mb-4 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                                </svg>
+                                【システムと注意事項】
+                            </h4>
+                            <p class="text-gray-700 text-sm mb-4">ご利用システムと注意事項について</p>
+                            <ul class="text-gray-600 text-sm space-y-2 list-disc list-inside">
+                                <li>夜の営業はお会計がテーブル会計となります。</li>
+                                <li>当店は風俗営業法に基づき、18歳未満の方のご入店をお断りしております。</li>
+                                <li>迷惑行為、暴力行為、泥酔の方のご入店もお断りしております。</li>
+                                <li>気になることやご要望がございましたら、お気軽にスタッフまでお声がけください。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-container fade-in relative">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-white/60 backdrop-blur-[1px]"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text">Gallery</h2>
+                <span class="section-title-sub">フォトギャラリー</span>
+            </div>
+
+            <div class="container mx-auto px-4 max-w-[1516px] overflow-hidden relative z-10">
+                <div class="gallery-marquee-container py-10">
+                    <div class="marquee-track flex gap-5">
+                        <!-- Original Set (Gallery 1-10, removing 2, 3, 6, 11) -->
+
+                        <div class="gallery-item flex-none" data-index="1">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/1.webp" alt="Gallery 01"
+                                    class="w-full aspect-[4/5] object-cover object-top transform transition-transform duration-500 group-hover:scale-110">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="2">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/1mg.jpg" alt="Gallery 02"
+                                    class="w-full aspect-[4/5] object-cover object-top transform transition-transform duration-500 group-hover:scale-110">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="3">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/img03.jpg" alt="Gallery 03"
+                                    class="w-full aspect-[4/5] object-cover object-top transform scale-125 transition-transform duration-500 group-hover:scale-140">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="4">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/img05.jpg" alt="Gallery 04"
+                                    class="w-full aspect-[4/5] object-cover object-top transform scale-125 transition-transform duration-500 group-hover:scale-140">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="5">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/img06.jpg" alt="Gallery 05"
+                                    class="w-full aspect-[4/5] object-cover object-top transform scale-125 transition-transform duration-500 group-hover:scale-140">
+                            </div>
+                        </div>
+
+                        <!-- Duplicated Set for Seamless Loop -->
+
+                        <div class="gallery-item flex-none" data-index="1">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/1.webp" alt="Gallery 01"
+                                    class="w-full aspect-[4/5] object-cover object-top transform transition-transform duration-500 group-hover:scale-110">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="2">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/1mg.jpg" alt="Gallery 02"
+                                    class="w-full aspect-[4/5] object-cover object-top transform transition-transform duration-500 group-hover:scale-110">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="3">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/img03.jpg" alt="Gallery 03"
+                                    class="w-full aspect-[4/5] object-cover object-top transform scale-125 transition-transform duration-500 group-hover:scale-140">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="4">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/img05.jpg" alt="Gallery 04"
+                                    class="w-full aspect-[4/5] object-cover object-top transform scale-125 transition-transform duration-500 group-hover:scale-140">
+                            </div>
+                        </div>
+                        <div class="gallery-item flex-none" data-index="5">
+                            <div
+                                class="cursor-pointer block relative overflow-hidden rounded-xl border-2 border-primary/50 shadow-[0_0_15px_rgba(255,142,179,0.3)] hover:shadow-[0_0_25px_rgba(255,142,179,0.6)] transition-all duration-300 group">
+                                <img src="img/img06.jpg" alt="Gallery 05"
+                                    class="w-full aspect-[4/5] object-cover object-top transform scale-125 transition-transform duration-500 group-hover:scale-140">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="hidden section-container fade-in relative">
+            <!-- Semi-transparent overlay to ensure text readability (dark theme) -->
+            <div class="absolute inset-0 bg-[#1e0611]/85 backdrop-blur-[3px]"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text !text-white"
+                    style="border-color: rgba(255,142,179,0.8); text-shadow: 0 0 12px rgba(255,142,179,0.9), 0 0 30px rgba(255,142,179,0.5);">
+                    Voice</h2>
+                <span class="section-title-sub !text-pink-300">お客様の声</span>
+            </div>
+
+            <div class="container mx-auto px-4 max-w-6xl relative z-10">
+                <div class="swiper voice-swiper py-10">
+                    <div class="swiper-wrapper">
+                        <!-- Voice Card 1 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white p-8 md:p-10 shadow-sm border border-gray-100 flex flex-col h-full rounded-2xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div
+                                        class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary text-2xl font-bold">
+                                        か</div>
+                                    <div>
+                                        <p class="font-bold">か様</p>
+                                        <div class="flex text-yellow-400">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 leading-relaxed italic">
+                                    ダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミー！
+                                    ダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミー！
+
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Voice Card 2 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white p-8 md:p-10 shadow-sm border border-gray-100 flex flex-col h-full rounded-2xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div
+                                        class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary text-2xl font-bold">
+                                        B</div>
+                                    <div>
+                                        <p class="font-bold">B様</p>
+                                        <div class="flex text-yellow-400">★★★★★</div>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 leading-relaxed italic">
+                                    ダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミー！
+                                    ダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミー！
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Voice Card 3 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white p-8 md:p-10 shadow-sm border border-gray-100 flex flex-col h-full rounded-2xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div
+                                        class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center text-primary text-2xl font-bold">
+                                        S</div>
+                                    <div>
+                                        <p class="font-bold">S様</p>
+                                        <div class="flex text-yellow-400">★★★★☆</div>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 leading-relaxed italic">
+                                    ダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミー！
+                                    ダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミーダミー！
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination !-bottom-2"></div>
+                </div>
+
+                <div class="mt-8 flex justify-center">
+                    <a href="jump04.html" target="_blank" rel="noopener noreferrer"
+                        class="mt-4 flex items-center gap-2 px-10 py-4 bg-white border-2 border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-all font-bold shadow-sm hover:shadow-md transform hover:-translate-y-1">
+                        もっと見る <span class="text-xl leading-none">›</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section-container fade-in relative">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-white/80 backdrop-blur-[2px]"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text">Message</h2>
+                <span class="section-title-sub">メッセージ</span>
+            </div>
+
+            <div class="container mx-auto px-4 max-w-5xl relative z-10">
+                <div
+                    class="relative bg-white/80 backdrop-blur-md rounded-[2rem] shadow-xl border border-white p-6 md:p-10 flex flex-col md:flex-row items-center gap-8 md:gap-12 group">
+                    <!-- Accent Decor -->
+                    <div class="absolute -top-6 -left-6 w-24 h-24 bg-primary/20 rounded-full blur-2xl z-0"></div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-accent/20 rounded-full blur-3xl z-0"></div>
+
+                    <div class="w-full md:w-[45%] relative z-10">
+                        <div
+                            class="relative overflow-hidden rounded-2xl shadow-lg border-4 border-white transform transition-transform duration-500 group-hover:scale-105 group-hover:-rotate-1">
+                            <img src="img/B.png" alt="メッセージ" class="w-full aspect-square object-cover object-top">
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-[55%] relative z-10 text-center md:text-left">
+                        <h3 class="text-2xl md:text-3xl font-bold text-primary mb-6 leading-relaxed">
+                            日常を忘れる<br>特別な時間をご提供
+                        </h3>
+                        <div class="text-left text-gray-700 leading-loose space-y-4 md:text-lg">
+                            <p>当店は、お客様にとって日常を忘れることができる特別な特等席でありたいと願っております。</p>
+                            <p>お昼は思い切り歌ってリフレッシュしていただき、夜は女の子たちとの会話で一日の疲れを癒やしてください。</p>
+                            <p>初めての方も大歓迎ですので、ぜひお気軽に足をお運びください。</p>
+                            <p class="font-bold mt-8 text-lg text-primary">スタッフ一同、心よりお待ちしております。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recruit Section -->
+        <section id="recruit" class="section-container fade-in relative"
+            style="background-image: url('img/rbg.jpg'); background-attachment: fixed; background-size: cover; background-position: center;">
+            <!-- Semi-transparent overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-pink-50/85 backdrop-blur-[2px]"></div>
+
+            <div class="section-title-wrap mb-10 md:mb-12 relative z-10">
+                <h2 class="section-title-text">Recruit</h2>
+                <span class="section-title-sub">求人情報</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-4xl relative z-10">
+                <div
+                    class="relative bg-white/90 backdrop-blur-sm p-8 md:p-12 rounded-3xl shadow-xl border border-primary/20 text-center">
+                    <!-- Floating doll2 Mascot -->
+                    <div class="absolute hidden sm:block -left-32 md:-left-48 top-1/2 -translate-y-1/2 w-36 md:w-56 z-20 pointer-events-none animate-doll-float"
+                        style="animation-delay: -3.5s;">
+                        <img src="img/doll2.png" alt="Mascot Doll 2" class="w-full h-auto">
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-primary mb-6">未経験大歓迎の<br class="md:hidden">メイドスタッフ募集
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed mb-8">
+                        Alouetteでは、一緒にお店を盛り上げてくれる女の子を大募集しています。<br>
+                        履歴書不要・手ぶらで面接可能です。
+                    </p>
+                    <div class="text-left bg-pink-50/80 p-6 rounded-2xl space-y-4 mb-8">
+                        <div class="flex flex-col md:flex-row gap-2 border-b border-gray-100 pb-4">
+                            <span class="font-bold text-primary shrink-0 md:w-32">給与・待遇：</span>
+                            <span class="text-gray-700">時給1,300円〜（各種バック20%〜）、日払いOK（上限あり）</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-2 border-b border-gray-100 pb-4">
+                            <span class="font-bold text-primary shrink-0 md:w-32">勤務スタイル：</span>
+                            <span class="text-gray-700">週1日〜OKの自由シフト制。終電上がり、遅出勤務も可能です。</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-2 border-b border-gray-100 pb-4">
+                            <span class="font-bold text-primary shrink-0 md:w-32">お仕事内容：</span>
+                            <span class="text-gray-700">お客様との会話、簡単なドリンク作り、笑顔でのおもてなし。</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-2 border-b border-gray-100 pb-4">
+                            <span class="font-bold text-primary shrink-0 md:w-32">応募資格：</span>
+                            <span
+                                class="text-gray-700">18歳以上（高校生不可）。<br>未経験、学生、Wワーク、フリーター大歓迎。<br>お酒が飲めなくてもOKです。<br>お友達同士でのご応募もお待ちしております。</span>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-2">
+                            <span class="font-bold text-primary shrink-0 md:w-32">応募方法：</span>
+                            <span class="text-gray-700">お電話（受付13:00〜23:00：<a href="tel:050-5795-3567"
+                                    class="text-blue-600 hover:underline">050-5795-3567</a>）、またはInstagram（24時間受付）にて簡単応募が可能です。</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center">
+                        <a href="jump01.html" target="_blank"
+                            class="flex items-center justify-center gap-3 bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] text-white px-10 py-4 rounded-xl font-bold transition-all transform hover:-translate-y-1 w-full md:w-auto shadow-md">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            Instagramから応募する
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access / Contact Section -->
+        <section id="access" class="section-container fade-in">
+            <div class="section-title-wrap mb-10 md:mb-12">
+                <h2 class="section-title-text">Access</h2>
+                <span class="section-title-sub">アクセス情報</span>
+            </div>
+
+            <div class="container mx-auto px-4 max-w-7xl">
+                <div class="flex flex-col lg:flex-row items-stretch gap-12 lg:gap-24">
+                    <div class="w-full lg:w-1/2 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-10 text-primary">店舗情報</h3>
+                            <dl class="space-y-3">
+                                <div
+                                    class="bg-gray-900 text-white p-5 rounded-lg flex flex-col md:flex-row md:items-center justify-between shadow-md">
+                                    <div class="text-xs font-bold tracking-widest text-primary mb-2 md:mb-0">【STORE
+                                        NAME】
+                                    </div>
+                                    <div class="text-base font-bold">あるえっと</div>
+                                </div>
+                                <div
+                                    class="bg-gray-900 text-white p-5 rounded-lg flex flex-col md:flex-row justify-between shadow-md">
+                                    <div
+                                        class="text-xs font-bold tracking-widest text-primary mb-2 md:mb-0 w-32 shrink-0">
+                                        【ADDRESS】</div>
+                                    <div class="text-sm md:text-right leading-relaxed text-gray-300">
+                                        〒252-0314<br>神奈川県相模原市南区<br class="md:hidden">南台４丁目１５−８</div>
+                                </div>
+                                <div class="flex flex-col md:flex-row gap-3">
+                                    <div class="bg-gray-900 text-white p-5 rounded-lg flex-1 shadow-md">
+                                        <div class="text-xs font-bold tracking-widest text-primary mb-2">【PHONE】</div>
+                                        <div class="text-lg font-bold"><a href="tel:050-5795-3567">050-5795-3567</a>
+                                        </div>
+                                    </div>
+                                    <div class="bg-gray-900 text-white p-5 rounded-lg flex-1 shadow-md">
+                                        <div class="text-xs font-bold tracking-widest text-primary mb-2">【INFO】</div>
+                                        <div class="text-xs text-gray-300">営業時間: カラオケ13:00-17:00 /
+                                            コンカフェ18:00-LAST<br>定休日: カラオケ(日曜) / コンカフェ(年中無休)
+                                        </div>
+                                    </div>
+                                </div>
+                            </dl>
+
+                        </div>
+
+                        <div class="mt-12 flex justify-center">
+                            <div class="flex flex-wrap gap-4 items-center justify-center">
+                                <!-- Website -->
+                                <a href="jump05.html" target="_blank"
+                                    class="flex items-center justify-center gap-2 px-6 py-3 border-2 border-[#009bde] text-[#009bde] rounded-full hover:bg-[#009bde] hover:text-white transition-all font-bold w-full md:w-auto text-sm shadow-sm hover:shadow-md">
+                                    <span class="text-lg">🌐</span> 公式ホームページ
+                                </a>
+                                <!-- Instagram -->
+                                <a href="jump01.html" target="_blank"
+                                    class="flex items-center justify-center gap-2 px-6 py-3 border-2 border-[#e1306c] text-[#e1306c] rounded-full hover:bg-[#e1306c] hover:text-white transition-all font-bold w-full md:w-auto text-sm shadow-sm hover:shadow-md">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="w-5 h-5">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                    </svg> Instagram
+                                </a>
+                                <!-- X (Twitter) -->
+                                <a href="jump02.html" target="_blank"
+                                    class="flex items-center justify-center gap-2 px-6 py-3 border-2 border-black text-black rounded-full hover:bg-black hover:text-white transition-all font-bold w-full md:w-auto text-sm shadow-sm hover:shadow-md">
+                                    <span class="text-lg">𝕏</span> 公式X (Twitter)
+                                </a>
+                                <!-- TikTok -->
+                                <a href="jump06.html" target="_blank"
+                                    class="flex items-center justify-center gap-2 px-6 py-3 border-2 border-[#010101] text-[#010101] rounded-full hover:bg-[#010101] hover:text-white transition-all font-bold w-full md:w-auto text-sm shadow-sm hover:shadow-md">
+                                    <span class="text-lg">🎵</span> TikTok
+                                </a>
+                                <!-- LINE -->
+                                <a href="jump03.html" target="_blank"
+                                    class="flex items-center justify-center gap-2 px-6 py-3 border-2 border-[#06c755] text-[#06c755] rounded-full hover:bg-[#06c755] hover:text-white transition-all font-bold w-full md:w-auto text-sm shadow-sm hover:shadow-md">
+                                    <span class="text-lg">💬</span> LINE予約・相談
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full lg:w-1/2 h-full min-h-[400px]">
+                      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3247.428432088675!2d139.4224492!3d35.5184089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ff2a81bcd501%3A0x647e8b40248e0222!2z44GC44KL44GI44Gj44Go!5e0!3m2!1sja!2sjp!4v1780993926841!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between gap-12 mb-16">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <img src="img/favicon.jpg" alt="あるえっと" class="h-12 w-auto object-contain">
+                    </div>
+                    <p class="text-gray-400 leading-relaxed text-sm">
+                        小田急相模原の昼カラオケと夜カフェ。<br>
+                        日常の疲れを癒やし、<br>
+                        あなただけの「特等席」をご提供いたします。<br>
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
+                        <li><a href="#service" class="hover:text-primary transition-colors">Service</a></li>
+                    </ul>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="#recommend" class="hover:text-primary transition-colors">Recommend</a></li>
+                        <li><a href="#price" class="hover:text-primary transition-colors">Menu</a></li>
+                    </ul>
+                    <ul class="space-y-4 text-sm">
+                        <li><a href="#gallery" class="hover:text-primary transition-colors">Gallery</a></li>
+                        <li><a href="#access" class="hover:text-primary transition-colors">Access</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>© 2026 あるえっと All rights reserved.</p>
+                <p>Designed with Love for Odasaga.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed bottom-24 right-6 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center transition-all opacity-0 pointer-events-none hover:bg-accent z-40 transform hover:scale-110"
+        style="box-shadow: 0 0 15px rgba(255,142,179,0.7), 0 0 30px rgba(255,77,141,0.4);"
+        onmouseover="this.style.boxShadow='0 0 25px rgba(255,142,179,1), 0 0 50px rgba(255,77,141,0.7)'"
+        onmouseout="this.style.boxShadow='0 0 15px rgba(255,142,179,0.7), 0 0 30px rgba(255,77,141,0.4)'">
+        <span class="text-xl rotate-180">▼</span>
+    </button>
+
+    <!-- Sticky CTA (SP Only) -->
+    <div id="sticky-cta-sp"
+        class="fixed bottom-0 left-0 w-full flex lg:hidden z-50 bg-white border-t border-gray-100 p-2 gap-2 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+        <a href="tel:050-5795-3567"
+            class="flex-1 bg-gray-800 text-white flex items-center justify-center gap-2 py-3 font-bold">
+            <span>📞</span> 電話相談
+        </a>
+        <a href="jump01.html" target="_blank"
+            class="flex-1 bg-primary text-white flex items-center justify-center gap-2 py-3 font-bold">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg> Instagram
+        </a>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom Modal for Slider Popup -->
+    <div id="gallery-modal"
+        class="fixed inset-0 z-[60] bg-black/95 opacity-0 pointer-events-none transition-opacity duration-500 flex flex-col items-center justify-center p-4">
+        <!-- Close Button -->
+        <button id="modal-close"
+            class="absolute top-6 right-6 text-white text-4xl font-light hover:text-primary transition-colors z-[70]">&times;</button>
+
+        <!-- Modal Swiper Container -->
+        <div class="swiper modal-swiper w-full h-full flex items-center justify-center">
+            <div class="swiper-wrapper" id="modal-wrapper">
+                <!-- Slides will be injected dynamically via JS -->
+            </div>
+
+            <!-- Navigation arrows -->
+            <div class="swiper-button-next !text-white hover:!text-primary transition-colors"></div>
+            <div class="swiper-button-prev !text-white hover:!text-primary transition-colors"></div>
+        </div>
+    </div>
+
+    <!-- SP Menu Overlay -->
+    <div class="fixed inset-0 bg-primary z-[200] translate-x-full transition-transform duration-500 ease-in-out lg:hidden overflow-y-auto"
+        id="sp-menu">
+        <div class="min-h-dvh flex flex-col items-center justify-center p-8 py-20 relative">
+            <!-- Close Button Inside Menu -->
+            <button class="absolute top-6 right-6 text-white group" id="menu-close-btn" aria-label="メニューを閉じる">
+                <div class="relative w-10 h-10 flex items-center justify-center">
+                    <span class="absolute w-8 h-0.5 bg-white rotate-45"></span>
+                    <span class="absolute w-8 h-0.5 bg-white -rotate-45"></span>
+                </div>
+                <span class="block text-[10px] mt-1 font-bold tracking-widest text-center">閉じる</span>
+            </button>
+
+            <!-- Menu Navigation -->
+            <nav class="w-full">
+                <ul class="flex flex-col items-center gap-6 text-white text-3xl font-bold">
+                    <li><a href="#about" class="sp-nav-link hover:text-white/70 transition-colors py-2 block">About</a>
+                    </li>
+                    <li><a href="#service"
+                            class="sp-nav-link hover:text-white/70 transition-colors py-2 block">Service</a></li>
+                    <li><a href="#recommend"
+                            class="sp-nav-link hover:text-white/70 transition-colors py-2 block">Recommend</a></li>
+                    <li><a href="#price" class="sp-nav-link hover:text-white/70 transition-colors py-2 block">Menu</a>
+                    </li>
+                    <li><a href="#gallery"
+                            class="sp-nav-link hover:text-white/70 transition-colors py-2 block">Gallery</a></li>
+                    <li><a href="#access"
+                            class="sp-nav-link hover:text-white/70 transition-colors py-2 block">Access</a></li>
+                </ul>
+            </nav>
+
+            <!-- Social/Info in Menu -->
+            <div class="mt-16 flex flex-col items-center gap-6">
+                <a href="jump01.html" target="_blank"
+                    class="flex items-center gap-3 bg-white text-primary px-8 py-4 rounded-full font-bold shadow-xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    Instagram
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JS -->
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>デントリペア専門店 | 株式会社デントリペア・オゴマ | 静岡県袋井市</title>
+    <meta name="description" content="静岡県袋井市のデントリペア専門店。修理履歴が付かない、迅速で美しい仕上がり。安心の返金保証制度。大切なお車の凹み修理はデントリペア・オゴマにお任せください。">
+    <meta name="keywords" content="デントリペア,袋井市,静岡,車修理,凹み修理,板金塗装不要,修理履歴なし">
+
+    <!-- OGP Tags -->
+    <meta property="og:title" content="デントリペア専門店 | 株式会社デントリペア・オゴマ | 静岡県袋井市">
+    <meta property="og:description" content="静岡県袋井市のデントリペア専門店。修理履歴が付かない、迅速で美しい仕上がり。安心の返金保証制度。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dent-ogoma.com/">
+    <meta property="og:image" content="img/Eye.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="img/favicon.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="header-container">
+            <div class="header-logo">
+                <span>株式会社デントリペア・オゴマ</span>
+            </div>
+
+            <nav class="header-nav">
+                <a href="#about" class="nav-item">
+                    <span class="nav-en">ABOUT</span>
+                    <span class="nav-jp">当店について</span>
+                </a>
+                <a href="#service" class="nav-item">
+                    <span class="nav-en">SERVICE</span>
+                    <span class="nav-jp">サービス</span>
+                </a>
+                <a href="#gallery" class="nav-item">
+                    <span class="nav-en">GALLERY</span>
+                    <span class="nav-jp">施工事例</span>
+                </a>
+                <a href="#message" class="nav-item">
+                    <span class="nav-en">MESSAGE</span>
+                    <span class="nav-jp">代表挨拶</span>
+                </a>
+                <a href="#contact" class="nav-item">
+                    <span class="nav-en">ACCESS</span>
+                    <span class="nav-jp">アクセス</span>
+                </a>
+            </nav>
+
+            <div class="header-cta">
+                <a href="https://dent-ogoma.com/" class="btn-primary" target="_blank">お問い合わせ</a>
+            </div>
+
+            <!-- Hamburger Menu Button (SP Only) -->
+            <button class="hamburger" id="hamburger" aria-label="メニュー">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="mobileMenuClose">
+            <span>×</span>
+            <span>閉じる</span>
+        </button>
+        <nav class="mobile-menu-nav">
+            <a href="#about" class="mobile-menu-link">当店について</a>
+            <a href="#service" class="mobile-menu-link">サービス</a>
+            <a href="#gallery" class="mobile-menu-link">施工事例</a>
+            <a href="#message" class="mobile-menu-link">代表挨拶</a>
+            <a href="#contact" class="mobile-menu-link">アクセス</a>
+            <a href="https://dent-ogoma.com/" class="mobile-menu-cta" target="_blank">お問い合わせ</a>
+        </nav>
+    </div>
+
+    <!-- First View (FV) -->
+    <section id="fv" class="fv-section">
+        <div class="swiper fv-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="img/spfv01.jpg">
+                        <img src="img/pcfv01.jpg" alt="デントリペア・オゴマ メインビジュアル1">
+                    </picture>
+                </div>
+                <div class="swiper-slide">
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="img/spfv02.jpg">
+                        <img src="img/pcfv02.jpg" alt="デントリペア・オゴマ メインビジュアル2">
+                    </picture>
+                </div>
+                <div class="swiper-slide">
+                    <picture>
+                        <source media="(max-width: 767px)" srcset="img/spfv03.jpg">
+                        <img src="img/pcfv03.jpg" alt="デントリペア・オゴマ メインビジュアル3">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section 1 -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <p class="cta-label">お電話でのお問い合わせ</p>
+                <a href="tel:05054489661" class="cta-phone">
+                    <span class="cta-icon">📞</span>
+                    <span class="cta-number">050-5448-9661</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Third View (TV) - こんな方におすすめ -->
+    <section id="tv" class="section-tv">
+        <div class="container">
+            <div class="section-heading">
+                <span class="heading-en">RECOMMEND</span>
+                <h2>こんな方におすすめ</h2>
+            </div>
+
+            <div class="tv-grid">
+                <div class="tv-image">
+                    <img src="img/RECOMMEND.jpg" alt="こんな方におすすめ イメージ">
+                </div>
+                <div class="tv-content">
+                    <h3 class="tv-title">こんな方におすすめ</h3>
+                    <ul class="tv-list">
+                        <li>大切にしている車の価値を、<br class="sp-br">できるだけ下げたくない</li>
+                        <li>車の色や質感を保ちたいので、<br class="sp-br">鈑金塗装は避けたい</li>
+                        <li>できる限り費用を抑えて、<br class="sp-br">納得できる修理をしたい</li>
+                        <li>日常に影響がでないよう、<br class="sp-br">早くきれいに修理を終えたい</li>
+                    </ul>
+                    <p class="tv-description">
+                        お客様の疑問や不安を解消し、<br class="sp-br">ご納得いただけるサービスを<br class="sp-br">提供することが、<br
+                            class="sp-br">株式会社デントリペア・オゴマの使命です。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-about">
+        <div class="container">
+            <div class="section-heading">
+                <span class="heading-en">ABOUT US</span>
+                <h2>当店について</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3 class="about-title">静岡県袋井市に店舗を構える、<br>デントリペアの専門店です</h3>
+                    <p class="about-text">
+                        お客様に「来て良かった」と思っていただけるよう、サービス提供に努めています。お客様の疑問や不安を解消するために分かりやすいご説明を徹底し、料金や施工方法にご納得いただいてから作業に取り掛かります。
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="img/About.jpg" alt="当店について イメージ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Section -->
+    <section id="service" class="section-service">
+        <div class="container">
+            <div class="section-heading">
+                <span class="heading-en">SERVICE</span>
+                <h2>サービス</h2>
+            </div>
+
+            <!-- Service Point 1 -->
+            <div class="service-item">
+                <div class="service-content">
+                    <div class="service-number">POINT 1</div>
+                    <h3 class="service-title">修理履歴が付かない<br>デントリペア</h3>
+                    <p class="service-text">
+                        凹みを元に戻す修理方法のため、大切なお車に修理履歴が付く心配がありません。
+                    </p>
+                </div>
+                <div class="service-image">
+                    <img src="img/Service2.jpg" alt="修理履歴が付かないデントリペア">
+                </div>
+            </div>
+
+            <!-- Service Point 2 -->
+            <div class="service-item service-item-reverse">
+                <div class="service-image">
+                    <img src="img/Service1.jpg" alt="迅速かつ美しい仕上がり">
+                </div>
+                <div class="service-content">
+                    <div class="service-number">POINT 2</div>
+                    <h3 class="service-title">迅速かつ美しい仕上がり</h3>
+                    <p class="service-text">
+                        早くキレイに仕上がるため、<br class="sp-br">お客様をお待たせしません。<br>ご満足いただける仕上がりを提供します。
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service Point 3 -->
+            <div class="service-item">
+                <div class="service-content">
+                    <div class="service-number">POINT 3</div>
+                    <h3 class="service-title">安心の返金保証制度</h3>
+                    <p class="service-text">
+                        万が一、仕上がりにご満足いただけなかった場合は、100%現金返済を保証させていただきます。
+                    </p>
+                </div>
+                <div class="service-image">
+                    <img src="img/Service3.jpg" alt="安心の返金保証制度">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section 2 -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <p class="cta-label">お電話でのお問い合わせ</p>
+                <a href="tel:05054489661" class="cta-phone">
+                    <span class="cta-icon">📞</span>
+                    <span class="cta-number">050-5448-9661</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-gallery">
+        <div class="container">
+            <div class="section-heading">
+                <span class="heading-en">GALLERY</span>
+                <h2>施工事例</h2>
+            </div>
+
+            <div class="swiper gallery-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="img/gallery01.jpg" alt="施工事例1" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery02.jpg" alt="施工事例2" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery03.jpg" alt="施工事例3" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery04.jpg" alt="施工事例4" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery05.jpg" alt="施工事例5" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery06.jpg" alt="施工事例6" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery07.jpg" alt="施工事例6" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery08.jpg" alt="施工事例6" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery09.jpg" alt="施工事例6" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery010.jpg" alt="施工事例6" class="gallery-image">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/gallery011.jpg" alt="施工事例6" class="gallery-image">
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" id="lightboxClose">×</button>
+        <img src="" alt="" id="lightboxImage">
+    </div>
+
+    <!-- Message Section -->
+    <section id="message" class="section-message">
+        <div class="container">
+            <div class="section-heading">
+                <span class="heading-en">MESSAGE</span>
+                <h2>代表挨拶</h2>
+            </div>
+
+            <div class="message-grid">
+                <div class="message-content">
+                    <h3 class="message-title">雹被害のような大きな凹みから、<br>うっかりついてしまった<br>ドアパンチまで</h3>
+                    <p class="message-text">
+                        当店では幅広く修理に対応しております。<br>大切なお車の凹みでお困りの際は、<br>どうぞお気軽にデントリペア・<br>オゴマにご相談ください。
+                    </p>
+                </div>
+                <div class="message-image">
+                    <img src="img/Message.jpg" alt="代表挨拶 イメージ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Access Section -->
+    <section id="contact" class="section-contact">
+        <div class="container">
+            <div class="section-heading">
+                <span class="heading-en">ACCESS</span>
+                <h2>アクセス・お問い合わせ</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="contact-shop-name">株式会社デントリペア・オゴマ</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-label">住所</div>
+                        <div class="contact-value">〒437-1117<br>静岡県袋井市<br>松原２５５８−４</div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-label">電話番号</div>
+                        <div class="contact-value">
+                            <a href="tel:05054489661">050-5448-9661</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-label">営業時間</div>
+                        <div class="contact-value">9:00~18:00</div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-label">定休日</div>
+                        <div class="contact-value">日祝日</div>
+                    </div>
+
+                    <div class="contact-sns">
+                        <a href="https://www.instagram.com/dent.ogoma/reels/" target="_blank" class="sns-link">
+                            <i class="fa-brands fa-instagram"></i>
+                            Instagram
+                        </a>
+                        <a href="https://dent-ogoma.com/" target="_blank" class="sns-link">
+                            <i class="fa-solid fa-house"></i>
+                            HP
+                        </a>
+                        <a href="https://www.threads.com/@dent.ogoma?xmt=AQF0HnaXI4i6RjlmrBuO4Wx6vQtBrwzdtS6nk06UxGYBW80"
+                            target="_blank" class="sns-link">
+                            <i class="fa-brands fa-threads"></i>
+                            Threads
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.6314471484516!2d137.9187638!3d34.68925009999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601aef240c27083b%3A0x3c8a8dd8d3e03ac1!2z44OH44Oz44OI44Oq44Oa44Ki44O744Kq44K044Oe!5e0!3m2!1sja!2sjp!4v1770286205565!5m2!1sja!2sjp"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <nav class="footer-nav">
+                <a href="#about">当店について</a>
+                <a href="#service">サービス</a>
+                <a href="#gallery">施工事例</a>
+                <a href="#message">代表挨拶</a>
+                <a href="#contact">アクセス</a>
+            </nav>
+            <p class="footer-copyright">
+                &copy; 2026 株式会社デントリペア・オゴマ All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Fixed CTA (SP Only) -->
+    <div class="fixed-cta" id="fixedCta">
+        <a href="tel:05054489661" class="fixed-cta-phone">
+            <span>📞</span>
+            <span>電話する</span>
+        </a>
+        <a href="https://dent-ogoma.com/" class="fixed-cta-web" target="_blank">
+            <span>📝</span>
+            <span>お問い合わせ</span>
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <span>↑</span>
+        <span>TOP</span>
+    </button>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="Js/script.js"></script>
+
+</body>
+
+</html>

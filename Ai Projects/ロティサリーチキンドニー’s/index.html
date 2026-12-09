@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>松山市の居酒屋 ロティサリーチキンドニー’ｓ | 深夜まで楽しめる絶品チキン</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="愛媛県松山市の大街道駅から徒歩5分。専用マシンで焼き上げるヘルシーなロティサリーチキンが自慢の居酒屋「ドニー’ｓ」。深夜まで営業、女子会やサク飲みにも最適。">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="https://rotisserie-chicken-donnys.happytry.org/img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://rotisserie-chicken-donnys.happytry.org/img/favicon.ico">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="ロティサリーチキンドニー’ｓ">
+    <meta property="og:title" content="松山市の居酒屋 ロティサリーチキンドニー’ｓ | 深夜まで楽しめる絶品チキン">
+    <meta property="og:description" content="愛媛県松山市の大街道駅から徒歩5分。専用マシンで焼き上げるヘルシーなロティサリーチキンが自慢の居酒屋「ドニー’ｓ」。深夜まで営業。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://rotisserie-chicken-donnys.happytry.org/img/eyecatch.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://rotisserie-chicken-donnys.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- GLightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/css/glightbox.min.css" />
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="Js/script.js" defer></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E63946',
+                        secondary: '#457B9D',
+                        accent: '#F1FAEE',
+                        dark: '#1D3557',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body oncontextmenu="return false;">
+
+    <!-- Header (Sticky to ensure FV starts after it) -->
+    <header class="sticky top-0 w-full z-[1000] bg-[#0f172a] border-b border-white/10 transition-shadow">
+        <div class="container mx-auto px-4 h-20 flex justify-between items-center">
+            <a href="#fv" class="flex items-center gap-3 group">
+                <img src="img/logo.PNG" alt="ロティサリーチキン ドニー’s Logo"
+                    class="h-12 w-auto transition-transform group-hover:scale-105">
+                <h1 class="text-base lg:text-xl font-black tracking-tighter text-white whitespace-nowrap">
+                    ロティサリーチキン ドニー’s
+                </h1>
+            </a>
+
+            <nav class="hidden lg:flex items-center space-x-6 xl:space-x-8">
+                <a href="#about" class="font-bold text-white/80 hover:text-primary transition-colors">About</a>
+                <a href="#service" class="font-bold text-white/80 hover:text-primary transition-colors">Service</a>
+                <a href="#menu" class="font-bold text-white/80 hover:text-primary transition-colors">Menu</a>
+                <a href="#gallery" class="font-bold text-white/80 hover:text-primary transition-colors">Gallery</a>
+                <a href="#voice" class="font-bold text-white/80 hover:text-primary transition-colors">Voice</a>
+                <a href="#access" class="font-bold text-white/80 hover:text-primary transition-colors">Access</a>
+                <a href="jump01.html" target="_blank"
+                    class="bg-primary text-white px-5 py-3 rounded-sm font-bold hover:opacity-90 transition-opacity">
+                    HOTPEPPER 予約
+                </a>
+            </nav>
+
+            <button id="menu-btn"
+                class="lg:hidden w-12 h-12 flex flex-col items-center justify-center space-y-1.5 focus:outline-none bg-white/10 rounded-sm hover:bg-white/20 transition-colors">
+                <span class="hamburger-line w-8 h-0.5 bg-white transition-colors"></span>
+                <span class="hamburger-line w-8 h-0.5 bg-white transition-colors"></span>
+                <span class="hamburger-line w-8 h-0.5 bg-white transition-colors"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Menu Overlay -->
+    <div id="menu-overlay"
+        class="fixed inset-0 bg-slate-900 z-[9999] hidden flex-col justify-start items-center overflow-y-auto pt-24 pb-12">
+        <button id="menu-close" class="absolute top-8 right-8 text-white flex items-center gap-2 group">
+            <span
+                class="text-xs uppercase tracking-[0.3em] opacity-50 group-hover:opacity-100 transition-opacity"></span>
+            <span class="text-4xl">&times;</span>
+        </button>
+        <nav class="flex flex-col items-center space-y-8 text-2xl font-black text-white w-full px-6">
+            <a href="#about" class="hover:text-primary transition-colors py-2">About</a>
+            <a href="#service" class="hover:text-primary transition-colors py-2">Service</a>
+            <a href="#recommend" class="hover:text-primary transition-colors py-2">Recommend</a>
+            <a href="#menu" class="hover:text-primary transition-colors py-2">Menu</a>
+            <a href="#gallery" class="hover:text-primary transition-colors py-2">Gallery</a>
+            <a href="#voice" class="hover:text-primary transition-colors py-2">Voice</a>
+            <a href="#message" class="hover:text-primary transition-colors py-2">Message</a>
+            <a href="#access" class="hover:text-primary transition-colors py-2">Access</a>
+            <div class="w-12 h-px bg-white/20 my-4"></div>
+            <a href="jump01.html" class="w-full max-w-xs bg-primary text-white py-5 rounded-sm text-center shadow-xl">
+                HOTPEPPER 予約
+            </a>
+        </nav>
+    </div>
+
+    <section id="fv"
+        class="!p-0 relative h-[calc(100vh-80px)] lg:h-[calc(100vh-80px)] flex flex-col-reverse lg:flex-row overflow-hidden bg-cover bg-center bg-fixed"
+        style="background-image: url('img/12.jpg');">
+        <!-- Section Overlay -->
+        <div class="absolute inset-0 bg-black/40 z-0"></div>
+        <!-- Left Side (37%) - Content & Shape -->
+        <div
+            class="w-full lg:w-[37%] h-1/2 lg:h-full relative flex items-center justify-center lg:justify-start px-6 lg:px-16 xl:px-24 z-20">
+
+            <!-- Large Watermark Text -->
+            <div
+                class="absolute left-[-10%] top-1/2 -translate-y-1/2 select-none pointer-events-none z-0 hidden lg:block">
+                <span
+                    class="text-[200px] font-black text-white/[0.03] leading-none tracking-tighter uppercase transform rotate-90 origin-center">ROTISSERIE</span>
+            </div>
+
+            <div class="flex items-start gap-4 lg:gap-10 relative z-10">
+                <!-- 01: Sub Catch (Left-most) -->
+                <div class="vertical-text text-white pt-0">
+                    <p
+                        class="text-[10px] lg:text-sm font-medium tracking-[0.3em] opacity-60 border-r border-white/10 pr-4 lg:pr-8">
+                        専用マシンで焼き上げ<br>深夜まで営業の隠れ家
+                    </p>
+                </div>
+
+                <!-- 02: DONNY'S (Main Branding) -->
+                <div class="vertical-text text-primary pt-0">
+                    <h2 class="text-3xl lg:text-[70px] font-black tracking-tighter leading-none">DONNY'S</h2>
+                </div>
+
+                <!-- 03: Main Category & Sub Title (Combined) -->
+                <div class="vertical-text text-white pt-0">
+                    <h3 class="text-2xl lg:text-4xl font-black tracking-[0.3em] leading-none">居酒屋ヘルシーチキン</h3>
+                </div>
+
+                <!-- 05: Detail Catch (Right-most) -->
+                <div class="vertical-text text-white/40 pt-0">
+                    <p class="text-[9px] lg:text-xs font-medium tracking-[0.3em]">専用ロティサリーマシンで焼き上げる</p>
+                </div>
+            </div>
+            <!-- Decorative Shape Background -->
+            <div
+                class="absolute top-0 right-0 w-full h-full bg-gradient-to-br from-[#1e293b] to-[#0f172a] -z-10 lg:clip-path-fv-shape">
+            </div>
+        </div>
+
+        <!-- Right Side (63%) - Collage Slider -->
+        <div class="w-full lg:w-[63%] h-1/2 lg:h-full relative overflow-hidden p-4 lg:p-10">
+            <div class="texture-overlay"></div>
+            <div class="swiper fv-swiper h-full w-full">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="relative h-full w-full">
+                            <div class="animated-border"></div>
+                            <div
+                                class="h-full w-full rounded-[20px] lg:rounded-[40px] overflow-hidden shadow-2xl relative group border border-white/10">
+                                <img src="img/FV1.jpg" alt="FV1"
+                                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="relative h-full w-full">
+                            <div class="animated-border"></div>
+                            <div
+                                class="h-full w-full rounded-[20px] lg:rounded-[40px] overflow-hidden shadow-2xl relative group border border-white/10">
+                                <img src="img/FV2.png" alt="FV2"
+                                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="relative h-full w-full">
+                            <div class="animated-border"></div>
+                            <div
+                                class="h-full w-full rounded-[20px] lg:rounded-[40px] overflow-hidden shadow-2xl relative group border border-white/10">
+                                <img src="img/FV3.jpg" alt="FV3"
+                                    class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                                <div class="absolute inset-0 bg-black/10"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro (CTA 1) -->
+    <section class="relative !py-12 bg-cover bg-center bg-fixed" style="background-image: url('img/12.jpg');">
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-[#0f172a]/85"></div>
+
+        <div class="container mx-auto px-4 text-center space-y-6 relative z-10">
+            <div class="space-y-4">
+                <div class="space-y-2">
+                    <h4 class="text-3xl lg:text-5xl font-black text-white">
+                        <a href="tel:05054489591"
+                            class="hover:text-primary transition-colors tracking-tighter">050-5448-9591</a>
+                    </h4>
+                    <p class="text-xs lg:text-sm text-white/80">※営業目的でのお電話はお控えいただきます<br class="sp-only">ようお願いいたします。</p>
+                </div>
+                <div
+                    class="text-white/90 text-sm lg:text-base inline-grid grid-cols-[auto_1fr] gap-x-8 gap-y-2 text-left border-y border-white/10 py-4">
+                    <span class="font-bold">【営業時間】</span>
+                    <div>
+                        月曜 18:00〜24:00 (L.O) 23:00<br>
+                        火〜土曜 18:00〜3:00 (L.O) 2:00<br>
+                        日・祝日 18:00〜22:00 (L.O) 21:30
+                    </div>
+
+                    <span class="font-bold">【定休日】</span>
+                    <span>不定休</span>
+                </div>
+            </div>
+            <div class="flex flex-col lg:flex-row justify-center items-center gap-6">
+                <a href="jump01.html"
+                    class="w-full lg:w-80 bg-primary text-white text-center px-6 py-5 font-black hover:scale-105 transition-transform rounded-sm shadow-2xl">
+                    HOTPEPPER 予約
+                </a>
+                <a href="jump02.html" target="_blank"
+                    class="w-full lg:w-80 bg-white/10 backdrop-blur-md border-2 border-white/20 text-white text-center px-6 py-5 font-black hover:scale-105 transition-transform rounded-sm">
+                    Instagram 公式
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro (Question Section) -->
+    <section id="intro" class="bg-dark-section overflow-hidden relative">
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="section-title reveal reveal-up">
+                <h2>QUESTION</h2>
+                <span class="subtitle">こんなお悩みありませんか？</span>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-20 items-center">
+                <!-- Image Side -->
+                <div class="w-full lg:w-[40%] relative group reveal reveal-left">
+                    <div
+                        class="absolute -inset-4 border-2 border-primary/20 rounded-lg group-hover:border-primary transition-colors -z-10">
+                    </div>
+                    <img src="img/Q.png" alt="Intro"
+                        class="w-full h-auto rounded-lg shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                </div>
+
+                <!-- Content Side -->
+                <div class="w-full lg:w-[60%] space-y-10">
+                    <div class="space-y-6">
+                        <!-- Problem Item -->
+                        <div class="flex items-start gap-5 group reveal reveal-up delay-100">
+                            <span
+                                class="w-10 h-10 shrink-0 bg-primary/10 border border-primary/20 flex items-center justify-center rounded-full text-primary font-bold transition-colors group-hover:bg-primary group-hover:text-white">01</span>
+                            <p class="font-medium pt-1">美味しいお肉を食べたいけれど、<br class="sp-only">カロリーや脂っこさが気になる。<br></p>
+                        </div>
+                        <div class="flex items-start gap-5 group reveal reveal-up delay-200">
+                            <span
+                                class="w-10 h-10 shrink-0 bg-primary/10 border border-primary/20 flex items-center justify-center rounded-full text-primary font-bold transition-colors group-hover:bg-primary group-hover:text-white">02</span>
+                            <p class="font-medium pt-1">深夜にしっかりとした料理が<br class="sp-only">食べられるお店がなかなか<br
+                                    class="sp-only">見つからない。<br></p>
+                        </div>
+                        <div class="flex items-start gap-5 group reveal reveal-up delay-300">
+                            <span
+                                class="w-10 h-10 shrink-0 bg-primary/10 border border-primary/20 flex items-center justify-center rounded-full text-primary font-bold transition-colors group-hover:bg-primary group-hover:text-white">03</span>
+                            <p class="font-medium pt-1">騒がしい場所を避け、<br class="sp-only">落ち着いた隠れ家のような<br
+                                    class="sp-only">空間でゆっくり飲みたい。<br></p>
+                        </div>
+                        <div class="flex items-start gap-5 group reveal reveal-up delay-400">
+                            <span
+                                class="w-10 h-10 shrink-0 bg-primary/10 border border-primary/20 flex items-center justify-center rounded-full text-primary font-bold transition-colors group-hover:bg-primary group-hover:text-white">04</span>
+                            <p class="font-medium pt-1">女性一人でも、<br class="sp-only">清潔感があって気兼ねなく入れる<br
+                                    class="sp-only">居酒屋を探している。<br></p>
+                        </div>
+                    </div>
+
+                    <div class="p-8 bg-white/5 border-l-4 border-primary rounded-r-lg reveal reveal-zoom delay-500">
+                        <p class="font-bold text-xl lg:text-2xl text-white leading-relaxed italic">
+                            素材の良さを活かした料理と、<br>居心地の良い空間を求める方に<br class="sp-only">おすすめです。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-soft overflow-hidden relative">
+        <!-- Background Decoration -->
+        <div class="absolute -left-10 top-20 text-[20rem] font-black text-white/5 select-none leading-none -z-10">A
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="section-title reveal reveal-up">
+                <h2>ABOUT</h2>
+                <span class="subtitle">店舗紹介</span>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
+                <!-- Text Side -->
+                <div class="w-full lg:w-1/2 space-y-10 order-2 lg:order-1 reveal reveal-left">
+                    <div class="flex gap-6 lg:gap-10">
+
+                        <div class="space-y-6">
+                            <h3 class="text-3xl lg:text-5xl font-black leading-tight text-white">
+                                深夜まで楽しめる<br>ロティサリーチキン専門店
+                            </h3>
+                            <div class="w-20 h-1 bg-primary"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6 text-white/80 leading-loose">
+                        <p class="text-white/70 leading-relaxed reveal reveal-up delay-200">
+                            松山市の繁華街・二番町。ビルの2階に位置する隠れ家的な「ロティサリーチキン ドニー’s」。<br>
+                            専用のロティサリーマシンで焼き上げるヘルシーなチキンを中心に、本格的なスープカレーなど多彩な料理を提供しています。<br>
+                            落ち着いた雰囲気の店内で、大切な人とのデートから友人同士の集まりまで、上質な時間をお過ごしいただけます。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Map Area -->
+                <div
+                    class="w-full lg:w-1/2 h-[400px] lg:h-auto rounded-sm overflow-hidden shadow-2xl reveal reveal-right delay-200">
+                    <div class="relative">
+                        <!-- Decorative Frame -->
+                        <div class="absolute -top-6 -right-6 w-full h-full border border-primary/30 rounded-sm -z-10">
+                        </div>
+                        <div class="overflow-hidden rounded-sm shadow-2xl">
+                            <img src="img/about.jpg" alt="About Interior"
+                                class="w-full h-auto transition-transform duration-1000 hover:scale-110">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Section (Modern Bento Grid) -->
+    <section id="service" class="bg-dark-section">
+        <div class="container mx-auto px-4">
+            <div class="section-title reveal reveal-up">
+                <h2>SERVICE</h2>
+                <span class="subtitle">こだわり</span>
+            </div>
+
+            <div class="space-y-24 lg:space-y-40">
+                <!-- Point 01 -->
+                <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-20 reveal reveal-up">
+                    <div class="w-full lg:w-1/2 relative group">
+                        <!-- Decorative Frame -->
+                        <div
+                            class="absolute -inset-4 border border-primary/20 rounded-2xl -z-10 transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div
+                            class="overflow-hidden rounded-2xl shadow-2xl aspect-[4/3] lg:aspect-auto h-[350px] lg:h-[500px]">
+                            <img src="img/S1.jpg" alt="Service 1" class="w-full h-full object-cover kenburns-infinite">
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 space-y-10 lg:py-20 flex flex-col justify-center">
+                        <div>
+                            <div
+                                class="inline-block px-4 py-1 bg-primary/10 border border-primary/20 rounded-full text-primary font-black text-sm tracking-widest mb-6">
+                                POINT 01</div>
+                            <h3 class="text-3xl lg:text-5xl font-black text-white leading-tight">
+                                専用マシンによる<br>余分な脂を落とした焼き上げ
+                            </h3>
+                            <div class="w-20 h-1 bg-primary mt-8 mb-10"></div>
+                            <p class="text-white/70 text-lg leading-relaxed">
+                                専用のロティサリーマシンを使用。回転させながら焼き上げることで、余分な脂を落としつつ旨味を凝縮。<br>
+                                皮はパリッと香ばしく、身は驚くほどジューシーな、ヘルシーな仕上がりを追求しています。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 02 -->
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-20 reveal reveal-up">
+                    <div class="w-full lg:w-1/2 relative group">
+                        <!-- Decorative Frame -->
+                        <div
+                            class="absolute -inset-4 border border-primary/20 rounded-2xl -z-10 transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div
+                            class="overflow-hidden rounded-2xl shadow-2xl aspect-[4/3] lg:aspect-auto h-[350px] lg:h-[500px]">
+                            <img src="img/S2.jpg" alt="Service 2" class="w-full h-full object-cover kenburns-infinite">
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 space-y-10 lg:py-20 flex flex-col justify-center">
+                        <div>
+                            <div
+                                class="inline-block px-4 py-1 bg-primary/10 border border-primary/20 rounded-full text-primary font-black text-sm tracking-widest mb-6">
+                                POINT 02</div>
+                            <h3 class="text-3xl lg:text-5xl font-black text-white leading-tight">鶏の旨味を最大限に<br>引き出すメニュー展開
+                            </h3>
+                            <div class="w-20 h-1 bg-primary mt-8 mb-10"></div>
+                            <p class="text-white/70 text-lg leading-relaxed">
+                                自慢のチキンだけでなく、鶏ガラスープをベースにした料理など、素材の良さをシンプルに活かしたメニューが特徴です。<br>
+                                鶏料理を軸とした豊富な居酒屋メニューは、一軒目から深夜の締めまで、どの時間帯でも満足いただけます。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 03 -->
+                <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-20 reveal reveal-up">
+                    <div class="w-full lg:w-1/2 relative group">
+                        <!-- Decorative Frame -->
+                        <div
+                            class="absolute -inset-4 border border-primary/20 rounded-2xl -z-10 transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div
+                            class="overflow-hidden rounded-2xl shadow-2xl aspect-[4/3] lg:aspect-auto h-[350px] lg:h-[500px]">
+                            <img src="img/k.jpg" alt="Service 3" class="w-full h-full object-cover kenburns-infinite">
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 space-y-10 lg:py-20 flex flex-col justify-center">
+                        <div>
+                            <div
+                                class="inline-block px-4 py-1 bg-primary/10 border border-primary/20 rounded-full text-primary font-black text-sm tracking-widest mb-6">
+                                POINT 03</div>
+                            <h3 class="text-3xl lg:text-5xl font-black text-white leading-tight">安心感と快適さを提供する<br>細やかな気配り
+                            </h3>
+                            <div class="w-20 h-1 bg-primary mt-8 mb-10"></div>
+                            <p class="text-white/70 text-lg leading-relaxed">
+                                女性のお客様も安心してご利用いただけるよう、清潔感のある空間づくりと、トイレの各種アメニティ完備にこだわっています。<br>
+                                落ち着いた雰囲気の中で、日常の喧騒を忘れてくつろげるホスピタリティを提供いたします。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro (CTA 2) -->
+    <section class="relative !py-12 bg-cover bg-center bg-fixed" style="background-image: url('img/12.jpg');">
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-[#0f172a]/85"></div>
+
+        <div class="container mx-auto px-4 text-center space-y-6 relative z-10">
+            <div class="space-y-4">
+                <div class="space-y-2">
+                    <h4 class="text-3xl lg:text-5xl font-black text-white">
+                        <a href="tel:05054489591"
+                            class="hover:text-primary transition-colors tracking-tighter">050-5448-9591</a>
+                    </h4>
+                    <p class="text-xs lg:text-sm text-white/80">※営業目的でのお電話はお控えいただきます<br class="sp-only">ようお願いいたします。</p>
+                </div>
+                <div
+                    class="text-white/90 inline-grid grid-cols-[auto_1fr] gap-x-8 gap-y-2 text-left border-y border-white/10 py-4">
+                    <span class="font-bold">【営業時間】</span>
+                    <div>
+                        月曜 18:00〜24:00 (L.O) 23:00<br>
+                        火〜土曜 18:00〜3:00 (L.O) 2:00<br>
+                        日・祝日 18:00〜22:00 (L.O) 21:30
+                    </div>
+
+                    <span class="font-bold">【定休日】</span>
+                    <span>不定休</span>
+                </div>
+            </div>
+            <div class="flex flex-col lg:flex-row justify-center items-center gap-6">
+                <a href="jump01.html"
+                    class="w-full lg:w-80 bg-primary text-white text-center px-6 py-5 font-black hover:scale-105 transition-transform rounded-sm shadow-2xl">
+                    HOTPEPPER 予約
+                </a>
+                <a href="jump02.html" target="_blank"
+                    class="w-full lg:w-80 bg-white/10 backdrop-blur-md border-2 border-white/20 text-white text-center px-6 py-5 font-black hover:scale-105 transition-transform rounded-sm">
+                    Instagram 公式
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommend Section (Glassmorphism Style) -->
+    <section id="recommend" class="relative !py-24 lg:!py-32 bg-cover bg-center bg-fixed"
+        style="background-image: url('img/9.jpg');">
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-[#0f172a]/75"></div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="section-title reveal reveal-up">
+                <h2 class="text-white">RECOMMEND</h2>
+                <span class="subtitle text-white/60">おすすめ</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
+                <!-- Item 1 -->
+                <div
+                    class="flex flex-col md:flex-row bg-white/10 backdrop-blur-md border border-white/20 rounded-sm overflow-hidden group shadow-2xl transition-transform hover:-translate-y-2 duration-500 reveal reveal-up">
+                    <div class="w-full md:w-2/5 overflow-hidden">
+                        <img src="img/about.jpg" alt="Rec1"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="w-full md:w-3/5 p-8 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <h4 class="text-2xl font-black text-white">１羽丸ごとロティサリーチキン<span
+                                    class="block mt-1 text-white/60 font-normal">(約4～6人)</span></h4>
+                            <div class="w-12 h-1 bg-primary"></div>
+                            <p class="text-white/80 leading-relaxed">
+                                店内のロティサリーマシーンで1羽をゆっくり回転させながら焼き上げたロティサリーチキンは、当店自慢の一品！<br>
+                                見た目も華やかで思わず撮影したくなる美しさ。<br>
+                                余分な脂は落としながら、旨味をギュッと閉じ込めてジューシーに仕上げました。<br>
+                            </p>
+                        </div>
+                        <p class="text-primary text-2xl font-black italic">4,400<span
+                                class="ml-1 font-normal">円（税込）</span></p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div
+                    class="flex flex-col md:flex-row bg-white/10 backdrop-blur-md border border-white/20 rounded-sm overflow-hidden group shadow-2xl transition-transform hover:-translate-y-2 duration-500 reveal reveal-up delay-200">
+                    <div class="w-full md:w-2/5 overflow-hidden">
+                        <img src="img/S2.jpg" alt="Rec2"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="w-full md:w-3/5 p-8 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <h4 class="text-2xl font-black text-white">きつねさんコロッケ</h4>
+                            <div class="w-12 h-1 bg-primary"></div>
+                            <p class="text-white/80 leading-relaxed">
+                                サクッと香ばしい油揚げを裏返し、なめらかなポテトサラダをたっぷり詰めて揚げた新感覚コロッケ。<br>
+                                外はカリッと中はホクホク、クセになる味わいでお酒との相性も抜群の一品です。<br>
+                            </p>
+                        </div>
+                        <p class="text-primary text-2xl font-black italic">300<span
+                                class="ml-1 font-normal">円（税込）</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Educational Sub-section -->
+            <div
+                class="max-w-5xl mx-auto relative overflow-hidden p-8 lg:p-10 rounded-sm group border border-white/10 shadow-2xl">
+                <!-- Background Image Overlay -->
+                <div class="absolute inset-0 -z-10">
+                    <img src="img/9.jpg" alt="Knowledge BG"
+                        class="w-full h-full object-cover opacity-20 transition-transform duration-1000 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-[#0f172a]/80"></div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-10 items-center relative z-10">
+                    <!-- Featured Image (Left Side) -->
+                    <div class="w-40 lg:w-56 shrink-0 border-4 border-[#FACC15] p-1 shadow-2xl reveal reveal-left">
+                        <img src="img/FV1.jpg" alt="Knowledge Feature" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center flex-1">
+                        <div class="w-full lg:w-auto text-center lg:text-left min-w-[200px]">
+                            <h3 class="text-2xl lg:text-3xl font-black text-white leading-tight">
+                                <span
+                                    class="text-primary block mb-2 uppercase tracking-[0.3em] text-sm">Knowledge</span>
+                                ロティサリーチキン<br class="hidden lg:block">とは
+                            </h3>
+                        </div>
+                        <div class="w-full">
+                            <p class="text-white/70 leading-loose text-sm lg:text-base">
+                                ロティサリーチキンは、丸鶏をゆっくり回転させながら、じっくりと焼き上げる調理法から生まれた料理です。<br>
+                                この焼き方は古くからヨーロッパや中東で親しまれ、特別な日のごちそうとして受け継がれてきました。<br>
+                                フランスでは「ロティスリー」と呼ばれ、貴族の宴でも楽しまれた伝統料理のひとつです。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="bg-soft">
+        <div class="container mx-auto px-4">
+            <div class="section-title reveal reveal-up">
+                <h2>MENU</h2>
+                <span class="subtitle">お品書き</span>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-stretch gap-6 mb-20">
+                <div class="w-full lg:w-[30%] flex reveal reveal-left">
+                    <!-- Menu Image Slider -->
+                    <div
+                        class="swiper menuSwiper rounded-sm shadow-2xl overflow-hidden w-full h-[300px] md:h-[400px] lg:h-full">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="img/12.jpg" alt="Menu 1"
+                                    class="w-full h-full object-cover"></div>
+                            <div class="swiper-slide"><img src="img/13.jpg" alt="Menu 2"
+                                    class="w-full h-full object-cover"></div>
+                            <div class="swiper-slide"><img src="img/14.jpg" alt="Menu 3"
+                                    class="w-full h-full object-cover"></div>
+                            <div class="swiper-slide"><img src="img/15.jpg" alt="Menu 4"
+                                    class="w-full h-full object-cover"></div>
+                            <div class="swiper-slide"><img src="img/16.jpg" alt="Menu 5"
+                                    class="w-full h-full object-cover"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-[70%] grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-10">
+                    <div class="space-y-6 md:col-span-2 reveal reveal-up">
+                        <h3 class="text-2xl font-black border-b-2 border-[#FACC15] pb-2 inline-block text-white">
+                            ロティサリーチキン</h3>
+                        <div class="space-y-6 text-white">
+                            <div class="group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold text-lg mb-1 transition-colors group-hover:text-[#FACC15]">
+                                    <span>ハーフ(半羽)</span>
+                                    <span class="text-[#FACC15]">2,800円</span>
+                                </div>
+                                <p class="text-white/70">２名から４名様向け</p>
+                            </div>
+                            <div class="group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold text-lg mb-1 transition-colors group-hover:text-[#FACC15]">
+                                    <span>骨付きモモ ハーブ</span>
+                                    <span class="text-[#FACC15]">1,800円</span>
+                                </div>
+                                <p class="text-white/70">おひとり様向けのモモ肉だけのロティサリーチキンになります</p>
+                            </div>
+                            <div class="group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold text-lg mb-1 transition-colors group-hover:text-[#FACC15]">
+                                    <span>ムネ ハーブ</span>
+                                    <span class="text-[#FACC15]">1,800円</span>
+                                </div>
+                                <p class="text-white/70">おひとり様向けのムネ肉だけのロティサリーチキンになります</p>
+                            </div>
+                            <div class="group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold text-lg mb-1 transition-colors group-hover:text-[#FACC15]">
+                                    <span>1羽(小) <span class="font-normal text-white/40">※要予約</span></span>
+                                    <span class="text-[#FACC15]">2,800円</span>
+                                </div>
+                                <p class="text-white/70">丸鶏（約１ｋｇ）前日までの要予約。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="space-y-6 text-white reveal reveal-up delay-100">
+                        <h3 class="text-xl font-black border-l-4 border-[#FACC15] pl-4 text-white">一品・前菜</h3>
+                        <div class="space-y-4">
+                            <div class="border-b border-white/10 pb-2 group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold transition-colors group-hover:text-[#FACC15]">
+                                    <span>白菜キムチ</span><span class="text-[#FACC15]">400円</span>
+                                </div>
+                                <p class="text-white/70 mt-1">ピリッと旨辛、酒が進む定番キムチ</p>
+                            </div>
+                            <div class="border-b border-white/10 pb-2 group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold transition-colors group-hover:text-[#FACC15]">
+                                    <span>枝豆</span><span class="text-[#FACC15]">500円</span>
+                                </div>
+                                <p class="text-white/70 mt-1">シンプルなのに、なぜかクセになる</p>
+                            </div>
+                            <div class="border-b border-white/10 pb-2 group cursor-default">
+                                <div
+                                    class="flex justify-between font-bold transition-colors group-hover:text-[#FACC15]">
+                                    <span>板わさ</span><span class="text-[#FACC15]">300円</span>
+                                </div>
+                                <p class="text-white/70 mt-1">さっと出てくる、粋な板わさ</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="space-y-6 text-white reveal reveal-up delay-200">
+                        <h3 class="text-xl font-black border-l-4 border-[#FACC15] pl-4 text-white">焼物</h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between font-bold border-b border-white/10 pb-2">
+                                <span>縞ホッケ</span><span class="text-[#FACC15]">900円</span>
+                            </div>
+                            <div class="flex justify-between font-bold border-b border-white/10 pb-2">
+                                <span>イワシ明太</span><span class="text-[#FACC15]">700円</span>
+                            </div>
+                            <div class="flex justify-between font-bold border-b border-white/10 pb-2">
+                                <span>ポテサラグラタン</span><span class="text-[#FACC15]">800円</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6 md:col-span-2 text-white reveal reveal-up delay-300">
+                        <h3 class="text-xl font-black border-l-4 border-[#FACC15] pl-4 text-white">揚げ物</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="border-b border-white/10 pb-2">
+                                <div class="flex justify-between font-bold">
+                                    <span>ロティサリーチキン風からあげ</span><span class="text-[#FACC15]">800円</span>
+                                </div>
+                            </div>
+                            <div class="border-b border-white/10 pb-2">
+                                <div class="flex justify-between font-bold">
+                                    <span>ニンニク醤油からあげ</span><span class="text-[#FACC15]">800円</span>
+                                </div>
+                            </div>
+                            <div class="border-b border-white/10 pb-2">
+                                <div class="flex justify-between font-bold">
+                                    <span>塩こうじからあげ</span><span class="text-[#FACC15]">800円</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Menu Images Grid (m1, m2, m3, d1, d2, d3) -->
+            <div class="max-w-6xl mx-auto px-4 mb-16 reveal reveal-up">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-10">
+                    <!-- m1: Rotisserie Chicken -->
+                    <div class="space-y-4">
+                        <a href="img/m1.jpg" class="menu-popup group block">
+                            <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[3/4.2]">
+                                <img src="img/m1.jpg" alt="Rotisserie Chicken Menu"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- m2: Course Menu -->
+                    <div class="space-y-4">
+                        <a href="img/m2.jpg" class="menu-popup group block">
+                            <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[3/4.2]">
+                                <img src="img/m2.jpg" alt="Course Menu"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- m3: All Menu -->
+                    <div class="space-y-4">
+                        <a href="img/m3.jpg" class="menu-popup group block">
+                            <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[3/4.2]">
+                                <img src="img/m3.jpg" alt="All Menu"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- d1: Drink Nomihoudai -->
+                    <div class="space-y-4">
+                        <a href="img/d1.jpg" class="menu-popup group block">
+                            <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[3/4.2]">
+                                <img src="img/d1.jpg" alt="Drink Menu 1"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- d2: Drink Standard & Button -->
+                    <div class="space-y-6">
+                        <a href="img/d2.jpg" class="menu-popup group block">
+                            <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[3/4.2]">
+                                <img src="img/d2.jpg" alt="Drink Menu 2"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                        </a>
+                        <a href="jump03.html" target="_blank"
+                            class="block w-full border-2 border-[#FACC15] text-white px-4 py-4 rounded-full font-bold hover:bg-[#FACC15] hover:text-[#0f172a] transition-all text-center text-sm lg:text-base">
+                            すべてのメニューを見る
+                        </a>
+                    </div>
+
+                    <!-- d3: Other Drink -->
+                    <div class="space-y-4">
+                        <a href="img/d3.jpg" class="menu-popup group block">
+                            <div class="relative overflow-hidden rounded-sm shadow-2xl aspect-[3/4.2]">
+                                <img src="img/d3.jpg" alt="Drink Menu 3"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Takeout Policy -->
+            <div class="max-w-4xl mx-auto bg-[#FACC15]/5 border border-[#FACC15]/20 p-8 lg:p-10 rounded-sm">
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/4">
+                        <h4 class="text-xl font-black text-[#FACC15]">お持ち帰りについて</h4>
+                    </div>
+                    <div class="md:w-3/4 space-y-4 text-white/70 leading-loose">
+                        <p>当店では、残ったお料理をお持ち帰りいただくことも可能です。<br>その際は、専用容器をご用意いたしますので、別途容器代を頂戴しております。<br></p>
+                        <p>また、店外での保存状況により、品質が変わる場合がございますため、お持ち帰り後の保管・管理はお客様ご自身のご判断と責任でお願いいたします。<br>安全のため、できるだけ早めにお召し上がりください。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Gallery -->
+    <section id="gallery" class="bg-[#020617] !py-24 overflow-hidden">
+        <div class="section-title !mb-16 reveal reveal-up">
+            <h2 class="text-white">GALLERY</h2>
+            <span class="subtitle text-white/60">店内風景</span>
+        </div>
+
+        <div class="marquee-wrapper">
+            <div class="marquee-content flex gap-6">
+                <a href="img/13.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/13.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/14.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/14.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/15.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/15.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/16.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/16.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/17.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/17.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/18.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/18.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+
+                <!-- Duplicate for seamless loop -->
+                <a href="img/13.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/13.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/14.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/14.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/15.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/15.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/16.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/16.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/17.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/17.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+                <a href="img/18.jpg"
+                    class="gallery-item w-[300px] lg:w-[400px] h-[350px] lg:h-[500px] flex-shrink-0"><img
+                        src="img/18.jpg" class="w-full h-full object-cover rounded-sm shadow-2xl"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice -->
+    <section id="voice" class="bg-[#0f172a]">
+        <div class="container mx-auto px-4 text-center">
+            <div class="section-title !mb-6 reveal reveal-up">
+                <h2>VOICE</h2>
+                <span class="subtitle text-white/60">お客様の声</span>
+            </div>
+
+
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-20">
+                <!-- Review 1 -->
+                <div
+                    class="bg-white/[0.03] border border-white/10 p-8 lg:p-10 rounded-sm relative overflow-hidden group hover:bg-white/[0.07] transition-all duration-500 reveal reveal-up delay-100">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-primary transform origin-bottom scale-y-0 group-hover:scale-y-100 transition-transform duration-500">
+                    </div>
+
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full border border-white/10 overflow-hidden bg-white/5">
+                            <img src="img/19.jpg" class="w-full h-full object-cover" alt="User">
+                        </div>
+                        <div class="space-y-1 text-left">
+                            <p class="font-black text-white">パパ-papa-オワタ-owata-ちゃんねる 様</p>
+                            <p class="text-white/40 uppercase tracking-widest">Google Local Guide</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-0.5 mb-6 text-left">
+                        <span class="text-[#FFB400] font-bold">5.0</span>
+                    </div>
+
+                    <div class="relative">
+                        <p class="text-white/90 leading-relaxed relative z-10 italic text-left">
+                            松山では珍しいロティサリーの機械が置いてあり、それで調理したチキンはスパイスが効いていて美味しいです。<br>
+                            お昼限定のテラス席を使わせてもらいましたが最高によかったです。<br>
+                            また使わせてもらいます。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div
+                    class="bg-white/[0.03] border border-white/10 p-8 lg:p-10 rounded-sm relative overflow-hidden group hover:bg-white/[0.07] transition-all duration-500 reveal reveal-up delay-200">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-primary transform origin-bottom scale-y-0 group-hover:scale-y-100 transition-transform duration-500">
+                    </div>
+
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full border border-white/10 overflow-hidden bg-white/5">
+                            <img src="img/20.jpg" class="w-full h-full object-cover" alt="User">
+                        </div>
+                        <div class="space-y-1 text-left">
+                            <p class="font-black text-white">zuma愚麗 様</p>
+                            <p class="text-white/40 uppercase tracking-widest">Google Customer</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-0.5 mb-6 text-left">
+                        <span class="text-[#FFB400] font-bold">5.0</span>
+                    </div>
+
+                    <div class="relative">
+                        <p class="text-white/90 leading-relaxed relative z-10 italic text-left">
+                            松山で唯一ロティサリーチキンが食べれるお店で、味も店の雰囲気も良いです！<br>
+                            団体席もあるので食事に迷った方は是非！<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div
+                    class="bg-white/[0.03] border border-white/10 p-8 lg:p-10 rounded-sm relative overflow-hidden group hover:bg-white/[0.07] transition-all duration-500 reveal reveal-up delay-300">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-primary transform origin-bottom scale-y-0 group-hover:scale-y-100 transition-transform duration-500">
+                    </div>
+
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full border border-white/10 overflow-hidden bg-white/5">
+                            <img src="img/21.jpg" class="w-full h-full object-cover" alt="User">
+                        </div>
+                        <div class="space-y-1 text-left">
+                            <p class="text-sm font-black text-white">堀切将 様</p>
+                            <p class="text-[10px] text-white/40 uppercase tracking-widest">Google Customer</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-0.5 mb-6 text-left">
+                        <span class="text-[#FFB400] font-bold">5.0</span>
+                    </div>
+
+                    <div class="relative">
+                        <p class="text-white/90 text-sm leading-relaxed relative z-10 italic text-left">
+                            雰囲気もよくロティサリーチキンも初めて食べましたがとても美味しかったです。 また行きます‼️
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Review Button -->
+            <div class="text-center">
+                <a href="jump04.html" target="_blank"
+                    class="inline-flex items-center bg-white text-dark px-10 py-4 font-bold rounded-sm hover:bg-primary hover:text-white transition-all shadow-xl">
+                    Googleでクチコミをもっと読む
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message -->
+    <section id="message" class="bg-[#020617] !py-32 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center relative">
+                <!-- Image Side -->
+                <div class="w-full lg:w-3/5 mb-12 lg:mb-0 relative z-0 reveal reveal-left">
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-4 border border-white/5 rounded-sm -z-10 group-hover:inset-0 transition-all duration-700">
+                        </div>
+                        <img src="img/owner.jpg" alt="Message"
+                            class="w-full h-[400px] lg:h-[600px] object-cover rounded-sm shadow-2xl grayscale-[20%] group-hover:grayscale-0 transition-all duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent lg:hidden"></div>
+                    </div>
+                </div>
+
+                <!-- Text Side (Floating Card) -->
+                <div class="w-full lg:w-2/5 lg:-ml-24 relative z-10 reveal reveal-right delay-200">
+                    <div
+                        class="bg-[#0f172a] p-10 lg:p-16 border border-white/10 shadow-[0_50px_100px_-20px_rgba(0,0,0,0.5)] rounded-sm">
+                        <div class="mb-10">
+                            <h2 class="text-white text-4xl lg:text-5xl font-black mb-4 tracking-tighter">MESSAGE</h2>
+                            <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">店主からのメッセージ</span>
+                        </div>
+
+                        <div class="space-y-8">
+                            <h3 class="text-2xl lg:text-3xl font-bold text-white leading-tight">
+                                日常の喧騒を忘れて、<br>こだわりの鶏料理を心ゆくまで
+                            </h3>
+                            <p class="text-white/70 text-sm lg:text-base leading-loose">
+                                白を基調とした清潔感のある空間づくりを大切にし、皆様が日常を忘れてくつろげる場所を目指しております。<br><br>
+                                ビルの奥という隠れ家的な立地ですが、お一人様でもデートでも、肩の力を抜いてお過ごしいただけます。素材の良さを活かした料理と共に、至福のひとときをお楽しみください。
+                            </p>
+                            <div class="pt-12">
+                                <p class="text-white font-black text-lg italic">ロティサリーチキンドニー’ｓ 店主</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Access -->
+    <section id="access" class="bg-dark-section !py-24">
+        <div class="container mx-auto px-4">
+            <div class="section-title !mb-16">
+                <h2 class="text-white">ACCESS</h2>
+                <span class="subtitle text-white/60">アクセス・お問い合わせ</span>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="w-full lg:w-1/2 space-y-8 reveal reveal-left">
+                    <h3 class="text-xl lg:text-2xl font-black border-l-4 border-primary pl-4 text-white">ロティサリーチキン ドニー’s
+                    </h3>
+                    <div class="space-y-8 text-white/80">
+                        <p class="flex gap-4"><span class="w-24 shrink-0 font-bold">住所</span><span>〒790-0003<br>
+                                愛媛県松山市三番町１丁目１０−６ <br>MGMプラザビル １階D</span></p>
+                        <div class="flex gap-4"><span class="w-24 shrink-0 font-bold">電話番号</span>
+                            <div class="flex flex-col gap-1">
+                                <a href="tel:05054489591" class="hover:text-primary transition-colors">050-5448-9591</a>
+                                <span class="text-xs text-white/70">※営業目的でのお電話はお控えいただきますようお願いいたします。</span>
+                            </div>
+                        </div>
+                        <p class="flex gap-4"><span class="w-24 shrink-0 font-bold">営業時間</span><span>月曜
+                                18:00〜24:00 (L.O) 23:00<br>火〜土曜
+                                18:00〜3:00 (L.O) 2:00<br>日・祝日 18:00〜22:00 (L.O) 21:30</span></p>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="jump02.html" target="_blank"
+                            class="flex-1 inline-flex items-center justify-center bg-white text-dark py-4 px-6 rounded-sm font-bold hover:bg-white/90 transition-all shadow-xl">
+                            <span>Instagram 公式</span>
+                        </a>
+                        <a href="jump01.html" target="_blank"
+                            class="flex-1 inline-flex items-center justify-center bg-primary text-white py-4 px-6 rounded-sm font-bold hover:bg-primary/90 transition-all shadow-xl">
+                            <span>HOTPEPPER 予約</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 h-[400px]">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.991210686042!2d132.7727547!3d33.8383373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354fe5023e524e45%3A0xd6e927ed57273926!2z5bGF6YWS5bGLIOODreODhuOCo-OCteODquODvOODgeOCreODsyDjg4njg4vjg7zigJnvvZM!5e0!3m2!1sja!2sjp!4v1776840216996!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white/40 py-10 text-center text-sm">
+        <p>&copy; 2026 ロティサリーチキンドニー’s. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Back to top -->
+    <div id="back-to-top"
+        class="w-12 h-12 bg-primary text-white flex items-center justify-center rounded-full opacity-0 transition-opacity font-black text-[10px] tracking-tighter">
+        TOP
+    </div>
+
+    <!-- SP Fixed CTA -->
+    <div class="fixed bottom-0 left-0 w-full lg:hidden flex z-[2000] shadow-2xl">
+        <a href="jump02.html" target="_blank"
+            class="flex-1 bg-dark text-white py-4 text-center font-bold text-xs flex flex-col items-center">
+            INSTAGRAM
+        </a>
+        <a href="jump01.html"
+            class="flex-1 bg-primary text-white py-4 text-center font-bold text-xs flex flex-col items-center">
+            RESERVE
+        </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- GLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script>
+        // GLightbox
+        const lightbox = GLightbox({
+            selector: '.gallery-item, .menu-popup',
+            touchNavigation: true,
+            loop: true,
+            closeOnOutsideClick: true,
+        });
+
+        // Safari iOS fix: GLightbox close button doesn't respond to click on iOS
+        // Use MutationObserver to detect when GLightbox opens and attach touchend listeners
+        const glightboxObserver = new MutationObserver(function () {
+            const glContainer = document.querySelector('.glightbox-container');
+            if (glContainer && glContainer.classList.contains('glightbox-open')) {
+                // Close button fix
+                const closeBtn = glContainer.querySelector('.gclose');
+                if (closeBtn && !closeBtn.dataset.iosfixed) {
+                    closeBtn.dataset.iosfixed = '1';
+                    closeBtn.style.cursor = 'pointer';
+                    closeBtn.addEventListener('touchend', function (e) {
+                        e.preventDefault();
+                        lightbox.close();
+                    }, { passive: false });
+                    closeBtn.addEventListener('click', function (e) {
+                        lightbox.close();
+                    });
+                }
+                // Overlay tap to close fix
+                const goverlay = glContainer.querySelector('.goverlay');
+                if (goverlay && !goverlay.dataset.iosfixed) {
+                    goverlay.dataset.iosfixed = '1';
+                    goverlay.style.cursor = 'pointer';
+                    goverlay.addEventListener('touchend', function (e) {
+                        e.preventDefault();
+                        lightbox.close();
+                    }, { passive: false });
+                }
+            }
+        });
+        glightboxObserver.observe(document.body, { attributes: true, subtree: true, attributeFilter: ['class'] });
+
+        // Hamburger
+        const btn = document.getElementById('menu-btn');
+        const overlay = document.getElementById('menu-overlay');
+        const close = document.getElementById('menu-close');
+        btn.onclick = () => overlay.style.display = 'flex';
+        close.onclick = () => overlay.style.display = 'none';
+        overlay.querySelectorAll('a').forEach(a => a.onclick = () => overlay.style.display = 'none');
+
+        // Scroll Logic (Back to Top & Fade)
+        // Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        window.onscroll = () => {
+            const btt = document.getElementById('back-to-top');
+            if (window.scrollY > 500) btt.style.opacity = '1';
+            else btt.style.opacity = '0';
+        };
+        document.getElementById('back-to-top').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        // FV Swiper Initialization
+        const fvSwiper = new Swiper('.fv-swiper', {
+            loop: true,
+            effect: 'fade',
+            fadeEffect: { crossFade: true },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            speed: 1000,
+        });
+
+        // Menu Swiper Initialization
+        const menuSwiper = new Swiper('.menuSwiper', {
+            loop: true,
+            effect: 'fade',
+            fadeEffect: { crossFade: true },
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            speed: 1000,
+        });
+
+        // Mouse Parallax Effect for FV
+        const fvSection = document.getElementById('fv');
+        fvSection.addEventListener('mousemove', (e) => {
+            const { clientX, clientY } = e;
+            const centerX = window.innerWidth / 2;
+            const centerY = window.innerHeight / 2;
+            const moveX = (clientX - centerX) / 50;
+            const moveY = (clientY - centerY) / 50;
+
+            const activeSlide = document.querySelector('.swiper-slide-active');
+            if (activeSlide) {
+                const imgs = activeSlide.querySelectorAll('img');
+                imgs.forEach((img, index) => {
+                    const factor = (index + 1) * 0.5;
+                    img.style.transform = `translate(${moveX * factor}px, ${moveY * factor}px) scale(1.1)`;
+                });
+            }
+        });
+
+        // Custom Cursor
+        const cursor = document.createElement('div');
+        cursor.className = 'custom-cursor';
+        document.body.appendChild(cursor);
+        const cursorOuter = document.createElement('div');
+        cursorOuter.className = 'custom-cursor-outer';
+        document.body.appendChild(cursorOuter);
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            setTimeout(() => {
+                cursorOuter.style.left = e.clientX + 'px';
+                cursorOuter.style.top = e.clientY + 'px';
+            }, 50);
+        });
+
+        // Floating Particles in FV
+        const particleContainer = document.createElement('div');
+        particleContainer.className = 'particle-container';
+        fvSection.appendChild(particleContainer);
+
+        for (let i = 0; i < 20; i++) {
+            const p = document.createElement('div');
+            p.className = 'particle';
+            p.style.left = Math.random() * 100 + '%';
+            p.style.top = Math.random() * 100 + '%';
+            p.style.animationDelay = Math.random() * 5 + 's';
+            p.style.opacity = Math.random() * 0.5;
+            particleContainer.appendChild(p);
+        }
+    </script>
+</body>
+
+</html>

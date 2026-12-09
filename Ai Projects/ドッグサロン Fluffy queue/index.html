@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ドッグサロン Fluffy queue | 弘前市のトリミングサロン</title>
+    <meta name="description"
+        content="青森県弘前市のドッグサロン Fluffy queue。大切なワンちゃん、猫ちゃんのためのトリミング・シャンプー。無添加・低刺激シャンプーや炭酸泉を使用。Web予約受付中。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://fluffyqueue.happytry.website/img/Favicon.png">
+    <link rel="apple-touch-icon" href="https://fluffyqueue.happytry.website/img/Favicon.png">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="ドッグサロン Fluffy queue">
+    <meta property="og:title" content="ドッグサロン Fluffy queue">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="青森県弘前市のドッグサロン Fluffy queue。大切なワンちゃん、猫ちゃんのためのトリミング・シャンプー。">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:image" content="https://fluffyqueue.happytry.website/img/EyeCatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://fluffyqueue.happytry.website/img/EyeCatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- Tailwind Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            white: '#ffffff',
+                            orange: '#F2994A', // 仮のオレンジ（調整可能）
+                            lime: '#B8D200',
+                            text: '#333333',
+                            gray: '#fff9c2'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Zen Kaku Gothic New"', 'sans-serif'],
+                    },
+                    spacing: {
+                        'section-sp': '70px',
+                        'section-pc': '70px',
+                    },
+                    letterSpacing: {
+                        widest: '0.05em',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: "Zen Kaku Gothic New", sans-serif;
+            line-height: 1.8;
+            /* ゆとりを持たせる */
+            letter-spacing: 0.05em;
+            color: #333;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 右クリック禁止 & 横スクロール防止 */
+        html,
+        body {
+            overflow-x: hidden;
+            width: 100%;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        img {
+            pointer-events: none;
+            /* 画像ドラッグ禁止 */
+        }
+    </style>
+</head>
+
+<body class="bg-white" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header id="header" class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-4 h-16 md:h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <!-- Logo -->
+            <div class="logo">
+                <a href="#" class="text-xl md:text-2xl font-bold font-serif tracking-tight">
+                    <span class="text-brand-orange">ドッグサロン</span>
+                    <span class="text-brand-lime">Fluffy queue</span>
+                </a>
+            </div>
+
+            <!-- PC Nav -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#about" class="hover:text-brand-lime transition-colors">About</a>
+                <a href="#service" class="hover:text-brand-lime transition-colors">Service</a>
+                <a href="#menu" class="hover:text-brand-lime transition-colors">Menu</a>
+                <a href="#gallery" class="hover:text-brand-lime transition-colors">Gallery</a>
+                <a href="#access" class="hover:text-brand-lime transition-colors">Access</a>
+            </nav>
+
+            <!-- CTA Button (PC) -->
+            <div class="hidden md:block">
+                <a href="https://step.petlife.asia/petreserve2/appoint/index/cid/s5164565?SITE_CODE=hp&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnCOwuLZBFfPDBdivOX70rZR55BWja_XMN5EJKVTkLIAwVVHK74_O34TQ9vjg_aem_VsFEE-FEJFVKsGWkU0aw4g"
+                    class="bg-brand-orange text-white px-6 py-3 text-sm hover:opacity-80 transition-opacity flex items-center gap-2">
+                    <span>ご予約・お問い合わせ</span>
+                </a>
+            </div>
+
+            <!-- Hamburger Button (SP) -->
+            <button id="menu-btn" class="md:hidden z-50 focus:outline-none">
+                <div class="w-6 h-0.5 bg-gray-800 mb-1.5 transition-all duration-300"></div>
+                <div class="w-6 h-0.5 bg-gray-800 mb-1.5 transition-all duration-300"></div>
+                <div class="w-6 h-0.5 bg-gray-800 transition-all duration-300"></div>
+            </button>
+        </div>
+
+        </div>
+    </header>
+
+    <!-- FV (First View) -->
+    <section id="fv" class="relative w-full overflow-hidden">
+        <div class="swiper fv-swiper w-full">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide w-full relative">
+                    <picture>
+                        <source media="(min-width: 768px)" srcset="img/PCFV.png">
+                        <img src="img/SPFV.png" alt="FV Image 1" class="w-full h-auto">
+                    </picture>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-brand-gray py-section-sp md:py-section-pc">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8">
+                <a href="https://step.petlife.asia/petreserve2/appoint/index/cid/s5164565?SITE_CODE=hp&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnCOwuLZBFfPDBdivOX70rZR55BWja_XMN5EJKVTkLIAwVVHK74_O34TQ9vjg_aem_VsFEE-FEJFVKsGWkU0aw4g"
+                    target="_blank"
+                    class="w-full md:w-auto bg-brand-orange text-center text-white py-4 px-8 hover:opacity-80 transition-opacity">
+                    Web予約はこちら
+                </a>
+                <a href="https://lin.ee/go04zVw" target="_blank"
+                    class="w-full md:w-auto bg-brand-lime text-center text-white py-4 px-8 hover:opacity-80 transition-opacity">
+                    LINE公式アカウント
+                </a>
+                <a href="tel:050-5448-5201"
+                    class="w-full md:w-auto bg-brand-text text-center text-white py-4 px-8 hover:opacity-80 transition-opacity flex items-center justify-center gap-2">
+                    <span>TEL: 050-5448-5201</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TV (Third View) -->
+    <section id="tv" class="relative py-section-sp md:py-section-pc overflow-hidden">
+        <!-- Decorative Background Text -->
+        <div class="absolute top-0 left-0 w-full text-center opacity-[0.03] pointer-events-none select-none">
+            <span class="text-[10rem] md:text-[15rem] font-bold font-serif leading-none uppercase">Concept</span>
+        </div>
+
+        <div class="container relative z-10 mx-auto px-4 max-w-6xl">
+            <!-- Section Title Image -->
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">Concept
+                </h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                    <p class="text-brand-orange text-xs md:text-sm font-bold tracking-widest">コンセプト</p>
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                </div>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row items-center gap-16 md:gap-24">
+                <!-- Image Composition -->
+                <div class="w-full md:w-1/2 relative group">
+                    <!-- Decorative Background Circle -->
+                    <div
+                        class="absolute -top-10 -left-10 w-40 h-40 bg-brand-orange/10 rounded-full blur-3xl -z-10 animate-pulse">
+                    </div>
+
+                    <!-- Main Image with custom frame -->
+                    <div
+                        class="relative rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl transition-transform duration-500 hover:scale-[1.02]">
+                        <img src="img/Recimg.jpg" alt="Concept Image"
+                            class="w-full h-[400px] md:h-[500px] object-cover">
+                        <!-- Overlay gradient -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                    </div>
+
+                    <!-- Floating Sub Image (Visible on PC) -->
+                    <div
+                        class="absolute -bottom-12 -right-10 w-3/5 hidden md:block group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform duration-700">
+                        <div class="rounded-[2rem] overflow-hidden border-[10px] border-white shadow-2xl">
+                            <img src="img/rec2.webp" alt="Pet care" class="w-full h-auto object-cover aspect-[4/5]">
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <!-- Text Side -->
+                <div class="w-full md:w-1/2 relative">
+                    <div
+                        class="bg-white/80 backdrop-blur-md p-8 md:p-14 shadow-2xl rounded-[2.5rem] border border-white/50 relative z-20">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-8 text-brand-orange leading-tight">
+                            こんなお悩み、<br>ありませんか？
+                        </h3>
+
+                        <ul class="space-y-5 mb-10 overflow-hidden">
+                            <li class="flex items-center gap-3 transition-transform hover:translate-x-2 duration-300">
+                                <span
+                                    class="flex-shrink-0 w-6 h-6 bg-brand-lime/20 rounded-full flex items-center justify-center">
+                                    <span class="w-2 h-2 bg-brand-lime rounded-full"></span>
+                                </span>
+                                <p class="text-gray-700 font-medium">弘前市で希望のカットが<br class="sm:hidden">見つからない</p>
+                            </li>
+                            <!-- <li class="flex items-center gap-3 transition-transform hover:translate-x-2 duration-300">
+                                <span
+                                    class="flex-shrink-0 w-6 h-6 bg-brand-lime/20 rounded-full flex items-center justify-center">
+                                    <span class="w-2 h-2 bg-brand-lime rounded-full"></span>
+                                </span>
+                                <p class="text-gray-700 font-medium">落ち着かない店舗に預けるのが不安</p> -->
+                            <!-- </li> -->
+                            <li class="flex items-center gap-3 transition-transform hover:translate-x-2 duration-300">
+                                <span
+                                    class="flex-shrink-0 w-6 h-6 bg-brand-lime/20 rounded-full flex items-center justify-center">
+                                    <span class="w-2 h-2 bg-brand-lime rounded-full"></span>
+                                </span>
+                                <p class="text-gray-700 font-medium">希望のスタイルがうまく伝わらない</p>
+                            </li>
+                            <li class="flex items-center gap-3 transition-transform hover:translate-x-2 duration-300">
+                                <span
+                                    class="flex-shrink-0 w-6 h-6 bg-brand-lime/20 rounded-full flex items-center justify-center">
+                                    <span class="w-2 h-2 bg-brand-lime rounded-full"></span>
+                                </span>
+                                <p class="text-gray-700 font-medium">他のワンちゃんとの接触でストレス</p>
+                            </li>
+                            <li class="flex items-center gap-3 transition-transform hover:translate-x-2 duration-300">
+                                <span
+                                    class="flex-shrink-0 w-6 h-6 bg-brand-lime/20 rounded-full flex items-center justify-center">
+                                    <span class="w-2 h-2 bg-brand-lime rounded-full"></span>
+                                </span>
+                                <p class="text-gray-700 font-medium">炭酸泉を使ってみたいけど<br class="sm:hidden">安全性が心配</p>
+                            </li>
+                        </ul>
+
+                        <div class="mt-8 pt-8 border-t border-gray-100">
+                            <p class="font-bold text-lg md:text-xl text-brand-text leading-relaxed text-center">
+                                ぜひ、弘前市のトリミングサロン <br><span class="text-brand-orange">Fluffy queue</span> へご相談ください。
+                                <span class="block mt-2 h-1 w-20 bg-brand-lime mx-auto"></span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Background Text for emphasis -->
+                    <div
+                        class="absolute -bottom-6 -right-6 text-6xl font-bold font-serif text-brand-orange/5 select-none pointer-events-none -z-10">
+                        Care & Beauty</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-section-sp md:py-section-pc bg-brand-gray/30 overflow-hidden">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <!-- Section Title -->
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">About
+                </h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-orange"></span>
+                    <p class="text-brand-lime text-xs md:text-sm font-bold tracking-widest">店舗紹介</p>
+                    <span class="w-8 h-[1px] bg-brand-orange"></span>
+                </div>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row items-center gap-16 md:gap-24">
+                <!-- Text Content Side -->
+                <div class="w-full md:w-5/12 order-2 md:order-1 relative">
+                    <!-- Decorative Background Text -->
+                    <div
+                        class="absolute -top-12 -left-8 text-7xl font-bold font-serif text-brand-lime/5 select-none pointer-events-none -z-10">
+                        Philosophy</div>
+
+                    <div class="relative z-10">
+
+
+                        <div class="space-y-6 text-gray-700 leading-relaxed md:text-lg">
+                            <p>
+                                青森県弘前市のドッグサロン <span class="font-bold">Fluffy queue</span>
+                                では、大切なワンちゃんや猫ちゃんのトリミングとシャンプーをご提供しています。
+                            </p>
+                            <p>
+                                白を基調とした明るくリラックスできる雰囲気の店舗で、お客様と相談しながら、ご希望に添えるカットを実現いたします。
+                            </p>
+                        </div>
+
+                        <!-- Mini Feature/Value Props -->
+
+                    </div>
+                </div>
+
+                <!-- Image Composition Side -->
+                <div class="w-full md:w-7/12 order-1 md:order-2">
+                    <div class="relative group">
+                        <!-- Main Organic Shape Background (Pulsing) -->
+                        <div
+                            class="absolute inset-0 bg-brand-lime/10 rounded-[40%_60%_70%_30%/_40%_40%_60%_60%] -rotate-3 scale-110 -z-10 animate-[pulse_10s_infinite]">
+                        </div>
+
+                        <!-- Main Image Composition -->
+                        <div class="relative">
+                            <!-- Large Main Image (About2.webp) -->
+                            <div
+                                class="relative w-full md:w-[90%] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white transition-transform duration-700 group-hover:scale-[1.02]">
+                                <img src="img/About2.webp" alt="Dog Salon Interior"
+                                    class="w-full h-[350px] md:h-[480px] object-cover object-[center_30%]">
+                                <!-- Subtle Overlay -->
+                                <div class="absolute inset-0 bg-gradient-to-tr from-brand-orange/10 to-transparent">
+                                </div>
+                            </div>
+
+                            <!-- Overlapping Floating Image (About1.webp) -->
+                            <div class="absolute -bottom-10 -right-4 md:-right-10 w-3/5 md:w-2/5">
+                                <div
+                                    class="rounded-[2.5rem] overflow-hidden border-[8px] border-white shadow-2xl relative z-20 transition-all duration-700 group-hover:translate-x-2 group-hover:-translate-y-2">
+                                    <img src="img/About1.webp" alt="Grooming dog"
+                                        class="w-full aspect-square object-cover object-center">
+                                    <!-- Caption Label -->
+
+                                </div>
+                            </div>
+
+                            <!-- Decorative Stroke Circle -->
+                            <div
+                                class="absolute -top-6 -right-6 w-24 h-24 border-2 border-brand-orange/20 rounded-full -z-10 animate-spin-slow">
+                            </div>
+                        </div>
+
+                        <!-- Established Year / Emblem -->
+                        <div class="absolute -top-12 left-0 hidden md:block">
+                            <div class="relative w-32 h-32 flex items-center justify-center">
+                                <svg class="w-full h-full text-brand-orange/10 fill-current" viewBox="0 0 100 100">
+                                    <path d="M50 0 L100 50 L50 100 L0 50 Z" />
+                                </svg>
+                                <div class="absolute inset-0 flex flex-col items-center justify-center">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Section -->
+    <section id="service" class="py-section-sp md:py-section-pc">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <!-- Section Title -->
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">Service
+                </h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                    <p class="text-brand-orange text-xs md:text-sm font-bold tracking-widest">サービス</p>
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                </div>
+            </div>
+
+            <div class="space-y-20">
+                <!-- Point 01 -->
+                <div
+                    class="flex flex-col md:flex-row items-center gap-8 md:gap-16 point-card point-1 p-6 md:p-10 rounded-2xl shadow-sm">
+                    <div class="w-full md:w-1/2">
+                        <span class="text-brand-orange text-sm font-bold tracking-widest mb-2 block">POINT 01</span>
+                        <h3 class="text-xl font-bold mb-4">他のワンちゃんが苦手な<br class="sm:hidden">子も安心の環境</h3>
+                        <p class="text-gray-700">
+                            他のワンちゃんが苦手な子でも、安心してトリミングを受けていただけるよう配慮しております。
+                        </p>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <img src="img/Service1.webp" alt="Service 01" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+
+                <!-- Point 02 (Reverse) -->
+                <div
+                    class="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-16 point-card point-2 p-6 md:p-10 rounded-2xl shadow-sm">
+                    <div class="w-full md:w-1/2">
+                        <span class="text-brand-orange text-sm font-bold tracking-widest mb-2 block">POINT 02</span>
+                        <h3 class="text-xl font-bold mb-4">肌に優しい無添加<br class="sm:hidden">・低刺激シャンプー</h3>
+                        <p class="text-gray-700">
+                            ワンちゃんや猫ちゃんの肌に配慮し、無添加のシャンプーや極めて低刺激なシャンプーを厳選して使用しています。
+                        </p>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <img src="img/Service2.webp" alt="Service 02" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+
+                <!-- Point 03 -->
+                <div
+                    class="flex flex-col md:flex-row items-center gap-8 md:gap-16 point-card point-3 p-6 md:p-10 rounded-2xl shadow-sm">
+                    <div class="w-full md:w-1/2">
+                        <span class="text-brand-orange text-sm font-bold tracking-widest mb-2 block">POINT 03</span>
+                        <h3 class="text-xl font-bold mb-4">安心安全な炭酸泉を使用</h3>
+                        <p class="text-gray-700">
+                            施術に使用する炭酸泉は、人も利用可能な品質のものを使用しています。
+                        </p>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <img src="img/Service3.webp" alt="Service 03" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mid CTA -->
+    <section class="bg-brand-gray py-section-sp md:py-section-pc border-t border-b border-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-bold mb-8">お気軽にお問い合わせください</h3>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+                <a href="https://step.petlife.asia/petreserve2/appoint/index/cid/s5164565?SITE_CODE=hp&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnCOwuLZBFfPDBdivOX70rZR55BWja_XMN5EJKVTkLIAwVVHK74_O34TQ9vjg_aem_VsFEE-FEJFVKsGWkU0aw4g"
+                    target="_blank"
+                    class="w-full md:w-auto bg-brand-orange text-white py-4 px-12 hover:opacity-80 transition-opacity">
+                    Web予約
+                </a>
+                <a href="https://lin.ee/go04zVw" target="_blank"
+                    class="w-full md:w-auto bg-brand-lime text-white py-4 px-12 hover:opacity-80 transition-opacity">
+                    LINE登録
+                </a>
+                <a href="tel:050-5448-5201"
+                    class="w-full md:w-auto bg-brand-text text-white py-4 px-12 hover:opacity-80 transition-opacity">
+                    050-5448-5201
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu/Recommend (Parallax) -->
+    <section id="menu" class="relative py-section-sp md:py-section-pc bg-fixed bg-cover bg-center"
+        style="background-image: url('img/RecoMenu2.jpg');">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-white/80"></div>
+
+        <div class="container relative z-10 mx-auto px-4 max-w-6xl">
+            <!-- Section Title -->
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">
+                    Recommend</h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-orange"></span>
+                    <p class="text-brand-lime text-xs md:text-sm font-bold tracking-widest">おすすめ</p>
+                    <span class="w-8 h-[1px] bg-brand-orange"></span>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 md:p-12 shadow-sm max-w-5xl mx-auto">
+                <div class="flex flex-col md:flex-row gap-12">
+                    <div class="w-full md:w-5/12">
+                        <img src="img/RecoMenu.webp" alt="Recommend Menu" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full md:w-7/12 space-y-8">
+                        <div>
+                            <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-4">
+                                <h3 class="text-xl font-bold">シャンプーコース</h3>
+                                <span class="text-lg font-bold">¥550〜</span>
+                            </div>
+                            <ul class="text-sm space-y-2 text-gray-600">
+                                <li>・ブラッシング</li>
+                                <li>・爪切り</li>
+                                <li>・耳掃除</li>
+                                <li>・肛門腺絞り</li>
+                                <li>・シャンプー＆ブロー</li>
+                                <li>・足裏足回りカット</li>
+                                <li class="text-xs mt-2 text-brand-orange">※部分カット ¥550〜</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-4">
+                                <h3 class="text-xl font-bold">カットコース</h3>
+                                <span class="text-lg font-bold">¥1,100〜</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">シャンプーコースの内容 ＋ 全体のカット</p>
+                            <p class="text-xs text-brand-orange">※デザインカット ¥1,100〜</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu/Price List -->
+    <section id="price-list" class="py-section-sp md:py-section-pc bg-brand-gray/20 overflow-hidden">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">Price
+                    List</h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                    <p class="text-brand-orange text-xs md:text-sm font-bold tracking-widest">料金表</p>
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-20 items-center price-container">
+                <!-- Redesigned Triple Image Section for Price List -->
+                <div class="price-img-wrapper w-full max-w-5xl relative group px-4">
+                    <!-- Background Decorative Stroke Box (Large) -->
+                    <div
+                        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[95%] h-[80%] border-2 border-brand-orange/20 rounded-[4rem] -z-10 rotate-2">
+                    </div>
+
+                    <div class="grid grid-cols-12 gap-4 md:gap-8 items-center">
+                        <!-- Left Small Image -->
+                        <div class="col-span-4 transform -rotate-6 translate-y-8">
+                            <div
+                                class="relative p-2 bg-white rounded-[2rem] shadow-xl border-2 border-brand-lime/30 overflow-hidden transition-transform duration-500 hover:scale-105">
+                                <img src="img/Price1.webp" alt="Price Dog 1"
+                                    class="w-full aspect-[4/5] object-cover object-center rounded-[1.5rem]">
+                            </div>
+                        </div>
+
+                        <!-- Center Large Image -->
+                        <div class="col-span-4 z-10">
+                            <div
+                                class="relative p-3 bg-white rounded-[3rem] shadow-2xl border-4 border-brand-orange/20 overflow-hidden transition-all duration-700 group-hover:scale-[1.05]">
+                                <img src="img/Price2.webp" alt="Price Dog 2"
+                                    class="w-full aspect-square md:aspect-[4/3] object-cover object-center rounded-[2.2rem]">
+                                <!-- Large Outline Text Overlay -->
+                                <div class="absolute bottom-4 left-6 pointer-events-none">
+                                    <span class="text-3xl md:text-6xl font-bold font-serif opacity-30 text-white"
+                                        style="-webkit-text-stroke: 1px white; color: transparent;">PRICING</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Small Image -->
+                        <div class="col-span-4 transform rotate-6 -translate-y-8">
+                            <div
+                                class="relative p-2 bg-white rounded-[2rem] shadow-xl border-2 border-brand-lime/30 overflow-hidden transition-transform duration-500 hover:scale-105">
+                                <img src="img/Price3.webp" alt="Price Dog 3"
+                                    class="w-full aspect-[4/5] object-cover object-center rounded-[1.5rem]">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Stroke Element -->
+                    <div
+                        class="absolute -bottom-8 left-1/4 w-32 h-32 border-b-4 border-l-4 border-brand-orange/20 rounded-bl-[3rem] -z-10">
+                    </div>
+                </div>
+
+                <div class="price-table-wrapper w-full">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b-2 border-brand-orange">
+                                    <th class="py-4 px-2 font-bold w-1/3">種類</th>
+                                    <th class="py-4 px-2 font-bold text-center w-1/3">シャンプーコース</th>
+                                    <th class="py-4 px-2 font-bold text-center w-1/3">カットコース</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">チワワ（スムース）</td>
+                                    <td class="text-center">¥3,000</td>
+                                    <td class="text-center">¥4,500</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">チワワ（ロング）</td>
+                                    <td class="text-center">¥3,500</td>
+                                    <td class="text-center">¥4,500</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ダックスフント（スムース）</td>
+                                    <td class="text-center">¥3,000</td>
+                                    <td class="text-center">¥5,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ダックスフント（ロング）</td>
+                                    <td class="text-center">¥3,500</td>
+                                    <td class="text-center">¥5,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">マルチーズ</td>
+                                    <td class="text-center">¥4,000</td>
+                                    <td class="text-center">¥6,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ヨークシャテリア</td>
+                                    <td class="text-center">¥3,500</td>
+                                    <td class="text-center">¥5,500</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">柴犬</td>
+                                    <td class="text-center">¥6,000</td>
+                                    <td class="text-center">―</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">シーズー</td>
+                                    <td class="text-center">¥4,500</td>
+                                    <td class="text-center">¥6,500</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ポメラニアン</td>
+                                    <td class="text-center">¥4,000</td>
+                                    <td class="text-center">¥6,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">トイプードル</td>
+                                    <td class="text-center">¥5,000</td>
+                                    <td class="text-center">¥7,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ミニチュアシュナウザー</td>
+                                    <td class="text-center">¥5,000</td>
+                                    <td class="text-center">¥7,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">パピヨン</td>
+                                    <td class="text-center">¥4,000</td>
+                                    <td class="text-center">¥6,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">パグ</td>
+                                    <td class="text-center">¥4,000</td>
+                                    <td class="text-center">¥12,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ボストンテリア</td>
+                                    <td class="text-center">¥4,000</td>
+                                    <td class="text-center">¥12,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ジャックラッセル（スムース）</td>
+                                    <td class="text-center">¥4,000</td>
+                                    <td class="text-center">¥6,300</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ジャックラッセル（ワイヤー）</td>
+                                    <td class="text-center">¥4,300</td>
+                                    <td class="text-center">¥6,300</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">キャバリア</td>
+                                    <td class="text-center">¥4,500</td>
+                                    <td class="text-center">¥6,500</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">シェルティー</td>
+                                    <td class="text-center">¥6,300</td>
+                                    <td class="text-center">¥8,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">スピッツ</td>
+                                    <td class="text-center">¥6,300</td>
+                                    <td class="text-center">¥8,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">ラブラドールレトリーバー</td>
+                                    <td class="text-center">¥10,000</td>
+                                    <td class="text-center">―</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">短毛猫</td>
+                                    <td class="text-center">¥10,000</td>
+                                    <td class="text-center">¥12,000</td>
+                                </tr>
+                                <tr class="border-b border-gray-200 hover:bg-gray-50">
+                                    <td class="py-3 px-2">長毛猫</td>
+                                    <td class="text-center">¥10,000</td>
+                                    <td class="text-center">¥12,000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-8 text-center">
+                        <a href="https://www.instagram.com/dogsalon_fluffy_queue?igsh=MThsa3NiaXdpdGcyeA=="
+                            target="_blank" class="inline-block text-brand-orange hover:underline">
+                            Instagramで最新情報をチェック
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-section-sp md:py-section-pc">
+        <div class="container mx-auto px-4">
+            <!-- Section Title -->
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">Gallery
+                </h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-orange"></span>
+                    <p class="text-brand-lime text-xs md:text-sm font-bold tracking-widest">ギャラリー</p>
+                    <span class="w-8 h-[1px] bg-brand-orange"></span>
+                </div>
+            </div>
+
+            <div class="max-w-[950px] mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                    <!-- Gallery Item 1 -->
+                    <div class="aspect-square cursor-pointer overflow-hidden rounded-xl shadow-sm hover-zoom"
+                        onclick="openModal('img/Gallery1.webp')">
+                        <img src="img/Price2.webp" alt="Gallery 1" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="aspect-square cursor-pointer overflow-hidden rounded-xl shadow-sm hover-zoom"
+                        onclick="openModal('img/Gallery2.webp')">
+                        <img src="img/Gallery2.webp" alt="Gallery 2" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="aspect-square cursor-pointer overflow-hidden rounded-xl shadow-sm hover-zoom"
+                        onclick="openModal('img/Gallery3.webp')">
+                        <img src="img/Gallery3.webp" alt="Gallery 3" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Gallery Item 4 -->
+                    <div class="aspect-square cursor-pointer overflow-hidden rounded-xl shadow-sm hover-zoom"
+                        onclick="openModal('img/Gallery4.webp')">
+                        <img src="img/Price1.webp" alt="Gallery 4" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Gallery Item 5 -->
+                    <div class="aspect-square cursor-pointer overflow-hidden rounded-xl shadow-sm hover-zoom"
+                        onclick="openModal('img/Gallery5.webp')">
+                        <img src="img/Gallery5.webp" alt="Gallery 5" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Gallery Item 6 -->
+                    <div class="aspect-square cursor-pointer overflow-hidden rounded-xl shadow-sm hover-zoom"
+                        onclick="openModal('img/Gallery6.webp')">
+                        <img src="img/Gallery6.webp" alt="Gallery 6" class="w-full h-full object-cover">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 
+    
+
+    <!-- Access Section -->
+    <section id="access" class="py-section-sp md:py-section-pc">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <!-- Section Title -->
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-widest uppercase text-brand-text">Access
+                </h2>
+                <div class="flex items-center justify-center gap-4 mt-4">
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                    <p class="text-brand-orange text-xs md:text-sm font-bold tracking-widest">アクセス</p>
+                    <span class="w-8 h-[1px] bg-brand-lime"></span>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="w-full md:w-5/12 space-y-4">
+                    <h3 class="text-xl font-bold border-l-4 border-brand-orange pl-3">ドッグサロン Fluffy queue</h3>
+                    <p>〒036-8093 青森県弘前市城東中央４丁目5−２５</p>
+                    <p class="font-bold text-lg"><i class="fas fa-phone"></i> 050-5448-5201</p>
+                    <p>営業時間：9:00～18:00</p>
+                    <p>定休日：毎週水曜日(不定休有り)</p>
+
+                    <div class="mt-6">
+                        <a href="https://www.instagram.com/dogsalon_fluffy_queue?igsh=MThsa3NiaXdpdGcyeA=="
+                            target="_blank" class="inline-flex items-center gap-2 text-brand-orange hover:opacity-80">
+                            <span>Instagram</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                                viewBox="0 0 16 16">
+                                <path
+                                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:flex-1">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3029.2445941851147!2d140.4950384!3d40.602426799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f9b016171bedd21%3A0x6558ac343cf09394!2z44OJ44OD44Kw44K144Ot44OzIEZsdWZmeSBxdWV1ZQ!5e0!3m2!1sja!2sjp!4v1770949116906!5m2!1sja!2sjp"
+                        width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-text text-white py-8 pb-24 md:pb-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4 text-xs md:text-sm text-white">
+                <a href="#about" class="px-2 hover:opacity-70 transition-opacity">About</a>
+                <a href="#service" class="px-2 hover:opacity-70 transition-opacity">Service</a>
+                <a href="#menu" class="px-2 hover:opacity-70 transition-opacity">Menu</a>
+                <a href="#access" class="px-2 hover:opacity-70 transition-opacity">Access</a>
+            </p>
+            <p class="text-xs text-white">&copy; Dog Salon Fluffy queue. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Bottom CTA (SP Only) -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-40 flex">
+        <a href="tel:050-5448-5201"
+            class="w-1/2 bg-brand-lime text-white py-4 text-center font-bold flex flex-col items-center justify-center">
+            <span class="text-xs">お電話で予約</span>
+            <span>050-5448-5201</span>
+        </a>
+        <a href="https://step.petlife.asia/petreserve2/appoint/index/cid/s5164565?SITE_CODE=hp&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnCOwuLZBFfPDBdivOX70rZR55BWja_XMN5EJKVTkLIAwVVHK74_O34TQ9vjg_aem_VsFEE-FEJFVKsGWkU0aw4g"
+            target="_blank"
+            class="w-1/2 bg-brand-orange text-white py-4 text-center font-bold flex flex-col items-center justify-center">
+            <span class="text-xs">かんたん</span>
+            <span>Web予約</span>
+        </a>
+    </div>
+
+    <!-- Scroll to Top -->
+    <a href="#" id="scroll-top"
+        class="fixed right-4 bottom-24 md:bottom-8 bg-brand-text/50 hover:bg-brand-text/80 text-white p-3 rounded-none transition-all duration-300 opacity-0 pointer-events-none z-30">
+        <span class="block w-3 h-3 border-t-2 border-l-2 border-white transform rotate-45 mt-1"></span>
+    </a>
+
+    <!-- Modal for Image -->
+    <div id="image-modal"
+        class="fixed inset-0 z-[60] bg-black/90 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="relative max-w-4xl w-full p-4">
+            <img id="modal-img" src="" alt="Zoom" class="w-full h-auto max-h-[90vh] object-contain">
+            <button class="absolute -top-10 right-0 text-white text-3xl hover:text-brand-orange focus:outline-none"
+                onclick="closeModal()">×</button>
+        </div>
+    </div>
+
+    <!-- SP Fullscreen Menu -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-white/95 backdrop-blur-xl z-[100] flex flex-col items-center justify-center opacity-0 pointer-events-none transition-all duration-500 overflow-y-auto">
+        <!-- Close Button (Top Right) -->
+        <button id="close-menu-btn"
+            class="absolute top-6 right-6 w-12 h-12 flex items-center justify-center rounded-full bg-gray-100 text-gray-800 text-2xl hover:bg-brand-orange hover:text-white transition-all duration-300 focus:outline-none">
+            ×
+        </button>
+
+        <!-- Background Decorative Text -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
+            <span class="text-[25vw] font-bold font-serif text-gray-200/40 uppercase leading-none">Menu</span>
+        </div>
+
+        <nav class="relative z-10 flex flex-col gap-6 text-center">
+            <a href="#about" class="menu-link group py-2">
+                <span
+                    class="text-3xl font-bold font-serif text-brand-text group-hover:text-brand-orange transition-colors">About</span>
+            </a>
+            <a href="#service" class="menu-link group py-2">
+                <span
+                    class="text-3xl font-bold font-serif text-brand-text group-hover:text-brand-orange transition-colors">Service</span>
+            </a>
+            <a href="#menu" class="menu-link group py-2">
+                <span
+                    class="text-3xl font-bold font-serif text-brand-text group-hover:text-brand-orange transition-colors">Menu</span>
+            </a>
+            <a href="#gallery" class="menu-link group py-2">
+                <span
+                    class="text-3xl font-bold font-serif text-brand-text group-hover:text-brand-orange transition-colors">Gallery</span>
+            </a>
+            <a href="#access" class="menu-link group py-2">
+                <span
+                    class="text-3xl font-bold font-serif text-brand-text group-hover:text-brand-orange transition-colors">Access</span>
+            </a>
+
+            <div class="mt-8 flex flex-col gap-4 px-6 items-center">
+                <a href="#access"
+                    class="w-full bg-brand-orange text-white px-10 py-4 rounded-full font-bold shadow-lg shadow-brand-orange/20 hover:scale-105 transition-transform">
+                    ご予約・お問い合わせ
+                </a>
+                <div class="flex gap-4 mt-4">
+                    <a href="https://www.instagram.com/dogsalon_fluffy_queue"
+                        class="text-brand-orange opacity-60 hover:opacity-100 transition-opacity">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 16 16">
+                            <path
+                                d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

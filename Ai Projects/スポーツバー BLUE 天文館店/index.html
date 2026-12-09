@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スポーツバー BLUE 天文館店 | 鹿児島・天文館でスポーツ観戦を楽しむ</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="鹿児島市天文館エリアにある「スポーツバー BLUE 天文館店」は、大型モニターでスポーツ観戦を楽しめるスポーツバーです。昼飲み、女子会、二次会にも最適。">
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" href="https://sportsbar-blue.happytry.org/img/favicon.jpg" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://sportsbar-blue.happytry.org/img/favicon.jpg">
+
+    <!-- SEO & OGP -->
+    <meta property="og:site_name" content="スポーツバー BLUE 天文館店">
+    <meta property="og:title" content="スポーツバー BLUE 天文館店 | 鹿児島・天文館でスポーツ観戦を楽しむ">
+    <meta property="og:description" content="大型モニター完備！鹿児島・天文館でスポーツ観戦を楽しむならBLUE。昼飲みや二次会にも最適。">
+    <meta property="og:image" content="https://sportsbar-blue.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sportsbar-blue.happytry.org/">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://sportsbar-blue.happytry.org/img/eyecatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- External Assets -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body oncontextmenu="return false;">
+
+    <!-- Header (Fixed) -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100 h-20">
+        <div class="container mx-auto px-4 h-full flex items-center justify-between">
+            <!-- Logo -->
+            <div class="text-xl md:text-2xl font-bold text-[#004aad]">
+                <a href="#">スポーツバー BLUE 天文館店</a>
+            </div>
+
+            <!-- PC Nav -->
+            <nav class="hidden lg:flex items-center space-x-8">
+                <a href="#about" class="text-sm font-bold hover:text-blue-600 transition">About</a>
+                <a href="#service" class="text-sm font-bold hover:text-blue-600 transition">Service</a>
+                <a href="#menu" class="text-sm font-bold hover:text-blue-600 transition">Menu</a>
+                <a href="#gallery" class="text-sm font-bold hover:text-blue-600 transition">Gallery</a>
+                <a href="#access" class="text-sm font-bold hover:text-blue-600 transition">Access</a>
+                <a href="https://sportsbar-blue.happytry.org/jump01.html"
+                    class="bg-[#004aad] text-[#d4af37] px-6 py-2 rounded-none font-bold btn-hover">WEB予約</a>
+            </nav>
+
+            <!-- SP Hamburger Icon -->
+            <button id="menu-open" class="lg:hidden text-[#004aad]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Menu Overlay -->
+    <div id="sp-menu">
+        <button id="menu-close" aria-label="Close Menu">
+            <span class="text-white text-sm font-bold flex items-center bg-white/10 px-4 py-2 rounded-full">✕</span>
+        </button>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#service">Service</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#access">Access</a>
+            <div class="pt-10 space-y-4">
+                <a href="https://sportsbar-blue.happytry.org/jump01.html"
+                    class="!border-none bg-white text-[#004aad] text-center py-4 font-bold shadow-lg">WEB予約</a>
+                <a href="tel:05054489592" class="!border-white/40 border text-center py-4 font-bold">電話でお問い合わせ</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- FV (Below Header) -->
+    <div class="pt-20"> <!-- Push below fixed header -->
+        <section class="relative h-[calc(100vh-80px)] w-full overflow-hidden p-0">
+            <!-- Catchphrase Overlay -->
+            <div
+                class="absolute inset-0 z-20 flex flex-col items-start justify-end text-white text-left p-0 pointer-events-none">
+                <div class="fv-glass">
+                    <span class="fv-title-en">ENJOY WATCHING SPORTS</span>
+                    <h1 class="fv-title-jp">鹿児島市で<br class="md:hidden">スポーツ観戦を楽しむなら、<br class="hidden md:block">Sports
+                        Bar BLUEへ</h1>
+                </div>
+            </div>
+
+            <div class="absolute inset-0 z-0">
+                <video src="img/Sports Bar BLUE_Top_MV.mp4" autoplay muted loop playsinline
+                    class="w-full h-full object-cover"></video>
+            </div>
+
+    </div>
+    </section>
+    </div>
+
+    <!-- CTA Cover -->
+    <div class="cta-section bg-[#004aad] py-20 text-white relative overflow-hidden">
+        <!-- Background accents -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-blue-400 opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-48 h-48 bg-blue-300 opacity-10 rounded-full -ml-24 -mb-24"></div>
+
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h4 class="text-3xl md:text-5xl font-bold mb-6 tracking-tight">
+                    <a href="tel:05054489592" class="hover:opacity-80 transition-opacity">050-5448-9592</a>
+                </h4>
+                <div class="text-blue-100 mb-10 leading-relaxed text-lg">
+                    <p>【営業時間】11:00 - 27:00</p>
+                    <p>【定休日】不定休</p>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="https://sportsbar-blue.happytry.org/jump01.html"
+                        class="bg-white text-[#004aad] px-12 py-5 font-bold btn-hover text-center text-lg min-w-[240px]">WEB予約</a>
+                    <a href="https://sportsbar-blue.happytry.org/jump02.html"
+                        class="bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white px-12 py-5 font-bold btn-hover text-center text-lg min-w-[240px]">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- TV Section Cover (Plain White) -->
+    <div class="section-cover bg-white">
+        <section id="tv" class="p-0 fade-in">
+            <div class="container mx-auto px-4">
+                <div class="section-heading">
+                    <span class="en text-[#004aad]">INTRODUCTION</span>
+                    <h2 class="jp">お悩み解決</h2>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12 md:gap-20 overflow-hidden">
+                    <div class="md:w-[40%] img-tv fade-in-left">
+                        <img src="img/1.jpg" alt="Introduction Image" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="md:w-[60%] fade-in-right">
+                        <h2 class="text-2xl md:text-3xl font-bold mb-8 text-[#004aad] leading-snug">
+                            こんなお悩みありませんか？<br><span
+                                class="text-lg md:text-xl text-gray-500 font-medium">鹿児島市でスポーツ観戦を楽しめるバーをお探しの方へ</span>
+                        </h2>
+                        <ul class="space-y-4 mb-10 text-gray-700">
+                            <li class="flex items-center fade-in delay-100"><span
+                                    class="w-1.5 h-1.5 bg-[#004aad] rounded-full mr-3"></span>試合を見ながらお酒や食事を楽しみたい。<br>
+                            </li>
+                            <li class="flex items-center fade-in delay-200"><span
+                                    class="w-1.5 h-1.5 bg-[#004aad] rounded-full mr-3"></span>大型モニターでスポーツ観戦を満喫したい。<br>
+                            </li>
+                            <li class="flex items-center fade-in delay-300"><span
+                                    class="w-1.5 h-1.5 bg-[#004aad] rounded-full mr-3"></span>一人でも気軽に入れるバーを探している。<br>
+                            </li>
+                            <li class="flex items-center fade-in delay-400"><span
+                                    class="w-1.5 h-1.5 bg-[#004aad] rounded-full mr-3"></span>仲間と一緒に盛り上がれるお店に行きたい。<br>
+                            </li>
+                            <li class="flex items-center fade-in delay-500"><span
+                                    class="w-1.5 h-1.5 bg-[#004aad] rounded-full mr-3"></span>昼飲みや二次会にも使いやすいお店を見つけたい。<br>
+                            </li>
+                            <li class="flex items-center fade-in delay-500"><span
+                                    class="w-1.5 h-1.5 bg-[#004aad] rounded-full mr-3"></span>お酒を飲む方も飲まない方も楽しめる場所がいい。<br>
+                            </li>
+                        </ul>
+                        <p
+                            class="text-xl md:text-2xl font-bold text-[#004aad] bg-blue-50 p-6 inline-block w-full text-center md:text-left">
+                            そんな方は、 <br>スポーツバー BLUE天文館店へ。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Section Cover (Editorial Style) -->
+    <div class="section-cover bg-[#f8fafc] relative overflow-hidden">
+        <!-- Floating Accent -->
+        <div
+            class="absolute top-10 right-[-5%] text-[15rem] font-bold text-gray-50 opacity-[0.03] select-none pointer-events-none">
+            BLUE</div>
+
+        <section id="about" class="p-0">
+            <div class="container mx-auto px-4">
+                <div class="section-heading">
+                    <span class="en text-[#004aad]">ABOUT US</span>
+                    <h2 class="jp">私たちについて</h2>
+                </div>
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-0 relative">
+                    <!-- Text Content -->
+                    <div class="lg:w-[55%] z-10 fade-in-left">
+                        <div
+                            class="about-content bg-white/80 backdrop-blur-md p-8 md:p-16 lg:mr-[-10%] shadow-2xl relative border-l-4 border-[#d4af37]">
+                            <span class="en text-[#d4af37] font-bold tracking-[0.3em] text-xs mb-4 block">STORY OF
+                                BLUE</span>
+                            <h2 class="text-3xl md:text-5xl font-bold mb-8 text-blue-900 leading-tight">
+                                天文館の夜を彩る、<br>最高のスポーツ体験。</h2>
+                            <p class="mb-6 text-gray-600 leading-loose">
+                                鹿児島市天文館エリアに位置する「スポーツバー
+                                BLUE」は、単なる観戦場所ではありません。<br>大型モニターが映し出す熱気、青と白を基調とした洗練された空間、そして選び抜かれた美酒が織りなす、大人のためのエンターテインメント空間です。<br>
+                            </p>
+                            <p class="text-gray-600 leading-loose mb-10">
+                                お一人で静かに試合を見守る夜も、仲間と共に勝利の美酒に酔いしれる夜も。<br>昼飲みから深夜の二次会まで、私たちは常に「最高の瞬間」を共有できる場所であり続けます。<br>
+                            </p>
+                            <a href="#service" class="inline-flex items-center gap-2 text-[#004aad] font-bold group">
+                                VIEW OUR SERVICE
+                                <span class="w-10 h-[1px] bg-[#004aad] transition-all group-hover:w-16"></span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Image content -->
+                    <div class="lg:w-[45%] fade-in-right">
+                        <div class="about-image-wrap relative">
+                            <img src="img/concept_2.jpg" alt="About Image"
+                                class="w-full aspect-[4/5] object-cover shadow-2xl">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Service Section Cover (Premium Card Style) -->
+    <div class="section-cover bg-[#001d4a] text-white relative overflow-hidden">
+        <!-- Abstract background shape -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl"></div>
+
+        <section id="service" class="p-0">
+            <div class="container mx-auto px-4 relative z-10">
+                <div class="section-heading">
+                    <span class="en text-[#d4af37]">SERVICE POINTS</span>
+                    <h2 class="jp text-white">3つのポイント</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                    <!-- Point 1 -->
+                    <div class="service-card group fade-in delay-100">
+                        <div class="service-card-inner">
+                            <div class="service-img-container mb-8 overflow-hidden rounded-sm relative">
+                                <img src="img/service1.jpg" alt="Service 1"
+                                    class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                                <div
+                                    class="absolute top-4 left-4 bg-[#d4af37] text-white w-10 h-10 flex items-center justify-center font-bold">
+                                    01</div>
+                            </div>
+                            <h4 class="text-xl font-bold mb-4 text-[#d4af37]">迫力あるスポーツ観戦</h4>
+                            <p class="text-blue-100/80 leading-relaxed text-sm">
+                                サッカーなどの試合を、大型モニターで迫力たっぷりに楽しめるスポーツバーです。<br>お酒やお食事を味わいながら、仲間と一緒に盛り上がれます。<br>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 2 -->
+                    <div class="service-card group fade-in delay-300">
+                        <div class="service-card-inner">
+                            <div class="service-img-container mb-8 overflow-hidden rounded-sm relative">
+                                <img src="img/2.webp" alt="Service 2"
+                                    class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                                <div
+                                    class="absolute top-4 left-4 bg-[#d4af37] text-white w-10 h-10 flex items-center justify-center font-bold">
+                                    02</div>
+                            </div>
+                            <h4 class="text-xl font-bold mb-4 text-[#d4af37]">時間無制限の昼飲み</h4>
+                            <p class="text-blue-100/80 leading-relaxed text-sm">
+                                OPENから16時まで、時間無制限の飲み放題をご用意。<br>気軽な昼飲みからサク飲み、二次会まで、幅広いシーンで使いやすいのが魅力です。<br>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 3 -->
+                    <div class="service-card group fade-in delay-500">
+                        <div class="service-card-inner">
+                            <div class="service-img-container mb-8 overflow-hidden rounded-sm relative">
+                                <img src="img/special_3.jpg" alt="Service 3"
+                                    class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                                <div
+                                    class="absolute top-4 left-4 bg-[#d4af37] text-white w-10 h-10 flex items-center justify-center font-bold">
+                                    03</div>
+                            </div>
+                            <h4 class="text-xl font-bold mb-4 text-[#d4af37]">誰でも気軽に立ち寄れる</h4>
+                            <p class="text-blue-100/80 leading-relaxed text-sm">
+                                ビールや果実酒はもちろん、スマドリやコーヒーもご用意。<br>お酒が苦手な方や女性お一人でも利用しやすい、過ごしやすい空間です。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CTA Section (Main) -->
+    <div class="cta-section bg-[#004aad] py-20 text-white relative overflow-hidden">
+        <!-- Background accents -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-blue-400 opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-48 h-48 bg-blue-300 opacity-10 rounded-full -ml-24 -mb-24"></div>
+
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h4 class="text-3xl md:text-5xl font-bold mb-6 tracking-tight fade-in delay-100">
+                    <a href="tel:05054489592"
+                        class="hover:opacity-80 transition-opacity animate-pulse-slow inline-block">050-5448-9592</a>
+                </h4>
+                <div class="text-blue-100 mb-10 leading-relaxed text-lg fade-in delay-300">
+                    <p>【営業時間】11:00 - 27:00</p>
+                    <p>【定休日】不定休</p>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-center gap-6 fade-in delay-500">
+                    <a href="https://sportsbar-blue.happytry.org/jump01.html"
+                        class="bg-white text-[#d4af37] px-12 py-5 font-bold btn-hover text-center text-lg min-w-[240px]">WEB予約</a>
+                    <a href="https://sportsbar-blue.happytry.org/jump02.html"
+                        class="bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white px-12 py-5 font-bold btn-hover text-center text-lg min-w-[240px]">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Section (Modern Visual Catalog) -->
+    <div class="section-cover bg-[#f8fafc] overflow-hidden">
+        <section id="menu" class="p-0">
+            <div class="container mx-auto px-4">
+                <div class="section-heading">
+                    <span class="en text-[#004aad]">RECOMMENDED MENU</span>
+                    <h2 class="jp">おすすめメニュー</h2>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-12 items-start">
+                    <!-- Left & Center: Food Menu Cards -->
+                    <div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+                        <!-- Card 1 -->
+                        <div
+                            class="bg-white p-4 shadow-sm border border-gray-100 group hover:border-[#d4af37] transition-all duration-500 fade-in delay-100">
+                            <div class="overflow-hidden mb-4 relative">
+                                <img src="img/img_gl6.jpg" alt="からあげ"
+                                    class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-700">
+                                <span
+                                    class="absolute top-2 right-2 bg-[#d4af37] text-white text-[10px] px-2 py-1 font-bold">POPULAR</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-gray-800">からあげ</h4>
+                                <span class="text-[#d4af37] font-bold italic">¥300</span>
+                            </div>
+                            <p
+                                class="text-[10px] text-gray-400 uppercase tracking-widest border-b border-gray-50 pb-2 mb-2">
+                                Fried Chicken</p>
+                            <p class="text-sm text-gray-500">外はサクサク、中はジューシー。<br>お酒が進む定番メニュー。<br></p>
+                        </div>
+                        <!-- Card 2 -->
+                        <div
+                            class="bg-white p-4 shadow-sm border border-gray-100 group hover:border-[#d4af37] transition-all duration-500 fade-in delay-200">
+                            <div class="overflow-hidden mb-4 relative">
+                                <img src="img/img_gl3.jpg" alt="フライドポテト"
+                                    class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-gray-800">フライドポテト</h4>
+                                <span class="text-[#d4af37] font-bold italic">¥300</span>
+                            </div>
+                            <p
+                                class="text-[10px] text-gray-400 uppercase tracking-widest border-b border-gray-50 pb-2 mb-2">
+                                French Fries</p>
+                            <p class="text-sm text-gray-500">ホクホクの食感。<br>シェアして食べるのにも最適です。<br></p>
+                        </div>
+                        <!-- Card 3 -->
+                        <div
+                            class="bg-white p-4 shadow-sm border border-gray-100 group hover:border-[#d4af37] transition-all duration-500 fade-in delay-300">
+                            <div class="overflow-hidden mb-4 relative">
+                                <img src="img/img_gl7.jpg" alt="ピザ"
+                                    class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-700">
+                                <span
+                                    class="absolute top-2 right-2 bg-blue-900 text-white text-[10px] px-2 py-1 font-bold">RECOMMEND</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-gray-800">特製ピザ</h4>
+                                <span class="text-[#d4af37] font-bold italic">¥500</span>
+                            </div>
+                            <p
+                                class="text-[10px] text-gray-400 uppercase tracking-widest border-b border-gray-50 pb-2 mb-2">
+                                Special Pizza</p>
+                            <p class="text-sm text-gray-500">焼きたての香ばしい香り。<br>とろ〜りチーズが絶品。<br></p>
+                        </div>
+                        <!-- Card 4 -->
+                        <div
+                            class="bg-white p-4 shadow-sm border border-gray-100 group hover:border-[#d4af37] transition-all duration-500 fade-in delay-400">
+                            <div class="overflow-hidden mb-4 relative">
+                                <img src="img/img_gl2.jpg" alt="パスタ"
+                                    class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-700">
+                            </div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h4 class="font-bold text-gray-800">スパゲッティ</h4>
+                                <span class="text-[#d4af37] font-bold italic">¥500</span>
+                            </div>
+                            <p
+                                class="text-[10px] text-gray-400 uppercase tracking-widest border-b border-gray-50 pb-2 mb-2">
+                                Spaghetti</p>
+                            <p class="text-sm text-gray-500">ソースにこだわった本格パスタ。<br>しっかり食べたい方に。<br></p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Drink Plan (Dark Contrast) -->
+                    <div class="fade-in-right h-full">
+                        <div
+                            class="bg-[#001d4a] text-white p-8 lg:p-12 relative shadow-2xl h-full border-b-8 border-[#d4af37]">
+                            <span
+                                class="en text-[#d4af37] font-bold tracking-[0.3em] text-[10px] mb-6 block text-center">BEST
+                                VALUE</span>
+                            <h3 class="text-2xl font-bold mb-10 text-center tracking-widest uppercase">Free Drink Plan
+                            </h3>
+
+                            <div class="space-y-12 mb-12">
+                                <div class="text-center">
+                                    <p class="text-blue-300 text-xs mb-2">120分飲み放題</p>
+                                    <div class="flex items-baseline justify-center">
+                                        <span class="text-5xl font-bold">3,000</span>
+                                        <span class="text-sm ml-1 text-[#d4af37]">YEN</span>
+                                    </div>
+                                </div>
+                                <div class="text-center pt-8 border-t border-white/10">
+                                    <p class="text-blue-300 text-xs mb-2">以降30分ごと</p>
+                                    <div class="flex items-baseline justify-center">
+                                        <span class="text-3xl font-bold text-gray-200">500</span>
+                                        <span class="text-sm ml-1 text-gray-400">YEN</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul
+                                class="text-[11px] text-blue-200/70 space-y-3 mb-10 list-disc list-inside w-fit mx-auto">
+                                <li>ビール・ハイボール各種</li>
+                                <li>カクテル・果実酒 50種以上</li>
+                                <li>ソフトドリンク・コーヒー</li>
+                            </ul>
+
+                            <p class="text-[10px] text-gray-400 italic text-center">※全メニュー税込価格表示です</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Voice Section (Customer Reviews) -->
+    <div class="section-cover voice-bg relative overflow-hidden">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-blue-900/80 z-0"></div>
+
+        <section id="voice" class="p-0 relative z-10">
+            <div class="container mx-auto px-4">
+                <div class="section-heading">
+                    <span class="en text-[#d4af37]">VOICE</span>
+                    <h2 class="jp text-white">お客様の声</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 mb-16">
+                    <!-- Review 1 -->
+                    <div
+                        class="bg-white/10 backdrop-blur-md p-10 relative overflow-hidden group fade-in delay-100 border border-white/10 hover:border-[#d4af37]/30 transition-all duration-500">
+                        <div class="absolute -top-4 -right-4 text-white/5 text-8xl font-serif">"</div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-12 h-12 rounded-full bg-[#d4af37] flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                                安田</div>
+                            <div>
+                                <div class="text-[#d4af37] text-sm mb-1">★★★★★</div>
+                                <div class="text-white/40 text-[10px] tracking-widest font-bold">安田大地 </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-200 leading-relaxed text-sm relative z-10 italic">
+                            スポーツが見れるバーで嬉しい！
+                            野球、サッカー、バスケ、バレーも見れてDAZN系があるので、日本代表戦とかまた見たいなと思いました！
+                        </p>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div
+                        class="bg-white/10 backdrop-blur-md p-10 relative overflow-hidden group fade-in delay-300 border border-white/10 hover:border-[#d4af37]/30 transition-all duration-500">
+                        <div class="absolute -top-4 -right-4 text-white/5 text-8xl font-serif">"</div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                                食べ</div>
+                            <div>
+                                <div class="text-[#d4af37] text-sm mb-1">★★★★☆</div>
+                                <div class="text-white/40 text-[10px] tracking-widest font-bold">食べ飲みグルメ好きパンダ </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-200 leading-relaxed text-sm relative z-10 italic">
+                            天文館にあるスポーツバー。<br>
+
+                            店内喫煙可能。<br>
+
+                            OPENから16時まで時間無制限飲み放題￥1,500-。<br>
+
+                            破格で昼飲みができます🍺
+
+                            つまめるフードもありスポーツ観戦するのにも過ごしやすそうな空間。<br>
+
+                            マスターも人が良く優しい雰囲気の方です。<br>
+
+                            スポーツバーを探されてる方はおすすめ。<br>
+                        </p>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div
+                        class="bg-white/10 backdrop-blur-md p-10 relative overflow-hidden group fade-in delay-500 border border-white/10 hover:border-[#d4af37]/30 transition-all duration-500">
+                        <div class="absolute -top-4 -right-4 text-white/5 text-8xl font-serif">"</div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-12 h-12 rounded-full bg-indigo-600 flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                                立和</div>
+                            <div>
+                                <div class="text-[#d4af37] text-sm mb-1">★★★★★</div>
+                                <div class="text-white/40 text-[10px] tracking-widest font-bold">立和田豊子</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-200 leading-relaxed text-sm relative z-10 italic">
+                            大谷✨スポーツ観戦しながらの、昼飲み🍺最高😀
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-center fade-in delay-500">
+                    <a href="https://sportsbar-blue.happytry.org/jump03.html"
+                        class="inline-block bg-[#004aad] text-[#d4af37] px-12 py-5 font-bold btn-hover text-lg shadow-lg"
+                        target="_blank">
+                        Googleで全てのクチコミを見る
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="bg-[#001d4a] py-24 border-t border-white/5 overflow-hidden">
+        <div class="section-heading">
+            <span class="en text-[#d4af37]">GALLERY</span>
+            <h2 class="jp text-white">店内の様子</h2>
+        </div>
+        <div class="marquee-container" id="gallery">
+            <div class="marquee-content" id="marquee-inner">
+                <!-- Items will be duplicated in JS for seamless scroll -->
+                <div class="marquee-item"><a href="img/img_gl1.jpg" class="luminous"><img src="img/img_gl1.jpg"
+                            alt="G1"></a></div>
+                <div class="marquee-item"><a href="img/img_gl2.jpg" class="luminous"><img src="img/img_gl2.jpg"
+                            alt="G2"></a></div>
+                <div class="marquee-item"><a href="img/img_gl3.jpg" class="luminous"><img src="img/img_gl3.jpg"
+                            alt="G3"></a></div>
+                <div class="marquee-item"><a href="img/img_gl4.jpg" class="luminous"><img src="img/img_gl4.jpg"
+                            alt="G4"></a></div>
+                <div class="marquee-item"><a href="img/img_gl5.jpg" class="luminous"><img src="img/img_gl5.jpg"
+                            alt="G5"></a></div>
+                <div class="marquee-item"><a href="img/img_gl6.jpg" class="luminous"><img src="img/img_gl6.jpg"
+                            alt="G6"></a></div>
+                <div class="marquee-item"><a href="img/img_gl7.jpg" class="luminous"><img src="img/img_gl7.jpg"
+                            alt="G7"></a></div>
+                <div class="marquee-item"><a href="img/img_gl10.jpg" class="luminous"><img src="img/img_gl10.jpg"
+                            alt="G10"></a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message Section Cover (Background Image Style) -->
+    <div class="section-cover message-bg relative overflow-hidden">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-blue-900/80 z-0"></div>
+
+        <section id="message" class="p-0 relative z-10">
+            <div class="container mx-auto px-4">
+                <div class="section-heading">
+                    <span class="en text-[#d4af37]">MESSAGE</span>
+                    <h2 class="jp text-white">ご挨拶</h2>
+                </div>
+                <div
+                    class="flex flex-col md:flex-row items-center gap-12 md:gap-20 max-w-5xl mx-auto bg-white/95 backdrop-blur-md p-8 md:p-16 shadow-2xl overflow-hidden border-t-4 border-[#d4af37]">
+                    <div class="md:w-[60%] fade-in-left">
+                        <h3 class="text-sm font-bold text-[#004aad] mb-2 tracking-widest uppercase">GREETING</h3>
+                        <h2 class="text-2xl md:text-3xl font-bold mb-8 text-[#004aad]">店主よりご挨拶</h2>
+                        <p class="mb-10 text-gray-600 leading-loose">
+                            スポーツ観戦をもっと気軽に、もっと楽しく過ごしていただける場所を目指しています。<br>
+                            お一人でも仲間同士でも立ち寄りやすい空間づくりを大切にし、美味しいお酒やお食事とともに、心に残るひとときをお届けできれば嬉しいです。<br>
+                            ぜひお気軽にお越しください。<br>
+                        </p>
+                        <div class="font-bold text-xl text-[#004aad] border-l-4 border-[#004aad] pl-4 italic">スポーツバー
+                            BLUE 店主</div>
+                    </div>
+                    <div class="md:w-[40%] img-message zoom-in">
+                        <img src="img/img_gl15.jpg" alt="Message Image" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Access Section Cover (White) -->
+    <div class="section-cover bg-white">
+        <section id="access" class="p-0 fade-in">
+            <div class="container mx-auto px-4">
+                <div class="section-heading">
+                    <span class="en text-[#004aad]">ACCESS</span>
+                    <h2 class="jp">アクセス</h2>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-16">
+                    <div class="lg:w-[40%]">
+                        <div class="bg-white">
+                            <h3 class="text-3xl font-bold mb-10 text-gray-800 flex items-center gap-3">SHOP INFO <span
+                                    class="h-[1px] bg-gray-200 flex-1"></span></h3>
+                            <dl class="space-y-10">
+                                <div>
+                                    <dt class="text-[10px] uppercase tracking-[0.3em] text-[#004aad] font-bold mb-2">
+                                        Store Name</dt>
+                                    <dd class="text-xl font-bold text-blue-900">Sports Bar BLUE 天文館店</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-[10px] uppercase tracking-[0.3em] text-[#004aad] font-bold mb-2">
+                                        Address</dt>
+                                    <dd class="text-gray-600">〒892-0842 <br>鹿児島県鹿児島市東千石町１６−１２ 菊屋ビル 2F</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-[10px] uppercase tracking-[0.3em] text-[#004aad] font-bold mb-2">
+                                        Phone</dt>
+                                    <dd class="text-2xl font-bold text-[#004aad]"><a href="tel:05054489592"
+                                            class="hover:underline">050-5448-9592</a></dd>
+                                </div>
+                                <div>
+                                    <dt class="text-[10px] uppercase tracking-[0.3em] text-[#004aad] font-bold mb-2">
+                                        Open / Close</dt>
+                                    <dd class="text-gray-600">11:00 - 27:00 <span
+                                            class="ml-4 text-xs bg-gray-100 px-2 py-1">不定休</span></dd>
+                                </div>
+                            </dl>
+                            <div class="mt-16 flex flex-wrap gap-4">
+                                <a href="https://sportsbar-blue.happytry.org/jump01.html"
+                                    class="bg-[#004aad] text-white px-8 py-3 text-sm font-bold btn-hover">WEB予約</a>
+                                <a href="https://sportsbar-blue.happytry.org/jump02.html"
+                                    class="border border-[#004aad] text-[#004aad] px-8 py-3 text-sm font-bold btn-hover">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-[60%]">
+                        <div class="w-full h-[500px] grayscale-[40%] hover:grayscale-0 transition-all duration-700">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3398.5192245471753!2d130.5550116!3d31.5922295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x353e5f00188eb2c9%3A0x182ab2b02c128c25!2z44K544Od44O844OE44OQ44O8IEJMVUUg5aSp5paH6aSo5bqX!5e0!3m2!1sja!2sjp!4v1776931710919!5m2!1sja!2sjp"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-24 pb-40 md:pb-24">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-12 mb-16 text-white">
+                <div class="text-3xl font-bold tracking-[0.2em] uppercase">Sports Bar BLUE</div>
+                <nav
+                    class="flex flex-wrap justify-center gap-x-12 gap-y-6 text-sm font-bold tracking-widest text-gray-400">
+                    <a href="#about" class="hover:text-white transition">ABOUT</a>
+                    <a href="#service" class="hover:text-white transition">SERVICE</a>
+                    <a href="#menu" class="hover:text-white transition">MENU</a>
+                    <a href="#gallery" class="hover:text-white transition">GALLERY</a>
+                    <a href="#access" class="hover:text-white transition">ACCESS</a>
+                </nav>
+            </div>
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-8 border-t border-white/10 pt-10 text-white">
+                <div class="text-[10px] text-gray-500 tracking-[0.1em]">&copy;
+                    <script>document.write(new Date().getFullYear());</script> Sports Bar BLUE Tenmonkan. All Rights
+                    Reserved.
+                </div>
+                <div class="flex gap-8 text-[10px] text-gray-500 tracking-[0.1em]"><a href="#"
+                        class="hover:text-white">PRIVACY POLICY</a><a href="#" class="hover:text-white">TERMS OF USE</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating UI -->
+    <button id="to-top"
+        class="fixed bottom-28 right-6 md:bottom-10 md:right-10 z-40 bg-white text-[#004aad] w-14 h-14 flex items-center justify-center border border-gray-100 shadow-2xl opacity-0 transition-all duration-300 translate-y-4"><svg
+            xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg></button>
+    <div class="cta-floating shadow-[0_-5px_20px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054489592"
+            class="flex-1 bg-white text-[#004aad] py-5 font-bold text-center flex items-center justify-center gap-2"><svg
+                xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>電話</a>
+        <a href="https://sportsbar-blue.happytry.org/jump01.html"
+            class="flex-1 bg-[#004aad] text-white py-5 font-bold text-center flex items-center justify-center gap-2"><svg
+                xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>WEB予約</a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

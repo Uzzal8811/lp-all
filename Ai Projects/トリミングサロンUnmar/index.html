@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>トリミングサロンUnmar | 福島県郡山市の皮膚にやさしいトリミングサロン</title>
+    <meta name="description"
+        content="郡山市安積町の住宅地にある小さなトリミングサロンUnmar。皮膚トラブルを抱えるわんちゃんでも安心して通えるよう、ReFaファインバブルや低刺激シャンプーを標準使用。一頭一頭丁寧に向き合います。">
+
+    <!-- Open Graph Protocol -->
+    <meta property="og:site_name" content="トリミングサロンUnmar">
+    <meta property="og:title" content="トリミングサロンUnmar | 福島県郡山市の皮膚にやさしいトリミングサロン">
+    <meta property="og:description" content="デリケートなわんちゃんの皮膚を守る、特別なケアを。郡山市安積町のトリミングサロンUnmar。">
+    <meta property="og:image" content="https://unmar-trimming.happytry.website/img/Eyecatch.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unmardog.com/">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="トリミングサロンUnmar | 福島県郡山市の皮膚にやさしいトリミングサロン">
+    <meta name="twitter:description" content="デリケートなわんちゃんの皮膚を守る、特別なケアを。郡山市安積町のトリミングサロンUnmar。">
+    <meta name="twitter:image" content="https://unmar-trimming.happytry.website/img/Eyecatch.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://unmar-trimming.happytry.website/img/favicon.jpg" sizes="32x32">
+    <link rel="apple-touch-icon" href="https://unmar-trimming.happytry.website/img/favicon.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4b7f91', // Blue-Green for primary
+                        secondary: '#b89b72', // Warm beige/gold for secondary
+                        accent: '#4a4a4a', // Soft charcoal for text
+                        bgLight: '#fcfaf7', // Cream background
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                    },
+                    spacing: {
+                        '120': '120px',
+                        '80': '80px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-bgLight text-accent font-sans leading-[1.8] tracking-[0.05em] select-none" oncopy="return false;"
+    oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 md:py-4 flex justify-between items-center max-w-[1280px]">
+            <h1 class="text-xl md:text-2xl font-bold tracking-wider">
+                <a href="#" class="flex items-center">
+                    <img src="img/favicon.jpg" alt="Logo" class="h-8 w-8 mr-2 md:h-10 md:w-10">
+                    <span class="text-primary">トリミングサロンUnmar</span>
+                </a>
+            </h1>
+
+            <!-- PC Nav -->
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8 text-sm font-medium">
+                    <li><a href="#about" class="hover:text-primary transition-colors">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-primary transition-colors">SERVICE</a></li>
+                    <li><a href="#menu" class="hover:text-primary transition-colors">MENU</a></li>
+                    <li><a href="#gallery" class="hover:text-primary transition-colors">GALLERY</a></li>
+                    <li><a href="#access" class="hover:text-primary transition-colors">ACCESS</a></li>
+                </ul>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="https://trimtrim.jp/salon/20046/reservation/1" target="_blank"
+                    class="hidden md:inline-block bg-primary text-white px-6 py-2  hover:opacity-90 transition-opacity text-sm font-bold">WEB予約</a>
+
+                <!-- Burger Button (Mobile Only) -->
+                <button id="burger-btn"
+                    class="md:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1.5 focus:outline-none z-[60]">
+                    <span class="w-6 h-0.5 bg-accent transition-all duration-300"></span>
+                    <span class="w-6 h-0.5 bg-accent transition-all duration-300"></span>
+                    <span class="w-6 h-0.5 bg-accent transition-all duration-300"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-[100] translate-x-full transition-transform duration-500 overflow-y-auto">
+        <div class="p-4 flex justify-end">
+            <button id="close-menu" class="text-3xl p-4">&times; 閉じる</button>
+        </div>
+        <nav class="flex flex-col items-center justify-center space-y-8 py-10">
+            <a href="#about" class="text-xl font-bold menu-link">ABOUT</a>
+            <a href="#service" class="text-xl font-bold menu-link">SERVICE</a>
+            <a href="#menu" class="text-xl font-bold menu-link">MENU</a>
+            <a href="#gallery" class="text-xl font-bold menu-link">GALLERY</a>
+            <a href="#access" class="text-xl font-bold menu-link">ACCESS</a>
+            <div class="flex flex-col space-y-4 pt-6 w-full px-10">
+                <a href="https://trimtrim.jp/salon/20046/reservation/1"
+                    class="bg-primary text-white text-center py-4 font-bold">WEBから予約</a>
+                <a href="https://lin.ee/UnEVjhzh"
+                    class="bg-[#06C755] text-white text-center py-4 font-bold">LINEでご相談</a>
+                <a href="tel:050-5448-5200" class="bg-[#555] text-white text-center py-4 font-bold">お電話で予約</a>
+            </div>
+        </nav>
+    </div>
+
+    <main class="pt-[56px] md:pt-[72px]">
+        <!-- FV Section -->
+        <section id="fv" class="relative w-full overflow-hidden">
+            <div class="swiper fv-swiper w-full">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv01.jpg">
+                            <img src="img/pcfv01.jpg" alt="First View 1" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv02.jpg">
+                            <img src="img/pcfv02.jpg" alt="First View 2" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv03.jpg">
+                            <img src="img/pcfv03.jpg" alt="First View 3" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SV Banner Section -->
+        <div class="sv-banner-wrapper">
+            <div class="container mx-auto px-4 max-w-[1000px]">
+                <div class="sv-banner-inner reveal">
+                    <div class="sv-banner-content">
+                        <span class="sv-badge">SPECIAL OFFER</span>
+                        <div
+                            class="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-6 font-bold tracking-wider mb-2">
+                            <span class="text-xl md:text-2xl text-white">初回コース料金</span>
+                            <span
+                                class="text-5xl md:text-6xl text-[#fff5cc] drop-shadow-md flex items-baseline leading-none">
+                                15<span class="text-3xl md:text-4xl ml-1">％OFF</span>
+                            </span>
+                        </div>
+                        <div class="sv-divider">
+                            <span class="w-1.5 h-1.5 rounded-full bg-white opacity-50"></span>
+                            <span
+                                class="flex-grow h-px bg-gradient-to-r from-transparent via-white to-transparent opacity-40 mx-4"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-white opacity-50"></span>
+                        </div>
+                        <div class="text-sm md:text-base font-bold tracking-widest text-white/95">
+                            県内唯一 Refa ULTRA FINE BUBBLE VEENA 導入店
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="bg-primary text-white py-[70px]">
+            <div
+                class="container mx-auto px-4 flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 max-w-[1240px]">
+                <a href="https://trimtrim.jp/salon/20046/reservation/1" target="_blank"
+                    class="w-full md:w-[300px] bg-white text-primary px-4 py-5 font-bold flex items-center justify-center hover:bg-opacity-90 transition-all">
+                    <span>WEB予約</span>
+                </a>
+                <a href="https://lin.ee/UnEVjhzh" target="_blank"
+                    class="w-full md:w-[300px] bg-[#06C755] text-white px-4 py-5 font-bold flex items-center justify-center hover:opacity-90 transition-all">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                        class="w-5 h-5 mr-2 filter brightness-0 invert">
+                    <span>公式LINEで相談</span>
+                </a>
+                <a href="tel:050-5448-5200"
+                    class="w-full md:w-[300px] bg-accent text-white px-4 py-5 font-bold flex items-center justify-center hover:opacity-90 transition-all tracking-wider">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                        </path>
+                    </svg>
+                    電話予約
+                </a>
+            </div>
+        </section>
+
+        <!-- TV (Third View) Section -->
+        <section id="tv" class="py-[70px] reveal">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Concept</h2>
+                <span class="subtitle">コンセプト</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1240px]">
+                <div class="flex flex-col lg:flex-row items-center lg:items-center gap-16 lg:gap-24">
+                    <!-- Left: Asymmetric Editorial Collage -->
+                    <div class="w-full lg:w-[45%]">
+                        <div class="concept-grid-container">
+                            <div class="concept-img-item img-main reveal">
+                                <img src="img/gallery_06.jpeg" alt="Dog 1">
+                            </div>
+                            <div class="concept-img-item img-sub-1 reveal" style="transition-delay: 0.2s">
+                                <img src="img/gallery_07.jpeg" alt="Dog 2">
+                            </div>
+                            <div class="concept-img-item img-sub-2 reveal" style="transition-delay: 0.4s">
+                                <img src="img/gallery_09.jpeg" alt="Dog 3">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Stylish Problem List -->
+                    <div class="w-full lg:w-[55%]">
+                        <div class="mb-10 text-center lg:text-left">
+                            <h3 class="text-3xl lg:text-4xl font-bold text-primary mb-4 leading-relaxed">こんなサイン<br
+                                    class="md:hidden">ありませんか？
+                            </h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 gap-6">
+                            <div class="problem-card flex items-center">
+                                <span class="problem-icon">01</span>
+                                <p class="text-sm md:text-base">皮膚炎などのトラブルを抱えていて、<br class="md:hidden">トリミングに不安がある</p>
+                            </div>
+                            <div class="problem-card flex items-center">
+                                <span class="problem-icon">02</span>
+                                <p class="text-sm md:text-base">季節の変わり目になると、<br class="md:hidden">肌の調子が崩れやすい</p>
+                            </div>
+                            <div class="problem-card flex items-center">
+                                <span class="problem-icon">03</span>
+                                <p class="text-sm md:text-base">初めての人や他の犬が苦手で、<br class="md:hidden">サロンがストレスになりやすい</p>
+                            </div>
+                            <div class="problem-card flex items-center">
+                                <span class="problem-icon">04</span>
+                                <p class="text-sm md:text-base">毎回担当が変わるのが不安で、<br class="md:hidden">落ち着いて任せられない</p>
+                            </div>
+                        </div>
+
+                        <p
+                            class="mt-12 text-center lg:text-left font-medium text-lg leading-loose bg-primary/5 py-[30px] px-[10px] md:p-8 rounded-lg border-l-4 border-primary shadow-sm">
+                            そんな繊細なわんちゃんのための<br class="md:hidden"><br class="hidden lg:block">やさしいトリミングを<br
+                                class="md:hidden">行っているのが、<br class="md:hidden">トリミングサロンUnmarです。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-[70px] reveal bg-soft-gold">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>About</h2>
+                <span class="subtitle">当店について</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1240px]">
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+                    <!-- Left: Luxury Image Collage -->
+                    <div class="w-full lg:w-1/2">
+                        <div class="about-collage-container">
+                            <div class="about-deco-frame"></div>
+                            <div class="about-img-item about-img-1 reveal">
+                                <img src="img/about_relax.jpeg" alt="Relaxing Dog" class="w-full h-full object-cover">
+                            </div>
+                            <div class="about-img-item about-img-2 reveal" style="transition-delay: 0.3s">
+                                <img src="img/gallery_11.jpeg" alt="Groomed Dog" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Elegant Text Card -->
+                    <div class="w-full lg:w-1/2">
+                        <div class="about-text-card reveal">
+
+                            <div class="space-y-6 text-accent text-base leading-loose mb-8">
+                                <p>郡山市安積町の住宅地に佇む、小さなトリミングサロンです。小規模だからこそ実現できる、刺激の少ない落ち着いた空間で、わんちゃん一頭一頭と向き合いながらトリミングを行っています。
+                                </p>
+                                <p>当店が何より大切にしているのは「皮膚へのやさしさ」。敏感肌の子でも安心して通えるよう、シャンプーや水質にまで徹底してこだわっています。</p>
+                                <p>すべてのコースで使用するシャワーは、微細な泡の力で汚れをしっかり落としながら、皮膚をいたわる特別なケア。飼い主さまの大切な愛情ごと、心を込めてお預かりします。</p>
+                            </div>
+                            <div class="flex items-center gap-6">
+                                <div class="w-12 h-[1px] bg-secondary"></div>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="py-[70px] reveal bg-glass-primary">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Service</h2>
+                <span class="subtitle">サービス</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1240px] space-y-32 lg:space-y-48">
+                <!-- Point 01 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24 reveal">
+                    <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                        <div class="service-card reveal">
+                            <span class="service-number">01</span>
+                            <div class="service-deco-border"></div>
+                            <span class="text-secondary font-bold block mb-4 tracking-widest text-xs uppercase">— Care
+                                Concept —</span>
+                            <h3 class="text-2xl font-bold mb-6 text-primary">肌にやさしい<br class="md:hidden">フルケアが標準仕様</h3>
+                            <p class="text-accent leading-loose text-base text-justify">
+                                ReFa ULTRA FINE BUBBLE
+                                VEENA、セラミドスプレー、低刺激アミノ酸シャンプー、塩素除去カートリッジをすべてコースに標準で含めています。敏感肌のわんちゃんでも安心して受けられる、皮膚第一の基本ケアです。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5 order-1 lg:order-2">
+                        <div class="service-img-wrapper">
+                            <img src="img/service_refa.jpg" alt="Service 01"
+                                class="w-full aspect-[4/3] object-cover premium-shadow">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 02 -->
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-24 reveal">
+                    <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                        <div class="service-card reveal" style="transition-delay: 0.2s">
+                            <span class="service-number">02</span>
+                            <div class="service-deco-border"></div>
+                            <span class="text-secondary font-bold block mb-4 tracking-widest text-xs uppercase">—
+                                Material —</span>
+                            <h3 class="text-2xl font-bold mb-6 text-primary">獣医師監修・<br class="md:hidden">ヒューマングレードの<br
+                                    class="md:hidden">シャンプー</h3>
+                            <p class="text-accent leading-loose text-base text-justify">
+                                厚生労働省が認めた素材を使用した、獣医師×トップグルーマー監修の低刺激アミノ酸シャンプーを採用。
+                                人・動物ともに安全性が認められた成分のみを厳選しています。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5 order-1 lg:order-2">
+                        <div class="service-img-wrapper">
+                            <img src="img/service_shampoo.png" alt="Service 02"
+                                class="w-full aspect-[4/3] object-cover premium-shadow">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 03 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24 reveal">
+                    <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                        <div class="service-card reveal" style="transition-delay: 0.2s">
+                            <span class="service-number">03</span>
+                            <div class="service-deco-border"></div>
+                            <span class="text-secondary font-bold block mb-4 tracking-widest text-xs uppercase">—
+                                Customization —</span>
+                            <h3 class="text-2xl font-bold mb-6 text-primary">皮膚状態に合わせた<br class="md:hidden">カスタムオプション
+                            </h3>
+                            <p class="text-accent leading-loose text-base text-justify">
+                                アニマルアーユルヴェーダのハーブパック、炭酸泉、あえてシャンプーを行わない選択肢など、
+                                わんちゃんの皮膚状態や悩みに合わせて最適なケアを柔軟にご提案します。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5 order-1 lg:order-2">
+                        <div class="service-img-wrapper">
+                            <img src="img/2-1.png" alt="Service 03"
+                                class="w-full aspect-[4/3] object-cover premium-shadow">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 04 -->
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-24 reveal">
+                    <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                        <div class="service-card reveal" style="transition-delay: 0.2s">
+                            <span class="service-number">04</span>
+                            <div class="service-deco-border"></div>
+                            <span class="text-secondary font-bold block mb-4 tracking-widest text-xs uppercase">—
+                                Convenience —</span>
+                            <h3 class="text-2xl font-bold mb-6 text-primary">24時間受付の<br class="md:hidden">充実サポート体制</h3>
+                            <p class="text-accent leading-loose text-base text-justify">
+                                オンライン予約・公式LINE・電話すべてに対応。WEBでは24時間いつでも好きなタイミングで予約・お問い合わせが可能です。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5 order-1 lg:order-2">
+                        <div class="service-img-wrapper">
+                            <img src="img/service_reservation.jpeg" alt="Service 04"
+                                class="w-full aspect-[4/3] object-cover premium-shadow">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-primary text-white py-[70px]">
+            <div
+                class="container mx-auto px-4 flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 max-w-[1240px]">
+                <a href="https://trimtrim.jp/salon/20046/reservation/1" target="_blank"
+                    class="w-full md:w-[300px] bg-white text-primary px-4 py-5 font-bold flex items-center justify-center hover:bg-opacity-90 transition-all">
+                    <span>WEB予約</span>
+                </a>
+                <a href="https://lin.ee/UnEVjhzh" target="_blank"
+                    class="w-full md:w-[300px] bg-[#06C755] text-white px-4 py-5 font-bold flex items-center justify-center hover:opacity-90 transition-all">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                        class="w-5 h-5 mr-2 filter brightness-0 invert">
+                    <span>公式LINEで相談</span>
+                </a>
+                <a href="tel:050-5448-5200"
+                    class="w-full md:w-[300px] bg-accent text-white px-4 py-5 font-bold flex items-center justify-center hover:opacity-90 transition-all tracking-wider">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                        </path>
+                    </svg>
+                    電話予約
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend Section (Parallax) -->
+        <section id="recommend" class="relative py-[70px] overflow-hidden reveal">
+            <div class="absolute inset-0 z-0">
+                <img src="img/gallery_06.jpeg" alt="Parallax BG"
+                    class="w-full h-full object-cover fixed top-0 left-0 -z-10">
+                <div class="absolute inset-0 bg-white/40"></div>
+            </div>
+
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Recommend</h2>
+                <span class="subtitle">おすすめメニュー</span>
+            </div>
+
+            <div class="container mx-auto px-4 relative z-10 max-w-[1000px] bg-white/90 p-8 md:p-16 premium-shadow">
+                <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                    <div class="w-full md:w-[45%] mb-8 md:mb-0">
+                        <div class="recommend-img-portal reveal">
+                            <div class="recommend-img-frame">
+                                <img src="img/4-1.jpg" alt="Recommend Menu">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[60%] text-accent">
+                        <div class="flex items-end justify-between mb-4 border-b border-primary pb-2">
+                            <h3 class="text-xl md:text-2xl font-bold leading-tight">ダーマモイスト<br class="md:hidden">保湿温浴
+                            </h3>
+                            <div class="text-right shrink-0 ml-2 md:ml-4">
+                                <span class="text-xs md:text-sm block">~6kg：600円</span>
+                                <span class="text-xs md:text-sm block">6kg〜：1,000円</span>
+                            </div>
+                        </div>
+                        <p class="text-sm mb-6 leading-relaxed">
+                            皮膚専門医が監修した高保湿の入浴ケア。やさしく汚れを落としながら、皮膚の水分・油分バランスを整えます。乾燥・かゆみがある子、薬用シャンプーを使っている子にもおすすめの保湿温浴ケアです。
+                        </p>
+                        <a href="https://trimtrim.jp/salon/20046/reservation/1"
+                            class="inline-block border-2 border-primary text-primary px-8 py-2 font-bold hover:bg-primary hover:text-white transition-all">予約する</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price Section -->
+        <section id="menu" class="py-[70px] reveal bg-soft-teal">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Price</h2>
+                <span class="subtitle">料金メニュー</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1240px]">
+                <div class="flex flex-col md:flex-row items-stretch md:space-x-12">
+                    <div class="w-full md:w-[45%] mb-12 md:mb-0">
+                        <div class="price-collage-container">
+                            <div class="price-deco-frame"></div>
+                            <div class="price-img-item price-img-1 reveal">
+                                <img src="img/service_brushing.png" alt="Brushing Dog">
+                            </div>
+                            <div class="price-img-item price-img-2 reveal" style="transition-delay: 0.3s">
+                                <img src="img/gallery_12.jpeg" alt="Styling Dog">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[60%] flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold mb-10 text-primary text-center">トリミングコース料金</h3>
+                        <div class="space-y-6">
+                            <!-- Category 1 -->
+                            <div
+                                class="bg-bgLight p-6 hover-lift border border-transparent hover:border-primary/20 transition-all">
+                                <div class="flex justify-between items-baseline border-b border-primary/30 pb-2 mb-4">
+                                    <h4 class="text-lg font-bold">シャンプーコース</h4>
+                                    <span class="text-primary font-bold">¥3,500 〜</span>
+                                </div>
+
+                                <p class="text-xs text-secondary font-bold">※シャンプーのみは、シャンプーコース価格から1000円引き</p>
+                            </div>
+                            <!-- Category 2 -->
+                            <div
+                                class="bg-bgLight p-6 hover-lift border border-transparent hover:border-primary/20 transition-all">
+                                <div class="flex justify-between items-baseline border-b border-primary/30 pb-2 mb-4">
+                                    <h4 class="text-lg font-bold">カットコース</h4>
+                                    <span class="text-primary font-bold">¥5,400 〜</span>
+                                </div>
+                                <p class="text-xs text-gray-500">※ケアコースのみでの利用はできません。カットコースなどに+＠で利用可能です。
+                                </p>
+                            </div>
+                            <!-- Options -->
+                            <div class="pt-4">
+                                <h4 class="text-base font-bold mb-4 text-accent">ケアコース（オプション）</h4>
+                                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                                    <div
+                                        class="border border-secondary/30 p-3 hover:bg-white transition-all hover:border-primary/20">
+                                        <h5 class="text-xs font-bold border-b border-secondary/30 mb-2 pb-1">ハーブパック</h5>
+                                        <p class="text-sm font-bold text-primary">¥1,600 〜</p>
+                                    </div>
+                                    <div
+                                        class="border border-secondary/30 p-3 hover:bg-white transition-all hover:border-primary/20">
+                                        <h5 class="text-xs font-bold border-b border-secondary/30 mb-2 pb-1">炭酸泉</h5>
+                                        <p class="text-sm font-bold text-primary">¥600 〜</p>
+                                    </div>
+                                    <div
+                                        class="border border-secondary/30 p-3 hover:bg-white transition-all hover:border-primary/20">
+                                        <h5 class="text-xs font-bold border-b border-secondary/30 mb-2 pb-1">シルキーバス</h5>
+                                        <p class="text-sm font-bold text-primary">¥300 〜</p>
+                                    </div>
+
+                                </div>
+                                <p class="text-xs text-secondary font-bold mt-3">※ケアコースのみでの利用はできません。カットコースなどに+＠で利用可能です。
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Disclaimer & Button -->
+                        <div class="mt-8 p-4 bg-primary/5 text-xs text-gray-500 border-l-2 border-primary mb-6">
+                            ※料金は体重・毛量・カットスタイル・潜んでいる毛玉の状況により変動いたします。詳細な料金は、わんちゃんの状態を拝見した上でご提示させていただきます。
+                        </div>
+                        <div class="text-center md:text-left">
+                            <a href="https://unmardog.com/trimming/" target="_blank"
+                                class="inline-flex items-center justify-center border-2 border-primary text-primary px-10 py-3 font-bold hover:bg-primary hover:text-white transition-all tracking-wider">
+                                メニュー詳細を見る
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-[70px] reveal bg-glass-white">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Gallery</h2>
+                <span class="subtitle">ギャラリー</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1280px]">
+                <div class="swiper gallery-swiper py-8">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_01.jpg" alt="Gallery 1"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_02.jpg" alt="Gallery 2"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_03.jpeg" alt="Gallery 3"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_04.jpeg" alt="Gallery 4"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_05.jpeg" alt="Gallery 5"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_06.jpeg" alt="Gallery 6"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_07.jpeg" alt="Gallery 7"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_08.jpeg" alt="Gallery 8"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_09.jpeg" alt="Gallery 9"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_10.jpeg" alt="Gallery 10"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_11.jpeg" alt="Gallery 11"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_12.jpeg" alt="Gallery 12"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                        <div class="swiper-slide w-[80%] md:w-[30%]">
+                            <img src="img/gallery_13.jpeg" alt="Gallery 13"
+                                class="w-full aspect-square object-cover cursor-pointer hover:opacity-80 transition-opacity gallery-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="py-[70px] reveal bg-glass-primary">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Message</h2>
+                <span class="subtitle">メッセージ</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1000px]">
+                <div class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+                    <!-- Portrait -->
+                    <div class="w-full md:w-[35%] flex flex-col items-center gap-6 shrink-0">
+                        <div class="message-portrait">
+                            <img src="img/message_rep.png" alt="Representative" class="w-52 h-52 object-cover">
+                        </div>
+                        <div class="text-center">
+                            <p class="text-primary font-bold tracking-widest text-xs uppercase mb-1">— Trimmer —</p>
+                            <p class="text-primary font-bold text-lg">トリミングサロン Unmar</p>
+                            <p class="text-primary/70 text-sm">代表</p>
+                        </div>
+                    </div>
+
+                    <!-- Glass Message Card -->
+                    <div class="w-full md:w-[65%]">
+                        <div class="message-glass-card reveal">
+                            <h3 class="text-xl md:text-2xl font-bold text-primary mb-6 leading-relaxed">
+                                大切な家族だからこそ、<br>心からリラックスできる時間を。</h3>
+                            <p class="text-accent leading-loose text-base mb-6 text-justify">
+                                「苦手」「怖い」そんな気持ちに寄り添い、この人なら大丈夫と思ってもらえる関わりを大切にしています。ワンちゃん一人ひとりの性格やペースに合わせた、無理のないトリミングを心がけています。
+                            </p>
+                            <p class="text-accent leading-loose text-base text-justify">
+                                苦手なことがある子も、どうぞお気軽にご相談ください。一緒にその子に合った最適な環境を見つけていけたら嬉しいです。
+                            </p>
+                            <div class="message-signature">
+                                <div class="w-8 h-[1px] bg-secondary shrink-0"></div>
+                                <p class="text-secondary text-sm font-bold tracking-widest">UNMAR TRIMMING SALON</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section id="access" class="py-[100px] reveal bg-glass-white">
+            <div class="section-title mb-16 text-center reveal">
+                <svg class="dog-icon" viewBox="0 0 512 512">
+                    <path fill="currentColor"
+                        d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 32.4 14.3 70.1-10.2 84.1s-59.7-.9-78.5-33.3S-2.7 179.3 21.8 165.3s59.7 .9 78.5 33.3zM69.2 401.2C121.6 259.9 214.7 224 256 224s134.4 35.9 186.8 177.2c3.6 9.7 5.2 20.1 5.2 30.5v1.6c0 25.8-20.9 46.7-46.7 46.7c-11.5 0-22.9-4.3-31.7-12.3L304.6 405c-15-13.6-34.5-21-54.6-21s-39.6 7.4-54.6 21l-65.1 58.7c-8.8 8-20.2 12.3-31.7 12.3c-25.8 0-46.7-20.9-46.7-46.7v-1.6c0-10.4 1.6-20.8 5.2-30.5zM426.5 131.2c-14.3 42.9-52.1 69.1-84.4 58.5s-46.9-53.9-32.6-96.8s52.1-69.1 84.4-58.5s46.9 53.9 32.6 96.8zM411.8 282.7c-24.5-14-29.1-51.7-10.2-84.1s53.9-47.3 78.5-33.3s29.1 51.7 10.2 84.1s-53.9 47.3-78.5 33.3z" />
+                </svg>
+                <h2>Access</h2>
+                <span class="subtitle">アクセス</span>
+            </div>
+            <div class="container mx-auto px-4 max-w-[1000px]">
+                <div class="flex flex-col gap-16">
+                    <!-- Top: Info Card -->
+                    <div class="w-full">
+                        <div class="access-card reveal">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
+                                <div class="space-y-8">
+                                    <div class="access-info-item">
+                                        <span class="access-label">SHOP</span>
+                                        <p class="text-accent font-bold">トリミングサロン Unmar</p>
+                                    </div>
+                                    <div class="access-info-item">
+                                        <span class="access-label">ADDRESS</span>
+                                        <p class="text-accent">〒963-0102<br>福島県郡山市安積町笹川南向２２−２</p>
+                                    </div>
+                                    <div class="access-info-item">
+                                        <span class="access-label">TEL</span>
+                                        <p class="text-accent font-bold tracking-wider"><a href="tel:050-5448-5200"
+                                                class="hover:text-primary transition-colors">電話予約</a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="space-y-8">
+                                    <div class="access-info-item">
+                                        <span class="access-label">OPEN</span>
+                                        <p class="text-accent">
+                                            9:00 - 17:30<br>
+                                            <span class="text-sm opacity-80">※第1・3日曜 9:00 - 12:30</span><br>
+                                            <span class="text-xs text-secondary font-bold">※終わり次第終了となる場合がございます</span>
+                                        </p>
+                                    </div>
+                                    <div class="access-info-item">
+                                        <span class="access-label">CLOSED</span>
+                                        <p class="text-accent">月曜日、その他不定休</p>
+                                    </div>
+                                    <div class="pt-2 flex flex-wrap gap-4">
+                                        <a href="https://lin.ee/UnEVjhzh" target="_blank"
+                                            class="inline-flex items-center bg-[#06C755] text-white px-6 py-2 rounded-full text-sm font-bold hover:opacity-90 transition-all shadow-lg shadow-green-200">
+                                            <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg"
+                                                alt="LINE" class="w-4 h-4 mr-2 filter brightness-0 invert">
+                                            LINE相談
+                                        </a>
+                                        <a href="https://unmardog.com/" target="_blank"
+                                            class="inline-flex items-center border border-primary text-primary px-6 py-2 rounded-full text-sm font-bold hover:bg-primary hover:text-white transition-all">
+                                            公式HP
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom: Map -->
+                    <div class="w-full">
+                        <div class="access-map-wrapper reveal" style="transition-delay: 0.2s">
+                            <div class="access-map-frame h-[320px] w-full overflow-hidden">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3171.843834150176!2d140.3563595!3d37.3462057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60206b1fea8cbe17%3A0x482653469260ff8f!2z44OI44Oq44Of44Oz44Kw44K144Ot44OzVW5tYXI!5e0!3m2!1sja!2sjp!4v1771398879276!5m2!1sja!2sjp"
+                                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-accent text-white py-[70px]">
+        <div class="container mx-auto px-4 max-w-[1240px]">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0 text-center md:text-left">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-bold tracking-widest">トリミングサロンUnmar</h3>
+                    <p class="text-sm opacity-60">〒963-0102 福島県郡山市安積町笹川南向２２−２</p>
+                </div>
+                <nav>
+                    <ul class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4 text-sm font-medium">
+                        <li><a href="#about" class="hover:text-primary transition-colors">ABOUT</a></li>
+                        <li><a href="#service" class="hover:text-primary transition-colors">SERVICE</a></li>
+                        <li><a href="#menu" class="hover:text-primary transition-colors">MENU</a></li>
+                        <li><a href="#gallery" class="hover:text-primary transition-colors">GALLERY</a></li>
+                        <li><a href="#access" class="hover:text-primary transition-colors">ACCESS</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="mt-16 pt-8 border-t border-white/10 text-center text-xs opacity-40">
+                <p>&copy;
+                    <script>document.write(new Date().getFullYear());</script> Trimming Salon Unmar / All Rights
+                    Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Buttons -->
+    <a href="#" id="page-top"
+        class="fixed right-6 bottom-24 md:bottom-10 w-12 h-12 bg-primary text-white flex items-center justify-center  opacity-0 translate-y-10 transition-all duration-300 z-40 hover:bg-opacity-80">
+        <span class="border-t-2 border-l-2 border-white w-3 h-3 rotate-45 mt-1"></span>
+    </a>
+
+    <!-- Sticky CTA (SP Only) -->
+    <div id="sticky-cta" class="md:hidden fixed bottom-0 left-0 w-full flex z-[40] shadow-2xl">
+        <a href="https://lin.ee/UnEVjhzh"
+            class="flex-1 bg-[#06C755] text-white py-4 font-bold flex items-center justify-center space-x-2">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                class="w-5 h-5 filter brightness-0 invert">
+            <span>LINE相談</span>
+        </a>
+        <a href="https://trimtrim.jp/salon/20046/reservation/1"
+            class="flex-1 bg-primary text-white py-4 font-bold flex items-center justify-center space-x-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+            </svg>
+            <span>WEB予約</span>
+        </a>
+    </div>
+
+    <!-- Modal for Gallery -->
+    <div id="gallery-modal" class="fixed inset-0 bg-black/90 z-[200] hidden items-center justify-center p-4">
+        <button id="close-modal" class="absolute top-4 right-4 text-white text-4xl p-4">&times;</button>
+        <img id="modal-img" src="" alt="Zoom" class="max-w-full max-h-full object-contain">
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

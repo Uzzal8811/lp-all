@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>久子ホルモン | 炭火で焼く上質部位と希少ホルモン | 福島県須賀川市</title>
+    <meta name="description" content="須賀川市の路地裏に佇む炭火町焼肉「久子ホルモン」。芝浦直送の希少ホルモンや上質な和牛ハラミを、落ち着いた空間でお楽しみいただけます。">
+    <link rel="icon" href="img/Favicon.png" type="image/png">
+
+    <!-- OGP -->
+    <meta property="og:title" content="久子ホルモン | 炭火で焼く上質部位と希少ホルモン">
+    <meta property="og:description" content="須賀川市の路地裏に佇む炭火町焼肉「久子ホルモン」。芝浦直送の希少ホルモンや上質な和牛ハラミを炭火で。">
+    <meta property="og:image" content="https://chako-horumon.happytry.org/img/eyecatch.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 bg-black/80 backdrop-blur-md z-[99] border-b border-white/10">
+        <div class="container mx-auto px-2 lg:px-4 h-20 lg:h-28 flex items-center justify-between">
+            <div class="logo flex-shrink-0">
+                <a href="#top" class="flex items-center">
+                    <img src="img/Favicon.png" alt="久子ホルモン" onerror="this.style.display='none';"
+                        class="h-16 lg:h-[90px] w-auto">
+                    <span class="ml-1 font-black text-white tracking-widest text-xs lg:text-lg">久子ホルモン</span>
+                </a>
+            </div>
+
+            <!-- PC Nav (Centered) -->
+            <nav
+                class="hidden lg:flex items-center justify-center flex-grow space-x-8 text-sm font-bold tracking-widest uppercase text-white/70">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#service" class="hover:text-white transition">Service</a>
+                <a href="#menu" class="hover:text-white transition">Menu</a>
+                <a href="#gallery" class="hover:text-white transition">Gallery</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </nav>
+
+            <!-- PC CTA (Right) -->
+            <div class="hidden lg:flex items-center justify-end flex-shrink-0 lg:w-64">
+                <a href="tel:050-5448-7098" class="btn-voice-red px-6 py-3 font-bold rounded-lg shadow-md">電話予約</a>
+            </div>
+
+            <!-- SP Hamburger -->
+            <button id="menu-open" class="lg:hidden p-2">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="left-0 right-0">
+        <button id="menu-close">
+            <span>&times;</span>
+            <span>閉じる</span>
+        </button>
+        <nav class="flex flex-col items-center space-y-6">
+            <a href="#about" class="menu-link">About</a>
+            <a href="#service" class="menu-link">Service</a>
+            <a href="#menu" class="menu-link">Menu</a>
+            <a href="#gallery" class="menu-link">Gallery</a>
+            <a href="#contact" class="menu-link">Contact</a>
+
+            <div class="pt-8 flex flex-col items-center space-y-6">
+                <a href="tel:050-5448-7098"
+                    class="menu-link btn-glass px-12 py-4 rounded-full text-xl shadow-lg">電話予約</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- FV (First View) -->
+    <section id="top" class="w-full">
+        <div class="swiper fv-swiper">
+            <div class="swiper-wrapper">
+                <!-- PC FV Slides -->
+                <div class="swiper-slide hidden lg:block">
+                    <img src="img/pcfv01.jpg" alt="FV Image 01">
+                </div>
+                <div class="swiper-slide hidden lg:block">
+                    <img src="img/pcfv02.jpg" alt="FV Image 02">
+                </div>
+                <div class="swiper-slide hidden lg:block">
+                    <img src="img/pcfv03.jpg" alt="FV Image 03">
+                </div>
+                <!-- SP FV Slides -->
+                <div class="swiper-slide lg:hidden">
+                    <img src="img/spfv01.jpg" alt="FV Image 01">
+                </div>
+                <div class="swiper-slide lg:hidden">
+                    <img src="img/spfv02.jpg" alt="FV Image 02">
+                </div>
+                <div class="swiper-slide lg:hidden">
+                    <img src="img/spfv03.jpg" alt="FV Image 03">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section 1 - Moody Yakiniku BG -->
+    <section id="cta-1" class="py-24 text-white overflow-hidden section-margin">
+        <div class="container mx-auto px-4 flex flex-col items-center justify-center text-center gap-8">
+            <div class="cta-content">
+                <h3 class="text-2xl font-bold mb-2">ご予約・お問い合わせ</h3>
+                <p class="text-sm text-white/60">日・月：15:00～22:00<br>
+                    火～木：17:00～22:00<br>
+                    金・土：17:00～23:00</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-4 w-full md:w-auto">
+
+                <a href="tel:050-5448-7098"
+                    class="btn-glass px-12 py-5 text-xl font-bold w-full md:min-w-[320px] text-center rounded-lg shadow-lg">電話予約</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TV (Third View) - Editorial Intro Design -->
+    <section id="tv" class="py-24 section-margin">
+        <div class="container mx-auto px-4">
+            <!-- Section Heading -->
+            <div class="section-title">
+                <span class="en">Introduction</span>
+                <h2 class="jp">こんなお悩み<br class="lg:hidden">ありませんか？</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row lg:items-stretch gap-8 mt-20">
+                <div class="w-full lg:w-[32%] intro-editorial-img flex-shrink-0">
+                    <img src="img/1-1.jpg" alt="Carbon Charcoal" class="w-full h-full object-cover grayscale-0">
+                </div>
+                <div class="w-full lg:w-[60%] flex flex-col justify-center">
+                    <ul class="space-y-6 intro-card-list list-none">
+                        <li class="flex items-center gap-4 text-lg font-medium">
+                            炭火で香ばしく焼いた<br class="lg:hidden">“しっかり旨い”焼肉が食べたい
+                        </li>
+                        <li class="flex items-center gap-4 text-lg font-medium">
+                            焼きだけでなく、<br class="lg:hidden">刺しや煮込みも<br class="lg:hidden">個性的につまみたい
+                        </li>
+                        <li class="flex items-center gap-4 text-lg font-medium">
+                            仕事帰りに、気取らず高揚感の<br class="lg:hidden">ある空間で一杯したい
+                        </li>
+                        <li class="flex items-center gap-4 text-lg font-medium">
+                            ビール・ホッピー・<br class="lg:hidden">マッコリまで、<br class="lg:hidden">相性抜群の酒を揃えたい
+                        </li>
+                        <li class="flex items-center gap-4 text-lg font-medium">
+                            少人数でもグループでも、<br class="lg:hidden">特別な時間を共有したい
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus Message Section - Premium Editorial Styling -->
+    <section id="vision" class="py-32 section-margin text-white reveal relative overflow-hidden">
+        <!-- Floating Accent Elements -->
+        <div class="absolute top-10 left-10 w-24 h-px bg-red-800/50 hidden lg:block"></div>
+        <div class="absolute bottom-10 right-10 w-24 h-px bg-red-800/50 hidden lg:block"></div>
+
+        <div class="container mx-auto px-4">
+            <div
+                class="max-w-5xl mx-auto px-6 py-16 lg:py-24 bg-black/40 backdrop-blur-md border border-white/10 rounded-3xl shadow-[0_0_80px_rgba(0,0,0,0.5)]">
+                <div class="text-center">
+                    <span
+                        class="text-xs uppercase tracking-[0.6em] text-[#8B0000] font-bold mb-8 block reveal">Concept</span>
+                    <h2 class="text-3xl lg:text-5xl font-black mb-12 tracking-[0.15em] leading-tight reveal">
+                        久子ホルモンの<br class="lg:hidden">こだわり
+                    </h2>
+
+                    <div class="flex items-center justify-center gap-6 mb-12 reveal">
+                        <div class="h-[1px] w-12 bg-white/20"></div>
+                        <div class="w-2 h-2 rotate-45 bg-[#8B0000]"></div>
+                        <div class="h-[1px] w-12 bg-white/20"></div>
+                    </div>
+
+                    <div class="max-w-3xl mx-auto reveal">
+                        <p class="text-lg lg:text-xl text-white/90 leading-[2] font-light tracking-[0.05em]">
+                            他店にはない希少部位(シビレや和牛焼きレバーなど)や刺身(ハツ刺し、<br>ツラミ刺しなど)をご用意し、<br
+                                class="hidden lg:block">こだわりの厚切りカット(上タンやハラミ、カイノミ)で提供し、<br
+                                class="hidden lg:block">お客様の美味しい、楽しい、幸せの時間のお手伝いを致します。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept Section - Moody Red to Black BG -->
+    <section id="about" class="py-24 section-margin overflow-hidden relative text-white reveal">
+        <div class="container mx-auto px-4 relative z-10">
+            <!-- Section Heading -->
+            <div class="section-title">
+                <span class="en">Commitment</span>
+                <h2 class="jp text-white">地域の皆様に愛される<br class="lg:hidden">焼肉屋を目指して</h2>
+            </div>
+
+            <div
+                class="flex flex-col lg:flex-row items-center mt-12 bg-black/30 backdrop-blur-md p-8 lg:p-12 rounded-3xl border border-white/10 overflow-hidden">
+                <div class="w-full lg:w-[50%] lg:pr-12 mb-12 lg:mb-0">
+                    <h3 class="text-3xl lg:text-4xl font-bold mb-8 text-white">路地裏で出会う<br>炭火ホルモンの名店</h3>
+                    <div class="space-y-6 text-white/80 leading-relaxed">
+                        <p>須賀川市東町の「柳小路」に佇む、炭火町焼肉 久子ホルモン。<br></p>
+                        <p>賑わいから少し外れた路地の一角で、気負わず立ち寄れたら、しっかり“うまい”に集中できるお店です。<br></p>
+                        <p>仕事帰りの一杯から、週末のご褒美焼肉まで、使いやすさも魅力。<br></p>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[50%] pt-8 pb-16 lg:py-0">
+                    <!-- Balanced Staggered Grid -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-8 items-start max-w-[650px] mx-auto">
+                        <div class="z-20 relative concept-img-wrapper">
+                            <img src="img/2-1.png" alt="Restaurant Interior View" class="w-full rounded-2xl shadow-2xl">
+                        </div>
+                        <div class="z-10 relative concept-img-wrapper lg:mt-20">
+                            <img src="img/2-3.jpg" alt="Restaurant Interior Details"
+                                class="w-full rounded-2xl shadow-2xl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Section - Modern Dark Aesthetic -->
+    <section id="service" class="bg-[#080808] py-24 section-margin border-y border-white/5 reveal">
+        <div class="container">
+            <!-- Section Heading -->
+            <div class="section-title text-center mb-20">
+                <span class="en">Service</span>
+                <h2 class="jp">サービス</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Card 1 -->
+                <div class="service-feature-item">
+                    <div class="service-img-frame mb-8">
+                        <img src="img/7-1.jpg" alt="Service 01" class="w-full rounded-xl shadow-lg">
+                    </div>
+                    <div class="service-content">
+                        <div class="flex items-center gap-4 mb-4">
+                            <span class="text-3xl font-black text-white/10">01</span>
+                            <div class="h-px flex-1 bg-white/10"></div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">希少ホルモンも上質部位も。<br>炭火で欲張れる焼肉</h3>
+                        <p class="text-sm text-white/60 leading-relaxed font-light">
+                            日本で最大の食肉市場 東京芝浦からの直送ルートを確保し、希少なホルモンや刺身、数量限定のハラミなど上質な内臓が揃うのが久子ホルモンの強み！<br><br>
+                            炭火で香ばしく焼き上げれば、食感や脂の甘み、肉の旨みがぐっと引き立ちます。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-feature-item">
+                    <div class="service-img-frame mb-8">
+                        <img src="img/8-1.jpg" alt="Service 02" class="w-full rounded-xl shadow-lg">
+                    </div>
+                    <div class="service-content">
+                        <div class="flex items-center gap-4 mb-4">
+                            <span class="text-3xl font-black text-white/10">02</span>
+                            <div class="h-px flex-1 bg-white/10"></div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">焼きだけで終わらない。<br>刺し・煮込みまで充実</h3>
+                        <p class="text-sm text-white/60 leading-relaxed font-light">
+                            各種ホルモン焼きに加えて、ハツ刺しなどの“刺し”メニューや煮込み系も用意。<br>まずはつまみで一杯、メインに焼き、最後は気分で〆まで頼み方を変えて楽しめます。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-feature-item">
+                    <div class="service-img-frame mb-8">
+                        <img src="img/3-3.jpg" alt="Service 03" class="w-full">
+                    </div>
+                    <div class="service-content">
+                        <div class="flex items-center gap-4 mb-4">
+                            <span class="text-3xl font-black text-white/10">03</span>
+                            <div class="h-px flex-1 bg-white/10"></div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">提灯が目印。<br>カウンターもテーブルも</h3>
+                        <p class="text-sm text-white/60 leading-relaxed font-light">
+                            入口の提灯が目印。<br>店内は木のテーブルに黒基調の落ち着いた雰囲気で、カウンター越しに厨房が見えるつくりです。<br>各席に排気ダクトがあり、焼肉でも過ごしやすいのも嬉しいポイント。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section 2 -->
+    <section id="cta-2" class="py-24 text-white section-margin overflow-hidden reveal">
+        <div class="container mx-auto px-4 flex flex-col items-center justify-center text-center gap-8">
+            <div class="cta-content">
+                <h3 class="text-2xl font-bold mb-2">ご予約・お問い合わせ</h3>
+                <p class="text-sm opacity-80">日・月：15:00～22:00<br>
+                    火～木：17:00～22:00<br>
+                    金・土：17:00～23:00</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-4 w-full md:w-auto">
+
+                <a href="tel:050-5448-7098"
+                    class="btn-glass px-12 py-5 text-xl font-bold w-full md:min-w-[320px] text-center rounded-lg shadow-lg">電話予約</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section - Deep Dark BG -->
+    <section id="menu" class="bg-[#111] py-20 section-margin text-white reveal">
+        <div class="container mx-auto px-4">
+            <!-- Section Heading -->
+            <div class="section-title">
+                <span class="en">Menu</span>
+                <h2 class="jp">お品書き</h2>
+            </div>
+
+            <div
+                class="flex flex-col lg:flex-row lg:items-stretch gap-12 mt-12 p-8 lg:p-12 bg-black/40 backdrop-blur-xl border border-white/10 rounded-3xl shadow-2xl">
+                <!-- Food Card -->
+                <div class="w-full lg:w-[37.5%] flex flex-col">
+                    <div
+                        class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 shadow-xl flex-grow flex flex-col">
+                        <h4 class="text-xl font-bold border-b-2 border-red-600 inline-block mb-6 text-white w-fit">Food
+                        </h4>
+                        <ul class="space-y-6 flex-grow">
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">塩味で食べるシマチョウ</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">890円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">どハマりシビレ</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">950円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">無限に食べれるドカン</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">650円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">ヘルシー赤身の15秒ロース</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">1080円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">和牛厚切りカイノミ</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">1980円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">ツラミ</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">1100円</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <img src="img/1-1.png" alt="Food Image" class="w-full rounded-xl shadow-lg cursor-zoom-in"
+                                onclick="openModal(this.src)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Image -->
+                <div
+                    class="w-full lg:w-[25%] menu-img-wrapper h-auto lg:min-h-full flex items-stretch order-first lg:order-none mb-12 lg:mb-0">
+                    <img src="img/9-5.jpg" alt="Menu Preview" class="w-full h-full object-cover rounded-2xl shadow-lg">
+                </div>
+
+                <!-- Drink Card -->
+                <div class="w-full lg:w-[37.5%] flex flex-col">
+                    <div
+                        class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 shadow-xl flex-grow flex flex-col">
+                        <h4 class="text-xl font-bold border-b-2 border-red-600 inline-block mb-6 text-white w-fit">Drink
+                        </h4>
+                        <ul class="space-y-6 flex-grow">
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">生ビール(黒ラベル)</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">620円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">瓶ビール(赤星　中瓶)</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">690円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">角ハイボール</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">600円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <span class="font-bold text-lg text-white">ホッピーセット(黒、白)</span>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">590円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <div class="flex flex-col">
+                                    <span class="text-[10px] text-white/50 block tracking-tighter">もつ焼き屋の定番</span>
+                                    <span class="font-bold text-lg text-white">梅割り</span>
+                                </div>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">480円</span>
+                            </li>
+                            <li class="flex flex-row items-center justify-between border-l border-white/20 pl-4">
+                                <div class="flex flex-col">
+                                    <span class="text-[10px] text-white/50 block tracking-tighter">やかんで</span>
+                                    <span class="font-bold text-lg text-white">マッコリ（２合）</span>
+                                </div>
+                                <span class="text-red-500 font-medium whitespace-nowrap ml-4 flex-shrink-0">860円</span>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <img src="img/1-2.png" alt="Drink Image" class="w-full rounded-xl shadow-lg cursor-zoom-in"
+                                onclick="openModal(this.src)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Integrated Image Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 mt-8 lg:mt-12">
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-1.jpg" alt="Menu Item 1"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-2.jpg" alt="Menu Item 2"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-3.jpg" alt="Menu Item 3"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-4.jpg" alt="Menu Item 4"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-5.jpg" alt="Menu Item 5"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-6.jpg" alt="Menu Item 6"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-7.jpg" alt="Menu Item 7"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+                <div
+                    class="overflow-hidden rounded-xl bg-white/5 border border-white/10 hover:border-red-600/50 transition duration-500 hover:scale-[1.02]">
+                    <img src="img/9-8.jpg" alt="Menu Item 8"
+                        class="w-full h-full object-cover aspect-square cursor-zoom-in" onclick="openModal(this.src)">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Ink Black BG -->
+    <section id="gallery" class="bg-[#0a0a0a] py-24 section-margin text-white reveal">
+        <div class="container mx-auto px-4">
+            <!-- Section Heading -->
+            <div class="section-title">
+                <span class="en">Gallery</span>
+                <h2 class="jp text-white">ギャラリー</h2>
+            </div>
+
+            <!-- Pure CSS Marquee - Never Stops -->
+            <div class="marquee-container mt-12">
+                <div class="marquee-content shadow-inner">
+                    <!-- Set 01 -->
+                    <div class="marquee-item" onclick="openModal('img/gallery01.jpg')"><img src="img/gallery01.jpg"
+                            alt="Gallery 1">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery02.jpg')"><img src="img/gallery02.jpg"
+                            alt="Gallery 2">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery03.jpg')"><img src="img/gallery03.jpg"
+                            alt="Gallery 3">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery04.jpg')"><img src="img/gallery04.jpg"
+                            alt="Gallery 4">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery05.jpg')"><img src="img/gallery05.jpg"
+                            alt="Gallery 5">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery06.jpg')"><img src="img/gallery06.jpg"
+                            alt="Gallery 6">
+                    </div>
+                    <!-- Duplicate Set 02 for Seamless Loop -->
+                    <div class="marquee-item" onclick="openModal('img/gallery01.jpg')"><img src="img/gallery01.jpg"
+                            alt="Gallery 1">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery02.jpg')"><img src="img/gallery02.jpg"
+                            alt="Gallery 2">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery03.jpg')"><img src="img/gallery03.jpg"
+                            alt="Gallery 3">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery04.jpg')"><img src="img/gallery04.jpg"
+                            alt="Gallery 4">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery05.jpg')"><img src="img/gallery05.jpg"
+                            alt="Gallery 5">
+                    </div>
+                    <div class="marquee-item" onclick="openModal('img/gallery06.jpg')"><img src="img/gallery06.jpg"
+                            alt="Gallery 6">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice Section - Dark Leather Aesthetic -->
+    <section id="voice" class="bg-[#050505] py-24 section-margin reveal">
+        <div class="container mx-auto px-4">
+            <!-- Section Heading -->
+            <div class="section-title">
+                <span class="en">Customer Voice</span>
+                <h2 class="jp">お客様の声</h2>
+            </div>
+
+            <div class="swiper voice-swiper mt-20 pt-16 pb-8">
+                <div class="swiper-wrapper">
+                    <!-- Card 1 -->
+                    <div class="swiper-slide p-4">
+                        <div class="p-8 relative pt-16 rounded-2xl h-full">
+                            <div
+                                class="absolute -top-10 left-8 w-20 h-20 rounded-full overflow-hidden border-4 border-white shadow-md voice-user-img">
+                                <img src="img/voice01.jpg" alt="User 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="text-left">
+                                <div class="text-yellow-400 mb-2">★★★★★</div>
+                                <h4 class="font-bold mb-4">Z</h4>
+                                <p class="text-gray-600 text-sm italic">サービス、味、雰囲気、コスパ最強です！
+                                    タレをTシャツにつけたら、すぐ洗剤入の水を持ってきてくれました！
+                                    満席なのにこんな対応が出来るのは、常に客席を見ている証拠ですね！
+                                    感動しました！
+                                    須賀川なのに、都内の焼肉屋で食べている感じがするのが不思議でした！
+                                    なかなか味わえない、コリコリなお肉がたくさんでまた必ず行きます！</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="swiper-slide p-4">
+                        <div class="p-8 relative pt-16 rounded-2xl h-full">
+                            <div
+                                class="absolute -top-10 left-8 w-20 h-20 rounded-full overflow-hidden border-4 border-white shadow-md voice-user-img">
+                                <img src="img/voice02.jpg" alt="User 2" class="w-full h-full object-cover">
+                            </div>
+                            <div class="text-left">
+                                <div class="text-yellow-400 mb-2">★★★★★</div>
+                                <h4 class="font-bold mb-4">さかむらしゅうじ</h4>
+                                <p class="text-white/60 text-sm italic font-light">
+                                    接客がとても丁寧で気持ちよかったです。<br>スタッフの方々が明るく、こちらの要望にも迅速に対応してくれました。<br>特に、お肉について詳しく説明してくれたのが印象的でした。<br>
+                                    お肉もすごく美味しくハツ刺し、ツラミ、カイノミ、厚切りの豚トロ、サイドメニューは煮込みやキムチがすごく美味しく行くなら絶対食べたいです。<br>
+                                    またぜひ訪れたいと思います！」</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="swiper-slide p-4">
+                        <div class="p-8 relative pt-16 rounded-2xl h-full">
+                            <div
+                                class="absolute -top-10 left-8 w-20 h-20 rounded-full overflow-hidden border-4 border-white shadow-md voice-user-img">
+                                <img src="img/voice03.jpg" alt="Yo-suke Hayashi"
+                                    class="w-full h-full object-cover text-white">
+                            </div>
+                            <div class="text-left">
+                                <div class="text-yellow-400 mb-2">★★★★★</div>
+                                <h4 class="font-bold mb-4">Yo-suke Hayashi</h4>
+                                <p class="text-white/60 text-sm italic font-light">
+                                    いや、須賀川で1番！こういう焼肉屋待ってた！喫煙可能やし、最高のホルモン屋！煮込みもよかった。間違いなくオススメ！</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-button-next !text-red-600"></div>
+                <div class="swiper-button-prev !text-red-600"></div>
+            </div>
+
+            <!-- More Button -->
+            <div class="text-center mt-12">
+                <a href="https://www.google.com/search?q=%E4%B9%85%E5%AD%90%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3+%E7%A6%8F%E5%B3%B6%E7%9C%8C%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82#lrd=0x602041000db6380d:0x1d8f445e2dc90e53,1"
+                    target="_blank"
+                    class="btn-voice-red px-10 py-4 text-sm font-bold rounded-full transition-all duration-300 shadow-xl">
+                    もっと見る（Google マップ）
+                </a>
+            </div>
+    </section>
+
+    <section id="contact" class="py-24 section-margin text-white reveal">
+        <div class="container mx-auto px-4">
+            <!-- Section Heading -->
+            <div class="section-title">
+                <span class="en">Contact / Access</span>
+                <h2 class="jp text-white">アクセス・お問い合わせ</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-12 mt-12">
+                <div class="w-full lg:w-[45%] space-y-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                            <span class="w-1.5 h-6 bg-red-600"></span>
+                            店舗情報
+                        </h3>
+                        <dl class="space-y-4">
+                            <div class="flex border-b border-white/10 pb-2">
+                                <dt class="w-28 font-bold text-white flex-shrink-0">店名</dt>
+                                <dd class="flex-1">炭火町焼肉 久子ホルモン CHAKOHORU</dd>
+                            </div>
+                            <div class="flex border-b border-white/10 pb-2">
+                                <dt class="w-28 font-bold text-white flex-shrink-0">住所</dt>
+                                <dd class="flex-1">〒962-0844 <br>福島県須賀川市東町５４−１<br>柳小路 C号室</dd>
+                            </div>
+                            <div class="flex border-b border-white/10 pb-2">
+                                <dt class="w-28 font-bold text-white flex-shrink-0">電話番号</dt>
+                                <dd class="flex-1"><a href="tel:050-5448-7098"
+                                        class="font-bold text-red-600">050-5448-7098</a></dd>
+                            </div>
+                            <div class="flex border-b border-white/10 pb-2">
+                                <dt class="w-28 font-bold text-white flex-shrink-0">営業時間</dt>
+                                <dd class="flex-1 text-sm">
+                                    日・月：15:00～22:00<br>
+                                    火～木：17:00～22:00<br>
+                                    金・土：17:00～23:00
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                </div>
+
+                <div class="w-full lg:w-[50%]">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3174.3234329007246!2d140.3761778!3d37.2874677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x602041000db6380d%3A0x1d8f445e2dc90e53!2z54Kt54Gr55S654S86IKJIOS5heWtkOODm-ODq-ODouODsyBDSEFLT0hPUlU!5e0!3m2!1sja!2sjp!4v1773811728877!5m2!1sja!2sjp"
+                        width="100%" height="450" class="rounded-2xl shadow-xl" style="border:0;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#030303] text-white py-12 border-t border-white/5">
+        <div class="container mx-auto px-4">
+            <div
+                class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-8 border-b border-white/10 pb-8">
+                <div class="logo flex-shrink-0">
+                    <a href="#top" class="flex items-center">
+                        <img src="img/Favicon.png" alt="久子ホルモン" class="h-14 lg:h-16 w-auto">
+                        <span class="ml-2 font-black text-white tracking-widest text-lg lg:text-xl">久子ホルモン</span>
+                    </a>
+                </div>
+                <nav class="flex flex-wrap gap-x-8 gap-y-2 text-sm text-white/50">
+                    <a href="#about" class="hover:text-white">About</a>
+                    <a href="#service" class="hover:text-white">Service</a>
+                    <a href="#menu" class="hover:text-white">Menu</a>
+                    <a href="#gallery" class="hover:text-white">Gallery</a>
+                    <a href="#contact" class="hover:text-white">Contact</a>
+                </nav>
+            </div>
+            <div class="text-center text-xs text-gray-600">
+                &copy; 2026 Chako Horumon. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tools -->
+    <div id="back-to-top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </div>
+
+    <!-- Sticky CTA SP -->
+    <div class="sticky-cta left-0 right-0">
+        <a href="tel:050-5448-7098"
+            class="btn-glass py-4 text-center font-bold flex flex-col items-center justify-center">
+            <span class="text-[10px] text-white/50 uppercase tracking-widest">電話で予約</span>
+            <span class="text-white/90">050-5448-7098</span>
+        </a>
+        <a href="https://example.com/reserve"
+            class="btn-glass py-4 text-center font-bold flex flex-col items-center justify-center">
+            <span class="text-[10px] text-white/70 uppercase tracking-widest">WEBからの予約</span>
+            <span class="text-white">予約する</span>
+        </a>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="imageModal" class="modal" onclick="if(event.target === this) closeModal()">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <div class="modal-wrapper" onclick="if(event.target === this) closeModal()">
+            <button class="modal-nav modal-prev"
+                onclick="event.stopPropagation(); changeModalImage(-1)">&#10094;</button>
+            <img class="modal-content" id="modalImg" onclick="event.stopPropagation()">
+            <button class="modal-nav modal-next"
+                onclick="event.stopPropagation(); changeModalImage(1)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

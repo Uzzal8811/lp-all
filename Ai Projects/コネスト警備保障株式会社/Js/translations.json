@@ -1,0 +1,30 @@
+{
+  "ja": {
+    "nav_about": "当社について",
+    "nav_service": "サービス紹介",
+    "nav_recruit": "採用情報",
+    "nav_voice": "現場の声",
+    "nav_access": "アクセス",
+    "hero_title": "【公式】コネスト警備保障株式会社",
+    "cta_call": "電話する",
+    "cta_web": "WEB予約・応募",
+    "cta_line": "LINE公式アカウント",
+    "banner_text": "【高収入・好待遇で採用中】",
+    "banner_sub": "未経験からでも安心のサポート体制・各種手当充実",
+    "banner_btn": "今すぐWEBで応募する"
+  },
+  "en": {
+    "nav_about": "About Us",
+    "nav_service": "Service",
+    "nav_recruit": "Recruitment",
+    "nav_voice": "Voice",
+    "nav_access": "Access",
+    "hero_title": "Official | Conest Security Co., Ltd.",
+    "cta_call": "Call Us",
+    "cta_web": "Web Application",
+    "cta_line": "LINE Official Account",
+    "banner_text": "[Hiring Now: High Pay & Benefits]",
+    "banner_sub": "Full support for beginners & Great benefits",
+    "banner_btn": "Apply Online Now"
+  }
+}

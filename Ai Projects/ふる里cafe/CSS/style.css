@@ -1,0 +1,392 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap');
+
+:root {
+    --color-primary: #e31e24;
+    /* Red */
+    --color-secondary: #1a1a1a;
+    /* Black */
+    --color-bg: #fdfaf5;
+    /* Beige/Off-white */
+    --color-text: #333333;
+    --font-main: 'Noto Sans JP', sans-serif;
+    --section-margin-sp: 80px;
+    --section-margin-pc: 120px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    overflow-x: hidden;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 700;
+}
+
+/* Sections */
+section {
+    margin-bottom: var(--section-margin-sp);
+}
+
+@media (min-width: 768px) {
+    section {
+        margin-bottom: var(--section-margin-pc);
+    }
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+header.scrolled {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Headings with master_4-1 background */
+.section-title-wrap {
+    position: relative;
+    max-width: 50%;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.section-title-bg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.section-title-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    white-space: nowrap;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* First View */
+#fv {
+    margin-bottom: 0;
+    height: auto;
+}
+
+.swiper-fv {
+    width: 100%;
+}
+
+.swiper-fv .swiper-slide {
+    height: auto;
+}
+
+.swiper-fv img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Ensure no rounded corners/shadows on images as per requirements */
+img {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Second View (SV Banner) */
+#sv {
+    margin-bottom: var(--section-margin-sp);
+    margin-top: 0;
+}
+
+@media (min-width: 768px) {
+    #sv {
+        margin-bottom: var(--section-margin-pc);
+    }
+}
+
+.sv-banner-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* CTA */
+.cta-section {
+    background-color: var(--color-primary);
+    padding: 60px 0;
+    color: #fff;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px;
+    background: #fff;
+    color: var(--color-primary);
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.cta-btn:hover {
+    transform: scale(1.05);
+}
+
+/* About & Message (Asymmetrical) */
+.asymmetry-grid {
+    display: grid;
+    gap: 40px;
+}
+
+@media (min-width: 768px) {
+    .asymmetry-grid {
+        grid-template-columns: 6fr 4fr;
+        align-items: center;
+    }
+
+    .asymmetry-grid.reverse {
+        grid-template-columns: 4fr 6fr;
+    }
+}
+
+/* Parallax */
+.parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 100px 0;
+    position: relative;
+}
+
+/* For mobile, fixed bg often doesn't work well, so we might need a fallback */
+@media screen and (max-width: 1024px) {
+    .parallax-bg {
+        background-attachment: scroll;
+    }
+}
+
+/* Menu Price Section */
+.menu-price-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dotted #ccc;
+    margin-bottom: 10px;
+}
+
+/* Gallery */
+.gallery-swiper {
+    padding-bottom: 50px;
+}
+
+.gallery-swiper .swiper-slide img {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+/* Voice Card */
+.voice-card {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #eee;
+    height: 100%;
+}
+
+.voice-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.voice-rating {
+    color: #ffb400;
+    margin-bottom: 15px;
+}
+
+/* Hamburger Overlay */
+.hamburger-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.hamburger-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.hamburger-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.overlay-menu-list {
+    list-style: none;
+    text-align: center;
+}
+
+.overlay-menu-list li {
+    margin: 20px 0;
+}
+
+.overlay-menu-list a {
+    color: #fff;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Top Scroll Button */
+#backToTop {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: var(--color-primary);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 1500;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Floating Footer CTA (SP) */
+.floating-cta-sp {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    z-index: 1500;
+}
+
+@media (min-width: 768px) {
+    .floating-cta-sp {
+        display: none;
+    }
+}
+
+.floating-cta-sp a {
+    flex: 1;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn-tel {
+    background: #333;
+}
+
+.btn-web {
+    background: var(--color-primary);
+}
+
+/* Utilities */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* SNS Centering on SP */
+@media (max-width: 767px) {
+    .contact-sns-wrap {
+        justify-content: center;
+    }
+}
+
+/* Scroll Down Hint for FV */
+.scroll-down {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    color: #fff;
+    font-size: 0.8rem;
+    text-align: center;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translate(-50%, 0);
+    }
+
+    40% {
+        transform: translate(-50%, -10px);
+    }
+
+    60% {
+        transform: translate(-50%, -5px);
+    }
+}
+
+img {
+    max-width: 100%;
+}

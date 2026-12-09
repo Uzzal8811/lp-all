@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>らっきーきゃっと | 保護猫活動</title>
+
+    <!-- OGP (Open Graph Protocol) -->
+    <meta property="og:site_name" content="らっきーきゃっと">
+    <meta property="og:title" content="らっきーきゃっと | 保護猫活動">
+    <meta property="og:description" content="１匹１匹に寄り添う　ずっとの家族">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://luckycat-hiroshima.happytry.org/img/ogp.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://luckycat-hiroshima.happytry.org/img/eyecatch.jpg">
+
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Noto Sans JP"', '"Zen Maru Gothic"', 'sans-serif'] },
+                    colors: {
+                        theme: {
+                            light: '#e8f5e9', // Very light green
+                            main: '#a5d6a7',  // Soft light green
+                            dark: '#4caf50',  // Darker green
+                            accent: '#ffb74d' // Pop orange/yellow
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper & GLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="CSS/style.css?v=1.2">
+</head>
+
+<body oncontextmenu="return false;">
+
+    <!-- ══════════════════════════════
+     OPENING SEQUENCE (Splash Screen)
+══════════════════════════════ -->
+    <div id="opening-sequence" class="opening-sequence">
+        <div class="opening-inner">
+            <div class="opening-logo">
+                <svg class="logo-emblem-large" viewBox="0 0 46 46" xmlns="http://www.w3.org/2000/svg">
+                    <g transform="translate(23,23)">
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e07a3a" transform="rotate(0)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#f0b840" transform="rotate(45)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#6ab870" transform="rotate(90)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#4a8ad0" transform="rotate(135)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e07a3a" transform="rotate(180)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#f0b840" transform="rotate(225)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#6ab870" transform="rotate(270)" />
+                        <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e85878" transform="rotate(315)" />
+                    </g>
+                    <circle cx="23" cy="23" r="8" fill="#fff" />
+                    <circle cx="23" cy="23" r="5" fill="#f0b840" />
+                </svg>
+                <div class="opening-text">
+                    <span class="opening-ja">らっきーきゃっと</span>
+                    <span class="opening-en">Lucky Cat</span>
+                </div>
+            </div>
+            <div class="opening-loader">
+                <div class="opening-loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ══════════════════════════════
+     HEADER  (transparent, overlaps FV)
+══════════════════════════════ -->
+    <header class="site-header" id="siteHeader">
+
+        <!-- Left nav -->
+        <ul class="nav-group left">
+            <li>
+                <a href="#concerns">
+                    <div class="nav-icon">
+                        <!-- お悩み相談: question mark -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                    </div>
+                    <span class="nav-ja">お悩み相談</span>
+                </a>
+            </li>
+            <li>
+                <a href="#about">
+                    <div class="nav-icon">
+                        <!-- ABOUT: heart -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <path
+                                d="M12 21C12 21 3 14.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.93 12 5C12.09 3.93 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 14.5 12 21 12 21Z" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">ABOUT</span>
+                </a>
+            </li>
+            <li>
+                <a href="#service">
+                    <div class="nav-icon">
+                        <!-- SERVICE: star -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">SERVICE</span>
+                </a>
+            </li>
+        </ul>
+
+        <!-- Center logo -->
+        <a href="index.html" class="header-logo">
+            <svg class="logo-emblem" viewBox="0 0 46 46" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(23,23)">
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e07a3a" transform="rotate(0)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#f0b840" transform="rotate(45)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#6ab870" transform="rotate(90)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#4a8ad0" transform="rotate(135)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e07a3a" transform="rotate(180)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#f0b840" transform="rotate(225)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#6ab870" transform="rotate(270)" />
+                    <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e85878" transform="rotate(315)" />
+                </g>
+                <circle cx="23" cy="23" r="8" fill="#fff" />
+                <circle cx="23" cy="23" r="5" fill="#f0b840" />
+            </svg>
+            <span class="logo-ja">らっきーきゃっと</span>
+            <span class="logo-en">Lucky Cat</span>
+        </a>
+
+        <!-- Right nav -->
+        <ul class="nav-group right">
+            <li>
+                <a href="#recommend">
+                    <div class="nav-icon">
+                        <!-- 譲渡費用: yen / coin -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="M9 8l3 4 3-4" />
+                            <line x1="9" y1="12" x2="15" y2="12" />
+                            <line x1="9" y1="15" x2="15" y2="15" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">譲渡費用</span>
+                </a>
+            </li>
+            <li>
+                <a href="#gallery">
+                    <div class="nav-icon">
+                        <!-- GALLERY: image -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">GALLERY</span>
+                </a>
+            </li>
+            <li>
+                <a href="#contact">
+                    <div class="nav-icon">
+                        <!-- CONTACT: mail -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" width="26" height="26">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <span class="nav-ja">CONTACT</span>
+                </a>
+            </li>
+        </ul>
+
+        <!-- SP: ハンバーガー -->
+        <button class="hamburger" id="spHamburger" aria-label="メニューを開く">
+            <span></span><span></span><span></span>
+        </button>
+
+    </header>
+
+    <!-- ══════════════════════════════
+     FV — full viewport, header overlaps top
+══════════════════════════════ -->
+    <section class="fv">
+
+        <!-- Slide counter (left of image) -->
+        <div class="slide-counter-wrap">
+            <span class="counter-current" id="curNum">1</span>
+            <div class="counter-sep"></div>
+            <span class="counter-total">2</span>
+            <div class="counter-dots">
+                <button class="cdot active" onclick="goTo(0)"></button>
+                <button class="cdot" onclick="goTo(1)"></button>
+            </div>
+        </div>
+
+        <!-- Image stage (nearly full width) -->
+        <div class="fv-stage">
+            <div class="fv-stage-inner">
+
+                <div class="slide slide-1 active">
+                    <div class="slide-bg" style="background-image:url('img/FVimg.jpg')"></div>
+                </div>
+                <div class="slide slide-2">
+                    <div class="slide-bg" style="background-image:url('img/FV2img.jpg')"></div>
+                </div>
+
+                <!-- Catchcopy overlaid on image bottom -->
+                <div class="fv-copy">
+                    <div class="copy-main">1匹でも不幸な猫を<br class="md:hidden">減らしたい！<br>慣れない猫達を<br class="md:hidden">家猫へ
+                    </div>
+                    <div class="copy-divider"></div>
+                    <p class="copy-sub">過去譲渡数90匹以上</p>
+                </div>
+
+            </div><!-- /fv-stage-inner -->
+        </div>
+        <!-- /fv-stage -->
+
+        <!-- WEB予約ボタン — overlaps bottom-left corner of image -->
+        <a href="#contact" class="blog-btn">
+            <div class="blog-inner">
+                <div class="blog-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" width="28" height="28">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                        <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" />
+                    </svg>
+                </div>
+                <span class="blog-ja">お問い合わせ</span>
+            </div>
+        </a>
+
+    </section>
+
+    <!-- ══════════════════════════════
+     FLOATING RIGHT BUTTONS
+══════════════════════════════ -->
+    <!-- <div class="float-right z-50">
+        <a href="tel:05054485205" class="float-btn float-btn--tel">
+            <div class="float-btn-icon">
+                <svg viewBox="0 0 24 24" fill="#fff" width="20" height="20">
+                    <path
+                        d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                </svg>
+            </div>
+            <span class="float-btn-text">お電話相談</span>
+        </a>
+        <a href="https://luckycat-hiroshima.happytry.org/jumpo1.html" target="_blank"
+            class="float-btn float-btn--insta">
+            <div class="float-btn-icon">
+                <i class="fa-brands fa-instagram text-xl"></i>
+            </div>
+            <span class="float-btn-text">Instagram</span>
+        </a>
+    </div> -->
+
+    <!-- ══════════════════════════════
+     SP DRAWER
+══════════════════════════════ -->
+
+
+
+    <div class="sp-drawer" id="spDrawer">
+        <div class="sp-drawer-overlay" id="spDrawerOverlay"></div>
+        <div class="sp-drawer-panel">
+            <div class="sp-drawer-head">
+                <a href="#" class="sp-drawer-logo">
+                    <svg width="30" height="30" viewBox="0 0 46 46">
+                        <g transform="translate(23,23)">
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e07a3a" transform="rotate(0)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#f0b840" transform="rotate(45)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#6ab870" transform="rotate(90)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#4a8ad0" transform="rotate(135)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e07a3a" transform="rotate(180)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#f0b840" transform="rotate(225)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#6ab870" transform="rotate(270)" />
+                            <ellipse cx="0" cy="-13.5" rx="3.4" ry="5.8" fill="#e85878" transform="rotate(315)" />
+                        </g>
+                        <circle cx="23" cy="23" r="8" fill="#fff" />
+                        <circle cx="23" cy="23" r="5" fill="#f0b840" />
+                    </svg>
+                    <span class="sp-drawer-logo-name">らっきーきゃっと</span>
+                </a>
+                <button class="sp-drawer-close" id="spDrawerClose">✕</button>
+            </div>
+            <ul class="sp-drawer-nav">
+                <li><a href="#concerns">お悩み相談</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#service">SERVICE</a></li>
+                <li><a href="#recommend">譲渡費用</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+            <div class="sp-drawer-sep"></div>
+            <div class="sp-drawer-actions">
+                <a href="tel:05054485205" class="dact-tel flex items-center justify-center gap-2">電話相談</a>
+                <a href="https://luckycat-hiroshima.happytry.org/jumpo1.html" target="_blank"
+                    class="dact-insta flex items-center justify-center gap-2">Instagram</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════
+     SP BOTTOM CTA (FV通過後に表示)
+══════════════════════════════ -->
+    <div class="sp-bottom-cta" id="spBottomCta">
+        <a href="tel:05054485205" class="sp-bcta-btn sp-bcta-tel">
+            <svg viewBox="0 0 24 24" fill="#fff">
+                <path
+                    d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+            </svg>
+            電話相談
+        </a>
+        <a href="https://luckycat-hiroshima.happytry.org/jumpo1.html" target="_blank"
+            class="sp-bcta-btn sp-bcta-insta text-white">
+            <i class="fa-brands fa-instagram text-xl"></i>
+            <span>Instagram</span>
+        </a>
+    </div>
+
+    <!-- ★★★ NEW SECTIONS (TAILWIND) STARTING FROM BELOW FV ★★★ -->
+    <div class="font-sans text-gray-800 leading-[1.8] tracking-[0.05em] bg-[#fdf8f0]">
+
+
+        <!-- CTA 1 -->
+        <section class="w-full bg-gradient-to-r from-theme-main to-emerald-200 py-16 px-4 shadow-inner">
+            <div class="max-w-[1000px] mx-auto flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="https://luckycat-hiroshima.happytry.org/jumpo.html" target="_blank"
+                    class="flex items-center justify-center gap-3 bg-white text-theme-dark font-bold text-lg px-8 py-5 w-full md:w-auto rounded-full shadow-md hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <i class="fa-regular fa-envelope text-xl"></i>
+                    <span>Web予約・お問合せ</span>
+                </a>
+                <a href="https://luckycat-hiroshima.happytry.org/jumpo1.html" target="_blank"
+                    class="flex items-center justify-center gap-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white font-bold text-lg px-8 py-5 w-full md:w-auto rounded-full shadow-md hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <i class="fa-brands fa-instagram text-2xl"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="tel:05054485205"
+                    class="flex items-center justify-center gap-3 bg-gradient-to-r from-gray-700 to-gray-900 text-white font-bold text-lg px-8 py-5 w-full md:w-auto rounded-full shadow-md hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <i class="fa-solid fa-phone text-xl"></i>
+                    <span> 050-5448-5205</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- TV (Third View) — Dynamic Concerns Section -->
+        <section id="concerns" class="concerns-section">
+            <!-- Floating decorative orbs -->
+            <div class="concerns-orb concerns-orb--1"></div>
+            <div class="concerns-orb concerns-orb--2"></div>
+            <div class="concerns-orb concerns-orb--3"></div>
+
+            <div class="concerns-inner">
+                <!-- Heading -->
+                <div class="section-heading section-heading--light">
+
+                    <p class="section-heading-title">こんなお悩みあ<br class="md:hidden">りませんか？</p>
+                    <div class="section-heading-line"></div>
+                </div>
+
+                <div class="concerns-layout">
+                    <!-- Image with animated gradient border -->
+                    <div class="concerns-image-wrap">
+                        <div class="concerns-image-glow"></div>
+                        <div class="concerns-image-frame">
+                            <img src="img/about.jpg" alt="悩みのイメージ" class="concerns-image">
+                        </div>
+                        <!-- Floating badge -->
+                        <div class="concerns-badge">
+                            <span class="concerns-badge-icon">🐾</span>
+                            <span class="concerns-badge-text">ご相談<br>無料</span>
+                        </div>
+                    </div>
+
+                    <!-- Concern items -->
+                    <div class="concerns-content">
+                        <ul class="concerns-list">
+                            <li class="concern-item" style="--item-delay: 0">
+                                <div class="concern-number">01</div>
+                                <div class="concern-text">野良猫を見かけたけど、<br class="md:hidden">何をしてあげたらいいかわからない</div>
+                                <div class="concern-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            </li>
+                            <li class="concern-item" style="--item-delay: 1">
+                                <div class="concern-number">02</div>
+                                <div class="concern-text">保護した猫との接し方に<br class="md:hidden">悩んでいる</div>
+                                <div class="concern-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            </li>
+                            <li class="concern-item" style="--item-delay: 2">
+                                <div class="concern-number">03</div>
+                                <div class="concern-text">猫がなかなか懐いてくれない</div>
+                                <div class="concern-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            </li>
+                            <li class="concern-item" style="--item-delay: 3">
+                                <div class="concern-number">04</div>
+                                <div class="concern-text">体調が心配だけど、<br class="md:hidden">どうしたらいいかわからない</div>
+                                <div class="concern-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            </li>
+                            <li class="concern-item" style="--item-delay: 4">
+                                <div class="concern-number">05</div>
+                                <div class="concern-text">大切な猫がいなくなってしまった</div>
+                                <div class="concern-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            </li>
+                            <li class="concern-item" style="--item-delay: 5">
+                                <div class="concern-number">06</div>
+                                <div class="concern-text">猫を迎えたいけど、不安がある</div>
+                                <div class="concern-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About — Dynamic Premium -->
+        <section id="about" class="about-section">
+            <!-- Subtle background pattern -->
+            <div class="about-bg-pattern"></div>
+            <!-- Decorative floating shapes -->
+            <div class="about-float about-float--1"></div>
+            <div class="about-float about-float--2"></div>
+
+            <div class="about-inner">
+                <!-- Heading -->
+                <div class="section-heading">
+                    <h2 class="section-heading-title">ABOUT</h2>
+                    <p class="section-heading-sub">私たちについて</p>
+                    <div class="section-heading-line"></div>
+                </div>
+
+                <!-- Main layout -->
+                <div class="about-main">
+                    <!-- Image column -->
+                    <div class="about-img-col">
+                        <div class="about-img-deco-ring"></div>
+                        <div class="about-img-frame">
+                            <img src="img/abotimg.jpg" alt="保護活動" class="about-img">
+                        </div>
+                        <!-- Year badge -->
+
+                    </div>
+
+                    <!-- Text column -->
+                    <div class="about-text-col">
+                        <h3 class="about-title">
+                            <span class="about-title-line"></span>
+                            人と猫が幸せに暮らせる<br>未来のために
+                        </h3>
+
+                        <div class="about-body">
+                            <p class="about-para">
+                                保護猫らっきーきゃっとは、福山市を中心に2021年から活動している保護猫団体です。<br>
+                                不幸な野良猫たちを保護し、一匹一匹と丁寧に向き合いながら、人と猫が安心して暮らせる環境づくりを目指しています。<br>
+                            </p>
+                            <p class="about-para">
+                                保護した猫たちに新しい家族とのご縁をつなぐだけでなく、猫との暮らしに関する情報提供やご相談にも対応しています。<br>
+                                現在は保護活動を一時中断しておりますが、頭数が減り次第、再開を予定しています。<br>
+                            </p>
+                        </div>
+
+                        <!-- Stats strip -->
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service -->
+        <section id="service" class="max-w-[1100px] mx-auto px-6 mb-[80px] md:mb-[120px]">
+            <div class="section-heading">
+                <h2 class="section-heading-title">SERVICE</h2>
+                <p class="section-heading-sub">私たちのサービス</p>
+                <div class="section-heading-line"></div>
+            </div>
+
+            <div class="flex flex-col gap-12 md:gap-20">
+                <!-- Service 01: Image Left, Text Right -->
+                <div
+                    class="group bg-white rounded-[2rem] shadow-[0_10px_40px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col md:flex-row hover:-translate-y-2 transition-all duration-500">
+                    <div
+                        class="w-full md:w-[45%] h-[250px] md:h-auto overflow-hidden p-3 bg-theme-light border-r-4 border-theme-main">
+                        <img src="img/service1.jpg" alt="保護・譲渡活動"
+                            class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="w-full md:w-[55%] p-8 md:p-12 flex flex-col justify-center relative">
+                        <span class="absolute top-6 right-8 text-4xl font-black text-theme-main/20 italic">01</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-theme-dark mb-4 pr-12">一匹一匹に寄り添う<br
+                                class="md:hidden">保護・譲渡活動</h3>
+                        <p class="text-gray-500 leading-relaxed mb-6">
+                            子猫から成猫まで、一匹ずつ丁寧に向き合いながら保護・飼育・譲渡を行っています。<br>
+                            人との暮らしに慣れるようサポートしながら、新しいご家族のもとへ送り届ける活動を続けています。<br>
+                        </p>
+                        <!-- <div>
+                            <a href="https://luckycat-hiroshima.happytry.org/jumpo.html"
+                                class="inline-flex items-center text-sm font-bold text-theme-dark hover:text-theme-accent transition-colors">
+                                詳しく相談する <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+
+                <!-- Service 02: Image Right, Text Left -->
+                <div
+                    class="group bg-white rounded-[2rem] shadow-[0_10px_40px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col md:flex-row-reverse hover:-translate-y-2 transition-all duration-500">
+                    <div
+                        class="w-full md:w-[45%] h-[250px] md:h-auto overflow-hidden p-3 bg-theme-light border-l-4 border-theme-main">
+                        <img src="img/service2.jpg" alt="お悩み相談"
+                            class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="w-full md:w-[55%] p-8 md:p-12 flex flex-col justify-center relative">
+                        <span class="absolute top-6 left-8 text-4xl font-black text-theme-main/20 italic">02</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-theme-dark mb-4 pl-0 md:pl-0">猫に関する幅広い<br
+                                class="md:hidden">ご相談に対応</h3>
+                        <p class="text-gray-500 leading-relaxed mb-6">
+                            野良猫の飼育や懐かない猫のお世話、飼い猫や野良猫の捜索など、猫に関するさまざまなご相談に対応しています。<br>
+                            状況に応じて、できる限り寄り添いながらサポートしています。<br>
+                        </p>
+                        <!-- <div>
+                            <a href="https://luckycat-hiroshima.happytry.org/jumpo.html"
+                                class="inline-flex items-center text-sm font-bold text-theme-dark hover:text-theme-accent transition-colors">
+                                詳しく相談する <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+
+                <!-- Service 03: Image Left, Text Right -->
+                <div
+                    class="group bg-white rounded-[2rem] shadow-[0_10px_40px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col md:flex-row hover:-translate-y-2 transition-all duration-500">
+                    <div
+                        class="w-full md:w-[45%] h-[250px] md:h-auto overflow-hidden p-3 bg-theme-light border-r-4 border-theme-main">
+                        <img src="img/service3.jpg" alt="情報提供"
+                            class="w-full h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="w-full md:w-[55%] p-8 md:p-12 flex flex-col justify-center relative">
+                        <span class="absolute top-6 right-8 text-4xl font-black text-theme-main/20 italic">03</span>
+                        <h3 class="text-xl md:text-2xl font-bold text-theme-dark mb-4 pr-12">飼育方法や体調面の<br>情報提供もサポート</h3>
+                        <p class="text-gray-500 leading-relaxed mb-6">
+                            猫の飼い方や早く懐いてもらう方法、体調が悪くなった時の対処法など、日々の暮らしに役立つ情報もお伝えしています。<br>
+                            24時間メールでご連絡いただけるため、困った時にもご相談しやすい環境を整えています。<br>
+                        </p>
+                        <!-- <div>
+                            <a href="https://luckycat-hiroshima.happytry.org/jumpo.html"
+                                class="inline-flex items-center text-sm font-bold text-theme-dark hover:text-theme-accent transition-colors">
+                                詳しく相談する <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend (Parallax) -->
+        <section id="recommend" class="w-full bg-parallax flex items-center py-20 px-6 mb-[80px] md:mb-[120px]"
+            style="background-image: url('img/background.jpg');">
+            <div
+                class="max-w-[1100px] mx-auto w-full bg-white/90 backdrop-blur-sm p-8 md:p-14 shadow-lg border-t-4 border-theme-dark">
+                <div class="section-heading">
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <div
+                        class="w-full md:w-[45%] p-3 bg-theme-light border-r-4 border-theme-main rounded-2xl shadow-sm">
+                        <img src="img/bgtop.jpg" alt="譲渡費用" class="w-full h-auto rounded-xl">
+                    </div>
+                    <div class="w-full md:w-[55%]">
+                        <h3 class="text-2xl font-bold text-theme-dark mb-6 border-b border-gray-300 pb-3">保護猫譲渡費用の<br
+                                class="md:hidden">ご案内
+                        </h3>
+                        <div class="flex flex-col gap-4 mb-6">
+                            <div class="flex justify-between items-end border-b border-dashed border-gray-300 pb-2">
+                                <span class="text-lg font-bold">メス</span>
+                                <span class="text-2xl font-bold text-theme-accent">40,000<span
+                                        class="text-base font-normal text-gray-800 ml-1">円</span></span>
+                            </div>
+                            <div class="flex justify-between items-end border-b border-dashed border-gray-300 pb-2">
+                                <span class="text-lg font-bold">オス</span>
+                                <span class="text-2xl font-bold text-theme-accent">37,000<span
+                                        class="text-base font-normal text-gray-800 ml-1">円</span></span>
+                            </div>
+                        </div>
+                        <p class="text-[14px] text-gray-600 leading-relaxed">
+                            ※ハンデのある猫は30〜50％割引となります。<br>
+                            ※2頭同時に譲渡の場合は割引がございます。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price Section -->
+        <section class="max-w-[1100px] mx-auto px-6 mb-[80px] md:mb-[120px]">
+            <div
+                class="flex flex-col lg:flex-row items-center gap-10 bg-white p-8 md:p-12 shadow-sm border border-gray-100">
+                <div class="w-full lg:w-[40%] p-3 bg-theme-light border-r-4 border-theme-main rounded-2xl shadow-sm">
+                    <img src="img/adopimg.jpg" alt="譲渡会のご案内" class="w-full h-auto rounded-xl">
+                </div>
+                <div
+                    class="w-full lg:w-[60%] text-center lg:text-left flex flex-col justify-center items-center lg:items-start space-y-4">
+
+                    <p class="text-[16px] md:text-[18px] font-medium leading-[2.2]">
+                        譲渡会の開催日程は、<br>随時お問い合わせにて<br class="md:hidden">ご案内しております。<br>
+                        お気軽にご連絡ください。
+                    </p>
+                    <div class="mt-4">
+                        <a href="#contact"
+                            class="inline-flex items-center justify-center bg-gray-800 text-white px-8 py-3 font-bold hover:bg-gray-700 transition">
+                            お問い合わせはこちら
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="w-full mb-[80px] md:mb-[120px] bg-white py-16 px-4">
+            <div class="max-w-[1100px] mx-auto">
+                <div class="section-heading">
+                    <h2 class="section-heading-title">GALLERY</h2>
+                    <p class="section-heading-sub">ギャラリー</p>
+                    <div class="section-heading-line"></div>
+                </div>
+
+                <div class="swiper gallery-swiper overflow-visible pb-10">
+                    <div class="swiper-wrapper">
+                        <!-- Loop items -->
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery1.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery1.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery2.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery2.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery3.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery3.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery4.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery4.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery5.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery5.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery6.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery6.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+                        <div class="swiper-slide w-[280px] md:w-[350px]">
+                            <a href="img/gallery7.jpg" class="glightbox cursor-zoom-in block overflow-hidden shadow-sm">
+                                <img src="img/gallery7.jpg" alt="ギャラリー画像"
+                                    class="w-full h-[280px] object-cover hover:scale-110 transition-transform duration-500">
+                            </a>
+                        </div>
+
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message -->
+        <section class="max-w-[1100px] mx-auto px-6 mb-[80px] md:mb-[120px]">
+            <div class="section-heading">
+                <h2 class="section-heading-title">MESSAGE</h2>
+                <p class="section-heading-sub">私たちの想い</p>
+                <div class="section-heading-line"></div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                <div class="w-full md:w-[50%] flex flex-col justify-center">
+                    <h3 class="text-2xl font-bold text-theme-dark mb-6">大切な命をつなぐために</h3>
+                    <p class="mb-4">私たちは、野良猫を減らし、一匹でも多くの猫が安心して家猫として暮らせるよう活動しています。<br></p>
+                    <p class="mb-4">スタッフもそれぞれ仕事をしながら活動しているため、すぐにご連絡できない場合や、ご対応・ご返信までにお時間をいただくことがございます。<br></p>
+                    <p>それでも、猫たちのためにできる限り丁寧に向き合い、精いっぱい活動してまいります。<br>
+                        何卒ご理解のほどよろしくお願いいたします。<br></p>
+                </div>
+                <div class="w-full md:w-[50%] p-3 bg-theme-light border-l-4 border-theme-main rounded-2xl shadow-sm">
+                    <img src="img/carimg.jpg" alt="メッセージ" class="w-full h-auto rounded-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Access -->
+        <section id="contact" class="max-w-[1100px] mx-auto px-6 mb-[80px] md:mb-[120px]">
+            <div class="section-heading">
+                <h2 class="section-heading-title">CONTACT & ACCESS</h2>
+                <p class="section-heading-sub">アクセス・お問い合わせ</p>
+                <div class="section-heading-line"></div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-10">
+                <!-- Left Info -->
+                <div class="w-full lg:w-[45%] bg-white p-8 md:p-10 shadow-sm border-t-[5px] border-theme-dark">
+                    <dl class="flex flex-col gap-5 text-[15px] border-b border-gray-200 pb-8 mb-8">
+                        <div class="flex flex-col md:flex-row gap-1 md:gap-4 border-b border-gray-100 pb-3">
+                            <dt class="w-full md:w-[100px] font-bold text-theme-dark">【店舗名】</dt>
+                            <dd class="flex-1">保護猫らっきーきゃっと</dd>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-1 md:gap-4 border-b border-gray-100 pb-3">
+                            <dt class="w-full md:w-[100px] font-bold text-theme-dark">【住所】</dt>
+                            <dd class="flex-1">〒720-0843<br>広島県福山市赤坂町赤坂</dd>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-1 md:gap-4 border-b border-gray-100 pb-3">
+                            <dt class="w-full md:w-[100px] font-bold text-theme-dark">【電話番号】</dt>
+                            <dd class="flex-1">
+                                <a href="tel:05054485205" class="hover:text-theme-dark transition-colors">
+                                    050-5448-5205
+                                </a>
+                            </dd>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-1 md:gap-4 border-b border-gray-100 pb-3">
+                            <dt class="w-full md:w-[100px] font-bold text-theme-dark">【営業時間】</dt>
+                            <dd class="flex-1">１１時〜１８時</dd>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-1 md:gap-4">
+                            <dt class="w-full md:w-[100px] font-bold text-theme-dark">【定休日】</dt>
+                            <dd class="flex-1">なし</dd>
+                        </div>
+                    </dl>
+
+                    <div>
+                        <h4 class="font-bold mb-4 text-center">FOLLOW US</h4>
+                        <div class="flex flex-col gap-3">
+
+                            <a href="https://luckycat-hiroshima.happytry.org/jumpo.html" target="_blank"
+                                class="flex items-center justify-center gap-2 w-full text-center bg-white border border-gray-200 text-theme-dark py-3 px-6 hover:bg-gray-50 transition font-bold text-sm">
+                                <i class="fa-regular fa-envelope"></i>
+                                <span>Web予約・お問合せ</span>
+                            </a>
+                            <a href="https://luckycat-hiroshima.happytry.org/jumpo1.html" target="_blank"
+                                class="flex items-center justify-center gap-2 w-full text-center insta-gradient text-white py-3 px-6 hover:opacity-90 transition font-bold text-sm">
+                                <i class="fa-brands fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Map -->
+                <div class="w-full lg:w-[55%] min-h-[300px] bg-gray-200">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3289.0673923080035!2d133.29323929999998!3d34.4758146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35511bc2993db289%3A0x4116b4bfd058e62!2z5L-d6K2354yr44KJ44Gj44GN44O844GN44KD44Gj44Go!5e0!3m2!1sja!2sjp!4v1775207507991!5m2!1sja!2sjp"
+                        width="100%" height="100%" style="border:0; min-height:350px;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-12 px-6">
+            <div class="max-w-[1100px] mx-auto flex flex-col items-center">
+                <h2 class="text-2xl font-bold tracking-widest mb-8 text-white">らっきーきゃっと</h2>
+                <ul class="flex flex-wrap justify-center gap-x-8 gap-y-4 mb-10 text-sm opacity-80">
+                    <li><a href="#concerns" class="hover:text-theme-main transition-colors">お悩み相談</a></li>
+                    <li><a href="#about" class="hover:text-theme-main transition-colors">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-theme-main transition-colors">SERVICE</a></li>
+                    <li><a href="#recommend" class="hover:text-theme-main transition-colors">譲渡費用</a></li>
+                    <li><a href="#gallery" class="hover:text-theme-main transition-colors">GALLERY</a></li>
+                    <li><a href="#contact" class="hover:text-theme-main transition-colors">CONTACT</a></li>
+                </ul>
+                <p class="text-[11px] opacity-60 tracking-wider">
+                    &copy; 2026 らっきーきゃっと. All Rights Reserved.
+                </p>
+            </div>
+        </footer>
+
+    </div>
+
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal">
+        <div id="modal-overlay" class="modal-overlay"></div>
+        <button id="modal-close" class="modal-close" aria-label="閉じる">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button id="modal-prev" class="modal-nav modal-prev" aria-label="前へ">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="modal-next" class="modal-nav modal-next" aria-label="次へ">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <div class="modal-content">
+            <img id="modal-img" src="" alt="拡大画像">
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top" class="back-to-top" aria-label="ページトップへ戻る">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="Js/script.js?v=1.2"></script>
+</body>
+
+</html>

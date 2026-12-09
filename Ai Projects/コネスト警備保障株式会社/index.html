@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>コネスト警備保障株式会社 | 練馬区の警備・求人情報</title>
+    <meta name="description" content="東京都練馬区のコネスト警備保障株式会社。2025年設立のスタートアップ警備会社です。未経験歓迎、風通しの良い環境で一緒に働きませんか？">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#005bac', // Conest Blue
+                        secondary: '#f0f9ff', // Light Blue
+                        accent: '#ff9900', // Warning/Pop Orange
+                    },
+                    spacing: {
+                        'section-sp': '80px',
+                        'section-pc': '120px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://conest-security.happytry.org/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://conest-security.happytry.org/img/favicon.png">
+
+    <!-- OGP (Open Graph Protocol) -->
+    <meta property="og:site_name" content="コネスト警備保障株式会社">
+    <meta property="og:title" content="【公式】コネスト警備保障株式会社 | 練馬区の警備・求人情報">
+    <meta property="og:description" content="東京都練馬区のコネスト警備保障株式会社。2025年設立のスタートアップ警備会社です。未経験歓迎、風通しの良い環境で一緒に働きませんか？">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://conest2025.com/">
+    <meta property="og:image" content="https://conest-security.happytry.org/img/eyecatch.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://conest-security.happytry.org/img/eyecatch.jpg">
+</head>
+
+<body class="bg-white text-gray-900 font-['Noto_Sans_JP'] selection:bg-primary selection:text-white">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+        <div class="container mx-auto px-[10px] lg:px-8 h-20 flex items-center justify-between">
+            <div class="logo">
+                <a href="#" class="text-xl lg:text-2xl font-bold text-primary tracking-tighter" data-i18n="hero_title">
+                    コネスト警備保障株式会社
+                </a>
+            </div>
+
+            <nav class="hidden lg:block">
+                <ul class="flex space-x-8 text-sm font-medium">
+                    <li><a href="#about" class="hover:text-primary transition-colors" data-i18n="nav_about">当社について</a>
+                    </li>
+                    <li><a href="#service" class="hover:text-primary transition-colors"
+                            data-i18n="nav_service">選ばれる理由</a></li>
+                    <li><a href="#recruit" class="hover:text-primary transition-colors" data-i18n="nav_recruit">採用情報</a>
+                    </li>
+                    <li><a href="#voice" class="hover:text-primary transition-colors" data-i18n="nav_voice">現場の声</a>
+                    </li>
+                    <li><a href="#contact" class="hover:text-primary transition-colors" data-i18n="nav_access">アクセス</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="flex items-center space-x-3 lg:space-x-4">
+                <div class="flex items-center space-x-1 mr-2 bg-gray-50 rounded-full px-2 py-1 border border-gray-100">
+                    <button
+                        class="lang-btn text-xs font-bold px-2 py-1 rounded-full transition-colors bg-primary text-white"
+                        data-lang="ja">JP</button>
+                    <button
+                        class="lang-btn text-xs font-bold px-2 py-1 rounded-full transition-colors text-gray-400 hover:text-primary"
+                        data-lang="en">EN</button>
+                </div>
+
+                <a href="https://conest-security.happytry.org/jumpo2.html"
+                    class="hidden sm:inline-flex bg-[#06C755] text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-[#05a346] transition-all transform hover:scale-105 items-center space-x-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                        class="w-4 h-4 brightness-200 contrast-200">
+                    <span data-i18n="cta_line_apply">LINEで応募</span>
+                </a>
+                <a href="https://conest-security.happytry.org/jumpo.html"
+                    class="hidden sm:inline-block bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-blue-700 transition-all transform hover:scale-105"
+                    data-i18n="cta_web">
+                    Webで応募する
+                </a>
+                <button id="menu-open" class="lg:hidden p-2 text-primary">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-primary z-[100] translate-x-full transition-transform duration-500 ease-in-out lg:hidden">
+        <div class="flex flex-col h-full">
+            <div class="flex justify-end p-6">
+                <button id="menu-close" class="text-white flex items-center space-x-2">
+                    <span class="text-lg font-bold">× 閉じる</span>
+                </button>
+            </div>
+            <nav class="flex-grow flex items-center justify-center">
+                <ul class="text-center space-y-8">
+                    <li><a href="#about" class="text-2xl font-bold text-white hover:opacity-70"
+                            data-i18n="nav_about">当社について</a></li>
+                    <li><a href="#service" class="text-2xl font-bold text-white hover:opacity-70"
+                            data-i18n="nav_service">サービス紹介</a></li>
+                    <li><a href="#recruit" class="text-2xl font-bold text-white hover:opacity-70"
+                            data-i18n="nav_recruit">採用情報</a></li>
+                    <li><a href="#voice" class="text-2xl font-bold text-white hover:opacity-70"
+                            data-i18n="nav_voice">現場の声</a></li>
+                    <li><a href="#contact" class="text-2xl font-bold text-white hover:opacity-70"
+                            data-i18n="nav_access">アクセス</a></li>
+                </ul>
+            </nav>
+            <div class="p-8 space-y-4">
+                <div
+                    class="flex items-center justify-center space-x-2 mb-4 bg-white/10 rounded-full py-2 px-4 inline-flex">
+                    <button class="lang-btn text-sm font-bold px-4 py-1 rounded-full text-white bg-primary"
+                        data-lang="ja">JP</button>
+                    <button class="lang-btn text-sm font-bold px-4 py-1 rounded-full text-white/50"
+                        data-lang="en">EN</button>
+                </div>
+                <a href="https://conest-security.happytry.org/jumpo2.html"
+                    class="block w-full bg-[#06C755] text-white text-center py-4 rounded-xl font-bold text-xl flex items-center justify-center space-x-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                        class="w-6 h-6 brightness-200 contrast-200">
+                    <span data-i18n="cta_line_apply">LINEで応募</span>
+                </a>
+                <a href="https://conest-security.happytry.org/jumpo.html"
+                    class="block w-full bg-white text-primary text-center py-4 rounded-xl font-bold text-xl"
+                    data-i18n="cta_web">Webで応募・予約</a>
+                <a href="tel:050-5448-6685"
+                    class="block w-full border-2 border-white text-white text-center py-4 rounded-xl font-bold text-xl">050-5448-6685</a>
+            </div>
+        </div>
+    </div>
+
+    <main class="pt-20 lg:pt-20">
+        <!-- FV Slider -->
+        <section id="fv" class="relative overflow-hidden w-full">
+            <div class="swiper fv-swiper w-full">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <picture class="w-full">
+                            <source media="(max-width: 768px)" srcset="img/spfv01.jpg">
+                            <img src="img/pcfv01.jpg" alt="FV 01"
+                                class="w-full h-auto vertical-bottom block border-none">
+                        </picture>
+                    </div>
+
+
+                </div>
+
+                <!-- Scroll Indicator (Decoration only) -->
+
+        </section>
+
+        <!-- Highlight Banner -->
+        <section class="py-4 lg:py-6 bg-white relative z-20">
+            <div class="container mx-auto px-[10px]">
+                <a href="https://conest-security.happytry.org/jumpo.html"
+                    class="block w-full max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition-transform duration-300 group relative bg-gradient-to-r from-accent to-[#ff4500] hover:from-[#ff4500] hover:to-accent">
+                    <!-- Overlay decorative element -->
+                    <div class="absolute inset-0 bg-white opacity-10 blur-sm"
+                        style="background-image: radial-gradient(#fff 2px, transparent 2px); background-size: 30px 30px;">
+                    </div>
+
+                    <div
+                        class="relative z-10 p-6 lg:p-8 flex flex-col md:flex-row items-center justify-between gap-6 overflow-hidden">
+                        <!-- Glowing accent behind text -->
+                        <div class="absolute -left-10 w-40 h-40 bg-white/30 rounded-full blur-3xl"></div>
+
+                        <div class="text-white text-center md:text-left relative z-10 w-full md:w-auto">
+                            <span
+                                class="inline-block bg-white text-[#ff4500] font-bold px-3 py-1 rounded-full text-xs lg:text-sm mb-3 shadow-sm tracking-widest"
+                                data-i18n="banner_badge">積極採用キャンペーン中！</span>
+                            <h3 class="text-2xl lg:text-3xl font-extrabold tracking-tight drop-shadow-md mb-2"
+                                data-i18n="banner_text">
+                                【高収入・好待遇で採用中】</h3>
+                            <p class="text-sm lg:text-base opacity-100 font-bold" data-i18n="banner_sub">
+                                未経験からでも安心のサポート体制・各種手当充実</p>
+                        </div>
+                        <div class="shrink-0 w-full md:w-auto relative z-10">
+                            <div
+                                class="bg-white text-[#ff4500] w-full md:w-auto px-6 py-4 rounded-full font-bold text-lg lg:text-xl flex items-center justify-center shadow-lg group-hover:bg-gray-900 group-hover:text-white transition-all duration-300 border-b-4 border-gray-200 group-hover:border-gray-900">
+                                <span class="tracking-widest" data-i18n="banner_btn">今すぐWEBで応募する</span>
+                                <svg class="w-6 h-6 ml-3 transform group-hover:translate-x-2 transition-transform"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-primary py-6 lg:py-8">
+            <div class="container mx-auto px-[10px]">
+                <div class="flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-12">
+                    <a href="tel:050-5448-6685"
+                        class="flex items-center space-x-4 text-white hover:opacity-80 transition-opacity">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-xs opacity-70" data-i18n="cta_phone_label">お電話での問い合わせ</p>
+                            <p class="text-2xl font-bold">050-5448-6685</p>
+                        </div>
+                    </a>
+
+                    <a href="https://conest-security.happytry.org/jumpo.html"
+                        class="w-full lg:w-auto bg-white text-primary text-center px-12 py-4 rounded-full font-bold text-xl hover:bg-secondary transition-colors"
+                        data-i18n="cta_web_long">
+                        Web予約・まずは登録
+                    </a>
+
+                    <a href="https://conest-security.happytry.org/jumpo2.html"
+                        class="w-full lg:w-auto bg-[#06C755] text-white text-center px-12 py-4 rounded-full font-bold text-xl flex items-center justify-center space-x-3 hover:opacity-90 transition-opacity">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg" alt="LINE"
+                            class="w-6 h-6 contrast-200 brightness-200">
+                        <span data-i18n="cta_line">LINE公式アカウント</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV (Third View) Section -->
+        <section id="intro" class="section-container relative bg-white">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-primary/5">Introduction</span>
+                <h2 class="section-jp-title text-gray-900" data-i18n="section_intro">ご紹介</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px]">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[45%] img-style-intro">
+                        <img src="img/1.jpg" alt="Points"
+                            class="w-full aspect-square object-cover border-0 shadow-none">
+                    </div>
+                    <div class="w-full lg:w-[55%]">
+                        <h3 class="text-3xl lg:text-4xl font-bold leading-tight mb-4" data-i18n="intro_h3">
+                            こんなお悩みありませんか？ </h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start space-x-4 bg-secondary p-6">
+                                <p class="font-medium text-lg leading-relaxed" data-i18n="intro_q1">警備の仕事は初めてで<br
+                                        class="lg:hidden">自分にできるか不安に感じている</p>
+                            </li>
+                            <li class="flex items-start space-x-4 bg-secondary p-6">
+                                <p class="font-medium text-lg leading-relaxed" data-i18n="intro_q2">年齢や経験に関係なく、<br
+                                        class="lg:hidden">頑張りをきちんと評価してほしい</p>
+                            </li>
+                            <li class="flex items-start space-x-4 bg-secondary p-6">
+                                <p class="font-medium text-lg leading-relaxed" data-i18n="intro_q3">安定した収入を得ながら、<br
+                                        class="lg:hidden">長く続けられる仕事を探している</p>
+                            </li>
+                            <li class="flex items-start space-x-4 bg-secondary p-6">
+                                <p class="font-medium text-lg leading-relaxed" data-i18n="intro_q4">怒鳴られることや、<br
+                                        class="lg:hidden">人間関係でストレスを感じる職場は避けたい</p>
+                            </li>
+                            <li class="flex items-start space-x-4 bg-secondary p-6">
+                                <p class="font-medium text-lg leading-relaxed" data-i18n="intro_q5">毎日フルタイムではなく、<br
+                                        class="lg:hidden">自分のペースで無理なく働きたい</p>
+                            </li>
+                        </ul>
+                        <p class="mt-6 text-xl font-bold text-primary leading-loose" data-i18n="intro_sub">
+                            そんなあなたは、<br class="lg:hidden">コネスト警備保障株式会社で、<br>
+                            新しい一歩を踏み出してみませんか。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-container bg-white relative overflow-hidden">
+            <!-- Decorative Background Text -->
+
+
+            <div class="section-title-wrap mb-12 lg:mb-20 text-center">
+                <span class="section-en-title text-primary/5">About Us</span>
+                <h2 class="section-jp-title text-primary" data-i18n="section_about">当社について</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px] relative z-10">
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-32">
+                    <!-- Left: Styled Image Composition -->
+                    <div class="w-full lg:w-1/2 relative group">
+                        <div
+                            class="relative z-10 rounded-2xl overflow-hidden shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                            <img src="img/2.jpg" alt="Office Culture" class="w-full h-full object-cover">
+                            <!-- Overlay Gradient -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700">
+                            </div>
+                        </div>
+
+                        <!-- Floating Accent Card -->
+
+
+                        <!-- Back Decorative Frame -->
+                        <div
+                            class="absolute -bottom-8 -left-8 w-1/2 h-1/2 border-4 border-primary/20 rounded-2xl -z-10 transition-transform duration-700 group-hover:-translate-x-4 group-hover:translate-y-4">
+                        </div>
+                    </div>
+
+                    <!-- Right: Content Content -->
+                    <div class="w-full lg:w-1/2">
+                        <div class="mb-10">
+                            <span
+                                class="inline-block px-4 py-1.5 bg-secondary text-primary font-bold text-xs tracking-widest rounded-full mb-6">COMPANY
+                                SPIRIT</span>
+                            <h3 class="text-3xl lg:text-4xl font-extrabold text-gray-900 leading-tight mb-8"
+                                data-i18n="about_h3">
+                                フラットで働きやすい環境が、<br>
+                                <span class="relative inline-block">
+                                    <span class="relative z-10 text-primary">コネストの最大の特徴</span>
+                                    <span class="absolute bottom-1 left-0 w-full h-3 bg-accent/20 -z-10"></span>
+                                </span>です。
+                            </h3>
+                            <div class="space-y-6 text-gray-600 leading-relaxed text-lg lg:text-xl" data-i18n="about_p">
+                                <p>東京都練馬区に拠点を置くコネスト警備保障株式会社は、江古田駅から徒歩6分の場所で、警備サービスを提供しています。<br>
+                                    当社は、上下関係の厳しさやギスギスした雰囲気とは無縁で、フラットで働きやすい環境が特徴です。<br>
+                                    入社後は丁寧な研修があり、現場も複数名体制で、立ち位置や声かけなどをしっかりフォローするため、いきなり一人で任されることはありません。<br>
+                                    未経験の方も安心してスタートできる環境で、あなたの活躍をサポートいたします。</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section-container bg-white relative">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-gray-200">Service</span>
+                <h2 class="section-jp-title text-gray-900" data-i18n="section_service">選ばれる理由</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px] space-y-16">
+                <!-- Point 1 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[40%] img-style-service-unified">
+                        <img src="img/3.jpg" alt="Service 01" class="w-full aspect-[4/3] object-cover">
+                    </div>
+                    <div class="w-full lg:w-[60%]">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-6xl font-bold text-primary/20">01</span>
+                            <h3 class="text-2xl lg:text-3xl font-bold" data-i18n="service_01_title">社長との距離が近いスタートアップ
+                            </h3>
+                        </div>
+                        <p class="text-lg text-gray-600 leading-relaxed" data-i18n="service_01_text">
+                            2025年設立のスタートアップ警備会社です。<br>
+                            社長自身も現場に出るため、社員との距離が近く風通しの良い環境です。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[40%] img-style-service-unified">
+                        <img src="img/4.jpg" alt="Service 02" class="w-full aspect-[4/3] object-cover">
+                    </div>
+                    <div class="w-full lg:w-[60%]">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-6xl font-bold text-primary/20">02</span>
+                            <h3 class="text-2xl lg:text-3xl font-bold" data-i18n="service_02_title">頑張りを正当に<br
+                                    class="lg:hidden">評価する体制</h3>
+                        </div>
+                        <p class="text-lg text-gray-600 leading-relaxed" data-i18n="service_02_text">
+                            年功序列ではなく、頑張り・勤務態度・資格を正当に評価します。<br>
+                            未経験からのキャリアアップも可能です。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-[40%] img-style-service-unified">
+                        <img src="img/5.jpg" alt="Service 03" class="w-full aspect-[4/3] object-cover">
+                    </div>
+                    <div class="w-full lg:w-[60%]">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-6xl font-bold text-primary/20">03</span>
+                            <h3 class="text-2xl lg:text-3xl font-bold" data-i18n="service_03_title">働き方を柔軟に<br
+                                    class="lg:hidden">選べる</h3>
+                        </div>
+                        <p class="text-lg text-gray-600 leading-relaxed" data-i18n="service_03_text">
+                            副業・転職活動中のつなぎとして働くのもOK。<br>
+                            「とりあえず働きたい」という方も歓迎します。<br>
+                            気に入ったら正社員も選べます。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Repeat -->
+        <section class="bg-primary py-10 lg:py-12">
+            <div class="container mx-auto px-[10px] text-center">
+                <h3 class="text-white text-2xl lg:text-3xl font-bold mb-6" data-i18n="cta_repeat_h3">未経験でも歓迎。<br
+                        class="lg:hidden">まずは一歩踏み出そう。
+                </h3>
+                <div class="flex flex-col lg:flex-row items-center justify-center gap-6">
+                    <a href="https://conest-security.happytry.org/jumpo.html"
+                        class="w-full lg:w-auto bg-white text-primary px-16 py-5 rounded-full font-bold text-xl hover:bg-secondary transition-all transform hover:-translate-y-1"
+                        data-i18n="cta_web">WEB予約・応募</a>
+                    <a href="tel:050-5448-6685"
+                        class="w-full lg:w-auto border-2 border-white text-white px-16 py-5 rounded-full font-bold text-xl hover:bg-white/10 transition-all">050-5448-6685</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommend Section (Parallax) -->
+        <section id="recruit" class="relative py-16 lg:py-24 overflow-hidden bg-fixed bg-cover bg-center"
+            style="background-image: url('img/9.jpg');">
+            <div class="absolute inset-0 bg-primary/60 backdrop-blur-[2px]"></div>
+            <div class="container mx-auto px-[10px] relative z-10 text-white">
+                <div class="flex flex-col lg:flex-row gap-8 items-center">
+                    <div class="w-full lg:w-1/2 img-style-recruit">
+                        <img src="img/6.jpg" alt="Recruit" class="w-full aspect-square object-cover">
+                    </div>
+                    <div class="w-full lg:w-1/2">
+                        <h3 class="text-4xl lg:text-5xl font-bold leading-tight mb-6" data-i18n="recruit_h3">
+                            業務拡大につき大量採用！<br>
+                            <span
+                                class="text-accent underline decoration-4 underline-offset-8 inline-block text-[24px] leading-[2.5rem] lg:text-inherit lg:leading-inherit">2025年設立の<br
+                                    class="lg:hidden">スタートアップ警備会社です。</span>
+                        </h3>
+                        <div class="space-y-4 text-lg">
+                            <p class="flex items-center space-x-3" data-i18n="recruit_p1"><span
+                                    class="text-accent">●</span><span>今は特別なスキルがないけど、<br
+                                        class="lg:hidden">何かを身につけたい</span></p>
+                            <p class="flex items-center space-x-3" data-i18n="recruit_p2"><span
+                                    class="text-accent">●</span><span>年功序列ではなく、<br class="lg:hidden">頑張りを見てほしい</span>
+                            </p>
+                            <p class="flex items-center space-x-3" data-i18n="recruit_p3"><span
+                                    class="text-accent">●</span><span>将来につながる経験がしたい</span></p>
+                            <p class="flex items-center space-x-3" data-i18n="recruit_p4"><span
+                                    class="text-accent">●</span><span>若いうちにポジションや<br class="lg:hidden">役割を任されたい</span>
+                            </p>
+                            <p class="flex items-center space-x-3" data-i18n="recruit_p5"><span
+                                    class="text-accent">●</span><span>楽なだけの仕事より、<br
+                                        class="lg:hidden">成長できる環境を選びたい</span></p>
+                        </div>
+                        <p class="mt-6 text-xl font-bold bg-white/20 p-6 inline-block" data-i18n="recruit_match">
+                            1つでも当てはまれば、ここは合います。<br>一緒に会社を大きくしてくれる方々を大募集しています。<br></p>
+                    </div>
+                </div>
+
+                <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h4 class="text-3xl font-bold mb-4 border-l-4 border-accent pl-6" data-i18n="support_h4">未経験サポート
+                        </h4>
+                        <div class="space-y-6 text-lg leading-loose opacity-90">
+                            <p data-i18n="support_p">未経験の方も心配はいりません。<br>
+                                最初は必ず先輩スタッフ・隊長と一緒に現場へ入り、複数名体制でスタートします。<br>
+                                「立ち位置」「合図の出し方」「声かけのタイミング」まで、現場で一つずつ丁寧に教えます。<br>
+                                いきなり1人で現場を任せることは絶対にありません。<br>
+                                慣れてくれば、以下のようにステップアップをしていきます。</p>
+                            <div class="grid grid-cols-3 gap-4 text-center text-sm font-bold mt-8">
+                                <div class="bg-white/10 p-4" data-i18n="step1">1.現場をまとめる</div>
+                                <div class="bg-white/10 p-4" data-i18n="step2">2.後輩に教える</div>
+                                <div class="bg-white/10 p-4" data-i18n="step3">3.隊長として活躍</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center bg-white/5 p-10 border border-white/20">
+                        <p class="text-xl mb-4" data-i18n="area_p1">現場はすべて直行直帰！</p>
+                        <p class="text-2xl font-bold" data-i18n="area_p2">練馬区・23区内<br class="lg:hidden">・埼玉方面がメイン</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price (Requirement) Section -->
+        <section id="requirement" class="section-container bg-[#fffbf2]/80">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-accent/10">Requirement</span>
+                <h2 class="section-jp-title text-gray-800" data-i18n="section_recruit">募集要項</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px]">
+                <div class="flex flex-col lg:flex-row gap-12 lg:gap-20 items-stretch">
+                    <div class="w-full lg:w-1/3 img-style-req">
+                        <img src="img/7.jpg" alt="Requirements" class="w-full h-full object-cover">
+                    </div>
+                    <div class="w-full lg:w-2/3 flex flex-col justify-center text-center lg:text-left">
+                        <h3 class="text-3xl font-bold mb-6" data-i18n="section_recruit">募集要項</h3>
+                        <div class="space-y-2 border-t border-gray-100 text-center lg:text-left">
+                            <dl class="flex flex-col sm:flex-row border-b border-gray-100 py-6">
+                                <dt class="w-full sm:w-1/3 font-bold text-primary mb-2 sm:mb-0"
+                                    data-i18n="req_salary_label">給与</dt>
+                                <dd class="w-full sm:w-2/3" data-i18n="req_salary_val">
+                                    日給 11,000円〜14,000円<br>
+                                    夜勤日給：12,000円〜<br>
+                                    固定残業代：なし
+                                </dd>
+                            </dl>
+                            <dl class="flex flex-col sm:flex-row border-b border-gray-100 py-6">
+                                <dt class="w-full sm:w-1/3 font-bold text-primary mb-2 sm:mb-0"
+                                    data-i18n="req_allowance_label">一律手当</dt>
+                                <dd class="w-full sm:w-2/3" data-i18n="req_allowance_val">通勤・皆勤・家族手当：あり<br>その他一律手当：あり
+                                </dd>
+                            </dl>
+                            <dl class="flex flex-col sm:flex-row border-b border-gray-100 py-6">
+                                <dt class="w-full sm:w-1/3 font-bold text-primary mb-2 sm:mb-0"
+                                    data-i18n="req_various_label">各種手当</dt>
+                                <dd class="w-full sm:w-2/3 space-y-4">
+                                    <div>
+                                        <p class="font-bold underline decoration-primary"
+                                            data-i18n="req_various_attendance">■ 精勤手当</p>
+                                        <p data-i18n="req_various_attendance_val">20日勤務：日給＋500円 /
+                                            30日勤務：日給＋1,000円<br>※当月分にまとめて加算</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold underline decoration-primary" data-i18n="req_various_cert">■
+                                            資格手当</p>
+                                        <p data-i18n="req_various_cert_val">交通誘導2級資格手当：月5,000円</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold underline decoration-primary"
+                                            data-i18n="req_various_captain">■ 隊長手当</p>
+                                        <p data-i18n="req_various_captain_val">3人以上：600円 / 6人以上：隊長600円／サブリーダー300円</p>
+                                    </div>
+                                </dd>
+                            </dl>
+                            <dl class="flex flex-col sm:flex-row border-b border-gray-100 py-6">
+                                <dt class="w-full sm:w-1/3 font-bold text-primary mb-2 sm:mb-0"
+                                    data-i18n="req_benefits_label">福利厚生</dt>
+                                <dd class="w-full sm:w-2/3" data-i18n="req_benefits_val">
+                                    社会保険完備、日払い・週払いOK、制服貸与、バイク・自転車通勤OK</dd>
+                            </dl>
+                            <dl class="flex flex-col sm:flex-row border-b border-gray-100 py-6">
+                                <dt class="w-full sm:w-1/3 font-bold text-primary mb-2 sm:mb-0"
+                                    data-i18n="req_bonus_label">入社祝い金</dt>
+                                <dd class="w-full sm:w-2/3 space-y-4">
+                                    <p data-i18n="req_bonus_normal_val">■ 通常：60,000円<br><span
+                                            class="text-xs opacity-70">（30勤務まで1勤務ごと1,000円＋残額一括）</span></p>
+                                    <p data-i18n="req_bonus_qualified_val">■ 交通誘導2級所持者：80,000円<br><span
+                                            class="text-xs opacity-70">（80勤務まで1勤務ごと1,000円）</span></p>
+                                </dd>
+                            </dl>
+                        </div>
+                        <div class="mt-6 text-center">
+                            <a href="https://conest-security.happytry.org/jumpo.html"
+                                class="inline-block bg-primary text-white px-20 py-4 rounded-full font-bold text-xl hover:bg-blue-700 transition-all"
+                                data-i18n="cta_web">WEB予約・応募</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-container bg-white">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-primary/5">Gallery</span>
+                <h2 class="section-jp-title text-primary" data-i18n="section_gallery">ギャラリー</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px] overflow-hidden">
+                <div class="marquee-container">
+                    <div class="marquee-content">
+                        <a href="img/1.jpg" class="glightbox marquee-item">
+                            <img src="img/1.jpg" alt="Gallery 01">
+                        </a>
+                        <a href="img/2.jpg" class="glightbox marquee-item">
+                            <img src="img/2.jpg" alt="Gallery 02">
+                        </a>
+                        <a href="img/3.jpg" class="glightbox marquee-item">
+                            <img src="img/3.jpg" alt="Gallery 03">
+                        </a>
+                        <a href="img/4.jpg" class="glightbox marquee-item">
+                            <img src="img/4.jpg" alt="Gallery 04">
+                        </a>
+                        <a href="img/5.jpg" class="glightbox marquee-item">
+                            <img src="img/5.jpg" alt="Gallery 05">
+                        </a>
+                        <a href="img/6.jpg" class="glightbox marquee-item">
+                            <img src="img/6.jpg" alt="Gallery 06">
+                        </a>
+                        <a href="img/9.jpg" class="glightbox marquee-item">
+                            <img src="img/9.jpg" alt="Gallery 07">
+                        </a>
+                    </div>
+                    <!-- Duplicate content for seamless loop -->
+                    <div class="marquee-content" aria-hidden="true">
+                        <a href="img/1.jpg" class="glightbox marquee-item">
+                            <img src="img/1.jpg" alt="Gallery 01">
+                        </a>
+                        <a href="img/2.jpg" class="glightbox marquee-item">
+                            <img src="img/2.jpg" alt="Gallery 02">
+                        </a>
+                        <a href="img/3.jpg" class="glightbox marquee-item">
+                            <img src="img/3.jpg" alt="Gallery 03">
+                        </a>
+                        <a href="img/4.jpg" class="glightbox marquee-item">
+                            <img src="img/4.jpg" alt="Gallery 04">
+                        </a>
+                        <a href="img/5.jpg" class="glightbox marquee-item">
+                            <img src="img/5.jpg" alt="Gallery 05">
+                        </a>
+                        <a href="img/6.jpg" class="glightbox marquee-item">
+                            <img src="img/6.jpg" alt="Gallery 06">
+                        </a>
+                        <a href="img/9.jpg" class="glightbox marquee-item">
+                            <img src="img/9.jpg" alt="Gallery 07">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="section-container bg-primary/5 hidden">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-primary/10">Voice</span>
+                <h2 class="section-jp-title text-primary" data-i18n="nav_voice">現場の声・口コミ</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px]">
+                <div class="swiper voice-swiper py-6">
+                    <div class="swiper-wrapper">
+                        <!-- Review 1 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white p-6 lg:p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full">
+                                <div class="flex items-center space-x-4 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center font-bold text-primary text-xl">
+                                        K
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-gray-900">K.田中</p>
+                                        <div class="flex items-center text-[#FBBC04] text-sm">
+                                            <span>★★★★★</span>
+                                            <span class="ml-2 text-gray-400 text-xs font-normal">3ヶ月前</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 leading-relaxed text-sm flex-grow">
+                                    社長がとても気さくで、相談しやすい環境です。<br>現場も2人以上で入るので、未経験の私でも安心してスタートできました。<br>
+                                </p>
+                                <div
+                                    class="mt-4 pt-4 border-t border-gray-50 flex items-center text-primary text-xs font-bold">
+                                    <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                    </svg>
+                                    認証済みユーザー
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 2 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white p-6 lg:p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full">
+                                <div class="flex items-center space-x-4 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center font-bold text-primary text-xl">
+                                        S
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-gray-900">S.佐藤</p>
+                                        <div class="flex items-center text-[#FBBC04] text-sm">
+                                            <span>★★★★★</span>
+                                            <span class="ml-2 text-gray-400 text-xs font-normal">1年前</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 leading-relaxed text-sm flex-grow">
+                                    給与の日払いができるのが助かります。<br>シフトも柔軟に相談に乗ってもらえるので、私生活と両立しやすいです。<br>
+                                </p>
+                                <div
+                                    class="mt-4 pt-4 border-t border-gray-50 flex items-center text-primary text-xs font-bold">
+                                    <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                    </svg>
+                                    認証済みユーザー
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 3 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white p-6 lg:p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full">
+                                <div class="flex items-center space-x-4 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center font-bold text-primary text-xl">
+                                        M
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-gray-900">M.村上</p>
+                                        <div class="flex items-center text-[#FBBC04] text-sm">
+                                            <span>★★★★☆</span>
+                                            <span class="ml-2 text-gray-400 text-xs font-normal">6ヶ月前</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 leading-relaxed text-sm flex-grow">
+                                    上下関係が厳しくないのが良いですね。<br>現場の声もしっかり聞いてくれるスタートアップならではの良さがあります。<br>
+                                </p>
+                                <div
+                                    class="mt-4 pt-4 border-t border-gray-50 flex items-center text-primary text-xs font-bold">
+                                    <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                    </svg>
+                                    認証済みユーザー
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Navigation -->
+                    <div
+                        class="swiper-button-next !text-primary after:!text-xl !w-10 !h-10 !bg-white !rounded-full !shadow-lg hidden lg:flex">
+                    </div>
+                    <div
+                        class="swiper-button-prev !text-primary after:!text-xl !w-10 !h-10 !bg-white !rounded-full !shadow-lg hidden lg:flex">
+                    </div>
+                </div>
+
+                <div class="mt-10 text-center">
+                    <a href="https://www.google.com/search?q=%E3%82%B3%E3%83%8D%E3%82%B9%E3%83%88%E8%AD%A6%E5%82%99%E4%BF%9D%E9%9A%9C%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE"
+                        target="_blank" rel="noopener"
+                        class="inline-flex items-center justify-center space-x-2 bg-white border border-gray-200 text-gray-700 px-8 py-4 rounded-full font-bold shadow-sm hover:shadow-md hover:bg-gray-50 transition-all">
+                        <img src="https://www.google.com/favicon.ico" class="w-4 h-4" alt="Google">
+                        <span>Googleで口コミをもっと見る</span>
+                    </a>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section-container bg-primary text-white">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-stroke-white opacity-20">Message</span>
+                <h2 class="section-jp-title !text-white before:!border-white after:!border-white"
+                    data-i18n="section_message">代表メッセージ
+                </h2>
+            </div>
+
+            <div class="container mx-auto px-[10px]">
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+                    <div class="w-full lg:w-[60%] order-2 lg:order-1">
+                        <h3 class="text-3xl lg:text-4xl font-bold mb-6 leading-relaxed italic border-l-8 border-accent pl-8"
+                            data-i18n="message_h3">
+                            「無理なく、長く、自分らしく」<br>
+                            警備のイメージを変えていきたい。
+                        </h3>
+                        <div class="space-y-6 text-lg lg:text-xl leading-loose opacity-90" data-i18n="message_p">
+                            <p>警備が初めての方でも、安心して働いてもらえる会社を目指しています。<br>
+                                私自身が元警備員として現場に立ってきたからこそ、無理な配置や一方的な指示はしません。<br>
+                                分からないことはその場で聞ける環境です。<br>
+                                年齢や経験は問いません。<br>
+                                あなたのペースで、長く続けられる仕事を一緒にしていきましょう。</p>
+                        </div>
+                        <div class="mt-6 text-right">
+                            <p class="text-sm opacity-70">コネスト警備保障株式会社</p>
+                            <p class="text-3xl font-bold tracking-widest mt-2" data-i18n="ceo_title">代表取締役社長</p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[40%] order-1 lg:order-2 img-style-message">
+                        <img src="img/8.jpg" alt="CEO" class="w-full aspect-[4/5] object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section id="contact" class="section-container bg-white">
+            <div class="section-title-wrap mb-8 lg:mb-12 text-center">
+                <span class="section-en-title text-gray-100">Access</span>
+                <h2 class="section-jp-title text-gray-900" data-i18n="section_access">アクセス</h2>
+            </div>
+
+            <div class="container mx-auto px-[10px]">
+                <div class="flex flex-col lg:flex-row gap-12 lg:gap-20">
+                    <div class="w-full lg:w-1/2">
+                        <div class="bg-secondary p-10 lg:p-16 h-full">
+                            <h3 class="text-3xl font-bold mb-6 text-primary" data-i18n="hero_title">コネスト警備保障株式会社</h3>
+                            <div class="space-y-4 text-lg">
+                                <dl>
+                                    <dt class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1"
+                                        data-i18n="info_address_label">Address
+                                    </dt>
+                                    <dd data-i18n="info_address_val">〒176-0005 東京都練馬区<br class="lg:hidden">旭丘１丁目５７−１２
+                                    </dd>
+                                </dl>
+                                <dl>
+                                    <dt class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1"
+                                        data-i18n="info_phone_label">Phone
+                                    </dt>
+                                    <dd class="text-2xl font-bold">050-5448-6685</dd>
+                                </dl>
+                                <dl>
+                                    <dt class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1"
+                                        data-i18n="info_hours_label">Business
+                                        Hours</dt>
+                                    <dd data-i18n="info_hours_val">9:00 〜 17:00 / 定休日：土日祝</dd>
+                                </dl>
+                                <div class="pt-6 grid grid-cols-2 gap-4">
+                                    <a href="https://conest-security.happytry.org/jumpo3.html"
+                                        class="bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white w-full py-3 rounded-full font-bold flex items-center justify-center space-x-2 lg:text-lg text-sm">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"
+                                            alt="Instagram" class="w-5 h-5 invert">
+                                        <span class="whitespace-nowrap">Instagram</span>
+                                    </a>
+                                    <a href="https://conest-security.happytry.org/jumpo2.html"
+                                        class="bg-[#06C755] text-white w-full py-3 rounded-full font-bold flex items-center justify-center space-x-2 lg:text-lg text-sm">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/LINE_logo.svg"
+                                            alt="LINE" class="w-5 h-5 brightness-200 contrast-200">
+                                        <span class="whitespace-nowrap">LINE</span>
+                                    </a>
+                                </div>
+                                <div class="mt-4">
+                                    <a href="https://conest-security.happytry.org/jumpo.html"
+                                        class="block w-full bg-primary text-white text-center py-5 rounded-lg font-bold text-xl hover:bg-blue-700 transition-colors"
+                                        data-i18n="cta_web">Webで応募・予約</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 h-[400px] lg:h-auto min-h-[500px]">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.6604347366883!2d139.6749911!3d35.7345688!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ed001c3c01cd%3A0xe5977c803611f91d!2z44Kz44ON44K544OI6K2m5YKZ5L-d6Zqc5qCq5byP5Lya56S-!5e0!3m2!1sja!2sjp!4v1773648232635!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" class="w-full h-full"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-32 lg:pb-12">
+        <div class="container mx-auto px-[10px]">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 pb-10 border-b border-white/10">
+                <div class="flex items-center">
+                    <p class="text-3xl font-bold tracking-tighter" data-i18n="hero_title">コネスト警備保障株式会社</p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 lg:gap-8 text-gray-400 font-medium">
+                    <a href="#" class="hover:text-white transition-colors" data-i18n="footer_nav_top">トップ</a>
+                    <a href="#about" class="hover:text-white transition-colors" data-i18n="nav_about">当社について</a>
+                    <a href="#service" class="hover:text-white transition-colors" data-i18n="nav_service">サービス</a>
+                    <a href="#recruit" class="hover:text-white transition-colors" data-i18n="nav_recruit">採用情報</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <a href="https://conest-security.happytry.org/jumpo3.html"
+                        class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="IG"
+                            class="w-5 h-5 invert">
+                    </a>
+                </div>
+            </div>
+            <div class="pt-8 flex justify-center text-center text-sm text-gray-500">
+                <p data-i18n="footer_rights">&copy; 2026 コネスト警備保障株式会社 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Buttons -->
+    <div id="scroll-top"
+        class="fixed right-6 bottom-32 lg:bottom-10 z-40 translate-y-20 opacity-0 transition-all duration-500 pointer-events-none">
+        <button
+            class="w-16 h-16 bg-white shadow-xl rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors group">
+            <svg class="w-6 h-6 transform group-hover:-translate-y-1 transition-transform" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18">
+                </path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="fixed bottom-0 left-0 w-full z-[80] lg:hidden flex">
+        <a href="tel:050-5448-6685"
+            class="w-1/2 bg-gray-800 text-white py-5 flex items-center justify-center space-x-2 font-bold">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                    d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                </path>
+            </svg>
+            <span data-i18n="cta_phone_btn">電話する</span>
+        </a>
+        <a href="https://conest-security.happytry.org/jumpo.html"
+            class="w-1/2 bg-primary text-white py-5 flex items-center justify-center space-x-2 font-bold">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+            </svg>
+            <span data-i18n="cta_web">Web予約・応募</span>
+        </a>
+    </div>
+
+    <!-- Swiper & Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Glightbox for modal gallery -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="Js/i18n.js"></script>
+    <script src="Js/main.js"></script>
+
+</body>
+
+</html>
