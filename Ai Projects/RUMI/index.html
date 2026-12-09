@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ＲＵＭＩ美容室 | 横須賀市ハイランドの地域密着型美容室</title>
+    <meta name="description" content="横須賀市ハイランドにある地域密着型の美容室「ＲＵＭＩ美容室」。お子様からご年配の方まで、通いやすい価格と親しみやすいアットホームな雰囲気を大切にしています。">
+
+    <meta property="og:title" content="ＲＵＭＩ美容室 | 横須賀市の美容室">
+    <meta property="og:description" content="横須賀市ハイランドにある地域密着型の美容室「ＲＵＭＩ美容室」。通いやすい価格とお子様からご年配の方まで通える親しみやすい雰囲気を大切にしています。">
+    <meta property="og:url" content="https://rumi-hairsalon.happytry.org/">
+    <meta property="og:image" content="https://rumi-hairsalon.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600;700&family=Zen+Old+Mincho:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="img/logo.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="img/logo.webp">
+    <link rel="stylesheet" href="style.css?v=1.0.6">
+    <style>
+        /* Force mobile header to stay fixed and correct size, without shrinking on scroll */
+        @media (max-width: 767px) {
+            #header-nav {
+                height: 64px !important;
+                background: rgba(153, 211, 220, 0.95) !important;
+                backdrop-filter: blur(12px) !important;
+                -webkit-backdrop-filter: blur(12px) !important;
+                border-bottom: 1px solid rgba(53, 124, 135, 0.15) !important;
+            }
+
+            #header-nav .container-custom {
+                height: 64px !important;
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+                padding-left: 10px !important;
+                padding-right: 10px !important;
+            }
+
+            #header-nav .site-logo img {
+                height: 44px !important;
+                max-height: 44px !important;
+            }
+
+            #header-nav #menu-btn span {
+                background-color: #1a1a1a !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="pt-0" oncontextmenu="return false;">
+    <nav id="header-nav" class="fixed top-0 left-0 w-full bg-transparent z-[100] transition-all duration-300">
+        <div class="container-custom h-16 md:h-24 flex items-center justify-between">
+            <a href="#" class="site-logo" aria-label="ＲＵＭＩ美容室">
+                <img src="img/logo.webp" alt="ＲＵＭＩ美容室">
+            </a>
+
+            <div class="hidden md:flex items-center gap-12 lg:gap-16">
+                <ul class="flex items-center gap-8 lg:gap-12 text-[#333]">
+                    <li><a href="#about"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:opacity-50 transition-opacity">About</a>
+                    </li>
+                    <li><a href="#service"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:opacity-50 transition-opacity">Service</a>
+                    </li>
+                    <li><a href="#menu"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:opacity-50 transition-opacity">Menu</a>
+                    </li>
+                    <li><a href="#gallery"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:opacity-50 transition-opacity">Gallery</a>
+                    </li>
+                    <li><a href="#reviews"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:opacity-50 transition-opacity">Voice</a>
+                    </li>
+                    <li><a href="#access"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:opacity-50 transition-opacity">Access</a>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-3">
+                    <a href="https://rumi-hairsalon.happytry.org/jump02.html" target="_blank"
+                        class="text-black border border-black px-6 py-3 text-[14px] tracking-[0.1em] hover:bg-black hover:text-white transition-all duration-300">Instagram</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank"
+                        class="text-black border border-black px-4 py-3 text-[12px] md:text-[14px] tracking-[0.05em] hover:bg-black hover:text-white transition-all duration-300">アプリで予約</a>
+                </div>
+            </div>
+
+            <button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 p-2 focus:outline-none">
+                <span class="w-6 h-px bg-black"></span>
+                <span class="w-6 h-px bg-black"></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="fv">
+        <div class="fv__image-box reveal">
+            <img src="img/fv1.jpg" alt="RUMI salon style 1" class="fv__slide">
+            <img src="img/fv2.jpg" alt="RUMI salon style 2" class="fv__slide">
+            <img src="img/fv3.jpg" alt="RUMI salon style 3" class="fv__slide">
+        </div>
+
+        <div class="fv__content reveal reveal-delay-2">
+            <h1 class="fv__title">
+                <span class="block">RUMI</span>
+                <span class="block text-[16px] md:text-[32px] tracking-[0.2em] mt-2 md:mt-4">hair salon</span>
+            </h1>
+            <div class="fv__small-text">
+                気軽に通えて、<br>ずっと頼れる美容室。<br>
+                お子様からご年配の方まで<br>幅広い世代に愛される、<br>
+                アットホームな雰囲気の<br>地域密着型サロンです。
+            </div>
+            <div class="line-btn-wrapper !mt-8 !mb-0 !mx-auto pointer-events-auto hidden md:block">
+                <a href="#reserve-1" class="line-btn text-[14px]">
+                    RESERVE<span class="arrow-icon"></span>
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Troubles Section -->
+    <section id="trouble" class="section-padding container-custom grid md:grid-cols-2 gap-16 items-center reveal">
+        <div class="space-y-8 md:pr-12 reveal reveal-delay-1 order-2 md:order-1">
+            <div class="text-[14px] tracking-[0.2em] text-gray-400 uppercase font-oswald">CONCERNS</div>
+            <h2 class="heading-text leading-relaxed text-[28px] md:text-[36px]">
+                こんなお悩み、<br class="md:hidden">ありませんか？
+            </h2>
+            <ul class="space-y-4 text-gray-600 text-[15px] leading-relaxed">
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>美容室代をできるだけ抑えたい</span>
+                </li>
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>気軽に通える地域の美容室を探している</span>
+                </li>
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>家族みんなで利用できる美容室がほしい</span>
+                </li>
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>髪が伸びた時にすぐ通えるお店がほしい</span>
+                </li>
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>アットホームな美容室で相談したい</span>
+                </li>
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>定期的にカラーやカットを続けたい</span>
+                </li>
+                <li class="flex items-start">
+                    <span
+                        class="flex-shrink-0 w-5 h-5 rounded-full border border-stone-400 text-stone-600 flex items-center justify-center mr-3 mt-1 text-[10px]">✓</span>
+                    <span>地元で長く通える美容室を見つけたい</span>
+                </li>
+            </ul>
+        </div>
+        <div class="img-container aspect-[4/3] md:aspect-[3/4] reveal reveal-delay-2 order-1 md:order-2">
+            <img src="img/tv.jpg" alt="髪のお悩み解決" class="rounded-lg object-cover w-full h-full">
+        </div>
+    </section>
+
+    <section id="about"
+        class="about-editorial section-padding container-custom grid md:grid-cols-2 gap-16 items-center reveal">
+        <div class="about-slider img-container aspect-[3/4] reveal reveal-delay-1">
+            <img src="img/about.avif" alt="RUMI salon style 1">
+            <img src="img/about2.avif" alt="RUMI salon style 2">
+            <img src="img/about3.jpg" alt="RUMI salon style 3">
+        </div>
+        <div class="space-y-8 md:pl-12 reveal reveal-delay-2">
+            <h2 class="font-roboto text-[52px] leading-tight">About</h2>
+            <h3 class="heading-text leading-relaxed">地域の皆様に寄り添う、<br>アットホームな美容室</h3>
+            <p class="text-gray-500 leading-loose text-[14px]">
+                ＲＵＭＩ美容室は、横須賀市ハイランドにある地域密着型の美容室です。<br>
+                YRP野比駅から車で約5分、京急久里浜駅から車で約7分とアクセスしやすく、お買い物やお出かけのついでにも気軽にお立ち寄りいただけます。<br>
+                お子様からご年配の方まで幅広い世代のお客様にご利用いただいており、通いやすい価格と親しみやすい雰囲気を大切にしています。
+            </p>
+            <div class="line-btn-wrapper">
+                <a href="#reserve-1" class="line-btn">RESERVATION<span class="arrow-icon"></span></a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="feature-columns reveal">
+        <a href="#menu-cut" class="feature-column">
+            <img src="img/cut.jpg" alt="CUT">
+            <span class="feature-column__title">CUT</span>
+            <span class="feature-column__more">VIEW MORE</span>
+        </a>
+        <a href="#menu-color" class="feature-column">
+            <img src="img/color.jpg" alt="Color">
+            <span class="feature-column__title">Color</span>
+            <span class="feature-column__more">VIEW MORE</span>
+        </a>
+        <a href="#menu-perm" class="feature-column">
+            <img src="img/treatment.jpg" alt="Perm & Straight">
+            <span class="feature-column__title">Perm & Straight</span>
+            <span class="feature-column__more">VIEW MORE</span>
+        </a>
+        <a href="#menu-kitsuke" class="feature-column">
+            <img src="img/Set & Kitsuke.jpg" alt="Set & Kitsuke">
+            <span class="feature-column__title">Set & Kitsuke</span>
+            <span class="feature-column__more">VIEW MORE</span>
+        </a>
+        <a href="#menu-headbath" class="feature-column">
+            <img src="img/head bath.avif" alt="頭浸浴">
+            <span class="feature-column__title">頭浸浴</span>
+            <span class="feature-column__more">VIEW MORE</span>
+        </a>
+    </section>
+
+    <section id="reserve-1" class="reserve-panel reveal scroll-mt-24">
+        <div class="w-full py-12 md:py-20 px-6 text-center text-[#333] reveal reveal-delay-1">
+            <div class="max-w-6xl mx-auto border-t border-b border-gray-400 py-12 md:py-16">
+                <h2 class="font-roboto text-4xl mb-8 tracking-widest uppercase">Reserve</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto px-2 md:px-0">
+                    <a href="tel:05054484814"
+                        class="reserve-btn-phone py-4 text-[14px] tracking-[0.1em] md:tracking-[0.2em] font-bold">TEL:
+                        050-5448-4814</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump02.html" target="_blank"
+                        class="reserve-btn-phone py-4 text-[14px] tracking-[0.1em] md:tracking-[0.2em] font-bold">INSTAGRAM</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank"
+                        class="reserve-btn-phone py-4 text-[14px] tracking-[0.1em] md:tracking-[0.2em] font-bold">アプリで予約</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="luxe-full-bleed reveal">
+        <div class="luxe-full-bleed__image">
+            <img src="img/service_bg.jpg" alt="RUMI salon interior">
+        </div>
+        <div class="luxe-full-bleed__copy">
+            <p class="luxe-full-bleed__label">Cozy & Friendly Salon</p>
+            <h2>気軽に通えて、<br>ずっと頼れる場所。</h2>
+            <p>
+                お買い物ついでや、ご家族皆様でのお出かけの際に。<br>
+                どなたでも安心して通える、温かい空間をご用意してお待ちしております。
+            </p>
+        </div>
+    </section>
+
+    <section id="service" class="pt-16 pb-48 relative bg-cover bg-center bg-no-repeat">
+        <div class="container-custom relative z-10">
+            <h2 class="font-roboto text-center mb-16 tracking-[0.2em] reveal text-[#333] text-[52px] uppercase">Service
+            </h2>
+
+            <div class="relative w-full">
+                <div
+                    class="sticky top-[70px] md:top-[120px] bg-[#f5f5f5] p-5 md:p-16 z-10 border border-gray-300 shadow-[0_-5px_15px_rgba(0,0,0,0.05)] reveal">
+                    <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr_2fr] gap-4 md:gap-16 items-center">
+                        <div class="text-left">
+                            <span class="text-[14px] text-gray-500 block mb-1 md:mb-2 tracking-[0.3em]">01</span>
+                            <h3 class="font-roboto text-[16px] mb-2 md:mb-4">Hair Menu</h3>
+                        </div>
+                        <div class="md:aspect-[2/3] img-container shadow-xl sp-show-full-img">
+                            <img src="img/service_1.jpg" alt="Hair menu" class="object-top md:object-center">
+                        </div>
+                        <div class="space-y-2 md:space-y-4">
+                            <h4 class="font-bold text-[16px]">豊富なメニューで<br>幅広いご要望に対応</h4>
+                            <p class="text-gray-600 text-[14px] leading-relaxed md:leading-loose">
+                                カットやカラー、パーマ、縮毛矯正、トリートメントをはじめ、着付けやヘアセットなど幅広いメニューをご用意しております。<br>
+                                お子様からご年配の方まで、ライフスタイルやご希望に合わせた施術をご提供し、気軽に通っていただける美容室を目指しています。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-[15vh] md:h-[25vh]"></div>
+
+                <div
+                    class="sticky top-[90px] md:top-[150px] bg-[#ebebeb] p-5 md:p-16 z-20 border border-gray-300 shadow-[0_-5px_15px_rgba(0,0,0,0.05)] reveal">
+                    <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr_2fr] gap-4 md:gap-16 items-center">
+                        <div class="text-left">
+                            <span class="text-[14px] text-gray-500 block mb-1 md:mb-2 tracking-[0.3em]">02</span>
+                            <h3 class="font-roboto text-[16px] mb-2 md:mb-4">Counseling</h3>
+                        </div>
+                        <div class="aspect-[16/9] md:aspect-[2/3] img-container shadow-xl">
+                            <img src="img/service_2.jpg" alt="Counseling">
+                        </div>
+                        <div class="space-y-2 md:space-y-4">
+                            <h4 class="font-bold text-[16px]">丁寧なカウンセリングと<br>確かな提案力</h4>
+                            <p class="text-gray-600 text-[14px] leading-relaxed md:leading-loose">
+                                施術前にはしっかりとカウンセリングを行い、お客様の髪質や骨格、ライフスタイルを踏まえたご提案をいたします。<br>
+                                経験豊富なスタイリストが素材を見極めながら、一人ひとりの魅力を引き出すスタイルづくりをサポート。<br>
+                                理想以上の仕上がりをご提供できるよう、技術向上とトレンドの研究にも努めています。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-[15vh] md:h-[25vh]"></div>
+
+                <div
+                    class="sticky top-[110px] md:top-[180px] bg-[#d4d4d4] p-5 md:p-16 z-30 border border-gray-400 shadow-[0_-5px_15px_rgba(0,0,0,0.05)] reveal">
+                    <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr_2fr] gap-4 md:gap-16 items-center">
+                        <div class="text-left">
+                            <span class="text-[14px] text-gray-500 block mb-1 md:mb-2 tracking-[0.3em]">03</span>
+                            <h3 class="font-roboto text-[16px] mb-2 md:mb-4">Price</h3>
+                        </div>
+                        <div class="aspect-[16/9] md:aspect-[2/3] img-container shadow-xl">
+                            <img src="img/service_3.jpg" alt="Price info">
+                        </div>
+                        <div class="space-y-2 md:space-y-4">
+                            <h4 class="font-bold text-[16px]">通いやすい価格で<br>いつでもキレイに</h4>
+                            <p class="text-gray-600 text-[14px] leading-relaxed md:leading-loose">
+                                髪をきれいに保つためには、無理なく継続して通えることも大切です。<br>
+                                RUMI美容室では、お子様から大人の方まで通いやすい価格設定を心掛けています。<br>
+                                定期的なカットやメンテナンスも気軽にご利用いただきやすく、地域の皆様の日常に寄り添う美容室としてサポートいたします。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reserve-2" class="reserve-panel reveal scroll-mt-24">
+        <div class="w-full py-12 md:py-20 px-6 text-center text-[#333] reveal reveal-delay-1">
+            <div class="max-w-6xl mx-auto border-t border-b border-gray-400 py-12 md:py-16">
+                <h2 class="font-roboto text-4xl mb-8 tracking-widest uppercase">Reserve</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto px-2 md:px-0">
+                    <a href="tel:05054484814"
+                        class="reserve-btn-phone py-4 text-[14px] tracking-[0.1em] md:tracking-[0.2em] font-bold">TEL:
+                        050-5448-4814</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump02.html" target="_blank"
+                        class="reserve-btn-phone py-4 text-[14px] tracking-[0.1em] md:tracking-[0.2em] font-bold">INSTAGRAM</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank"
+                        class="reserve-btn-phone py-4 text-[14px] tracking-[0.1em] md:tracking-[0.2em] font-bold">アプリで予約</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Section (頭浸浴) -->
+    <section id="menu-headbath"
+        class="section-padding bg-[#f7f7f4] border-t border-b border-stone-200 reveal scroll-mt-24">
+        <div class="container-custom grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            <!-- Image Column -->
+            <div class="md:col-span-6 order-2 md:order-1 reveal reveal-delay-1">
+                <div class="relative group overflow-hidden shadow-xl aspect-[4/3] md:aspect-[3/4] rounded-lg">
+                    <img src="img/recmenu.jpg" alt="頭浸浴"
+                        class="object-cover w-full h-full transition-transform duration-1000 group-hover:scale-105">
+                    <div class="absolute inset-0 border border-white/20 m-4 pointer-events-none rounded"></div>
+                </div>
+            </div>
+            <!-- Content Column -->
+            <div class="md:col-span-6 order-1 md:order-2 space-y-6 md:pl-8 reveal reveal-delay-2">
+                <div class="flex items-center gap-3">
+                    <span
+                        class="bg-[#357c87] text-white text-[11px] tracking-[0.2em] px-4 py-1.5 uppercase font-bold font-oswald">RECOMMENDED</span>
+                    <span class="text-stone-400 text-[12px] tracking-[0.1em] font-oswald uppercase">Special Care</span>
+                </div>
+
+                <h2 class="font-serif text-[32px] md:text-[44px] leading-tight text-[#111]">
+                    一番オススメのメニュー<br class="hidden md:inline">
+                    <span class="text-[28px] md:text-[36px] font-bold text-stone-800">頭浸浴（とうしんよく）</span>
+                </h2>
+
+                <div class="py-4 border-t border-b border-stone-200">
+                    <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2">
+                        <span class="text-[36px] font-oswald font-medium text-[#111]">¥2,200</span>
+                        <span class="text-[14px] text-stone-500 font-serif">（税込）</span>
+                        <span
+                            class="bg-stone-200 text-stone-800 text-[12px] px-3 py-1 font-bold rounded-sm">シャンプー込み</span>
+                    </div>
+                    <p class="text-[13px] text-stone-500 mt-2 font-medium">※全メニューに追加の場合は、プラス￥1,100で施術可能です。</p>
+                </div>
+
+                <p class="text-stone-600 text-[15px] leading-loose">
+                    額から頭皮にかけて温かいお湯を掛け流し、溜めたお湯に頭全体をゆだねる新感覚のリラックスメニューです。<br>日常のストレスを忘れ、心地よいせせらぎのような音と温もりに包まれる至福のひとときをご提供します。
+                </p>
+
+                <div class="line-btn-wrapper pt-4">
+                    <a href="#reserve-2" class="line-btn uppercase">
+                        RESERVE<span class="arrow-icon"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-editorial section-padding bg-white reveal">
+        <div class="container-custom">
+            <h2 class="font-roboto text-center mb-16 tracking-widest reveal text-[52px] uppercase">Menu</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16 max-w-6xl mx-auto mb-20">
+                <!-- 1. Cut -->
+                <div id="menu-cut" class="group reveal reveal-delay-1 scroll-mt-32">
+                    <div class="p-6 md:p-8 bg-[#fafafa] shadow-sm h-full flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/9] img-container mb-6 rounded-md">
+                                <img src="img/cut.jpg" alt="カット"
+                                    class="group-hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <h3 class="text-[20px] font-bold font-serif mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-6 bg-[#357c87]"></span>
+                                カット
+                            </h3>
+                            <ul class="space-y-3 divide-y divide-stone-100">
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">カット</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥3,850 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">シルバーカット <span
+                                            class="text-[11px] text-stone-400">（65歳～）</span></span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥2,750 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">中高生カット</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥2,750 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">子供カット</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥2,200 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">前髪カット</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥1,100 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <p class="text-[12px] text-stone-500 mt-4 font-medium">※シャンプー別、ブロー込みです。</p>
+                    </div>
+                </div>
+
+                <!-- 2. Color -->
+                <div id="menu-color" class="group reveal reveal-delay-2 scroll-mt-32">
+                    <div class="p-6 md:p-8 bg-[#fafafa] shadow-sm h-full flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/9] img-container mb-6 rounded-md">
+                                <img src="img/color.jpg" alt="カラー"
+                                    class="group-hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <h3 class="text-[20px] font-bold font-serif mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-6 bg-[#357c87]"></span>
+                                カラー
+                            </h3>
+                            <ul class="space-y-3 divide-y divide-stone-100">
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">カラー</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥6,600～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">ヘアマニキュア</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥6,600～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <p class="text-[12px] text-stone-500 mt-4 font-medium">※施術前シャンプーは別料金となります。</p>
+                    </div>
+                </div>
+
+                <!-- 3. Perm & Others -->
+                <div id="menu-perm" class="group reveal reveal-delay-1 scroll-mt-32">
+                    <div class="p-6 md:p-8 bg-[#fafafa] shadow-sm h-full flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/9] img-container mb-6 rounded-md">
+                                <img src="img/treatment.jpg" alt="パーマ他"
+                                    class="group-hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <h3 class="text-[20px] font-bold font-serif mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-6 bg-[#357c87]"></span>
+                                パーマ他
+                            </h3>
+                            <ul class="space-y-3 divide-y divide-stone-100">
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">パーマ</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥6,600～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">縮毛矯正</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥17,600～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">シャンプー</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥1,100 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">ブロー・セット</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥1,650 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">トリートメント</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥3,300 <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <p class="text-[12px] text-stone-500 mt-4 font-medium">※パーマ・縮毛矯正はトリートメント・ブロー込みです。</p>
+                    </div>
+                </div>
+
+                <!-- 4. Kitsuke & Set -->
+                <div id="menu-kitsuke" class="group reveal reveal-delay-2 scroll-mt-32">
+                    <div class="p-6 md:p-8 bg-[#fafafa] shadow-sm h-full flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/9] img-container mb-6 rounded-md">
+                                <img src="img/Set & Kitsuke.jpg" alt="セット・着付"
+                                    class="group-hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <h3 class="text-[20px] font-bold font-serif mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-6 bg-[#357c87]"></span>
+                                セット・着付
+                            </h3>
+                            <ul class="space-y-3 divide-y divide-stone-100">
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">着付</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥11,000～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">成人式着付</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥19,800～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                                <li class="flex justify-between items-baseline pt-2">
+                                    <span class="text-stone-700 text-[14px]">ヘアセット</span>
+                                    <span class="font-oswald text-[15px] font-medium text-stone-900">¥6,600～ <span
+                                            class="text-[10px] text-stone-500 font-serif">（税込）</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <p class="text-[12px] text-stone-500 mt-4 font-medium">※成人式・卒業式・七五三などにおける着付けは完全予約制です。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 text-center">
+                <div class="line-btn-wrapper !mx-auto">
+                    <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank" class="line-btn">VIEW
+                        MORE<span class="arrow-icon"></span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stylist Gallery Section (STYLE) -->
+    <section id="gallery" class="section-padding bg-white reveal overflow-hidden">
+        <div class="container-custom">
+            <!-- Hero Layout: Title & Main featured image -->
+            <div class="relative grid grid-cols-1 md:grid-cols-12 gap-8 items-center mb-12">
+                <!-- Header with Light Teal Tinted Box Overlay -->
+                <div class="md:col-span-5 relative z-10 py-12 md:py-24">
+                    <div
+                        class="absolute top-1/2 -translate-y-1/2 left-[-100px] w-[130%] h-[65%] bg-[#b8f6f180] z-[-1] pointer-events-none">
+                    </div>
+                    <div class="pl-4 md:pl-16">
+                        <span
+                            class="text-stone-400 text-[12px] tracking-[0.25em] font-oswald uppercase block mb-2">style
+                            portfolio</span>
+                        <h2
+                            class="font-sans text-[64px] md:text-[80px] font-light tracking-[0.05em] text-[#357c87] leading-none uppercase select-none">
+                            STYLE</h2>
+                    </div>
+                </div>
+                <!-- Main Featured Image (Clicking opens currently displayed image in Lightbox) -->
+                <div class="md:col-span-7 z-10">
+                    <a href="#" id="gallery-main-link"
+                        class="gallery-item group relative overflow-hidden bg-stone-100 rounded shadow-md block"
+                        data-large="img/stylist-trimming-a-woman-s-hair.jpg">
+                        <img id="gallery-featured" src="img/stylist-trimming-a-woman-s-hair.jpg" alt="Style Main"
+                            class="w-full h-auto transition-opacity duration-300 group-hover:scale-105">
+                        <div
+                            class="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <span
+                                class="text-white text-[12px] tracking-widest uppercase border border-white/40 px-4 py-2 font-oswald backdrop-blur-sm">View
+                                Style</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Grid Layout for thumbnails -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6 max-w-6xl mx-auto">
+                <button
+                    class="gallery-thumb group relative aspect-[1] overflow-hidden bg-stone-100 rounded shadow-sm block focus:outline-none transition-all duration-300 ring-offset-2"
+                    data-src="img/g1.jpg">
+                    <img src="img/g1.jpg" alt="Style 1"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105 filter grayscale-[10%] group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+                <button
+                    class="gallery-thumb group relative aspect-[1] overflow-hidden bg-stone-100 rounded shadow-sm block focus:outline-none transition-all duration-300 ring-offset-2"
+                    data-src="img/g2.jpg">
+                    <img src="img/g2.jpg" alt="Style 2"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105 filter grayscale-[10%] group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+                <button
+                    class="gallery-thumb group relative aspect-[1] overflow-hidden bg-stone-100 rounded shadow-sm block focus:outline-none transition-all duration-300 ring-offset-2"
+                    data-src="img/g3.jpg">
+                    <img src="img/g3.jpg" alt="Style 3"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105 filter grayscale-[10%] group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+                <button
+                    class="gallery-thumb group relative aspect-[1] overflow-hidden bg-stone-100 rounded shadow-sm block focus:outline-none transition-all duration-300 ring-offset-2"
+                    data-src="img/g4.jpg">
+                    <img src="img/g4.jpg" alt="Style 4"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105 filter grayscale-[10%] group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+                <button
+                    class="gallery-thumb group relative aspect-[1] overflow-hidden bg-stone-100 rounded shadow-sm block focus:outline-none transition-all duration-300 ring-offset-2"
+                    data-src="img/g5.jpg">
+                    <img src="img/g5.jpg" alt="Style 5"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105 filter grayscale-[10%] group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+                <button
+                    class="gallery-thumb group relative aspect-[1] overflow-hidden bg-stone-100 rounded shadow-sm block focus:outline-none transition-all duration-300 ring-offset-2"
+                    data-src="img/g6.jpg">
+                    <img src="img/g6.jpg" alt="Style 6"
+                        class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105 filter grayscale-[10%] group-hover:grayscale-0">
+                    <div
+                        class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Popup Modal -->
+    <div id="gallery-modal"
+        class="fixed inset-0 z-[200] bg-black/90 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <button id="modal-close"
+            class="absolute top-6 right-6 text-white text-5xl font-light hover:text-stone-300 transition">&times;</button>
+        <div class="max-w-[90%] max-h-[85vh] relative flex items-center justify-center">
+            <img id="modal-image" src="" alt="Gallery Preview"
+                class="max-w-full max-h-[85vh] object-contain rounded shadow-2xl">
+        </div>
+    </div>
+
+    <section id="reviews" class="reviews-editorial section-padding bg-[#f5f5f5] reveal">
+        <div class="container-custom">
+            <h2 class="font-roboto text-center mb-16 tracking-widest reveal text-[52px] uppercase">Voice</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <article class="bg-white p-8 shadow-sm flex flex-col justify-between h-full">
+                    <div>
+                        <div class="voice-stars text-amber-500 mb-4 text-[18px]" aria-label="5 stars">★★★★★</div>
+                        <p class="text-[14px] leading-loose text-gray-700">
+                            オーナーさんの明るく朗らかなお人柄のおかげで、美容院が苦手な私ですが、20年ぶりに美容院でカットだけではなく、シャンプーまで出来ました。<br>とっても気持ちよく、カットもまとまり、スタイリングしなくても形になっており大変助かります。<br>またお邪魔します。<br>ありがとうございました。
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-[12px] font-bold text-stone-800">佐々木彩香 様</span>
+
+                    </div>
+                </article>
+                <article class="bg-white p-8 shadow-sm flex flex-col justify-between h-full">
+                    <div>
+                        <div class="voice-stars text-amber-500 mb-4 text-[18px]" aria-label="5 stars">★★★★★</div>
+                        <p class="text-[14px] leading-loose text-gray-700">
+                            予約してなくても受け入れてくれるので、助かりました。<br>頭浸浴が気持ち良かった。<br>全世代、性別問わずおススメです。
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-[12px] font-bold text-stone-800">佐々木彩香 様</span>
+                    </div>
+                </article>
+                <article class="bg-white p-8 shadow-sm flex flex-col justify-between h-full">
+                    <div>
+                        <div class="voice-stars text-amber-500 mb-4 text-[18px]" aria-label="5 stars">★★★★★</div>
+                        <p class="text-[14px] leading-loose text-gray-700">
+                            とても店内が雰囲気落ち着いて、店主もとても気さくで話しやすい良い方でした😊<br>
+                            なんかアプリが始まったみたいでお得な特典もあるみたいなので是非是非行ってみた方がいいと思います😊
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-[12px] font-bold text-stone-800">櫻井亮太 様</span>
+                    </div>
+                </article>
+            </div>
+            <div class="mt-12 text-center">
+                <div class="line-btn-wrapper !mx-auto">
+                    <a href="https://rumi-hairsalon.happytry.org/jump09.html" target="_blank" class="line-btn">VIEW
+                        MORE<span class="arrow-icon"></span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="staff" class="message-editorial section-padding bg-[#d9d9d9] reveal">
+        <div class="container-custom">
+            <div class="bg-[#d4d4d4] p-8 md:p-16 lg:p-24 shadow-sm">
+                <div class="flex flex-col md:flex-row items-center gap-12 md:gap-32 reveal reveal-delay-1">
+                    <div class="w-full md:w-1/3 text-center md:text-left">
+                        <h2 class="font-roboto text-[52px] tracking-widest leading-none mb-4 uppercase">Message</h2>
+                        <p class="text-[14px] text-gray-500 uppercase tracking-[0.3em]">From RUMI</p>
+                    </div>
+                    <div
+                        class="w-full md:w-2/3 flex flex-col md:flex-row justify-center md:justify-start items-center gap-10 reveal reveal-delay-2">
+                        <div class="space-y-4 text-center md:text-left">
+                            <h3 class="font-serif text-[16px] font-bold">地域の皆様の身近な美容室として</h3>
+                            <p class="text-[14px] text-gray-600 leading-loose max-w-xl">
+                                RUMI美容室では、お客様一人ひとりとのつながりを大切にし、気軽に相談できる美容室を目指しております。<br>
+                                髪型を変えるだけでなく、お客様が笑顔で毎日を過ごせるよう、丁寧なカウンセリングと施術を心掛けています。<br>お子様からご年配の方まで、どなたでも安心して通っていただける地域の美容室として、これからも皆様のキレイをサポートしてまいります。<br>皆様のご来店を心よりお待ちしております。
+                            </p>
+                            <div class="flex justify-center md:justify-start gap-6 pt-2 text-[14px] text-gray-500">
+                                <a href="https://rumi-hairsalon.happytry.org/jump02.html" target="_blank"
+                                    class="insta-btn-square-black">INSTAGRAM</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="access" class="bg-[var(--text-color)] text-white reveal">
+        <div class="container-custom grid grid-cols-1 md:grid-cols-2">
+            <div class="h-[400px] md:h-auto min-h-[500px] relative overflow-hidden -mx-6 md:-mx-12">
+                <iframe
+                    src="https://www.google.com/maps?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%EF%BC%94%E4%B8%81%E7%9B%AE%EF%BC%94%E2%88%92%EF%BC%93%20RUMI%E7%BE%8E%E5%AE%B9%E5%AE%A4&output=embed"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="section-padding flex flex-col justify-center space-y-10 md:pl-20">
+                <div>
+                    <h2 class="font-roboto text-[52px] mb-4 text-white uppercase tracking-widest">Access</h2>
+                    <p class="text-[16px] font-bold tracking-widest mb-2">
+                        ＲＵＭＩ美容室<br>
+                        〒239-0833<br>
+                        神奈川県横須賀市ハイランド4丁目4-3<br>
+                        宮崎ビル 1F左側
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8">
+                    <div class="space-y-2">
+                        <p class="text-[16px] font-bold text-gray-400 uppercase tracking-widest">Opening Hours</p>
+                        <p class="text-[14px]">10:00～17:00 / 月曜日定休</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-[16px] font-bold text-gray-400 uppercase tracking-widest">Contact</p>
+                        <p class="text-[16px] font-bold font-roboto leading-none text-white">050-5448-4814</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <a href="https://rumi-hairsalon.happytry.org/jump03.html" target="_blank"
+                        class="text-[14px] tracking-widest border-b border-white pb-1 hover:text-gray-300">HP</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump02.html" target="_blank"
+                        class="text-[14px] tracking-widest border-b border-white pb-1 hover:text-gray-300">INSTAGRAM</a>
+                    <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank"
+                        class="text-[14px] tracking-widest border-b border-white pb-1 hover:text-gray-300">アプリで予約</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-400 text-center px-4">
+        <p class="font-roboto text-3xl mb-8 tracking-widest text-[#333]">ＲＵＭＩ美容室</p>
+        <p class="text-[14px] text-gray-500 uppercase tracking-[0.5em]">&copy; 2026 ＲＵＭＩ美容室.</p>
+    </footer>
+
+    <button id="top-button"
+        class="w-10 h-10 rounded-full flex items-center justify-center bg-gray-500 text-white shadow-lg transition hover:bg-black group">
+        <span class="text-lg">↑</span>
+    </button>
+
+    <div class="sp-fixed-cta" aria-label="予約導線">
+        <a href="tel:05054484814">TEL</a>
+        <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank">アプリで予約</a>
+    </div>
+
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-[#dcdcdc] z-[110] flex flex-col items-center justify-center space-y-8 translate-x-full md:hidden">
+        <button id="close-btn"
+            class="absolute top-8 right-8 text-xl font-medium border border-gray-400 px-4 py-2 rounded-full">&times;
+            閉じる</button>
+
+        <nav class="flex flex-col items-center space-y-6">
+            <a href="#about"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">About</a>
+            <a href="#service"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Service</a>
+            <a href="#menu"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Menu</a>
+            <a href="#gallery"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Gallery</a>
+            <a href="#reviews"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Voice</a>
+            <a href="#access"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Access</a>
+        </nav>
+
+        <div class="flex flex-col gap-4 w-full px-12 pt-8">
+            <a href="tel:05054484814"
+                class="w-full text-center text-black border border-black py-4 text-[14px] tracking-[0.2em] font-bold hover:bg-black hover:text-white transition uppercase">Tel</a>
+            <a href="https://rumi-hairsalon.happytry.org/jump02.html" target="_blank"
+                class="w-full text-center text-black border border-black py-4 text-[14px] tracking-[0.2em] font-bold hover:bg-black hover:text-white transition">Instagram</a>
+            <a href="https://rumi-hairsalon.happytry.org/jump01.html" target="_blank"
+                class="w-full text-center text-black border border-black py-4 text-[14px] tracking-[0.2em] font-bold hover:bg-black hover:text-white transition">アプリで予約</a>
+        </div>
+    </div>
+
+    <script src="script.js?v=1.0.2" defer></script>
+</body>
+
+</html>

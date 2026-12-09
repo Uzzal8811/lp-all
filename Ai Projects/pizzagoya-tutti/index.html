@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <!-- TODO: 必要に応じて以下の 'G-XXXXXXXXXX' を実際の Google Analytics 計測IDに変更してください -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-XXXXXXXXXX');
+    </script> -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>ピザ小屋 tutti | 守口市大日町のカジュアルイタリアン・石窯ピザ</title>
+    <meta name="description" content="守口市大日町の「ピザ小屋 tutti」は、石窯で焼き上げる本格ピザと新鮮野菜、ナチュラルワインが楽しめるカジュアルなレストランです。お子様連れ歓迎の個室も完備。">
+
+    <!-- favicon & OGP -->
+    <link rel="icon" href="https://pizzagoya-tutti.happytry.org/img/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://pizzagoya-tutti.happytry.org/img/apple-touch-icon.png">
+    <meta property="og:site_name" content="ピザ小屋 tutti">
+    <meta property="og:title" content="ピザ小屋 tutti | 守口市大日町のカジュアルイタリアン・石窯ピザ">
+    <meta property="og:description" content="店主自らリノベーションした木の温もりあふれる空間。石窯ピザと産直野菜、ナチュラルワイン。">
+    <meta property="og:image" content="https://pizzagoya-tutti.happytry.org/img/og-image.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://pizzagoya-tutti.happytry.org/img/og-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#C1352A', // Pizza red-ish
+                        secondary: '#4A5B3E', // Nature green
+                        accent: '#E6A15C', // Warm wood/crust
+                        dark: '#333333',
+                        light: '#F9F7F2',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-light text-dark font-sans overflow-x-hidden">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div id="header-inner"
+            class="container mx-auto px-4 h-20 flex items-center justify-between transition-all duration-300">
+            <h1 class="text-xl md:text-2xl font-bold tracking-wider">
+                <a href="#" class="hover:opacity-70 transition-opacity">ピザ小屋 tutti</a>
+            </h1>
+
+            <!-- PC Nav -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="text-sm font-medium hover:text-primary transition-colors">ABOUT</a>
+                <a href="#service" class="text-sm font-medium hover:text-primary transition-colors">SERVICE</a>
+                <a href="#menu" class="text-sm font-medium hover:text-primary transition-colors">MENU</a>
+                <a href="#voice" class="text-sm font-medium hover:text-primary transition-colors">VOICE</a>
+                <a href="#message" class="text-sm font-medium hover:text-primary transition-colors">MESSAGE</a>
+                <a href="#access" class="text-sm font-medium hover:text-primary transition-colors">ACCESS</a>
+                <a href="jump04.html" target="_blank"
+                    class="bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-dark transition-all duration-300">食べログ</a>
+            </nav>
+
+            <!-- SP Menu Trigger -->
+            <button id="menu-trigger" class="md:hidden flex flex-col space-y-1.5 p-2 z-[60]">
+                <span class="w-6 h-0.5 bg-dark transition-transform" id="nav-line-1"></span>
+                <span class="w-6 h-0.5 bg-dark" id="nav-line-2"></span>
+                <span class="w-6 h-0.5 bg-dark transition-transform" id="nav-line-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Full Screen Menu Overlay -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-dark/95 z-[55] flex flex-col items-center justify-center translate-x-full transition-transform duration-500 md:hidden">
+        <button id="menu-close"
+            class="absolute top-6 right-6 text-white text-sm font-bold border border-white px-4 py-2">× 閉じる</button>
+        <nav class="flex flex-col items-center space-y-8 text-white">
+            <a href="#about" class="text-xl font-medium sp-nav-link">ABOUT</a>
+            <a href="#service" class="text-xl font-medium sp-nav-link">SERVICE</a>
+            <a href="#menu" class="text-xl font-medium sp-nav-link">MENU</a>
+            <a href="#voice" class="text-xl font-medium sp-nav-link">VOICE</a>
+            <a href="#message" class="text-xl font-medium sp-nav-link">MESSAGE</a>
+            <a href="#access" class="text-xl font-medium sp-nav-link">ACCESS</a>
+            <div class="flex flex-col space-y-4 pt-8 w-64">
+                <a href="jump04.html" target="_blank"
+                    class="bg-primary text-white text-center py-4 rounded-full font-bold">食べログ</a>
+                <a href="mailto:pizzagoyatutti@gmail.com"
+                    class="border border-white text-white text-center py-4 rounded-full font-bold">MAIL問い合わせ</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="pt-20">
+
+        <!-- FV Section -->
+        <section class="fv relative w-full overflow-hidden">
+            <div class="swiper fv-swiper w-full">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide w-full">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="img/spfv01.jpg">
+                            <img src="img/pcfv01.jpg" alt="First View 01" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide w-full">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="img/spfv02.jpg">
+                            <img src="img/pcfv02.jpg" alt="First View 02" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide w-full">
+                        <picture>
+                            <source media="(max-width: 767px)" srcset="img/spfv03.jpg">
+                            <img src="img/pcfv03.jpg" alt="First View 03" class="w-full h-auto align-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <!-- FV Text Overlay -->
+            <div class="fv-text-overlay flex flex-col items-center justify-center">
+                <div class="fv-sub mb-4">守口市大日で味わう</div>
+                <div class="flex items-center justify-center w-full">
+                    <span class="fv-deco"></span>
+                    <span class="fv-main whitespace-nowrap mx-1 md:mx-0">素材にこだわる焼きたてピザ<br>「ピザ小屋 tutti」</span>
+                    <span class="fv-deco"></span>
+                </div>
+            </div>
+            <!-- Scroll indicator -->
+            <div
+                class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center text-white mix-blend-difference">
+                <span class="text-[10px] tracking-[0.3em] font-light mb-4 rotate-90 origin-left">SCROLL DOWN</span>
+                <div class="w-px h-16 bg-white overflow-hidden relative">
+                    <div class="absolute top-0 left-0 w-full h-full bg-primary animate-scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- <section class="section-container !mt-0 !pt-0 mb-20 md:mb-32">
+            <div class="w-full overflow-hidden">
+                <img src="img/content_wide_01.jpg" alt="Banner" class="w-full h-auto max-h-[60vh] object-cover" loading="lazy">
+            </div>
+        </section> -->
+
+        <!-- CTA Section -->
+        <section class="bg-secondary py-12 mb-20 md:mb-32" data-aos="fade-up">
+            <div class="container mx-auto px-4">
+                <div class="text-center text-white mb-8">
+                    <p class="text-xl md:text-2xl font-bold tracking-widest mb-2">ピザ小屋 tutti</p>
+                    <p class="text-3xl md:text-4xl font-bold tracking-widest">
+                        <a href="tel:0669919076"
+                            class="hover:opacity-70 transition-opacity flex items-center justify-center space-x-3">
+                            <svg class="w-7 h-7 md:w-8 md:h-8" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M6.62 10.79c1.44 2.82 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                            </svg>
+                            <span>066-991-9076</span>
+                        </a>
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                    <a href="jump04.html" target="_blank"
+                        class="w-full md:w-80 bg-white text-secondary py-5 text-center font-bold tracking-widest hover:bg-dark hover:text-white transition-all duration-300">食べログ</a>
+                    <a href="mailto:pizzagoyatutti@gmail.com"
+                        class="w-full md:w-80 border-2 border-white text-white py-5 text-center font-bold tracking-widest hover:bg-white hover:text-secondary transition-all duration-300">MAILでのお問い合わせ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV Section -->
+        <section class="container mx-auto px-4 mb-20 md:mb-32">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                    RECOMMENDATION
+                    <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-[1fr_1.5fr] gap-12 items-center">
+                <div class="order-1 md:order-1" data-aos="fade-right">
+                    <img src="img/recommend01.jpg" alt="About kids" class="w-full aspect-square object-cover"
+                        loading="lazy">
+                </div>
+                <div class="order-2 md:order-2 md:pl-8" data-aos="fade-left">
+                    <p class="text-xl md:text-2xl font-bold mb-8 leading-relaxed">当店はこのような方におすすめです</p>
+                    <ul class="space-y-6 text-base md:text-lg">
+                        <li class="flex items-start">
+                            <span class="text-primary mr-3 mt-1">●</span>
+                            <span>お子様連れで気兼ねなく食事を楽しみたい方</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-primary mr-3 mt-1">●</span>
+                            <span>グループで個室を利用してゆっくり過ごしたい方</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-primary mr-3 mt-1">●</span>
+                            <span>お昼はランチ、夜はお酒と一緒に味わいたい方</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-primary mr-3 mt-1">●</span>
+                            <span>充実したテイクアウトでお家でも楽しみたい方</span>
+                            </dl>
+                </div>
+                <div class="h-[400px] md:h-auto bg-gray-200" data-aos="zoom-in" data-aos-delay="200">
+                    木の温もりを感じる店内で、<br>
+                    心やすらぐ時間をお過ごしください。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container mx-auto px-4 mb-20 md:mb-32">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                    ABOUT
+                    <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr] gap-12 items-center">
+                <div class="order-2 md:order-1 md:pr-12" data-aos="fade-right">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-8 leading-tight">守口市大日町に佇む<br>手造りピザ小屋</h3>
+                    <div class="space-y-6 text-gray-700 leading-loose">
+                        <p>大阪府守口市大日町に2026年4月15日にオープンした、カジュアルなレストラン「tutti（ツッチ）」です。</p>
+                        <p>大通りから5分ほど路地を入った落ち着いた場所にあり、店主自らが古い平屋をリノベーションした木の温もりあふれる空間が広がります。</p>
+                        <p>イタリアから取り寄せた石窯で焼き上げる一品をはじめ、農家さんから直接仕入れる新鮮な野菜やナチュラルワインなど、身体に優しいお食事をご提供し、地域の方々に普段使いしていただけるお店を目指しています。
+                        </p>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 relative" data-aos="fade-left">
+                    <img src="img/about01.jpg" alt="Restaurant Interior" class="w-full aspect-[4/5] object-cover"
+                        loading="lazy">
+                    <!-- Decorative element for "broken grid" feel -->
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-accent/20 -z-10 hidden md:block"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="bg-white py-20 md:py-32 mb-20 md:mb-32">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-20" data-aos="fade-up">
+                    <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                        SERVICE
+                        <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                    </h2>
+                </div>
+
+                <div class="space-y-32">
+                    <!-- Point 1 -->
+                    <div class="grid grid-cols-1 md:grid-cols-[1.2fr_1.8fr] gap-8 md:gap-16 items-center">
+                        <div class="md:order-1" data-aos="fade-right">
+                            <h3 class="text-2xl font-bold mb-6 border-l-4 border-primary pl-4">イタリア直輸入の<br>石窯で焼く一枚</h3>
+                            <p class="text-gray-700 leading-relaxed">
+                                イタリアから輸入した専用の石窯を使用し、ご注文をいただいてから一枚ずつ丁寧に焼き上げます。
+                                本格的な美味しさと、石窯ならではの香ばしさを存分にお楽しみいただけます。
+                            </p>
+                        </div>
+                        <div class="md:order-2" data-aos="fade-left">
+                            <img src="img/service01.png" alt="Stone Oven" class="w-full h-80 md:h-[500px] object-cover"
+                                loading="lazy">
+                        </div>
+                    </div>
+
+                    <!-- Point 2 -->
+                    <div class="grid grid-cols-1 md:grid-cols-[1.8fr_1.2fr] gap-8 md:gap-16 items-center">
+                        <div class="order-2 md:order-1" data-aos="fade-right">
+                            <img src="img/service02.jpg" alt="Fresh Vegetables"
+                                class="w-full h-80 md:h-[500px] object-cover" loading="lazy">
+                        </div>
+                        <div class="order-1 md:order-2" data-aos="fade-left">
+                            <h3 class="text-2xl font-bold mb-6 border-l-4 border-primary pl-4">産地直送の野菜と<br>身体に優しい食</h3>
+                            <p class="text-gray-700 leading-relaxed">
+                                近郊の農家さんから直接仕入れる、新鮮でこだわりの野菜をふんだんに使用しています。
+                                ナチュラルワインなどとともに、お子様からご年配の方まで安心してお召し上がりいただけます。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 3 -->
+                    <div class="grid grid-cols-1 md:grid-cols-[1.2fr_1.8fr] gap-8 md:gap-16 items-center">
+                        <div class="md:order-1" data-aos="fade-right">
+                            <h3 class="text-2xl font-bold mb-6 border-l-4 border-primary pl-4">温もりある空間と<br>便利な完全個室</h3>
+                            <p class="text-gray-700 leading-relaxed">
+                                手造りの温かみを感じる小屋風の店内には、8名様から最大14名様までご利用可能な完全個室をご用意しております。
+                                ご家族でのご来店はもちろん、グループでのパーティーにも最適です。
+                            </p>
+                        </div>
+                        <div class="md:order-2" data-aos="fade-left">
+                            <img src="img/service03.jpg" alt="Private Room"
+                                class="w-full h-80 md:h-[500px] object-cover" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-secondary py-12 mb-20 md:mb-32">
+            <div class="container mx-auto px-4">
+                <div class="text-center text-white mb-8">
+                    <p class="text-xl md:text-2xl font-bold tracking-widest mb-2">ピザ小屋 tutti</p>
+                    <p class="text-3xl md:text-4xl font-bold tracking-widest">
+                        <a href="tel:0669919076"
+                            class="hover:opacity-70 transition-opacity flex items-center justify-center space-x-3">
+                            <svg class="w-7 h-7 md:w-8 md:h-8" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M6.62 10.79c1.44 2.82 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                            </svg>
+                            <span>066-991-9076</span>
+                        </a>
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                    <a href="jump04.html" target="_blank"
+                        class="w-full md:w-80 bg-white text-secondary py-5 text-center font-bold tracking-widest hover:bg-dark hover:text-white transition-all duration-300">食べログ</a>
+                    <a href="mailto:pizzagoyatutti@gmail.com"
+                        class="w-full md:w-80 border-2 border-white text-white py-5 text-center font-bold tracking-widest hover:bg-white hover:text-secondary transition-all duration-300">MAILでのお問い合わせ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Recommend (Parallax) -->
+        <section id="menu" class="relative py-24 md:py-32 overflow-hidden mb-20 md:mb-32">
+            <div class="absolute inset-0 z-0">
+                <img src="img/menu_bg01.jpg" alt="Parallax BG" class="w-full h-full object-cover fixed-bg">
+                <div class="absolute inset-0 bg-black/60"></div>
+            </div>
+
+            <div class="container mx-auto px-4 relative z-10 text-white">
+                <div class="text-center mb-20" data-aos="fade-down">
+                    <h2 class="text-white text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                        RECOMMEND MENU
+                        <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-12 bg-white/5 backdrop-blur-md p-8 md:p-12"
+                    data-aos="zoom-in">
+                    <div class="flex flex-col space-y-6">
+                        <img src="img/menu01.jpg" alt="Lunch Set" class="w-full aspect-square object-cover">
+                        <img src="img/menu02.jpg" alt="Pasta Lunch" class="w-full aspect-square object-cover">
+                    </div>
+                    <div class="space-y-12">
+                        <div class="border-b border-white/30 pb-4 flex justify-between items-end">
+                            <h3 class="text-2xl md:text-3xl font-bold">PIZZA LUNCH <span
+                                    class="text-sm font-normal ml-2 tracking-widest">ピザランチ</span></h3>
+                            <p class="text-xl md:text-2xl font-bold flex-shrink-0 ml-4 whitespace-nowrap">1,500円〜</p>
+                        </div>
+                        <p class="text-sm">前菜＆サラダ、ドリンク付（コーヒーor紅茶orジュース）</p>
+                        <ul class="space-y-6">
+                            <li class="flex justify-between items-start border-b border-white/10 pb-4">
+                                <div>
+                                    <h4 class="font-bold">A バジルとモッツァレラのマルゲリータ</h4>
+                                </div>
+                                <div class="text-right flex-shrink-0 ml-4 whitespace-nowrap">
+                                    <p>M 1,500円</p>
+                                    <p>L 2,200円</p>
+                                </div>
+                            </li>
+                            <li class="flex justify-between items-start border-b border-white/10 pb-4">
+                                <div>
+                                    <h4 class="font-bold">B アスパラとピリ辛サラミ・モッツァレラのディアボラ</h4>
+                                </div>
+                                <div class="text-right flex-shrink-0 ml-4 whitespace-nowrap">
+                                    <p>M 1,800円</p>
+                                    <p>L 2,600円</p>
+                                </div>
+                            </li>
+                            <li class="flex justify-between items-start border-b border-white/10 pb-4">
+                                <div>
+                                    <h4 class="font-bold">C 十勝マッシュルームとドライトマト・クリームチーズメンマのフンギ</h4>
+                                </div>
+                                <div class="text-right flex-shrink-0 ml-4 whitespace-nowrap">
+                                    <p>M 1,800円</p>
+                                    <p>L 2,600円</p>
+                                </div>
+                            </li>
+                            <li class="flex justify-between items-start border-b border-white/10 pb-4">
+                                <div>
+                                    <h4 class="font-bold">D 4種のチーズのクアトロフォルマッジ</h4>
+                                </div>
+                                <div class="text-right flex-shrink-0 ml-4 whitespace-nowrap">
+                                    <p>M 2,000円</p>
+                                    <p>L 2,800円</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="bg-primary/20 p-4 border-l-4 border-primary">
+                            <p class="font-bold mb-1">ハーフ＆ハーフ</p>
+                            <p class="text-sm">お好きな2種類のピザのハーフ＆ハーフできます（L-sizeのみ） / 合計金額より半額</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Menu Items -->
+                <div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div class="bg-white/5 backdrop-blur-sm p-8" data-aos="fade-up" data-aos-delay="100">
+                        <h4 class="text-xl font-bold mb-6 border-b border-white/30 pb-2 flex justify-between items-end">
+                            PASTA LUNCH <span class="text-xl flex-shrink-0 ml-4 whitespace-nowrap">1,350円〜</span>
+                        </h4>
+                        <p class="text-xs mb-4 text-gray-300">前菜＆サラダ、ドリンク付</p>
+                        <ul class="space-y-4">
+                            <li class="flex justify-between items-start">
+                                <span>A 本日のスパゲッティ</span>
+                                <span class="flex-shrink-0 ml-4 whitespace-nowrap">1,350円</span>
+                            </li>
+                            <li class="flex justify-between items-start">
+                                <span>B 鳥取大山豚ボロネーゼソースのタリアテッレ</span>
+                                <span class="flex-shrink-0 ml-4 whitespace-nowrap">1,450円</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-sm p-8" data-aos="fade-up" data-aos-delay="300">
+                        <h4 class="text-xl font-bold mb-6 border-b border-white/30 pb-2 flex justify-between items-end">
+                            LASAGNA LUNCH <span class="text-xl flex-shrink-0 ml-4 whitespace-nowrap">1,450円〜</span>
+                        </h4>
+                        <p class="text-xs mb-4 text-gray-300">前菜＆サラダ、ドリンク付</p>
+                        <div class="bg-accent/20 p-4 mt-8">
+                            <p class="text-sm">デザートセット：ティラミス +400円 / プリン +300円</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price (Takeout) -->
+        <section class="container mx-auto px-4 mb-20 md:mb-32">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                    TAKE OUT
+                    <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-[1fr_1.5fr] gap-12 items-start">
+                <div data-aos="fade-right">
+                    <img src="img/takeout01.jpg" alt="Takeout Box" class="w-full aspect-square object-cover mb-4">
+                    <img src="img/takeout02.jpg" alt="Takeout Menu" class="w-full aspect-[4/5] object-cover">
+                </div>
+                <div class="text-center md:text-left bg-white p-8 md:p-12 shadow-sm border border-gray-100"
+                    data-aos="fade-left">
+                    <div class="mb-12 text-center border-b border-gray-200 pb-8">
+                        <p class="text-gray-500 mb-2">ディナーのパーティーコースは、</p>
+                        <p class="text-2xl font-bold text-primary">飲み放題付きで5,000円からご用意。</p>
+                    </div>
+
+                    <div class="mb-12">
+                        <h3 class="text-2xl font-bold mb-6 text-center tracking-[0.2em]">TAKE OUT RESERVE</h3>
+                        <p class="bg-accent/10 py-3 text-center text-sm font-medium border-x-2 border-accent mb-6">
+                            予約制の為お電話にてご予約をお願いいたします。</p>
+                        <div class="space-y-6">
+                            <div class="border-b border-gray-100 pb-4">
+                                <p class="text-xs text-primary font-bold mb-1">【人気 No.1】</p>
+                                <p>バジルとモッツァレラのマルゲリータ</p>
+                                <p class="text-right font-bold">M 1,200円 / L 1,900円</p>
+                            </div>
+                            <div class="border-b border-gray-100 pb-4">
+                                <p>アスパラとピリ辛サラミ モッツァレラのディアボラ</p>
+                                <p class="text-right font-bold">M 1,500円 / L 2,300円</p>
+                            </div>
+                            <div class="border-b border-gray-100 pb-4">
+                                <p>十勝産マッシュルームとドライトマトのフンギ</p>
+                                <p class="text-right font-bold">M 1,500円 / L 2,300円</p>
+                            </div>
+                            <div class="border-b border-gray-100 pb-4">
+                                <p>4種のチーズのクワトロフォルマッジ</p>
+                                <p class="text-right font-bold">M 1,700円 / L 2,500円</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- <section id="gallery" class="bg-light py-20 md:py-32 mb-20 md:mb-32">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-20">
+                    <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                        GALLERY
+                        <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                    </h2>
+                </div>
+
+                <div class="swiper gallery-swiper pb-12">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide cursor-zoom-in" onclick="openModal('img/gallery01.jpg')">
+                            <img src="img/gallery01.jpg" alt="" class="w-full aspect-square object-cover">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in" onclick="openModal('img/gallery02.jpg')">
+                            <img src="img/gallery02.jpg" alt="" class="w-full aspect-square object-cover">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in" onclick="openModal('img/gallery03.jpg')">
+                            <img src="img/gallery03.jpg" alt="" class="w-full aspect-square object-cover">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in" onclick="openModal('img/gallery04.jpg')">
+                            <img src="img/gallery04.jpg" alt="" class="w-full aspect-square object-cover">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in" onclick="openModal('img/gallery05.jpg')">
+                            <img src="img/gallery05.jpg" alt="" class="w-full aspect-square object-cover">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in" onclick="openModal('img/gallery06.jpeg')">
+                            <img src="img/gallery06.jpeg" alt="" class="w-full aspect-square object-cover">
+                        </div>
+                    </div>
+                 
+                    <div class="swiper-button-next !text-primary transform translate-x-4"></div>
+                    <div class="swiper-button-prev !text-primary transform -translate-x-4"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Voice Section -->
+        <section id="voice" class="container mx-auto px-4 mb-20 md:mb-32">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                    VOICE / REVIEW
+                    <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                </h2>
+            </div>
+
+            <div class="swiper voice-swiper pb-12" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    <!-- Voice Item 1 -->
+                    <div class="swiper-slide p-4 h-auto">
+                        <div
+                            class="bg-white p-6 border border-gray-100 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col text-left">
+                            <div class="flex items-center space-x-3.5 mb-4">
+                                <div
+                                    class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center text-white font-bold text-lg bg-blue-600">
+                                    E
+                                </div>
+                                <div>
+                                    <div class="font-bold text-sm text-gray-900 leading-tight">E B</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">レビュー</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-2 mb-3">
+                                <div class="flex text-amber-400 text-sm">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                            </div>
+                            <div class="text-[11px] text-gray-500 space-y-1 border-l-2 border-gray-200 pl-3 flex-grow">
+                                <p>A truly special and unique pizza place. Highly recommend for a date night. The pizza
+                                    was fabulous. Im excited to go back! The staff was really nice and friendly to my
+                                    family. Really couldn't ask for a better time.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice Item 2 -->
+                    <div class="swiper-slide p-4 h-auto">
+                        <div
+                            class="bg-white p-6 border border-gray-100 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col text-left">
+                            <div class="flex items-center space-x-3.5 mb-4">
+                                <div
+                                    class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center text-white font-bold text-lg bg-emerald-600">
+                                    大
+                                </div>
+                                <div>
+                                    <div class="font-bold text-sm text-gray-900 leading-tight">大島哲平</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">レビュー</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-2 mb-3">
+                                <div class="flex text-amber-400 text-sm">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                            </div>
+                            <div class="text-[11px] text-gray-500 space-y-1 border-l-2 border-gray-200 pl-3 flex-grow">
+                                <p>お昼に2名で利用しました。ピザとパスタのランチメニューを注文、デザートまで美味しく大満足でした。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Voice Item 3 -->
+                    <div class="swiper-slide p-4 h-auto">
+                        <div
+                            class="bg-white p-6 border border-gray-100 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col text-left">
+                            <div class="flex items-center space-x-3.5 mb-4">
+                                <div
+                                    class="w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center text-white font-bold text-lg bg-orange-500">
+                                    ぽ
+                                </div>
+                                <div>
+                                    <div class="font-bold text-sm text-gray-900 leading-tight">ぽぽにょ</div>
+                                    <div class="text-[10px] text-gray-400 mt-0.5">レビュー</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-2 mb-3">
+                                <div class="flex text-amber-400 text-sm">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                            </div>
+                            <div class="text-[11px] text-gray-500 space-y-1 border-l-2 border-gray-200 pl-3 flex-grow">
+                                <p>オープンして間もないですが、すでに３回目です。今回はディナーの時間に行きました。一つ一つのお料理が、丁寧に作られている印象で、ピザがとにかく美味しいです。ラザニアやパスタも美味しいです。お店の方も気さくで優しく、とても過ごしやすいお店です。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <!-- Swiper Navigation Arrows -->
+                <div class="swiper-button-next voice-next !text-primary translate-x-2 md:translate-x-6"></div>
+                <div class="swiper-button-prev voice-prev !text-primary -translate-x-2 md:-translate-x-6"></div>
+            </div>
+
+            <div class="mt-8 text-center">
+                <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+                    class="inline-block bg-primary text-white px-10 py-4 rounded-full font-bold tracking-widest hover:bg-dark transition-all duration-300 shadow-sm">口コミはこちら</a>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="container mx-auto px-4 mb-20 md:mb-32">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                    MESSAGE
+                    <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr] gap-12 items-center">
+                <div class="order-2 md:order-1 md:pr-12 text-center md:text-left" data-aos="fade-right">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-8 leading-tight">地域に愛される<br>アットホームな店へ</h3>
+                    <div class="space-y-6 text-gray-700 leading-loose">
+                        <p>守口市大日エリアの皆様に喜んでいただけるよう、地域に密着したカジュアルなレストランを目指しております。</p>
+                        <p>温もりのある店内で、大切な方と心地よい時間をお過ごしください。皆様の笑顔にお会いできる日を、心よりお待ちしております。</p>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <img src="img/message01.jpg" alt="Message from Owner" class="w-full aspect-[4/5] object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Access Section -->
+        <section id="access" class="bg-white py-20 md:py-32">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-20" data-aos="fade-up">
+                    <h2 class="text-2xl md:text-4xl font-bold tracking-[0.3em] inline-block relative pb-4">
+                        ACCESS
+                        <span class="absolute bottom-0 left-1/4 w-1/2 h-1 bg-primary"></span>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-24">
+                    <div data-aos="fade-right">
+                        <h3 class="text-2xl font-bold mb-8 tracking-wider">店舗情報</h3>
+                        <dl class="space-y-6 text-base">
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">店舗名</dt>
+                                <dd>ピザ小屋 tutti</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">住所</dt>
+                                <dd>〒570-0003 大阪府守口市大日町３丁目２５−１</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">電話番号</dt>
+                                <dd><a href="tel:0669919076" class="hover:text-primary">066-991-9076</a></dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">営業時間</dt>
+                                <dd>11:00〜14:30 / 17:00〜21:00</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">定休日</dt>
+                                <dd>不定休</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">アクセス</dt>
+                                <dd>谷町線・モノレール大日駅④番出口より徒歩8分</dd>
+                            </div>
+                            <div class="flex flex-col sm:flex-row border-b border-gray-100 pb-4">
+                                <dt class="w-32 font-bold mb-2 sm:mb-0">駐車場</dt>
+                                <dd>店舗前に有り（400円/日）</dd>
+                            </div>
+                        </dl>
+
+                        <div class="mt-12 flex justify-center md:justify-start items-center space-x-6">
+                            <a href="jump02.html" target="_blank"
+                                class="flex items-center space-x-2 border border-dark px-4 py-2 hover:bg-dark hover:text-white transition-all text-sm font-bold">
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- MAP -->
+                    <div class="h-80 md:h-[500px]">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3278.039642375152!2d135.5804674!3d34.7545942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e1005c2ddb4f%3A0xb5940def3675dc23!2z44OU44K25bCP5bGLIHR1dHRp!5e0!3m2!1sja!2sjp!4v1779772319747!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+                <div class="mb-8 md:mb-0 text-center md:text-left">
+                    <h2 class="text-2xl font-bold mb-4 tracking-widest">ピザ小屋 tutti</h2>
+                    <p class="text-sm text-gray-400">〒570-0003 大阪府守口市大日町３丁目２５−１</p>
+                </div>
+                <nav class="flex flex-wrap justify-center gap-6 text-sm">
+                    <a href="#about" class="hover:text-primary">ABOUT</a>
+                    <a href="#service" class="hover:text-primary">SERVICE</a>
+                    <a href="#menu" class="hover:text-primary">MENU</a>
+                    <a href="#voice" class="hover:text-primary">VOICE</a>
+                    <a href="#message" class="hover:text-primary">MESSAGE</a>
+                    <a href="#access" class="hover:text-primary">ACCESS</a>
+                    <a href="jump01.html" target="_blank" class="hover:text-primary">INSTAGRAM</a>
+                </nav>
+            </div>
+            <div class="text-center pt-8 border-t border-white/10">
+                <p class="text-[10px] tracking-widest text-gray-500">&copy; 2026 ピザ小屋 tutti. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="to-top"
+        class="fixed bottom-24 right-6 w-12 h-12 bg-dark text-white flex items-center justify-center rounded-full opacity-0 translate-y-10 transition-all duration-300 z-40 hover:bg-primary">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <!-- SP Sticky CTA -->
+    <div class="fixed bottom-0 left-0 w-full grid grid-cols-2 z-40 md:hidden border-t-2 border-primary">
+        <a href="tel:0669919076"
+            class="bg-white text-primary text-center py-3 text-xs font-bold border-r border-primary flex items-center justify-center space-x-2">
+            <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M6.62 10.79c1.44 2.82 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg>
+            <span class="text-left leading-tight">
+                電話問い合わせ
+            </span>
+        </a>
+        <a href="jump04.html" target="_blank"
+            class="bg-primary text-white text-center py-3 text-xs font-bold flex items-center justify-center space-x-2">
+            <span>食べログ</span>
+        </a>
+    </div>
+
+    <!-- Modal for Gallery -->
+    <div id="modal" class="fixed inset-0 bg-black/90 z-[100] hidden items-center justify-center p-4">
+        <button id="modal-close" class="absolute top-6 right-6 text-white text-2xl">×</button>
+        <img id="modal-img" src="" alt="" class="max-w-full max-h-full object-contain">
+    </div>
+
+    <script src="Js/main.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+        });
+    </script>
+</body>
+
+</html>

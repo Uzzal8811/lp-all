@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCENE hair & spa | 仙台市若林区河原町の美容室 | 酸性縮毛矯正・髪質改善</title>
+    <meta name="description"
+        content="仙台市若林区河原町にある美容室SCENE hair&spa（シーンヘアアンドスパ）。希少な酸性縮毛矯正「シャンドラ」や髪質改善トリートメント、白髪ぼかし・ハイライトに特化したサロンです。トータルビューティーをサポートします。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://scene-hairspa.happytry.website/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://scene-hairspa.happytry.website/img/favicon.jpg">
+
+    <!-- OGP (Open Graph Protocol) -->
+    <meta property="og:site_name" content="SCENE hair & spa">
+    <meta property="og:title" content="SCENE hair & spa | 仙台市若林区河原町の美容室 | 酸性縮毛矯正・髪質改善">
+    <meta property="og:description"
+        content="仙台市若林区河原町にある美容室SCENE hair&spa。希少な酸性縮毛矯正や髪質改善トリートメント、白髪ぼかし・ハイライトに特化したサロンです。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://scene-hair-spa.com/">
+    <meta property="og:image" content="https://scene-hairspa.happytry.website/img/Eyecatch.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SCENE hair & spa | 仙台市若林区河原町の美容室">
+    <meta name="twitter:description" content="希少な酸性縮毛矯正や髪質改善に特化した仙台のプライベートサロン。">
+    <meta name="twitter:image" content="https://scene-hairspa.happytry.website/img/Eyecatch.jpg">
+
+    <!-- Google Fonts: Elegant Serif & Minimal Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Luminous CSS (Lightbox) -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="text-[#4a3728] font-['Noto_Sans_JP'] selection:bg-[#dae8de] selection:text-[#4a3728]"
+    style="background-image: url('img/BodyBg.png'); background-attachment: fixed; background-size: cover; background-position: center;">
+    <div class="fixed inset-0 bg-white/90 pointer-events-none" style="z-index: -1;"></div>
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm border-b border-black/10/30">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <h1 class="font-bold tracking-widest uppercase">
+                <a href="#" class="hover:opacity-70 transition-opacity">
+                    <img src="img/logo.jpg" alt="SCENE hair & spa" class="h-12 lg:h-16 w-auto object-contain">
+                </a>
+            </h1>
+
+            <!-- PC Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center space-x-8 text-sm font-medium tracking-wider">
+                    <li><a href="#about" class="hover:text-black transition-colors">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-black transition-colors">SERVICE</a></li>
+                    <li><a href="#menu" class="hover:text-black transition-colors">MENU</a></li>
+                    <li><a href="#gallery" class="hover:text-black transition-colors">GALLERY</a></li>
+                    <li><a href="#voice" class="hover:text-black transition-colors">VOICE</a></li>
+                    <li><a href="#access" class="hover:text-black transition-colors">ACCESS</a></li>
+                    <li>
+                        <a href="https://scene-hairspa.happytry.website/jumpweb.html" target="_blank"
+                            class="bg-black text-white px-6 py-3 rounded-full transition-all duration-300 text-xs tracking-widest">RESERVE</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Toggle Button -->
+            <button id="menu-toggle"
+                class="lg:hidden w-10 h-10 flex flex-col justify-center items-center space-y-1.5 focus:outline-none z-[60]">
+                <span class="block w-6 h-0.5 bg-[#4a3728] transition-all duration-300"></span>
+                <span class="block w-6 h-0.5 bg-[#4a3728] transition-all duration-300"></span>
+                <span class="block w-6 h-0.5 bg-[#4a3728] transition-all duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Drawer Menu (Mobile) -->
+    <div id="drawer"
+        class="fixed inset-0 bg-white z-50 translate-x-full transition-transform duration-500 ease-in-out lg:hidden">
+        <div class="flex flex-col h-full">
+            <div class="p-4 flex justify-end">
+                <button id="menu-close" class="text-3xl p-4">&times; 閉じる</button>
+            </div>
+            <nav class="flex-grow flex items-center justify-center">
+                <ul class="text-center space-y-8 text-xl tracking-widest font-light">
+                    <li><a href="#about" class="drawer-link">ABOUT</a></li>
+                    <li><a href="#service" class="drawer-link">SERVICE</a></li>
+                    <li><a href="#menu" class="drawer-link">MENU</a></li>
+                    <li><a href="#gallery" class="drawer-link">GALLERY</a></li>
+                    <li><a href="#voice" class="drawer-link">VOICE</a></li>
+                    <li><a href="#access" class="drawer-link">ACCESS</a></li>
+                    <li class="pt-4">
+                        <a href="https://scene-hairspa.happytry.website/jumpweb.html"
+                            class="inline-block bg-[#4a3728] text-white px-10 py-4 rounded-full tracking-widest text-sm">RESERVE</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+        <!-- FV Section: Cinematic Video Background -->
+        <section id="fv" class="relative w-full h-[100vh] overflow-hidden bg-black">
+            <!-- Video Background -->
+            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                <source src="img/video.mp4" type="video/mp4">
+            </video>
+            <!-- Overlay Text -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-white z-10 px-4 text-center">
+                <h2 class="font-serif text-5xl lg:text-8xl font-light tracking-[0.2em] mb-6 animate-fade-in-up">SCENE
+                </h2>
+                <p class="font-sans text-sm lg:text-lg tracking-[0.4em] uppercase font-light animate-fade-in-delay">hair
+                    & spa</p>
+            </div>
+            <!-- Scroll Indicator Line -->
+            <div class="absolute bottom-0 left-1/2 -translateX-1/2 flex flex-col items-center z-10">
+                <div class="w-[1px] h-24 bg-gradient-to-b from-transparent to-white/60 animate-scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section-margin-bottom container mx-auto px-4 lg:px-0">
+            <div class="bg-white py-[70px] w-full">
+                <div class="max-w-6xl mx-auto px-4">
+                    <div class="grid grid-cols-1 lg:grid-cols-4 gap-4 lg:gap-8">
+                        <a href="https://scene-hairspa.happytry.website/jumpweb.html" target="_blank"
+                            class="cta-button w-full">
+                            <i class="fas fa-calendar-check mr-2"></i> HotPepper予約
+                        </a>
+                        <a href="https://scene-hairspa.happytry.website/jumpweb2.html" target="_blank"
+                            class="cta-button w-full">
+                            <i class="fab fa-line mr-2"></i> LINE公式
+                        </a>
+                        <a href="https://scene-hairspa.happytry.website/jumpweb3.html" target="_blank"
+                            class="cta-button w-full">
+                            <i class="fab fa-instagram mr-2"></i> Instagram
+                        </a>
+                        <a href="tel:050-5448-4834" class="cta-button w-full">
+                            <i class="fas fa-phone-alt mr-2"></i> 050-5448-4834
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV (Third View) Section -->
+        <section id="tv" class="section-margin-bottom py-[70px] container mx-auto px-4 lg:px-8 max-w-7xl">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
+                <!-- Image -->
+                <div class="w-full lg:w-[45%]">
+                    <div class="relative group">
+                        <!-- Dot-grid decoration (top-left background) -->
+                        <div class="absolute -top-4 -left-4 w-28 h-28 z-0 opacity-30"
+                            style="background-image: radial-gradient(circle, #5d8560 1.5px, transparent 1.5px); background-size: 10px 10px;">
+                        </div>
+                        <!-- Diagonal slash accent (bottom-right) -->
+                        <div class="absolute -bottom-3 -right-3 w-28 h-28 z-0 opacity-30"
+                            style="background-image: radial-gradient(circle, #5d8560 1.5px, transparent 1.5px); background-size: 10px 10px;">
+                        </div>
+                        <!-- Bold left border accent -->
+                        <div
+                            class="absolute top-0 -left-3 h-full w-[5px] bg-black z-10 origin-top scale-y-0 group-hover:scale-y-100 transition-transform duration-500 ease-out">
+                        </div>
+                        <!-- Image -->
+                        <div class="relative overflow-hidden shadow-lg z-10">
+                            <img src="img/Recommended.png" alt="Recommended for you"
+                                class="w-full h-auto block object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                            <!-- Overlay sweep on hover -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-tr from-[#5d8560]/15 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Text -->
+                <div class="w-full lg:w-[55%]">
+                    <h2
+                        class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-12 relative inline-block w-full">
+                        <span class="relative z-10 px-8 bg-white text-black font-serif">Recommended</span>
+                        <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+                    </h2>
+                    <h3 class="text-2xl lg:text-3xl font-light mb-8 lg:mb-12 leading-relaxed text-center">こんな方におすすめ</h3>
+                    <ul class="space-y-4 lg:space-y-6 text-lg">
+                        <li class="flex items-start"><span class="mr-3 text-black">・</span>自身の癖毛に悩んでいる</li>
+                        <li class="flex items-start"><span class="mr-3 text-black">・</span>髪のボリュームについて悩んでいる</li>
+                        <li class="flex items-start"><span class="mr-3 text-black">・</span>髪のまとまりにくさが気になる</li>
+                        <li class="flex items-start"><span class="mr-3 text-black">・</span>髪のゴワつきが気になっている</li>
+                        <li class="flex items-start"><span class="mr-3 text-black">・</span>従来の縮毛矯正に不安や懸念がある</li>
+                        <li class="flex items-start"><span class="mr-3 text-black">・</span>白髪でお悩みである</li>
+                    </ul>
+                    <p class="mt-12 text-lg leading-loose opacity-80">
+                        SCENE hair&spa シーンヘアアンドスパが、
+                        あなたの理想を叶えるお手伝いをいたします。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-margin-bottom py-[100px] bg-white w-full overflow-hidden">
+            <div class="container mx-auto px-4 lg:px-8 max-w-7xl">
+                <div class="flex flex-col lg:flex-row gap-12 lg:gap-20 items-center">
+                    <!-- Left Side: Text Content -->
+                    <div class="w-full lg:w-[40%] text-left lg:pt-10">
+                        <div class="mb-10">
+                            <h2 class="text-3xl lg:text-4xl font-light tracking-[0.4em] uppercase font-serif mb-4">About
+                            </h2>
+                            <div class="w-12 h-[1px] bg-black"></div>
+                        </div>
+                        <p class="font-serif text-2xl lg:text-3xl mb-10 leading-relaxed tracking-wide">
+                            髪と心、<br>本来の輝きを取り戻す場所
+                        </p>
+                        <div class="space-y-6 text-sm lg:text-base leading-loose opacity-70">
+                            <p>
+                                仙台市河原町にあるSCENE hair&spaは、酸性縮毛矯正や髪質改善トリートメント、白髪を活かしたカラーデザインに特化したプライベートサロンです。
+                            </p>
+                            <p>
+                                私たちの使命は、髪が持つ本来の美しさを引き出すこと。<br>
+                                丁寧なカウンセリングと最新の技術を用いて、一人ひとりのライフスタイルに寄り添った最適なデザインをご提案いたします。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Visuals (1 Big + 4 Small Grid) -->
+                    <div class="w-full lg:w-[60%] space-y-4 lg:space-y-6">
+                        <!-- Top Big Visual (Dynamic Fader) -->
+                        <div id="about-main-viewer"
+                            class="relative w-full overflow-hidden shadow-sm aspect-[16/10] bg-gray-100">
+                            <img src="img/Concept2.jpg" alt="Featured Atmosphere 1"
+                                class="absolute inset-0 w-full h-full object-cover grayscale-[10%] transition-opacity duration-1000 opacity-100 viewer-img">
+                            <img src="" alt="Featured Atmosphere 2"
+                                class="absolute inset-0 w-full h-full object-cover grayscale-[10%] transition-opacity duration-1000 opacity-0 viewer-img">
+                        </div>
+                        <!-- Bottom 4 Items Visual -->
+                        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+                            <div
+                                class="overflow-hidden shadow-sm reveal-item opacity-0 translate-y-8 transition-all duration-1000">
+                                <img src="img/Concept1.jpg" alt="Interior Details"
+                                    class="w-full aspect-square lg:aspect-[3/4] object-cover hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <div
+                                class="overflow-hidden shadow-sm reveal-item opacity-0 translate-y-8 transition-all duration-1000">
+                                <img src="img/Concept2.jpg" alt="Atmospheric Lighting"
+                                    class="w-full aspect-square lg:aspect-[3/4] object-cover hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <div
+                                class="overflow-hidden shadow-sm reveal-item opacity-0 translate-y-8 transition-all duration-1000">
+                                <img src="img/Concept3.jpg" alt="Relaxation Space"
+                                    class="w-full aspect-square lg:aspect-[3/4] object-cover hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <div
+                                class="overflow-hidden shadow-sm reveal-item opacity-0 translate-y-8 transition-all duration-1000">
+                                <img src="img/about.png" alt="Salon Design"
+                                    class="w-full aspect-square lg:aspect-[3/4] object-cover hover:scale-105 transition-transform duration-700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section-margin-bottom pt-[70px] pb-0 overflow-hidden">
+            <!-- POINT 1 -->
+            <div class="container mx-auto px-4 lg:px-8 max-w-7xl mb-12 lg:mb-20">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-[60px]">
+                    <div class="w-full lg:w-[45%]">
+                        <div class="relative group">
+                            <!-- Accent bar right -->
+                            <div class="absolute top-6 -right-2 lg:-right-4 w-[6px] h-[80%] bg-black z-10"></div>
+                            <!-- Bottom accent bar -->
+                            <div class="absolute -bottom-2 lg:-bottom-4 left-6 right-6 h-[6px] bg-black/30 z-10"></div>
+                            <!-- Floating number -->
+                            <span
+                                class="absolute -top-3 lg:-top-5 -left-2 lg:-left-3 text-7xl font-bold text-black/10 leading-none select-none z-20 font-serif">01</span>
+                            <!-- Image -->
+                            <div class="overflow-hidden shadow-lg">
+                                <img src="img/1-1.jpg" alt="Point 1"
+                                    class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[55%]">
+                        <h2
+                            class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-12 relative inline-block w-full">
+                            <span class="relative z-10 px-8 bg-white text-black font-serif">Point.01</span>
+                            <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+                        </h2>
+                        <h3 class="text-xl lg:text-2xl font-medium mb-6 text-black">希少な酸性縮毛矯正<span
+                                class="mobile-br"><br></span>「シャンドラ」による髪質改善</h3>
+                        <p class="leading-loose opacity-90 mb-6">
+                            縮毛矯正やパーマの薬剤にこだわり、「シャンドラ」を使用。<br>
+                            全国でも50店程度の取扱店しかない希少な薬剤であり、その効果には目を見張るものがあります。<br>
+                            縮毛・くせ毛で自信が持てない方、カラーやパーマも楽しみたい方はご相談ください。<br>
+                        </p>
+                        <p class="leading-loose opacity-90">
+                            薬剤、ブロー、アイロン全てにおいて繊細に、ダメージレスな施術で、あくまで自然なストレートを実現。<br>
+                            縮毛矯正とは思えないような柔らかな質感に感動していただけます。<br>
+                            トリートメントを補充しながら施術するため、ダメージを抑え、仕上がりはさらさらつやつやに導きます。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- POINT 2 -->
+            <div class="container mx-auto px-4 lg:px-8 max-w-7xl mb-12 lg:mb-20">
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-[60px]">
+                    <div class="w-full lg:w-[45%]">
+                        <div class="relative group">
+                            <!-- Accent bar left -->
+                            <div class="absolute top-6 -left-2 lg:-left-4 w-[6px] h-[80%] bg-black z-10"></div>
+                            <!-- Top accent bar -->
+                            <div class="absolute -top-2 lg:-top-4 left-6 right-6 h-[6px] bg-black/30 z-10"></div>
+                            <!-- Floating number -->
+                            <span
+                                class="absolute -top-3 lg:-top-5 -right-2 lg:-right-3 text-7xl font-bold text-black/10 leading-none select-none z-20">02</span>
+                            <!-- Image -->
+                            <div class="overflow-hidden shadow-lg">
+                                <img src="img/2-1.jpg" alt="Point 2"
+                                    class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[55%]">
+                        <h2
+                            class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-12 relative inline-block w-full">
+                            <span class="relative z-10 px-8 bg-white text-black font-serif">Point.02</span>
+                            <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+                        </h2>
+                        <h3 class="text-xl lg:text-2xl font-medium mb-6 text-black">専門特化：<span
+                                class="mobile-br"><br></span>白髪ぼかし・ハイライト</h3>
+                        <p class="leading-loose opacity-90 mb-6">
+                            東北屈指の【白髪ぼかし/ハイライト】に特化したスタイリスト及川悠が担当します。<br>
+                            白髪やハイライトの悩み、【いつものスタイルに飽きた方】【もっと色んな髪色を楽しみたい】が白髪のせいで希望通り行かず悩んでいる方はご相談ください。<br>
+                        </p>
+                        <p class="leading-loose opacity-90">
+                            白髪のお悩みに合わせたオーダーメイドスタイルや、白髪を活かしたハイライトカラーが得意です。<br>
+                            ハイライトの枚数制限はなく、お客様の状態やライフスタイル、白髪に特化した入れ方など最適なものを提供します。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floor Concepts -->
+            <div class="bg-white py-[70px]">
+                <div class="container mx-auto px-4 lg:px-8 max-w-7xl">
+                    <h2
+                        class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-16 relative inline-block w-full">
+                        <span
+                            class="relative z-10 px-8 bg-white text-black font-serif inline-flex flex-col lg:flex-row items-center justify-center">
+                            <span>FLOOR</span>
+                            <span class="lg:ml-[0.5em]">CONCEPT</span>
+                        </span>
+                        <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+                    </h2>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
+                        <!-- Floor 1 -->
+                        <div class="space-y-6">
+                            <!-- Creative image wrapper -->
+                            <div class="relative group">
+
+                                <!-- Image -->
+                                <div class="aspect-square overflow-hidden">
+                                    <img src="img/Concept1.jpg" alt="Sunrise Concept"
+                                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                                </div>
+                            </div>
+                            <span
+                                class="inline-block text-xs tracking-[0.2em] text-white bg-black px-3 py-1 mb-2">メインフロア</span>
+                            <h4 class="text-lg font-bold tracking-widest text-black">【Sunrise】（朝の空間）</h4>
+                            <p class="text-sm leading-loose opacity-80">
+                                朝日を迎え、植物が太陽の光を浴び、時間が流れ夜に変わり潤う「24時間」を考えたストーリーを表現。<br>
+                                このフロアは雑音がなく、お客様が自分自身の時間をゆったりとゆっくりと寛げるよう、「日頃のストレスを遮断し、ストレスフリーな環境」という想いが込められています。<br>
+                            </p>
+                        </div>
+                        <!-- Floor 2 -->
+                        <div class="space-y-6">
+                            <!-- Creative image wrapper -->
+                            <div class="relative group">
+
+                                <!-- Image -->
+                                <div class="aspect-square overflow-hidden">
+                                    <img src="img/Concept2.jpg" alt="Cave at Night Concept"
+                                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                                </div>
+                            </div>
+                            <span
+                                class="inline-block text-xs tracking-[0.2em] text-white bg-black px-3 py-1 mb-2">シャンプースペース</span>
+                            <h4 class="text-lg font-bold tracking-widest text-black">【Cave at Night 】（夜の洞窟）</h4>
+                            <p class="text-sm leading-loose opacity-80">
+                                メンタルや体調に合わせて「心身の調和と解放」を満たすヘッドスパを五感でご体感いただけます。<br>
+                                夢シャンプー、ナノケアミスト、極上トリートメントを使用し、脳と心に余白な時間と思考と感情の解放SPAで至福の時間を。<br>
+                            </p>
+                        </div>
+                        <!-- Floor 3 -->
+                        <div class="space-y-6">
+                            <!-- Creative image wrapper -->
+                            <div class="relative group">
+
+                                <!-- Image -->
+                                <div class="aspect-square overflow-hidden">
+                                    <img src="img/Concept3.jpg" alt="Reset Concept"
+                                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                                </div>
+                            </div>
+                            <span
+                                class="inline-block text-xs tracking-[0.2em] text-white bg-black px-3 py-1 mb-2">レセプション</span>
+                            <h4 class="text-lg font-bold tracking-widest text-black">【Reset】（リセットの空間）</h4>
+                            <p class="text-sm leading-loose opacity-80">
+                                自然の中での24時間に関係のないもので構成されている空間で、各エリアを24時間のストーリーで表現しているサロンです。<br>ラグジュアリーとナチュラルが融合した唯一無二な空間で、「サロンのスタートを迎える時」と「終わりを迎える時」の二つの効果を最大限に感じられます。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Background Spacer -->
+        <div class="w-full bg-spacer bg-scroll lg:bg-fixed bg-center bg-no-repeat"
+            style="background-image: url('img/pcfv01.jpg');">
+        </div>
+
+        <!-- CTA Section 2 -->
+        <section class="section-margin-bottom container mx-auto px-4 lg:px-0">
+            <div class="bg-white py-[70px] w-full">
+                <div class="max-w-6xl mx-auto px-4">
+                    <div class="grid grid-cols-1 lg:grid-cols-4 gap-4 lg:gap-8">
+                        <a href="https://scene-hairspa.happytry.website/jumpweb.html" target="_blank"
+                            class="cta-button w-full">
+                            <i class="fas fa-calendar-check mr-2"></i> HotPepper予約
+                        </a>
+                        <a href="https://scene-hairspa.happytry.website/jumpweb2.html" target="_blank"
+                            class="cta-button w-full">
+                            <i class="fab fa-line mr-2"></i> LINE公式
+                        </a>
+                        <a href="https://scene-hairspa.happytry.website/jumpweb3.html" target="_blank"
+                            class="cta-button w-full">
+                            <i class="fab fa-instagram mr-2"></i> Instagram
+                        </a>
+                        <a href="tel:050-5448-4834" class="cta-button w-full">
+                            <i class="fas fa-phone-alt mr-2"></i> 050-5448-4834
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommend Section -->
+        <section id="recommend" class="section-margin-bottom py-[100px] container mx-auto px-4 lg:px-8 max-w-7xl">
+            <h2
+                class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-16 relative inline-block w-full">
+                <span class="relative z-10 px-8 bg-white text-black font-serif">Recommend</span>
+                <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+            </h2>
+
+            <a href="recommend.html" target="_blank" class="relative group block cursor-pointer">
+                <!-- 3 Image Grid Cover -->
+                <div class="grid grid-cols-3 gap-1 w-full aspect-[4/3] lg:aspect-[21/9] overflow-hidden shadow-sm">
+                    <div class="h-full overflow-hidden">
+                        <img src="img/price1.png" alt="Recommend 1"
+                            class="w-full h-full object-cover grayscale-[15%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-110">
+                    </div>
+                    <div class="h-full overflow-hidden border-x border-white/20">
+                        <img src="img/price2.png" alt="Recommend 2"
+                            class="w-full h-full object-cover grayscale-[15%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-110">
+                    </div>
+                    <div class="h-full overflow-hidden">
+                        <img src="img/price3.png" alt="Recommend 3"
+                            class="w-full h-full object-cover grayscale-[15%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-110">
+                    </div>
+                </div>
+
+                <!-- Overlay Button (Title) -->
+                <div class="absolute -bottom-[45px] right-6 lg:right-20">
+                    <div
+                        class="bg-white px-8 py-4 lg:px-12 lg:py-6 shadow-xl flex items-center gap-4 transition-all duration-300 hover:pr-14">
+                        <div class="text-center">
+                            <span class="block text-sm lg:text-base tracking-[0.2em] font-serif mb-1">VIEW
+                                RECOMMEND</span>
+                            <span class="block text-[10px] opacity-40 tracking-widest text-black">おすすめコースを見る</span>
+                        </div>
+                        <span class="text-xl font-light">›</span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Price Section -->
+        <section id="menu" class="section-margin-bottom py-[70px] container mx-auto px-4 lg:px-8 max-w-6xl">
+            <h2
+                class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-12 relative inline-block w-full">
+                <span class="relative z-10 px-8 bg-white text-black font-serif">Menu</span>
+                <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Price Item Loop -->
+                <div class="flex gap-6 items-center">
+                    <div
+                        class="w-20 h-24 flex items-center justify-center bg-white text-[#4a3728] text-3xl rounded-sm shrink-0 border border-black/10">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm lg:text-base pr-4">超絶睡眠ヘッドスパ</h4>
+                            <span class="text-black font-medium whitespace-nowrap">¥5,000</span>
+                        </div>
+                        <p class="text-xs opacity-70 leading-relaxed">心も身体も軽くなる至福のひと時を… (1日1組限定)</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-center">
+                    <div
+                        class="w-20 h-24 flex items-center justify-center bg-white text-[#4a3728] text-3xl rounded-sm shrink-0 border border-black/10">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm lg:text-base pr-4">【当日割】：カット+髪質改善カラー+頭皮洗浄セット</h4>
+                            <span class="text-black font-medium whitespace-nowrap">¥7,500</span>
+                        </div>
+                        <p class="text-xs opacity-70 leading-relaxed">4ステップトリートメント+美容液込みのお得なコース</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-center">
+                    <div
+                        class="w-20 h-24 flex items-center justify-center bg-white text-[#4a3728] text-3xl rounded-sm shrink-0 border border-black/10">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm lg:text-base pr-4">顔周りの縮毛矯正コース</h4>
+                            <span class="text-black font-medium whitespace-nowrap">¥12,900</span>
+                        </div>
+                        <p class="text-xs opacity-70 leading-relaxed">カット+シャンドラ+ヘッドスパ+頭皮洗浄+トリートメント</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-center">
+                    <div
+                        class="w-20 h-24 flex items-center justify-center bg-white text-[#4a3728] text-3xl rounded-sm shrink-0 border border-black/10">
+                        <i class="far fa-gem"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm lg:text-base pr-4">フルコース：縮毛矯正+カラー+カット</h4>
+                            <span class="text-black font-medium whitespace-nowrap">¥27,900</span>
+                        </div>
+                        <p class="text-xs opacity-70 leading-relaxed">シャンドラ縮毛矯正+カラー+ヘッドスパ+頭皮洗浄 (同時施術可能)</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-center">
+                    <div
+                        class="w-20 h-24 flex items-center justify-center bg-white text-[#4a3728] text-3xl rounded-sm shrink-0 border border-black/10">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm lg:text-base pr-4">白髪ぼかしカラーコース</h4>
+                            <span class="text-black font-medium whitespace-nowrap">¥5,000</span>
+                        </div>
+                        <p class="text-xs opacity-70 leading-relaxed">頭皮洗浄＋4ste髪質改善トリートメント込み</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-center">
+                    <div
+                        class="w-20 h-24 flex items-center justify-center bg-white text-[#4a3728] text-3xl rounded-sm shrink-0 border border-black/10">
+                        <i class="far fa-heart"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-sm lg:text-base pr-4">【平日限定】：トータルビューティー</h4>
+                            <span class="text-black font-medium whitespace-nowrap">¥9,500</span>
+                        </div>
+                        <p class="text-xs opacity-70 leading-relaxed">カット×カラー×頭皮洗浄×3ステップトリートメント×美容液</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <a href="https://scene-hairspa.happytry.website/jumpweb.html" target="_blank"
+                    class="inline-block border border-black px-12 py-4 text-sm tracking-widest hover:bg-black hover:text-white transition-all">VIEW
+                    ALL MENU</a>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-margin-bottom py-[100px] container mx-auto px-4 lg:px-8 max-w-7xl">
+            <h2
+                class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-16 relative inline-block w-full">
+                <span class="relative z-10 px-8 bg-white text-black font-serif">Gallery</span>
+                <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+            </h2>
+
+            <a href="gallery.html" target="_blank" class="relative group block cursor-pointer">
+                <!-- Cover Image -->
+                <div class="w-full aspect-[4/3] lg:aspect-[21/9] overflow-hidden shadow-sm">
+                    <img src="img/pcfv01.jpg" alt="Gallery Cover"
+                        class="w-full h-full object-cover grayscale-[15%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-105">
+                </div>
+
+                <!-- Overlay Button (Title) -->
+                <div class="absolute -bottom-[45px] right-6 lg:right-20">
+                    <div
+                        class="bg-white px-8 py-4 lg:px-12 lg:py-6 shadow-xl flex items-center gap-4 transition-all duration-300 hover:pr-14">
+                        <div class="text-center">
+                            <span class="block text-sm lg:text-base tracking-[0.2em] font-serif mb-1">VIEW
+                                GALLERY</span>
+                            <span class="block text-[10px] opacity-40 tracking-widest text-black">オンラインギャラリー</span>
+                        </div>
+                        <span class="text-xl font-light">›</span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="section-margin-bottom py-[100px] container mx-auto px-4 lg:px-8 max-w-7xl">
+            <h2
+                class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-16 relative inline-block w-full">
+                <span class="relative z-10 px-8 bg-white text-black font-serif">Voice</span>
+                <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+            </h2>
+
+            <a href="https://www.google.com/search?q=SCENE+hair%26spa%E3%80%80%E3%80%80%E5%AE%AE%E5%9F%8E&sca_esv=1d8c6f4a21ca0276&rlz=1C1TMBY_jaJP1190JP1190&sxsrf=ANbL-n5yLUM5h2FI1E1RvOE2QH8Y6f1gcQ%3A1769734452680&ei=NAF8aameKZ-nvr0PjaHu4Q4&ved=0ahUKEwipiJjLhrKSAxWfk68BHY2QO-wQ4dUDCBE&uact=5&oq=SCENE+hair%26spa%E3%80%80%E3%80%80%E5%AE%AE%E5%9F%8E&gs_lp=Egxnd3Mtd2l6LXNlcnAiGlNDRU5FIGhhaXImc3Bh44CA44CA5a6u5Z-OMgUQIRigAUjWFVCeA1jUEnABeAGQAQCYAYABoAHTBqoBAzguMbgBA8gBAPgBAZgCCKACsAXCAgoQABiwAxjWBBhHwgIFEAAYgATCAgQQABgewgIFEAAY7wXCAggQABiABBiiBMICBhAAGAgYHsICCRAhGKABGAoYKpgDAIgGAZAGB5IHAzcuMaAHoBKyBwM2LjG4B64FwgcDNC40yAcJgAgA&sclient=gws-wiz-serp"
+                target="_blank" class="relative group block cursor-pointer">
+                <!-- Cover Image -->
+                <div class="w-full aspect-[4/3] lg:aspect-[21/9] overflow-hidden shadow-sm">
+                    <img src="img/B254658933.jpg" alt="Voice Cover"
+                        class="w-full h-full object-cover grayscale-[15%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-105">
+                </div>
+
+                <!-- Overlay Button (Title) -->
+                <div class="absolute -bottom-[45px] right-6 lg:right-20">
+                    <div
+                        class="bg-white px-8 py-4 lg:px-12 lg:py-6 shadow-xl flex items-center gap-4 transition-all duration-300 hover:pr-14">
+                        <div class="text-center">
+                            <span class="block text-sm lg:text-base tracking-[0.2em] font-serif mb-1">VIEW ALL
+                                REVIEWS</span>
+                            <span class="block text-[10px] opacity-40 tracking-widest text-black">全レビューを見る</span>
+                        </div>
+                        <span class="text-xl font-light">›</span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section-margin-bottom py-[100px] container mx-auto px-4 lg:px-8 max-w-7xl">
+            <h2
+                class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-16 relative inline-block w-full">
+                <span class="relative z-10 px-8 bg-white text-black font-serif">Message</span>
+                <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+            </h2>
+
+            <a href="concept.html" target="_blank" class="relative group block cursor-pointer">
+                <!-- Cover Image -->
+                <div class="w-full aspect-[4/3] lg:aspect-[21/9] overflow-hidden shadow-sm">
+                    <img src="img/message.jpg" alt="Message Cover"
+                        class="w-full h-full object-cover grayscale-[15%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-105">
+                </div>
+
+                <!-- Overlay Button (Title) -->
+                <div class="absolute -bottom-[45px] right-6 lg:right-20">
+                    <div
+                        class="bg-white px-8 py-4 lg:px-12 lg:py-6 shadow-xl flex items-center gap-4 transition-all duration-300 hover:pr-14">
+                        <div class="text-center">
+                            <span class="block text-sm lg:text-base tracking-[0.2em] font-serif mb-1">VIEW
+                                MESSAGE</span>
+                            <span class="block text-[10px] opacity-40 tracking-widest text-black">想いを見る</span>
+                        </div>
+                        <span class="text-xl font-light">›</span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Staff Section -->
+        <section id="staff" class="section-margin-bottom py-[100px] container mx-auto px-4 lg:px-8 max-w-7xl">
+            <h2
+                class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-16 relative inline-block w-full">
+                <span class="relative z-10 px-8 bg-white text-black font-serif">Staff</span>
+                <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Staff 1: Hyodo -->
+                <a href="staff-hyodo.html" target="_blank" class="relative group block cursor-pointer">
+                    <!-- Cover Image -->
+                    <div class="w-full aspect-[4/3] lg:aspect-[3/2] overflow-hidden shadow-sm">
+                        <img src="img/3-1.jpg" alt="Hyodo Shota Cover"
+                            class="w-full h-full object-cover object-top grayscale-[20%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-105">
+                    </div>
+                    <!-- Overlay Button -->
+                    <div class="absolute -bottom-[45px] right-6 lg:right-20">
+                        <div
+                            class="bg-white px-6 py-3 lg:px-10 lg:py-5 shadow-xl flex items-center gap-4 transition-all duration-300 hover:pr-12">
+                            <div class="text-center">
+                                <span
+                                    class="block text-sm lg:text-base tracking-[0.2em] font-serif mb-1 uppercase">Shota
+                                    Hyodo</span>
+                                <span class="block text-[9px] opacity-40 tracking-widest text-black">兵藤 彰太 /
+                                    PROFILE</span>
+                            </div>
+                            <span class="text-xl font-light">›</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Staff 2: Oikawa -->
+                <a href="staff-oikawa.html" target="_blank" class="relative group block cursor-pointer">
+                    <!-- Cover Image -->
+                    <div class="w-full aspect-[4/3] lg:aspect-[3/2] overflow-hidden shadow-sm">
+                        <img src="img/3-2.jpg" alt="Oikawa Yu Cover"
+                            class="w-full h-full object-cover object-top grayscale-[20%] transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-105">
+                    </div>
+                    <!-- Overlay Button -->
+                    <div class="absolute -bottom-[45px] right-6 lg:right-20">
+                        <div
+                            class="bg-white px-6 py-3 lg:px-10 lg:py-5 shadow-xl flex items-center gap-4 transition-all duration-300 hover:pr-12">
+                            <div class="text-center">
+                                <span class="block text-sm lg:text-base tracking-[0.2em] font-serif mb-1 uppercase">Yu
+                                    Oikawa</span>
+                                <span class="block text-[9px] opacity-40 tracking-widest text-black">及川 悠 /
+                                    PROFILE</span>
+                            </div>
+                            <span class="text-xl font-light">›</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section id="access" class="section-margin-bottom py-[70px] bg-white w-full">
+            <div class="container mx-auto px-4 lg:px-8 max-w-7xl">
+                <h2
+                    class="text-center text-4xl lg:text-5xl font-light tracking-[0.3em] uppercase mb-12 relative inline-block w-full">
+                    <span class="relative z-10 px-8 bg-white text-black font-serif">Access</span>
+                    <span class="absolute top-1/2 left-0 w-full h-[1px] bg-black/10 -z-0"></span>
+                </h2>
+                <div class="flex flex-col lg:flex-row items-stretch gap-12 lg:gap-24">
+                    <div class="w-full lg:w-[40%] flex flex-col justify-between py-2">
+                        <div class="space-y-8">
+                            <h3 class="text-2xl font-light text-black">SCENE hair & spa</h3>
+                            <div class="space-y-6 text-sm leading-relaxed">
+                                <div class="grid grid-cols-[100px_1fr] gap-2 lg:gap-4">
+                                    <span class="opacity-60 tracking-[0.2em]">ADDRESS</span>
+                                    <span>〒984-0816 <br> 宮城県仙台市若林区<br class="lg:hidden">河原町１丁目１−５<br>リライアンス ３F</span>
+                                </div>
+                                <div class="grid grid-cols-[100px_1fr] gap-2 lg:gap-4 border-t border-black/5 pt-4">
+                                    <span class="opacity-60 tracking-[0.2em]">TEL</span>
+                                    <span>050-5448-4834</span>
+                                </div>
+                                <div class="grid grid-cols-[100px_1fr] gap-2 lg:gap-4 border-t border-black/5 pt-4">
+                                    <span class="opacity-60 tracking-[0.2em]">OPEN</span>
+                                    <span>月〜土 9:00〜19:00 /<br class="lg:hidden"> 日祝 9:00〜17:00</span>
+                                </div>
+                                <div class="grid grid-cols-[100px_1fr] gap-2 lg:gap-4 border-t border-black/5 pt-4">
+                                    <span class="opacity-60 tracking-[0.2em]">CLOSE</span>
+                                    <span>火曜日</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-10 grid grid-cols-2 gap-4">
+                            <a href="https://scene-hairspa.happytry.website/jumpweb.html" target="_blank"
+                                class="flex items-center justify-center px-4 py-3 border border-black text-xs tracking-widest hover:bg-black hover:text-white transition-all"><i
+                                    class="fas fa-calendar-check mr-2"></i> HotPepper Beauty</a>
+                            <a href="https://scene-hairspa.happytry.website/jumpweb2.html" target="_blank"
+                                class="flex items-center justify-center px-4 py-3 border border-black text-xs tracking-widest hover:bg-black hover:text-white transition-all"><i
+                                    class="fab fa-line mr-2"></i> LINE公式</a>
+                            <a href="https://scene-hairspa.happytry.website/jumpweb3.html" target="_blank"
+                                class="flex items-center justify-center px-4 py-3 border border-black text-xs tracking-widest hover:bg-black hover:text-white transition-all"><i
+                                    class="fab fa-instagram mr-2"></i> INSTAGRAM 1</a>
+                            <a href="https://scene-hairspa.happytry.website/jumpweb4.html" target="_blank"
+                                class="flex items-center justify-center px-4 py-3 border border-black text-xs tracking-widest hover:bg-black hover:text-white transition-all"><i
+                                    class="fab fa-instagram mr-2"></i> INSTAGRAM 2</a>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[60%] min-h-[400px]">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3133.682664356143!2d140.8884615!3d38.2404704!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8a27ae738c938b%3A0xb4dad7a41a117045!2sSCENE%20hair%20%26%20spa!5e0!3m2!1sja!2sjp!4v1771494991878!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0; min-height: 400px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            class="w-full h-full shadow-sm"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#4a3728] text-white/80 py-[70px]">
+        <div class="container mx-auto px-4 lg:px-8 text-center">
+            <h2 class="text-2xl font-bold tracking-[0.2em] text-white mb-6">ＳＣＥＮＥ <span
+                    class="text-sm font-light block lg:inline">ｈａｉｒ＆ｓｐａ</span></h2>
+            <nav class="mb-6">
+                <ul class="flex flex-wrap justify-center gap-6 lg:gap-12 text-sm tracking-widest font-light">
+                    <li><a href="#about" class="hover:text-white transition-colors">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-white transition-colors">SERVICE</a></li>
+                    <li><a href="#menu" class="hover:text-white transition-colors">MENU</a></li>
+                    <li><a href="#gallery" class="hover:text-white transition-colors">GALLERY</a></li>
+                    <li><a href="#voice" class="hover:text-white transition-colors">VOICE</a></li>
+                    <li><a href="#access" class="hover:text-white transition-colors">ACCESS</a></li>
+                </ul>
+            </nav>
+            <p class="text-[10px] tracking-widest uppercase">&copy; 2026 SCENE hair & spa. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Buttons -->
+    <!-- Back to top -->
+    <a href="#" id="back-to-top"
+        class="fixed right-6 bottom-24 lg:bottom-10 w-12 h-12 bg-white/80 border border-black/10 text-[#4a3728] flex items-center justify-center rounded-full invisible opacity-0 transition-all duration-300 z-40">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Sticky CTA (Mobile Only) -->
+    <div class="fixed bottom-0 left-0 w-full flex lg:hidden z-40">
+        <a href="tel:050-5448-4834"
+            class="flex-1 bg-[#4a3728] text-white py-4 flex items-center justify-center text-sm font-medium">
+            <i class="fas fa-phone-alt mr-2"></i> 電話で相談
+        </a>
+        <a href="https://scene-hairspa.happytry.website/jumpweb.html" target="_blank"
+            class="flex-1 bg-black text-white py-4 flex items-center justify-center text-sm font-medium">
+            <i class="fas fa-calendar-alt mr-2"></i> WEB予約
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

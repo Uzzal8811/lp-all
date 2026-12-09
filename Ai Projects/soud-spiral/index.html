@@ -1,0 +1,1420 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サウンド・スパイラル｜那覇市泊のイーマ・サウンドセラピー専門サロン</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="沖縄県那覇市泊のイーマ・サウンドセラピー専門サロン「サウンド・スパイラル」。<br>音と光の振動を用いて、心と身体のバランスを整えるセラピーをご提供します。">
+
+    <!-- FAVICON & OGP -->
+    <link rel="icon" href="img/logo.png">
+    <link rel="apple-touch-icon" href="img/logo.png">
+
+    <meta property="og:site_name" content="サウンド・スパイラル">
+    <meta property="og:title" content="【公式】サウンド・スパイラル｜那覇市泊のイーマ・サウンドセラピー専門サロン">
+    <meta property="og:description"
+        content="沖縄県那覇市泊のイーマ・サウンドセラピー専門サロン「サウンド・スパイラル」。<br>音と光の振動を用いて、心と身体のバランスを整えるセラピーをご提供します。">
+    <meta property="og:image" content="https://soud-spiral.happytry.org/img/eyecatch.png"> <!-- EYECATCHY -->
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://soud-spiral.happytry.org/img/eyecatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#33caec',
+                        secondary: '#f7fdfd',
+                        tertiary: '#f4f9eb',
+                        quaternary: '#ffffff',
+                        accent: '#c0d993',
+                        baseText: '#4A4A4A',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        relaxed: '0.05em',
+                    },
+                    lineHeight: {
+                        relaxed: '1.8',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Libs CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+
+    <link rel="stylesheet" href="CSS/style.css?v=4">
+</head>
+
+<body
+    class="font-sans text-baseText text-sm md:text-base tracking-relaxed leading-relaxed bg-transparent selection:bg-primary selection:text-white">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-[100] transition-all duration-300 bg-white/90 backdrop-blur-sm border-b border-gray-100 h-20">
+        <div class="container mx-auto px-4 lg:px-[10px] h-full flex items-center justify-between">
+            <h1 class="flex items-center">
+                <a href="#">
+                    <img src="img/logo.avif" alt="サウンド・スパイラル" class="h-12 md:h-16 w-auto">
+                </a>
+            </h1>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:block">
+                <ul class="flex gap-8 items-center font-medium">
+                    <li><a href="#about" class="hover:text-primary transition-colors">ABOUT</a></li>
+                    <li><a href="#ema-sound" class="hover:text-primary transition-colors">イーマ・サウンドとは</a></li>
+                    <li><a href="#service" class="hover:text-primary transition-colors">サービス紹介</a></li>
+                    <li><a href="#menu" class="hover:text-primary transition-colors">メニュー・料金</a></li>
+                    <li><a href="#voice" class="hover:text-primary transition-colors">お客様の声</a></li>
+                    <li><a href="#contact" class="hover:text-primary transition-colors">アクセス・予約</a></li>
+                    <li class="flex items-center gap-3">
+
+                        <a href="jump01.html" target="_blank"
+                            class="bg-primary hover:bg-accent text-white px-6 py-3 rounded-[32px] transition-all shadow-md active:scale-95 whitespace-nowrap">
+                            ご予約はこちら
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Toggle -->
+            <button id="menuOpen" class="lg:hidden p-2 text-gray-800 focus:outline-none">
+                <div class="w-8 h-0.5 bg-current mb-2"></div>
+                <div class="w-8 h-0.5 bg-current mb-2"></div>
+                <div class="w-8 h-0.5 bg-current"></div>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Hamburger Menu -->
+    <div id="spMenu"
+        class="fixed inset-0 bg-white z-[200] translate-x-full transition-transform duration-500 flex flex-col items-center justify-center text-gray-800 p-8">
+        <button id="menuClose"
+            class="absolute top-8 right-8 text-gray-400 hover:text-gray-800 focus:outline-none flex items-center justify-center font-bold">
+            <span class="text-4xl">×</span>
+        </button>
+        <ul class="text-center text-2xl font-bold space-y-8">
+            <li><a href="#about" class="js-sp-link hover:text-primary transition-colors">ABOUT</a></li>
+            <li><a href="#ema-sound" class="js-sp-link hover:text-primary transition-colors">イーマ・サウンドとは</a></li>
+            <li><a href="#service" class="js-sp-link hover:text-primary transition-colors">サービス紹介</a></li>
+            <li><a href="#menu" class="js-sp-link hover:text-primary transition-colors">メニュー・料金</a></li>
+            <li><a href="#voice" class="js-sp-link hover:text-primary transition-colors">お客様の声</a></li>
+            <li><a href="#contact" class="js-sp-link hover:text-primary transition-colors">アクセス・予約</a></li>
+        </ul>
+        <div class="mt-12 flex flex-col gap-4 w-full max-w-xs">
+            <a href="jump01.html" target="_blank"
+                class="bg-primary text-white rounded-full py-4 text-center font-bold shadow-lg">ご予約はこちら</a>
+            <a href="jump02.html" target="_blank"
+                class="bg-[#06C755] text-white rounded-full py-4 text-center font-bold shadow-lg">LINE</a>
+            <a href="tel:050-5448-6671"
+                class="border-2 border-primary text-primary rounded-full py-4 text-center font-bold flex items-center justify-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                </svg>
+                050-5448-6671
+            </a>
+        </div>
+    </div>
+
+    <!-- FV - Recruitment Hero with Slider -->
+    <section id="fv" class="relative overflow-hidden w-full flex flex-col md:block pt-20 bg-quaternary">
+        <!-- Hero Slider Background -->
+        <div class="relative md:absolute md:inset-0 z-0 h-[50vh] md:h-full">
+            <div class="swiper fvSwiper w-full h-full">
+                <div class="swiper-wrapper">
+                    <!-- Slide 01 -->
+                    <div class="swiper-slide h-full">
+                        <img src="img/fv1.avif" alt="サロンの内装" class="w-full h-full object-cover object-[center_20%]">
+                    </div>
+                    <!-- Slide 02 -->
+                    <div class="swiper-slide h-full">
+                        <img src="img/fv2.jpg" alt="サロンの内装 02" class="w-full h-full object-cover object-[center_20%]">
+                    </div>
+                    <!-- Slide 03 -->
+                    <div class="swiper-slide h-full">
+                        <img src="img/fv3.avif" alt="サロンの内装 03" class="w-full h-full object-cover object-[center_20%]">
+                    </div>
+                </div>
+            </div>
+            <!-- Desktop Overlay -->
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/40 to-transparent z-[5] hidden md:block">
+            </div>
+            <!-- Mobile Gradient (Subtle bottom fade) -->
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-quaternary via-transparent to-transparent md:hidden z-[6]">
+            </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="container mx-auto px-4 lg:px-[10px] relative z-10 py-10 md:py-0 md:h-full md:flex md:items-center">
+            <div class="max-w-3xl space-y-8 md:space-y-12">
+                <!-- Eyebrow -->
+                <div
+                    class="inline-flex items-center gap-2 bg-primary text-white px-5 py-1.5 rounded-[32px] font-bold text-xs tracking-widest animate-fade-in">
+                    <span class="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+                    RELAXATION SALON
+                </div>
+
+                <!-- Main Catchphrase -->
+                <div class="space-y-2 md:space-y-4">
+                    <h2
+                        class="text-3xl md:text-5xl lg:text-6xl font-bold leading-[1.3] text-gray-800 tracking-tight animate-fade-in-up">
+                        <span class="text-primary relative inline-block">周波数で整える、新しい私へ。<br><span
+                                class="absolute -bottom-2 left-0 w-full h-3 bg-accent/30 -z-10"></span></span><br>
+                        ココロ・カラダ・本来の自分を取り戻す時間
+                    </h2>
+                </div>
+
+                <!-- Subcopy -->
+                <div class="border-l-4 border-primary pl-6 ml-2 animate-fade-in-up" style="animation-delay: 0.2s;">
+                    <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
+                        完全プライベート空間で、<br>
+                        慌ただしい日常から少し離れ<br class="md:hidden">音に身をゆだねる贅沢なひとときを
+                    </p>
+                </div>
+
+                <!-- Recruitment Box -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-6 animate-fade-in-up"
+                    style="animation-delay: 0.4s;">
+                    <div
+                        class="bg-white/80 backdrop-blur-md p-6 md:p-8 rounded-[60px] border-l-[12px] border-primary shadow-[0_20px_50px_rgba(0,0,0,0.1)] flex-grow max-w-sm">
+                        <p class="text-gray-800 font-bold text-lg mb-2">おすすめ<br>イーマ・サウンドセラピー</p>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-sm font-bold text-gray-400">初回</span>
+                            <span class="text-3xl md:text-4xl font-bold text-primary">22,000円</span>
+                            <span class="text-sm font-bold text-gray-500">(税込)</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Recruitment Call Action Banner -->
+    <div class="bg-accent py-4 md:py-6 shadow-xl relative z-20 overflow-hidden">
+        <div class="absolute inset-0 bg-white opacity-5 translate-x-[-100%] animate-shine"></div>
+        <div class="container mx-auto px-4 lg:px-[10px]">
+            <a href="jump01.html" target="_blank" class="group flex items-center justify-center gap-6 md:gap-10">
+                <span class="text-gray-900 text-xl md:text-3xl font-bold tracking-widest drop-shadow-sm">
+                    ご予約・メニューはこちら
+                </span>
+                <div
+                    class="w-12 h-12 md:w-16 h-16 bg-white rounded-full flex items-center justify-center text-primary shadow-lg group-hover:scale-110 group-hover:shadow-2xl transition-all duration-300">
+                    <span class="text-2xl md:text-4xl group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Content wrapper -->
+    <main class="overflow-hidden">
+
+        <!-- CTA 01 -->
+        <section class="section-padding relative overflow-hidden px-4 lg:px-[10px] fade-in-up">
+            <!-- Background Image Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="img/heart_bokeh_lights.avif" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-white/40 backdrop-blur-[2px]"></div>
+            </div>
+
+            <div class="container mx-auto max-w-[1000px] relative z-10">
+                <div
+                    class="bg-white/70 backdrop-blur-xl rounded-[80px] shadow-[0_30px_60px_rgba(0,0,0,0.1)] p-8 md:p-12 border border-white/50 relative overflow-hidden">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-2xl"></div>
+                    <div class="flex flex-col items-center text-center">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 text-gray-800">ご予約・お問い合わせ</h3>
+                        <h4 class="text-3xl md:text-5xl font-black text-primary mb-6">
+                            <a href="tel:050-5448-6671"
+                                class="hover:text-primary transition-colors flex items-center justify-center gap-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 md:w-12 md:h-12"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                                050-5448-6671
+                            </a>
+                        </h4>
+                        <div class="space-y-1 mb-10 text-gray-600 font-medium">
+                            <p>【営業時間】10時～20時</p>
+                            <p>【定休日】不定休</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
+                            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                                class="w-full sm:w-auto min-w-[280px] bg-accent text-gray-900 px-8 py-5 rounded-full font-bold shadow-[0_10px_20px_rgba(192,217,147,0.5)] hover:scale-105 transition-all text-center">
+                                Webから予約する
+                            </a>
+                            <a href="jump02.html" target="_blank"
+                                class="w-full sm:w-auto min-w-[280px] bg-[#06C755] text-white px-8 py-5 rounded-full font-bold shadow-[0_10px_20px_rgba(6,199,85,0.3)] hover:scale-105 transition-all text-center flex items-center justify-center gap-2">
+                                LINEで予約・相談する
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV (Third View) -->
+        <section id="tv" class="section-padding px-4 lg:px-[10px] bg-transparent fade-in-up">
+            <div class="container mx-auto max-w-[1200px]">
+                <div class="flex flex-col md:flex-row gap-12 items-center">
+                    <div class="w-full md:w-[45%]">
+                        <div class="image-wrapper-unique-1">
+                            <img src="img/tv.jpg" alt="ストレスからの解放" class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[55%] space-y-10">
+                        <!-- Problems Part -->
+                        <div class="space-y-4">
+                            <h3
+                                class="text-2xl md:text-3xl font-bold text-gray-800 flex items-center gap-2 fade-in-up stagger-delay-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                                </svg>
+                                こんなお悩み<br class="md:hidden">ありませんか？
+                            </h3>
+                            <ul class="space-y-3 text-lg font-medium text-gray-600">
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-2">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    自分に自信が持てない
+                                </li>
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-3">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    いつも自分を後回しにしてしまう
+                                </li>
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-4">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    人間関係で無理をしてしまう
+                                </li>
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-5">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    理由はないのに心が苦しい
+                                </li>
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-6">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    毎日なんとなく疲れている
+                                </li>
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-7">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    自分は変われない気がしてしまう
+                                </li>
+                                <li class="flex items-center gap-3 fade-in-up stagger-delay-8">
+                                    <span class="w-6 h-6 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 text-gray-400"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </span>
+                                    もっと軽やかに<br class="md:hidden">生きたいと感じている
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
+
+                        <!-- Solutions/Target Part -->
+                        <div class="space-y-6">
+
+                            <p
+                                class="text-xl font-bold text-gray-800 leading-relaxed border-l-8 border-accent pl-6 py-2 bg-quaternary/50 rounded-r-[32px]">
+                                あなたらしく、<br class="md:hidden">心地よく生きるために。<br>
+                                まずはお気軽に<br class="md:hidden">「イーマ・サウンド」を<br class="md:hidden">体験してみてください。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Points & Features -->
+        <!-- Service (What is Ema Sound) -->
+        <section id="ema-sound" class="relative section-padding overflow-hidden">
+            <!-- Section Background Image -->
+            <div class="absolute inset-0 z-0">
+                <img src="img/meditation_chakras.avif" alt="" class="w-full h-full object-cover">
+                <!-- Overlay to ensure readability -->
+                <div class="absolute inset-0 bg-white/80 backdrop-blur-[3px]"></div>
+            </div>
+
+            <div class="container mx-auto max-w-[1200px] px-4 lg:px-[10px] relative z-10">
+                <div class="text-center mb-16 fade-in-up">
+                    <span class="text-primary font-black tracking-[0.3em] text-sm uppercase block mb-4">WHAT IS EMA
+                        SOUND?</span>
+                    <h2
+                        class="inline-block text-2xl md:text-3xl font-bold border-b-4 border-primary pb-2 text-gray-800">
+                        イーマ・サウンドとは
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <!-- Concept Card -->
+                    <div class="bg-white p-8 md:p-12 rounded-[60px] shadow-xl border-t-8 border-primary fade-in-up">
+                        <div class="mb-8">
+                            <span class="text-primary font-bold tracking-widest text-sm uppercase">CONCEPT</span>
+                            <h3 class="text-2xl font-bold text-gray-800 mt-2">
+                                イーマ・サウンドとは
+                            </h3>
+                        </div>
+                        <div class="space-y-6 text-gray-700 font-medium leading-relaxed text-lg">
+                            <p>
+                                イーマ・サウンドは、音と光の振動を用いて、心と身体のバランスを整えるセラピーです。<br>
+                            </p>
+                            <p>
+                                やさしく響く周波数に包まれながら、深いリラックスへ導き、本来の自分らしさを取り戻す時間をご提供します。<br>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Background Card -->
+                    <div
+                        class="bg-white p-8 md:p-12 rounded-[60px] shadow-xl border-t-8 border-accent fade-in-up stagger-delay-1">
+                        <div class="mb-8">
+                            <span class="text-primary font-bold tracking-widest text-sm uppercase">BACKGROUND</span>
+                            <h3 class="text-2xl font-bold text-gray-800 mt-2">
+                                背景とサイマティクス
+                            </h3>
+                        </div>
+                        <div class="space-y-6 text-gray-700 font-medium leading-relaxed">
+                            <p>
+                                その背景にあるのが、音が生み出す模様や振動の関係を研究したスイスの医師・自然科学者ハンス・ジェニー博士です。<br>
+                                ハンス・ジェニーは、音によって物質にさまざまな形が現れる現象を探究し、「サイマティクス」という考え方を広めた人物として知られています。<br>
+                            </p>
+                            <p>
+                                イーマ・サウンドは、そうした音と振動の考え方をもとに発展したセラピーです。<br>
+                                一人ひとりの状態に合わせた音を用いながら、心身の両面にやさしく寄り添い、穏やかに整える時間をお届けします。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video -->
+                <div
+                    class="max-w-4xl mx-auto rounded-[40px] overflow-hidden shadow-2xl fade-in-up stagger-delay-2 border-4 border-white">
+                    <div class="aspect-video w-full bg-gray-100 flex items-center justify-center relative">
+                        <iframe width="100%" height="100%"
+                            src="https://www.youtube-nocookie.com/embed/pJELq0fuGJc?autoplay=1&mute=1&origin=http://example.com"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen class="absolute inset-0"
+                            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section-padding px-4 lg:px-[10px] bg-transparent fade-in-up">
+            <div class="container mx-auto max-w-[1280px]">
+                <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24 relative z-10">
+                    <!-- Text Content -->
+                    <div class="w-full lg:w-1/2 space-y-8 order-2 lg:order-1">
+                        <div class="space-y-4">
+                            <span
+                                class="inline-block text-primary font-black tracking-[0.2em] text-sm uppercase fade-in-up stagger-delay-1">ABOUT
+                                US</span>
+                            <h2
+                                class="text-3xl md:text-5xl font-black text-gray-800 leading-tight fade-in-up stagger-delay-2">
+                                音と周波数の<br>
+                                <span
+                                    class="text-primary underline decoration-primary/30 decoration-8 underline-offset-4">心地よさに<br
+                                        class="md:hidden">包まれる</span>時間
+                            </h2>
+                        </div>
+                        <div
+                            class="space-y-6 text-gray-700 leading-loose font-medium text-lg fade-in-up stagger-delay-3">
+                            <p>
+                                那覇市泊にあるSound
+                                Spiralは、音と周波数の心地よさに包まれながら、心身を整える時間をご提供するイーマ・サウンドセラピー専門サロンです。<br>なんとなく気持ちが重い方や、毎日がんばっているのにすっきりしない方へ、一人ひとりに寄り添った時間をお届けします。<br>
+                            </p>
+                            <p>
+                                完全プライベート空間で、慌ただしい日常から少し離れ、音に身をゆだねる贅沢なひとときをお過ごしください。<br>深くリラックスしたい方や、自分らしいバランスを整えたい方におすすめです。<br>
+                            </p>
+                        </div>
+                        <div class="pt-4 flex flex-wrap gap-4 fade-in-up stagger-delay-4">
+                            <div
+                                class="flex items-center gap-2 bg-white px-5 py-3 rounded-full shadow-sm border border-gray-100">
+                                <span class="w-2 h-2 bg-primary rounded-full"></span>
+                                <span class="font-bold text-gray-700">イーマ・サウンドセラピー専門サロン</span>
+                            </div>
+                            <div
+                                class="flex items-center gap-2 bg-white px-5 py-3 rounded-full shadow-sm border border-gray-100">
+                                <span class="w-2 h-2 bg-accent rounded-full"></span>
+                                <span class="font-bold text-gray-700">完全プライベート空間</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image with Organic Shape Decoration -->
+                    <div class="w-full lg:w-1/2 relative order-1 lg:order-2 reveal-right stagger-delay-2">
+                        <div class="relative">
+                            <!-- Background Floating Shape -->
+                            <div
+                                class="absolute -top-12 -right-12 w-64 h-64 bg-primary/20 rounded-full blur-[80px] animate-pulse">
+                            </div>
+                            <div
+                                class="absolute -bottom-12 -left-12 w-48 h-48 bg-accent/20 rounded-full blur-[60px] animate-bounce-slow">
+                            </div>
+
+                            <div class="image-wrapper-unique-2 relative z-10 scale-in stagger-delay-3">
+                                <img src="img/therapy_head_session.avif" alt="セラピーの様子"
+                                    class="w-full h-auto object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service (Enhanced Lighting & Premium Style) -->
+        <section id="service"
+            class="section-padding relative overflow-hidden bg-gradient-to-b from-white via-quaternary to-white">
+            <!-- Lighting Glow Effects -->
+            <div class="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-[100px]"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-primary/15 rounded-full blur-[120px]"></div>
+
+            <div class="container mx-auto max-w-[1280px] relative z-10 px-4 lg:px-[10px]">
+                <!-- Section Header -->
+                <div class="text-center mb-20 fade-in-up">
+                    <span
+                        class="text-primary font-black tracking-[0.3em] text-sm uppercase block mb-4 fade-in-up stagger-delay-1">OUR
+                        SERVICES</span>
+                    <h2 class="text-3xl md:text-5xl font-black text-gray-800 fade-in-up stagger-delay-2">サービス紹介</h2>
+                    <div class="w-20 h-1.5 bg-primary mx-auto mt-6 rounded-full fade-in-up stagger-delay-3"></div>
+                </div>
+
+                <div class="space-y-16">
+                    <!-- Service 01 -->
+                    <div
+                        class="flex flex-col lg:flex-row gap-10 bg-white rounded-[60px] shadow-xl overflow-hidden border border-gray-100 fade-in-up group">
+                        <div class="w-full lg:w-[45%] relative overflow-hidden min-h-[300px]">
+                            <img src="img/ototron_setup_crystals.avif" alt="イーマ・サウンドセラピー"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div
+                                class="absolute top-6 left-6 w-16 h-16 bg-white/90 backdrop-blur rounded-full flex items-center justify-center shadow-lg font-black text-primary text-2xl">
+                                01
+                            </div>
+                        </div>
+                        <div class="w-full lg:w-[55%] p-8 lg:p-12 space-y-6">
+                            <h3
+                                class="text-2xl md:text-3xl font-bold text-gray-800 border-b-2 border-primary pb-3 inline-block">
+                                イーマ・サウンドセラピー
+                            </h3>
+                            <p class="text-gray-700 font-medium leading-relaxed">
+                                音と光の振動を用いて、心と身体をやさしく整えるセラピーです。<br>
+                                一人ひとりの状態に合わせて必要な音を選び、深いリラックスへ導きます。<br>
+                                完全着衣のまま受けられるため、初めての方にもおすすめです。<br>
+                            </p>
+
+                            <div class="bg-secondary/50 rounded-[32px] p-6 space-y-4 border border-gray-100">
+                                <h4 class="font-bold text-primary text-lg flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                        </polygon>
+                                    </svg>
+                                    フルセッションセラピー
+                                </h4>
+                                <p class="text-sm text-gray-600">カウンセリングを通してお悩みや状態を丁寧に伺い、心身のバランスを整えるサポートを行います。<br></p>
+                                <ul class="text-sm text-gray-700 space-y-2 pl-2">
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>イーマ・サウンドセラピーの説明</li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>カウンセリング、最適＆必要な音の選定</li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>心理学を使い、丁寧なカウンセリングであなたの本音を引き出します</li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>肉体、マインドエネルギーの調整、コンサルティング</li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>健康的な周波数をカラダに聞かせる</li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>エネルギーフィールドの調整。<br>トラウマエネルギー（肉体、マインド）などの軽減、解消
+                                    </li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>性別によるエネルギー調整（お客さまのご希望の性別で承ります）</li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>チャクラの調整、位置の解説、バランス調整（位置、強弱などのバランス整う）
+                                    </li>
+                                    <li class="flex items-start gap-2"><span
+                                            class="text-primary mt-0.5">•</span>音転写水、ピンク岩塩お持ち帰り</li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-secondary/50 rounded-[32px] p-6 space-y-2 border border-gray-100">
+                                <h4 class="font-bold text-primary text-lg flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                        </polygon>
+                                    </svg>
+                                    体験コース
+                                </h4>
+                                <p class="text-sm text-gray-700">気軽にイーマ・サウンドセラピーの心地よさをご体感いただけます。<br></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 02 -->
+                    <div
+                        class="flex flex-col lg:flex-row-reverse gap-10 bg-white rounded-[60px] shadow-xl overflow-hidden border border-gray-100 fade-in-up group">
+                        <div class="w-full lg:w-[45%] relative overflow-hidden min-h-[300px]">
+                            <img src="img/service2.jpg" alt="ブレインスパ＋プロメヒール＋イーマ・サウンドセラピー"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div
+                                class="absolute top-6 right-6 w-16 h-16 bg-white/90 backdrop-blur rounded-full flex items-center justify-center shadow-lg font-black text-primary text-2xl">
+                                02
+                            </div>
+                        </div>
+                        <div class="w-full lg:w-[55%] p-8 lg:p-12 space-y-6">
+                            <div class="mb-4">
+                                <span
+                                    class="inline-flex items-center gap-1.5 bg-gradient-to-r from-[#FF7A7A] to-[#FF9E9E] text-white font-bold px-4 py-1 rounded-full text-sm shadow-[0_4px_12px_rgba(255,122,122,0.3)] border border-white relative overflow-hidden group">
+                                    <span
+                                        class="absolute inset-0 w-full h-full bg-white/20 -translate-x-full group-hover:animate-[shine_1.5s_ease-in-out_infinite]"></span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24"
+                                        fill="currentColor">
+                                        <path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.8-6.3 4.8 2.3-7.4-6-4.6h7.6z" />
+                                    </svg>
+                                    新メニュー！
+                                </span>
+                            </div>
+                            <h3
+                                class="text-2xl md:text-3xl font-bold text-gray-800 border-b-2 border-primary pb-3 inline-block leading-snug">
+                                ブレインスパ＋<br class="md:hidden">プロメヒール<br class="hidden lg:block">＋<br
+                                    class="md:hidden">イーマ・サウンドセラピー
+                            </h3>
+                            <p class="text-primary font-bold text-lg">マインドフルネスの状態を創る・<br class="md:hidden">ストレスフルな方へお勧め
+                            </p>
+                            <p class="text-gray-700 font-medium leading-relaxed">
+                                ストレスを感じやすい方や、ゆっくり休みたい方におすすめの特別コースです。<br>
+                                脳波マシン・鉱石ローション・イーマ・サウンドセラピーを組み合わせ、心身を深くゆるめる時間をご提供します。<br><br>
+                                毎日をがんばるご自身をいたわりたい方、リラックスできる時間を求めている方におすすめです。<br>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Service 03 -->
+                    <div
+                        class="flex flex-col lg:flex-row gap-10 bg-white rounded-[60px] shadow-xl overflow-hidden border border-gray-100 fade-in-up group">
+                        <div class="w-full lg:w-[45%] relative overflow-hidden min-h-[300px]">
+                            <img src="img/therapist_consultation.avif" alt="ライフ・リノベーション・コンサルティング"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div
+                                class="absolute top-6 left-6 w-16 h-16 bg-white/90 backdrop-blur rounded-full flex items-center justify-center shadow-lg font-black text-primary text-2xl">
+                                03
+                            </div>
+                        </div>
+                        <div class="w-full lg:w-[55%] p-8 lg:p-12 space-y-6">
+                            <h3
+                                class="text-2xl md:text-3xl font-bold text-gray-800 border-b-2 border-primary pb-3 inline-block leading-snug">
+                                ライフ・リノベーション・<br>コンサルティング
+                            </h3>
+                            <p class="text-gray-700 font-medium leading-relaxed">
+                                心理学を取り入れたワークを通して、ご自身の内面と丁寧に向き合うコンサルティングです。<br>
+                                気持ちの整理をしたい方や、自分らしい生き方を見つめ直したい方におすすめです。<br><br>
+                                本来の自分とのズレに気づき、より心地よく生きるための一歩をサポートします。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA 02 -->
+        <section class="section-padding relative overflow-hidden px-4 lg:px-[10px] fade-in-up">
+            <!-- Background Image Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="img/heart_bokeh_lights.avif" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-white/40 backdrop-blur-[2px]"></div>
+            </div>
+
+            <div class="container mx-auto max-w-[1000px] relative z-10">
+                <div
+                    class="bg-white/70 backdrop-blur-xl rounded-[80px] shadow-[0_30px_60px_rgba(0,0,0,0.1)] p-8 md:p-12 border border-white/50 relative overflow-hidden">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-2xl"></div>
+                    <div class="flex flex-col items-center text-center">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 text-gray-800">ご予約・お問い合わせ</h3>
+                        <h4 class="text-3xl md:text-5xl font-black text-primary mb-6">
+                            <a href="tel:050-5448-6671"
+                                class="hover:text-primary transition-colors flex items-center justify-center gap-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 md:w-12 md:h-12"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                                050-5448-6671
+                            </a>
+                        </h4>
+                        <div class="space-y-1 mb-10 text-gray-600 font-medium">
+                            <p>【営業時間】10時～20時</p>
+                            <p>【定休日】不定休</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
+                            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                                class="w-full sm:w-auto min-w-[280px] bg-accent text-gray-900 px-8 py-5 rounded-full font-bold shadow-[0_10px_20px_rgba(192,217,147,0.5)] hover:scale-105 transition-all text-center">
+                                Webから予約する
+                            </a>
+                            <a href="jump02.html" target="_blank"
+                                class="w-full sm:w-auto min-w-[280px] bg-[#06C755] text-white px-8 py-5 rounded-full font-bold shadow-[0_10px_20px_rgba(6,199,85,0.3)] hover:scale-105 transition-all text-center flex items-center justify-center gap-2">
+                                LINEで予約・相談する
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+        <!-- Menu -->
+        <section id="menu" class="relative section-padding overflow-hidden fade-in-up bg-transparent">
+            <div class="absolute inset-0 z-0 scale-in opacity-20">
+                <div class="absolute inset-0"
+                    style="background-image: radial-gradient(#33caec 1px, transparent 1px); background-size: 40px 40px;">
+                </div>
+            </div>
+
+            <div class="container mx-auto max-w-[1000px] relative z-10 px-4 lg:px-[10px]">
+                <div class="text-center mb-16 fade-in-up">
+                    <span class="text-primary font-black tracking-[0.3em] text-sm uppercase block mb-4">MENU &
+                        PRICE</span>
+                    <h2
+                        class="inline-block text-2xl md:text-3xl font-bold border-b-4 border-primary pb-2 text-gray-800">
+                        メニュー・料金
+                    </h2>
+                </div>
+
+                <!-- おすすめメニュー -->
+                <div class="mb-20 fade-in-up stagger-delay-1">
+                    <div class="flex items-center gap-4 mb-8 justify-center">
+                        <div class="h-0.5 bg-primary flex-1 max-w-[60px] md:max-w-[100px]"></div>
+                        <h3 class="text-xl md:text-2xl font-bold text-primary tracking-widest text-center">おすすめメニュー</h3>
+                        <div class="h-0.5 bg-primary flex-1 max-w-[60px] md:max-w-[100px]"></div>
+                    </div>
+
+                    <div class="bg-white rounded-[40px] shadow-2xl overflow-hidden border-t-8 border-primary relative">
+                        <div class="h-64 md:h-80 w-full relative">
+                            <img src="img/therapy_head_session.avif" alt="イーマ・サウンドセラピー"
+                                class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent">
+                            </div>
+                            <div
+                                class="absolute top-0 right-8 md:right-10 bg-primary text-white font-bold px-4 md:px-6 py-2 rounded-b-xl shadow-md text-xs md:text-sm tracking-widest z-10">
+                                RECOMMENDED
+                            </div>
+                        </div>
+
+                        <div class="p-8 md:p-12 pt-8">
+                            <h4
+                                class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 border-b-2 border-gray-100 pb-4 inline-block">
+                                イーマ・サウンドセラピー
+                            </h4>
+                            <p class="text-gray-700 font-medium leading-relaxed mb-10 text-sm md:text-base">
+                                音と光の振動を用いて、心と身体のバランスを整えるセラピーです。<br>
+                                一人ひとりの状態に合わせて音を選び、深いリラックスへ導きます。<br>
+                                完全着衣のまま、ベッドに横になって受けていただけるため、初めての方にもおすすめです。<br>
+                            </p>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <!-- 初回 -->
+                                <div
+                                    class="bg-secondary/30 rounded-[32px] p-6 md:p-8 border border-primary/20 hover:shadow-lg transition-shadow">
+                                    <h5 class="text-xl font-bold text-primary mb-4 flex items-center gap-3">
+                                        <span class="w-2 h-6 bg-primary rounded-full"></span> 初回
+                                    </h5>
+                                    <p class="text-sm text-gray-700 font-medium leading-relaxed mb-6 min-h-[80px]">
+                                        カウンセリングを行い、お悩みやお身体の状態を丁寧にお伺いしたうえで、音と振動を用いた調整を行います。<br>音転写水・ヒマラヤ産ピンク岩塩付きです。<br>
+                                    </p>
+                                    <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 mb-4">
+                                        <div class="flex items-center gap-2 mb-2">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-gray-400"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <circle cx="12" cy="12" r="10"></circle>
+                                                <polyline points="12 6 12 12 16 14"></polyline>
+                                            </svg>
+                                            <div class="text-sm text-gray-500 font-bold">時間</div>
+                                        </div>
+                                        <div class="font-bold text-gray-800 text-lg">約2時間</div>
+                                        <div class="text-xs text-gray-500 font-medium mt-1">（調整 約60分・カウンセリング 約60分）</div>
+                                    </div>
+                                    <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100">
+                                        <div class="flex items-center gap-2 mb-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-gray-400"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                            </svg>
+                                            <div class="text-sm text-gray-500 font-bold">料金</div>
+                                        </div>
+                                        <div class="flex justify-between items-end mb-3 border-b border-gray-100 pb-3">
+                                            <div class="font-bold text-gray-700">大人</div>
+                                            <div class="text-3xl font-black text-primary">22,000<span
+                                                    class="text-sm text-gray-500 font-bold ml-1">円(税込)</span></div>
+                                        </div>
+                                        <div class="flex justify-between items-end">
+                                            <div class="font-bold text-gray-700">22歳以下</div>
+                                            <div class="text-xl font-black text-gray-800">8,800<span
+                                                    class="text-sm text-gray-500 font-bold ml-1">円(税込)</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 2回目以降 -->
+                                <div
+                                    class="bg-white rounded-[32px] p-6 md:p-8 border border-gray-200 hover:shadow-lg transition-shadow">
+                                    <h5 class="text-xl font-bold text-gray-600 mb-4 flex items-center gap-3">
+                                        <span class="w-2 h-6 bg-gray-400 rounded-full"></span> 2回目以降
+                                    </h5>
+                                    <p class="text-sm text-gray-700 font-medium leading-relaxed mb-6 min-h-[80px]">
+                                        継続して心身を整えたい方に向けたコースです。<br>その時の状態に合わせた音を選び、調整を行います。<br>音転写水付きです。<br>初回にお渡しした岩塩をご持参ください。<br>
+                                    </p>
+                                    <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100 mb-4">
+                                        <div class="flex items-center gap-2 mb-2">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-gray-400"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <circle cx="12" cy="12" r="10"></circle>
+                                                <polyline points="12 6 12 12 16 14"></polyline>
+                                            </svg>
+                                            <div class="text-sm text-gray-500 font-bold">時間</div>
+                                        </div>
+                                        <div class="font-bold text-gray-800 text-lg">約90分</div>
+                                        <div class="text-xs text-gray-500 font-medium mt-1">（調整 約60分・カウンセリング 約30分）</div>
+                                    </div>
+                                    <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100">
+                                        <div class="flex items-center gap-2 mb-4">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-gray-400"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                            </svg>
+                                            <div class="text-sm text-gray-500 font-bold">料金</div>
+                                        </div>
+                                        <div class="flex justify-between items-end mb-3 border-b border-gray-200 pb-3">
+                                            <div class="font-bold text-gray-700">大人</div>
+                                            <div class="text-3xl font-black text-gray-800">11,000<span
+                                                    class="text-sm text-gray-500 font-bold ml-1">円(税込)</span></div>
+                                        </div>
+                                        <div class="flex justify-between items-end">
+                                            <div class="font-bold text-gray-700">22歳以下</div>
+                                            <div class="text-xl font-black text-gray-800">8,800<span
+                                                    class="text-sm text-gray-500 font-bold ml-1">円(税込)</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- その他掲載メニュー -->
+                    <div class="fade-in-up stagger-delay-2">
+                        <div class="flex items-center gap-4 mb-8 justify-center">
+                            <div class="h-0.5 bg-gray-300 flex-1 max-w-[60px] md:max-w-[100px]"></div>
+                            <h3 class="text-lg md:text-xl font-bold text-gray-500 tracking-widest text-center">その他掲載メニュー
+                            </h3>
+                            <div class="h-0.5 bg-gray-300 flex-1 max-w-[60px] md:max-w-[100px]"></div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                            <!-- Item 1 -->
+                            <div
+                                class="bg-white rounded-[32px] shadow-lg border border-gray-100 hover:-translate-y-2 transition-transform duration-300 flex flex-col overflow-hidden">
+                                <div class="h-56 w-full relative overflow-hidden shrink-0">
+                                    <img src="img/healing_stones_wood.avif" alt="イーマ・サウンドセラピー"
+                                        class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h4 class="text-xl font-bold text-gray-800 mb-4 border-b border-primary/20 pb-3">
+                                        イーマ・サウンドセラピー</h4>
+                                    <p class="text-sm text-gray-700 font-medium leading-relaxed mb-6 flex-grow">
+                                        イーマ・サウンドセラピーに興味がある方や、フルセッションを体験してみたい方におすすめのメニューです。<br>音と周波数の心地よさに包まれながら、心と身体のバランスを整える時間をご提供します。<br>
+                                    </p>
+                                    <div class="bg-secondary/30 rounded-2xl p-5 mb-4 space-y-2">
+                                        <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                            <div class="text-sm text-gray-500 font-bold">所要時間</div>
+                                            <div class="font-bold text-gray-800">90分</div>
+                                        </div>
+                                        <div class="flex justify-between items-end pt-1">
+                                            <div class="text-sm text-gray-500 font-bold">料金</div>
+                                            <div class="text-2xl font-black text-gray-800">11,000<span
+                                                    class="text-xs text-gray-500 font-bold ml-1">円</span></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-[13px] text-gray-500 bg-gray-50 p-3 rounded-xl leading-relaxed">
+                                        ※大人向けフルセッションです。<br>カウンセリングは含まれません。<br>22歳以下の方は、22歳以下向けメニューをご利用ください。<br>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Item 2 -->
+                            <div
+                                class="bg-white rounded-[32px] shadow-lg border border-gray-100 hover:-translate-y-2 transition-transform duration-300 flex flex-col overflow-hidden">
+                                <div class="h-56 w-full relative overflow-hidden shrink-0">
+                                    <img src="img/child_watermelon.avif" alt="親子向けイーマ・サウンドフルセッション"
+                                        class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h4
+                                        class="text-xl font-bold text-gray-800 mb-4 border-b border-primary/20 pb-3 leading-snug">
+                                        親子向けイーマ・<br class="md:hidden">サウンドフルセッション</h4>
+                                    <p class="text-sm text-gray-700 font-medium leading-relaxed mb-6 flex-grow">
+                                        心と身体を整えたい親子に向けた、2名様でご利用いただけるメニューです。<br>親子でゆったりとした時間を過ごしながら、心身を整えたい方におすすめです。<br>
+                                    </p>
+                                    <div class="bg-secondary/30 rounded-2xl p-5 mb-4 space-y-2">
+                                        <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                            <div class="text-sm text-gray-500 font-bold">所要時間</div>
+                                            <div class="font-bold text-gray-800">180分</div>
+                                        </div>
+                                        <div class="flex justify-between items-end pt-1">
+                                            <div class="text-sm text-gray-500 font-bold">料金</div>
+                                            <div class="text-2xl font-black text-gray-800">26,500<span
+                                                    class="text-xs text-gray-500 font-bold ml-1">円</span></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-[13px] text-gray-500 bg-gray-50 p-3 rounded-xl leading-relaxed">
+                                        ※午後にご利用の場合は、3時間確保のためご予約時に2枠続けてご予約いただき、ご希望時間をお知らせください。<br>午前は10:00〜13:00でのご案内となります。<br>料金の変更はございません。<br>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Item 3 -->
+                            <div
+                                class="bg-white rounded-[32px] shadow-lg border border-gray-100 hover:-translate-y-2 transition-transform duration-300 flex flex-col overflow-hidden">
+                                <div class="h-56 w-full relative overflow-hidden shrink-0">
+                                    <img src="img/abstract_sound_waves.avif" alt="22歳以下・大学生・専門学生・お子さま向けフルセッション"
+                                        class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h4
+                                        class="text-xl font-bold text-gray-800 mb-4 border-b border-primary/20 pb-3 leading-snug">
+                                        22歳以下・大学生・専門学生・<br>お子さま向けフルセッション</h4>
+                                    <p class="text-sm text-gray-700 font-medium leading-relaxed mb-6 flex-grow">
+                                        22歳以下の方やお子さま向けの本格的なフルセッションメニューです。<br>カウンセリングを含み、その方に合わせた音を選びながら、心と身体のバランスを整える時間をご提供します。<br>転写水・岩塩付きです。<br>
+                                    </p>
+                                    <div class="bg-secondary/30 rounded-2xl p-5 mb-4 space-y-2">
+                                        <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                            <div class="text-sm text-gray-500 font-bold">所要時間</div>
+                                            <div class="font-bold text-gray-800">120分</div>
+                                        </div>
+                                        <div class="flex justify-between items-end pt-1">
+                                            <div class="text-sm text-gray-500 font-bold">料金</div>
+                                            <div class="text-2xl font-black text-gray-800">8,800<span
+                                                    class="text-xs text-gray-500 font-bold ml-1">円</span></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-[13px] text-gray-500 bg-gray-50 p-3 rounded-xl leading-relaxed">
+                                        ※お子さまもこちらのメニューをご利用ください。<br>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Item 4 -->
+                            <div
+                                class="bg-white rounded-[32px] shadow-lg border border-gray-100 hover:-translate-y-2 transition-transform duration-300 flex flex-col overflow-hidden">
+                                <div class="h-56 w-full relative overflow-hidden shrink-0">
+                                    <img src="img/natural_remedies.avif" alt="ブレインスパ＋プロメヒール＋イーマ・サウンド"
+                                        class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="p-8 flex flex-col flex-grow">
+                                    <h4
+                                        class="text-xl font-bold text-gray-800 mb-4 border-b border-primary/20 pb-3 leading-snug">
+                                        ブレインスパ＋<br>プロメヒール＋<br class="md:hidden">イーマ・サウンド</h4>
+                                    <p class="text-sm text-gray-700 font-medium leading-relaxed mb-6 flex-grow">
+                                        脳波マシン、鉱石ローション、イーマ・サウンドを組み合わせた特別コースです。<br>ストレスをやわらげたい方、ゆっくり休みたい方、深くリラックスしたい方におすすめです。<br>3つのアプローチを同時に取り入れながら、心身をゆるやかに整えます。<br>
+                                    </p>
+                                    <div class="bg-secondary/30 rounded-2xl p-5 mt-auto space-y-2">
+                                        <div class="flex justify-between items-center border-b border-gray-200 pb-2">
+                                            <div class="text-sm text-gray-500 font-bold">所要時間</div>
+                                            <div class="font-bold text-gray-800">60分</div>
+                                        </div>
+                                        <div class="flex justify-between items-end pt-1">
+                                            <div class="text-sm text-gray-500 font-bold">料金</div>
+                                            <div class="text-2xl font-black text-gray-800">6,600<span
+                                                    class="text-xs text-gray-500 font-bold ml-1">円</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-20 fade-in-up stagger-delay-3">
+                        <a href="jump01.html" target="_blank"
+                            class="inline-block bg-primary text-white font-bold text-lg md:text-xl px-16 py-6 rounded-full shadow-xl hover:scale-105 transition-transform hover:bg-accent hover:shadow-2xl">
+                            メニュー詳細・ご予約は<br class="md:hidden">こちら
+                        </a>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Gallery (Premium Coverflow) -->
+        <section id="gallery" class="section-padding bg-transparent overflow-hidden fade-in-up relative">
+            <!-- Decorative Backgrounds -->
+            <div class="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-[100px] pointer-events-none">
+            </div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-accent/10 rounded-full blur-[120px] pointer-events-none">
+            </div>
+
+            <div class="container mx-auto max-w-[1280px] px-4 lg:px-[10px] relative z-10">
+                <div class="text-center mb-16 scale-in">
+                    <span class="text-primary font-black tracking-[0.3em] text-sm uppercase block mb-4">GALLERY</span>
+                    <h2 class="inline-block text-3xl md:text-5xl font-black text-gray-800">
+                        ギャラリー
+                    </h2>
+                    <div class="w-20 h-1.5 bg-primary mx-auto mt-6 rounded-full"></div>
+                </div>
+
+                <!-- Swiper -->
+                <div class="swiper gallery-slider w-full pb-20">
+                    <div class="swiper-wrapper">
+                        <!-- Slides -->
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/salon_candles_poster.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/salon_candles_poster.avif" alt="サロンの雰囲気"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/scented_candles.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/scented_candles.avif" alt="キャンドル"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/healing_gems.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/healing_gems.avif" alt="ヒーリングストーン"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/therapy_chest_session.avif" data-fancybox="gallery"
+                                class="block w-full h-full">
+                                <img src="img/therapy_chest_session.avif" alt="イーマ・サウンドセラピー"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/ototron_device_app.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/ototron_device_app.avif" alt="オトトロンとアプリ"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/green_leaves_bokeh.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/green_leaves_bokeh.avif" alt="リラックス空間"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/healing_crystals.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/healing_crystals.avif" alt="クリスタル"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                        <div
+                            class="swiper-slide w-[75%] md:w-[400px] aspect-[4/5] rounded-[32px] overflow-hidden shadow-2xl relative group">
+                            <a href="img/green_waveform.avif" data-fancybox="gallery" class="block w-full h-full">
+                                <img src="img/green_waveform.avif" alt="周波数イメージ"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- Workflow & Benefits -->
+        <!-- Voice -->
+        <!-- Voice -->
+        <section id="voice" class="section-padding bg-transparent overflow-hidden fade-in-up">
+            <div class="container mx-auto max-w-[1200px] px-4 lg:px-[10px]">
+                <div class="text-center mb-16 fade-in-up">
+                    <span class="text-primary font-black tracking-[0.3em] text-sm uppercase block mb-4">VOICE</span>
+                    <h2
+                        class="inline-block text-2xl md:text-3xl font-bold border-l-8 border-primary pl-4 text-gray-800">
+                        お客様の声
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12 lg:gap-8 mt-12">
+                    <!-- Voice 1 -->
+                    <div
+                        class="bg-quaternary p-8 md:p-10 rounded-[40px] shadow-sm border border-gray-100 fade-in-up stagger-delay-1 relative hover:shadow-md transition-shadow">
+                        <p class="text-gray-700 font-medium leading-relaxed text-[15px]">
+                            また参加したいまるで地球外のセラピーを受けたようだった。<br>
+                            何重にも重なる音によって、不思議な感覚へと誘われた。<br>
+                            チャクラのズレや大きさを知ることができたのはすごい収穫。<br>
+                            そしてそれを正しい位置に戻すことができるなんて！<br>
+                            それも、安慶名さんの柔らかい雰囲気とセラピーへの真摯な姿勢のお陰だと思う。<br>
+                            ありがとうございました。<br>
+                            症状改善へと一歩進められたので、頂いた波動水を真面目に飲んで、さらなる改善を目指したい。<br>
+                        </p>
+                    </div>
+
+                    <!-- Voice 2 -->
+                    <div
+                        class="bg-quaternary p-8 md:p-10 rounded-[40px] shadow-sm border border-gray-100 fade-in-up stagger-delay-2 relative hover:shadow-md transition-shadow">
+                        <p class="text-gray-700 font-medium leading-relaxed text-[15px]">
+                            日頃の介護のストレスで時々使わせてもらってます。<br>認知症の叔母から暴言を吐かれて、行き場のない怒りで心が折れそうになったら時、もうチャクラを整えてもらうしかないと思い、迷わずサウンド・スパイラルさんへ。<br><br>
+                            移転先のレトロな空間で、心理カウンセラーでもあり、レイキティーチャーでもあるマユミさんは、疲れ果てた私の心の内を察していただいて、とても真摯に話を聞いて下さいました。<br><br>
+                            そして今回は、ブレインスパというものを中心に受けたのですが、何ともか言えない、光と音の空間で一瞬にして異次元にいざなわれたようで、後半は熟睡してしまいました。<br>
+                            第三の目から光が入って、松果体にエネルギーが入っていくような感覚で、施術を受けた後は、とてもエネルギーに満ち溢れ、帰り道、虹が見えた時には、虹にも応援されている気分になり、胸が熱くなりました。<br>
+                            また疲れた時には伺いますので、どうぞよろしくお願いします。<br>
+                        </p>
+                    </div>
+
+                    <!-- Voice 3 -->
+                    <div
+                        class="bg-quaternary p-8 md:p-10 rounded-[40px] shadow-sm border border-gray-100 fade-in-up stagger-delay-3 relative hover:shadow-md transition-shadow">
+                        <p class="text-gray-700 font-medium leading-relaxed text-[15px]">
+                            私はパニック発作がたまに出ます。<br>しばらく無かったのですが、久しぶりに大きな不安感に襲われ、パニック発作があらわれました。<br>その後、なぜかイーマサウンドセラピーという言葉を思い出し、まゆみさんのところへ・・・<br><br>
+                            初めて受けた感想は、すごく心地よく、スピーカーから出てくる音に身体が反応してるのがジワジワとわかりました。<br>喉にあるチャクラがすごくズレていたのには驚きました^^;<br>
+                            調整後は温泉に入った後のように身体がフワフワし、暖かかったです。<br><br>
+                            その後三週間ほど経ったころから、一日に何度もおきてた心臓バクバクが落ち着いて呼吸がしやすくなり、不安感に襲われることが少なくなってきました。<br>感謝(T_T)<br>
+                            自分へのケアがすごく大切だなと感じこれからも続けていこうと思います♪
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-16 fade-in-up stagger-delay-3">
+                    <a href="jump04.html" target="_blank"
+                        class="inline-block bg-white text-primary border-2 border-primary font-bold text-lg md:text-xl px-12 py-5 rounded-full shadow hover:bg-primary hover:text-white transition-colors duration-300">
+                        お客様の声をさらに見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message/Greeting (Enhanced Lighting & Overlap Editorial Style) -->
+        <section id="message"
+            class="section-padding relative overflow-hidden bg-gradient-to-r from-secondary via-white to-quaternary">
+            <!-- Lighting Glow Effects -->
+            <div class="absolute -top-24 -left-24 w-96 h-96 bg-primary/20 rounded-full blur-[100px] animate-pulse">
+            </div>
+            <div class="absolute top-1/2 right-0 w-64 h-64 bg-primary/10 rounded-full blur-[80px]"></div>
+
+            <!-- Subtle Texture Pattern Overlay -->
+            <div class="absolute inset-0 opacity-[0.3]"
+                style="background-image: radial-gradient(#33caec 0.5px, transparent 0.5px); background-size: 30px 30px;">
+            </div>
+
+            <div class="container mx-auto max-w-[1280px]">
+                <div class="flex flex-col md:flex-row items-center relative">
+                    <!-- Image with Luminous Decorative Elements -->
+                    <div class="w-full md:w-1/2 relative z-10 reveal-left">
+                        <div class="relative p-4 md:p-10">
+                            <!-- Brighter Glow behind photo -->
+                            <div class="absolute inset-0 bg-primary/40 rounded-full blur-[120px] opacity-20"></div>
+                            <div
+                                class="image-wrapper-unique-6 shadow-[0_30px_60px_rgba(51,202,236,0.25)] border-4 border-white aspect-square overflow-hidden bg-white">
+                                <img src="img/message.jpg" alt="管理者：武田和弘" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Overlapping Card with Glass Lighting -->
+                    <div class="w-full md:w-[60%] md:-ml-24 mt-10 md:mt-0 relative z-20 reveal-right">
+                        <div
+                            class="bg-white/95 backdrop-blur-lg p-8 md:p-16 rounded-[80px] shadow-[0_50px_100px_rgba(0,0,0,0.05),0_0_50px_rgba(51,202,236,0.1)] border border-white relative overflow-hidden">
+                            <!-- Luminous Accent Circle -->
+                            <div class="absolute -top-10 -right-10 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>
+
+                            <div class="mb-10 relative z-10 fade-in-up stagger-delay-1">
+                                <h2
+                                    class="inline-block text-2xl md:text-3xl font-bold border-l-8 border-accent pl-4 text-gray-800">
+                                    管理者メッセージ</h2>
+                            </div>
+
+                            <div class="space-y-8 relative z-10 fade-in-up stagger-delay-2">
+                                <div class="relative">
+                                    <span
+                                        class="absolute -top-10 -left-6 text-[120px] text-primary/15 font-serif leading-none italic select-none">“</span>
+                                    <p class="text-xl md:text-2xl font-bold text-gray-900 leading-snug text-center">
+                                        私自身、多忙な日々の中で心身の<br>バランスを崩した経験があります。<br>そんな時に出会ったのが、<br>イーマ・サウンドセラピーでした。<br>
+                                    </p>
+                                </div>
+                                <div class="space-y-6 text-gray-700 leading-relaxed font-medium">
+                                    <p>
+                                        音と周波数に包まれる中で、少しずつ心と身体が整っていく感覚に救われ、本来の自分を取り戻せたことを今でもよく覚えています。<br>
+                                    </p>
+                                    <p>
+                                        この体験を、毎日をがんばる多くの方にも届けたい。<br>そんな想いから、Sound
+                                        Spiralを始めました。<br>音の心地よさに身をゆだねながら、ご自身をいたわる時間を過ごしていただけたら嬉しいです。<br>皆さまの心と身体が少しでも軽くなるよう、丁寧にサポートさせていただきます。<br>
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+            <!-- Contact/Access -->
+            <section id="contact" class="section-padding bg-transparent px-4 lg:px-[10px] fade-in-up">
+                <div class="container mx-auto max-w-[1280px]">
+                    <div class="text-center mb-16">
+                        <h2 class="inline-block text-2xl md:text-3xl font-bold bg-primary px-8 py-2 text-white">アクセス・相談
+                        </h2>
+                    </div>
+
+                    <div class="bg-white rounded-[80px] shadow-2xl p-8 md:p-16 border border-gray-100 fade-in-up">
+                        <div class="flex flex-col lg:flex-row gap-12">
+                            <div class="w-full lg:w-[40%] space-y-8">
+                                <div class="space-y-4">
+                                    <h3 class="text-2xl font-bold text-gray-800">サウンド・スパイラル</h3>
+                                    <p class="flex items-start gap-3 text-gray-700 font-medium">
+                                        <span class="text-primary font-bold w-24 shrink-0 inline-block">ADDRESS:</span>
+                                        〒900-0012<br>沖縄県那覇市泊1-22-7<br>ドルフィンズ・エコ・コート 3-C
+                                    </p>
+                                    <p class="flex items-start gap-3 text-gray-700 font-medium">
+                                        <span class="text-primary font-bold w-24 shrink-0 inline-block">TEL:</span>
+                                        <a href="tel:050-5448-6671" class="hover:underline">050-5448-6671</a>
+                                    </p>
+                                    <p class="flex items-start gap-3 text-gray-700 font-medium">
+                                        <span class="text-primary font-bold w-24 shrink-0 inline-block">営業時間:</span>
+                                        10時～20時
+                                    </p>
+                                    <p class="flex items-start gap-3 text-gray-700 font-medium">
+                                        <span class="text-primary font-bold w-24 shrink-0 inline-block">定休日:</span>
+                                        不定休
+                                    </p>
+                                </div>
+
+                                <div class="pt-8 border-t border-gray-100 flex flex-col gap-4">
+                                    <!-- LINE Button -->
+                                    <a href="jump02.html" target="_blank"
+                                        class="w-full flex items-center justify-center gap-2 bg-[#06C755] text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path
+                                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                            </path>
+                                        </svg>
+                                        LINEでお問い合わせ
+                                    </a>
+
+                                    <!-- Instagram Button -->
+                                    <a href="jump03.html" target="_blank"
+                                        class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#F56040] text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                        </svg>
+                                        Instagramを見る
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="w-full lg:w-[60%]">
+                                <div
+                                    class="aspect-square md:aspect-video w-full rounded-[48px] overflow-hidden shadow-xl">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.213208669859!2d127.6897265!3d26.2235284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e56b83f1b675ab%3A0x1c0e2f35e6289fa1!2z44K144Km44Oz44OJ44O744K544OR44Kk44Op44Or!5e0!3m2!1sja!2sjp!4v1781501071476!5m2!1sja!2sjp"
+                                        class="w-full h-full border-0" allowfullscreen="" loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative bg-[#3E8CC8] text-white pt-32 pb-32 lg:pb-12 px-4 lg:px-[10px]">
+        <!-- Wave Transition (Top) -->
+        <div class="absolute top-0 left-0 w-full overflow-hidden leading-[0] -translate-y-[99%] pointer-events-none">
+            <svg class="relative block w-[calc(100%+1.3px)] h-[50px] md:h-[80px]" data-name="Layer 1"
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    transform="translate(0 120) scale(1 -1)" class="fill-[#3E8CC8]"></path>
+            </svg>
+        </div>
+
+
+        <div class="container mx-auto max-w-[1200px] relative z-10">
+            <div class="flex flex-col items-center text-center space-y-12">
+                <!-- Brand Identity -->
+                <div class="fade-in-up">
+                    <div class="bg-white p-3 md:p-4 rounded-2xl inline-block shadow-lg">
+                        <img src="img/logo.avif" alt="サウンド・スパイラル" class="h-12 md:h-16 w-auto">
+                    </div>
+                </div>
+
+                <!-- Footer Navigation -->
+                <nav class="fade-in-up stagger-delay-1">
+                    <ul
+                        class="flex flex-wrap justify-center gap-x-8 gap-y-4 text-sm font-bold tracking-widest uppercase">
+                        <li><a href="#" class="hover:text-primary transition-all duration-300">トップ</a></li>
+                        <li><a href="#about" class="hover:text-primary transition-all duration-300">ABOUT</a></li>
+                        <li><a href="#service" class="hover:text-primary transition-all duration-300">イーマ・サウンドとは</a>
+                        </li>
+                        <li><a href="#menu" class="hover:text-primary transition-all duration-300">メニュー・料金</a></li>
+                        <li><a href="#voice" class="hover:text-primary transition-all duration-300">お客様の声</a></li>
+                        <li><a href="#contact" class="hover:text-primary transition-all duration-300">アクセス・予約</a></li>
+                    </ul>
+                </nav>
+
+
+
+                <!-- Copyright -->
+                <div class="pt-12 border-t border-white/20 w-full fade-in-up stagger-delay-3">
+                    <p class="text-center text-xs text-[#c2c6cd] tracking-[0.3em] font-medium uppercase">
+                        &copy; 2026 Sound Spiral <span class="mx-2">|</span> All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed UI -->
+    <a href="#" id="scrollTop"
+        class="fixed right-6 bottom-24 md:bottom-10 z-[50] w-14 h-14 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center shadow-xl border border-gray-200 transition-all opacity-0 pointer-events-none hover:-translate-y-1">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-gray-800" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </a>
+
+    <!-- SP Sticky CTA -->
+    <div
+        class="lg:hidden fixed bottom-0 left-0 w-full z-[150] bg-white grid grid-cols-3 p-2 gap-2 shadow-[0_-4px_20px_rgba(0,0,0,0.1)] border-t border-gray-100">
+        <a href="tel:050-5448-6671"
+            class="bg-gray-100 text-gray-800 py-3 rounded-[24px] font-bold text-center flex items-center justify-center gap-1 text-[13px]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+            </svg>
+            電話
+        </a>
+        <a href="jump01.html" target="_blank"
+            class="bg-accent text-gray-900 py-3 rounded-[24px] font-bold text-center flex items-center justify-center gap-1 text-[13px]">
+            Web
+        </a>
+        <a href="jump02.html" target="_blank"
+            class="bg-[#06C755] text-white py-3 rounded-[24px] font-bold text-center flex items-center justify-center gap-1 text-[13px]">
+            LINE
+        </a>
+    </div>
+
+    <!-- Libs JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+
+    <script src="Js/main.js?v=4"></script>
+    <script>
+        document.addEventListener('contextmenu', function (e) {
+            e.preventDefault();
+        });
+        document.addEventListener('copy', function (e) {
+            e.preventDefault();
+        });
+    </script>
+</body>
+
+</html>

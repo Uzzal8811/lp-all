@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>結婚相談所 PRESSO（プレッソ）| 横浜・あざみ野・たまプラーザの婚活サポート</title>
+    <meta name="description"
+        content="横浜・あざみ野・たまプラーザエリアを中心に、忙しく働く 30代・40代のための結婚相談所PRESSO。専任カウンセラーがあなたの理想の成婚を丁寧にサポートします。">
+
+    <!-- Favicon & Touch Icon -->
+    <link rel="icon" href="https://presso.happytry.website/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://presso.happytry.website/img/eyecatchy.jpg">
+
+    <!-- OGP Meta Tags -->
+    <meta property="og:site_name" content="結婚相談所 PRESSO（プレッソ）">
+    <meta property="og:title" content="結婚相談所 PRESSO（プレッソ）| 横浜・あざみ野・たまプラーザの婚活サポート">
+    <meta property="og:description"
+        content="横浜・あざみ野・たまプラーザエリアを中心に、忙しく働く 30代・40代のための結婚相談所PRESSO。専任カウンセラーがあなたの理想の成婚を丁寧にサポートします。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://presso.happytry.website/jumpweb.html">
+    <meta property="og:image" content="https://presso.happytry.website/img/eyecatchy.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="結婚相談所 PRESSO（プレッソ）| 横浜・あざみ野・たまプラーザの婚活サポート">
+    <meta name="twitter:description"
+        content="横浜・あざみ野・たまプラーザエリアを中心に、忙しく働く 30代・40代のための結婚相談所PRESSO。専任カウンセラーがあなたの理想の成婚を丁寧にサポートします。">
+    <meta name="twitter:image" content="https://presso.happytry.website/img/eyecatchy.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Cinzel:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        presso: {
+                            white: '#FFFFFF',
+                            green: '#F1F8F6',
+                            blue: '#F0F7FF',
+                            text: '#333333',
+                            accent: '#88A49C',
+                        },
+                    },
+                    fontSize: {
+                        'nav': '1.125rem', // 18px
+                        'nav-lg': '1.25rem', // 20px
+                    },
+                    fontFamily: {
+                        zen: ['"Zen Kaku Gothic New"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper.js (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-9DCET2ZLME');
+    </script>
+</head>
+
+<body class="font-zen text-presso-text bg-presso-white overflow-x-hidden" oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 w-full bg-white border-b border-gray-100 h-20 md:h-24">
+        <div class="container mx-auto px-2 sm:px-4 lg:px-8 h-full flex items-center justify-between">
+            <div class="flex-shrink-0">
+                <h1><a href="index.html"><img src="img/logo.webp" alt="PRESSO" class="h-12 md:h-16 w-auto"></a></h1>
+            </div>
+
+            <!-- PC Nav -->
+            <nav class="hidden lg:flex items-center space-x-10">
+                <a href="#about"
+                    class="text-nav md:text-nav-lg font-bold text-[#333] hover:text-[#88A49C] no-underline transition-colors uppercase tracking-widest">About</a>
+                <a href="#service"
+                    class="text-nav md:text-nav-lg font-bold text-[#333] hover:text-[#88A49C] no-underline transition-colors uppercase tracking-widest">Service</a>
+                <a href="#menu"
+                    class="text-nav md:text-nav-lg font-bold text-[#333] hover:text-[#88A49C] no-underline transition-colors uppercase tracking-widest">Plan</a>
+                <a href="#message"
+                    class="text-nav md:text-nav-lg font-bold text-[#333] hover:text-[#88A49C] no-underline transition-colors uppercase tracking-widest">Message</a>
+                <a href="#contact"
+                    class="text-nav md:text-nav-lg font-bold text-[#333] hover:text-[#88A49C] no-underline transition-colors uppercase tracking-widest">Access</a>
+                <a href="https://presso.happytry.website/jumpweb.html"
+                    class="text-nav md:text-nav-lg bg-[#88A49C] text-white px-8 py-3 rounded-full font-bold no-underline transition-all hover:opacity-90 hover:shadow-lg">WEB予約</a>
+            </nav>
+
+            <!-- Hamburger Button -->
+            <button id="menu-trigger"
+                class="lg:hidden flex items-center justify-center w-12 h-12 bg-transparent outline-none border-none cursor-pointer">
+                <svg class="w-8 h-8 text-[#88A49C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="pt-20 md:pt-24">
+        <!-- FV (First View) -->
+        <section class="relative w-full overflow-hidden">
+            <div class="swiper fv-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide overflow-hidden">
+                        <picture>
+                            <source media="(max-width: 768px)" srcset="https://presso.happytry.website/img/SPFV.jpg">
+                            <img src="https://presso.happytry.website/img/PCFV.jpg" alt="PRESSO FV 1"
+                                class="w-full h-auto block align-bottom">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- TV (Third View) / Problem Solving -->
+        <section id="problem" class="container mx-auto px-2 sm:px-4 lg:px-8 py-[80px] md:py-[120px] reveal">
+            <div class="max-w-[1100px] mx-auto">
+                <h2 class="text-2xl md:text-3xl font-bold mb-16 leading-tight text-center">一歩を踏み出したい<br
+                        class="lg:hidden">あなたに
+                </h2>
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-24 mb-16">
+                    <div class="w-full md:w-[45%] relative group">
+                        <!-- Decorative Offset Frame -->
+                        <div
+                            class="absolute top-4 -left-4 w-full h-full border-2 border-presso-accent -z-10 transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1">
+                        </div>
+                        <div class="absolute bottom-4 -right-4 w-full h-full bg-presso-green -z-20"></div>
+                        <img src="https://presso.happytry.website/img/concern.jpg" alt="悩み"
+                            class="w-full h-auto object-cover relative z-10">
+                    </div>
+                    <div class="w-full md:w-[55%]">
+                        <ul class="space-y-3">
+                            <li
+                                class="flex items-center p-4 my-2 bg-white shadow-lg border-l-4 border-presso-accent hover:translate-x-2 transition-transform duration-300">
+                                <span
+                                    class="flex-shrink-0 w-8 h-8 rounded-full bg-presso-green flex items-center justify-center text-presso-accent mr-4">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                            d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                </span>
+                                <span class="text-base md:text-lg font-bold text-gray-700">出会いがまったくない</span>
+                            </li>
+                            <li
+                                class="flex items-center p-4 my-2 bg-white shadow-lg border-l-4 border-presso-accent hover:translate-x-2 transition-transform duration-300">
+                                <span
+                                    class="flex-shrink-0 w-8 h-8 rounded-full bg-presso-green flex items-center justify-center text-presso-accent mr-4">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                            d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                </span>
+                                <span class="text-base md:text-lg font-bold text-gray-700">結婚したいけれど、<br
+                                        class="lg:hidden">どう進めていいかわからない</span>
+                            </li>
+                            <li
+                                class="flex items-center p-4 my-2 bg-white shadow-lg border-l-4 border-presso-accent hover:translate-x-2 transition-transform duration-300">
+                                <span
+                                    class="flex-shrink-0 w-8 h-8 rounded-full bg-presso-green flex items-center justify-center text-presso-accent mr-4">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                            d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                </span>
+                                <span class="text-base md:text-lg font-bold text-gray-700">恋愛に自信がなく、<br
+                                        class="lg:hidden">一歩踏み出せない</span>
+                            </li>
+                            <li
+                                class="flex items-center p-4 my-2 bg-white shadow-lg border-l-4 border-presso-accent hover:translate-x-2 transition-transform duration-300">
+                                <span
+                                    class="flex-shrink-0 w-8 h-8 rounded-full bg-presso-green flex items-center justify-center text-presso-accent mr-4">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                            d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                </span>
+                                <span class="text-base md:text-lg font-bold text-gray-700">忙しくて婚活の時間が取れない</span>
+                            </li>
+                            <li
+                                class="flex items-center p-4 my-2 bg-white shadow-lg border-l-4 border-presso-accent hover:translate-x-2 transition-transform duration-300">
+                                <span
+                                    class="flex-shrink-0 w-8 h-8 rounded-full bg-presso-green flex items-center justify-center text-presso-accent mr-4">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                            d="M5 13l4 4L19 7"></path>
+                                    </svg>
+                                </span>
+                                <span class="text-base md:text-lg font-bold text-gray-700">自分に合う人と本当に<br
+                                        class="lg:hidden">出会えるのか不安
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="bg-presso-green p-6 md:p-8 border-l-4 border-presso-accent text-center max-w-4xl mx-auto shadow-sm">
+                    <p class="text-lg md:text-xl font-medium leading-loose inline-block">
+                        その迷い、すべてPRESSOが<br class="lg:hidden">一緒に解決します。<br>あなたの未来のご縁を、<br
+                            class="lg:hidden">丁寧にサポートいたします。<br>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="relative w-full bg-presso-accent py-16 md:py-24 text-white overflow-hidden reveal">
+            <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <path d="M0 100 L100 0 L100 100 Z" fill="white"></path>
+                </svg>
+            </div>
+            <div class="container mx-auto px-2 sm:px-4 relative z-10">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-4">まずはお気軽に<br class="lg:hidden">ご相談ください</h2>
+                    <p class="text-white/80 tracking-widest text-sm md:text-base">専任のカウンセラーが<br
+                            class="lg:hidden">あなたの想いに寄り添います</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-10">
+                    <a href="tel:05054488140"
+                        class="group flex items-center justify-center gap-4 border-2 border-white/50 px-10 py-5 rounded-full text-xl font-bold hover:bg-white hover:text-presso-accent transition-all duration-500 whitespace-nowrap w-full md:w-auto">
+                        <svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z" />
+                        </svg>
+                        050-5448-8140
+                    </a>
+                    <a href="https://presso.happytry.website/jumpweb.html"
+                        class="bg-white text-presso-accent px-10 py-6 rounded-full text-xl font-bold hover:bg-white/90 transition-all duration-500 shadow-2xl btn-hover-effect whitespace-nowrap w-full md:w-auto text-center">
+                        WEB予約はこちら
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="bg-presso-blue py-[80px] md:py-[120px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            About</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">コンセプト</p>
+                    </div>
+                </div>
+                <div
+                    class="max-w-[1200px] mx-auto flex flex-col md:flex-row-reverse items-center justify-between gap-10 md:gap-24">
+                    <div class="w-full md:w-[40%] relative group">
+                        <!-- Decorative Offset Frame -->
+                        <div
+                            class="absolute top-4 -left-4 w-full h-full border-2 border-presso-accent -z-10 transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1">
+                        </div>
+                        <div class="absolute bottom-4 -right-4 w-full h-full bg-white -z-20"></div>
+                        <img src="https://presso.happytry.website/img/aboutus.jpg" alt="About PRESSO"
+                            class="w-full h-auto object-cover relative z-10">
+                    </div>
+                    <div class="w-full md:w-[55%]">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-10 leading-relaxed text-center lg:text-left">
+                            あざみ野<br class="lg:hidden">・たまプラーザエリアを<br class="lg:hidden">中心に<br
+                                class="hidden lg:block">理想の成婚を<br class="lg:hidden">サポートする結婚相談所
+                        </h3>
+                        <div class="space-y-8 text-lg leading-loose">
+                            <p>
+                                PRESSOは、あざみ野・たまプラーザエリアを中心に、横浜・東京の会員様をサポートする結婚相談所です。<br>オンライン対応も整えており、全国どこからでもご利用いただけます。<br>
+                            </p>
+                            <p>
+                                「運命の人と出会い、幸せな結婚を叶えたい」。<br>その想いに寄り添い、一人ひとりに合った手厚いサポートで、理想の出会いと成婚へ導きます。<br>
+                            </p>
+                            <p>
+                                専任カウンセラーによる丁寧なフォローで、安心して活動を進めていただける環境をご提供しています。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IBJ Numbers Section -->
+        <section id="ibj-numbers" class="bg-white py-[80px] md:py-[120px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2 class="text-3xl md:text-4xl font-bold tracking-[0.1em] text-presso-accent">数字で見るIBJ</h2>
+                    </div>
+                </div>
+
+                <div class="max-w-[1000px] mx-auto text-left md:text-center mb-16">
+                    <p class="text-lg leading-loose text-gray-700">
+                        IBJでは、約107,597名の会員様が登録されています。<br>
+                        <span class="text-sm text-gray-500">※2026年3月末時点のIBJ登録会員数</span><br><br>
+                        私たちは、業界最大級の会員数を誇る結婚相談所ネットワークIBJの加盟店として、<br class="hidden lg:block">
+                        約10万人という豊富な会員データベースを最大限に活用し、<br class="hidden lg:block">
+                        皆さまの理想のパートナー探しをきめ細やかにサポートしております。<br><br>
+                        お一人おひとりが思い描く「幸せな結婚」というゴールに向かって、<br class="hidden lg:block">
+                        私たちは、時に寄り添い、時に励まし、一歩一歩ともに前進していく存在でありたいと願っています。<br>
+                        まずは、無料カウンセリングにて、あなたの結婚への希望や、お悩みをお聞かせいただけませんか。
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-[1100px] mx-auto mb-16">
+                    <div class="bg-presso-green p-8 rounded-lg text-center shadow-sm">
+                        <p class="text-sm font-bold text-presso-accent mb-2">3月新規入会者数</p>
+                        <p class="text-4xl font-bold mb-2"><span class="js-counter" data-count="6389">0</span> <span
+                                class="text-lg">名</span></p>
+                        <p class="text-[10px] text-gray-400">（2026年3月末時点 / IBJ会員データ）</p>
+                    </div>
+                    <div class="bg-presso-green p-8 rounded-lg text-center shadow-sm">
+                        <p class="text-sm font-bold text-presso-accent mb-2">月間・お見合い成立数</p>
+                        <p class="text-4xl font-bold mb-1"><span class="js-counter" data-count="92504">0</span> <span
+                                class="text-lg">件</span></p>
+                        <p class="text-[10px] font-bold text-presso-accent mb-1">※単独で過去最高値</p>
+                        <p class="text-[10px] text-gray-400">（2026年3月末時点 / IBJ会員データ）</p>
+                    </div>
+                    <div class="bg-presso-green p-8 rounded-lg text-center shadow-sm">
+                        <p class="text-sm font-bold text-presso-accent mb-2">3月成婚者数</p>
+                        <p class="text-4xl font-bold mb-2"><span class="js-counter" data-count="1963">0</span> <span
+                                class="text-lg">名</span></p>
+                        <p class="text-[10px] text-gray-400">（2026年3月末時点 / IBJ会員データ）</p>
+                    </div>
+                </div>
+
+                <p class="text-center text-gray-600 text-sm md:text-base font-bold mb-8">☆3月のお見合い成立数が単独で過去最高を記録いたしました。☆
+                </p>
+
+                <div class="text-center">
+                    <a href="https://www.ibjapan.com/" target="_blank"
+                        class="inline-block border-2 border-presso-accent text-presso-accent px-12 py-4 rounded-full font-bold hover:bg-presso-accent hover:text-white transition-all duration-300">
+                        IBJ公式サイト→
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="py-[80px] md:py-[120px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Service</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">サービス紹介</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 max-w-[1200px] mx-auto">
+                    <!-- Point 1 -->
+                    <div class="flex flex-col group">
+                        <div class="overflow-hidden mb-8">
+                            <img src="https://presso.happytry.website/img/service1.jpg" alt=""
+                                class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                        <h4 class="text-lg md:text-xl font-bold mb-4 flex items-start">
+                            <span
+                                class="text-3xl font-black text-presso-accent mr-2 italic inline-block transform -skew-x-12 leading-none">01</span>
+                            プロフィール＆写真を<br class="hidden lg:block">プロが添削
+                        </h4>
+                        <p class="text-base text-gray-600 leading-relaxed">
+                            あなたの魅力がしっかり伝わるよう、自己紹介文から写真選びまで丁寧にブラッシュアップ。<br>第一印象アップを徹底サポートします。 </p>
+                    </div>
+                    <!-- Point 2 -->
+                    <div class="flex flex-col group">
+                        <div class="overflow-hidden mb-8">
+                            <img src="https://presso.happytry.website/img/service2.jpg" alt=""
+                                class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                        <h4 class="text-lg md:text-xl font-bold mb-4 flex items-start">
+                            <span
+                                class="text-3xl font-black text-presso-accent mr-2 italic inline-block transform -skew-x-12 leading-none">02</span>
+                            LINEでいつでも無料相談
+                        </h4>
+                        <p class="text-base text-gray-600 leading-relaxed">
+                            活動中の悩みや不安は、LINEで気軽に相談OK。原則24時間以内の返信で、タイムリーにサポートします。
+                    </div>
+                    <!-- Point 3 -->
+                    <div class="flex flex-col group">
+                        <div class="overflow-hidden mb-8">
+                            <img src="https://presso.happytry.website/img/service3.jpg" alt=""
+                                class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                        <h4 class="text-lg md:text-xl font-bold mb-4 flex items-start">
+                            <span
+                                class="text-3xl font-black text-presso-accent mr-2 italic inline-block transform -skew-x-12 leading-none">03</span>
+                            AI診断でぴったりのお相手探し
+                        </h4>
+                        <p class="text-base text-gray-600 leading-relaxed">
+                            AIによる診断を活用しながら、お相手の条件設定や検索のコツもアドバイス。効率よく理想のお相手と出会える環境を整えます。
+                    </div>
+                    <!-- Point 4 -->
+                    <div class="flex flex-col group">
+                        <div class="overflow-hidden mb-8">
+                            <img src="https://presso.happytry.website/img/service4.jpg" alt=""
+                                class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                        <h4 class="text-lg md:text-xl font-bold mb-4 flex items-start">
+                            <span
+                                class="text-3xl font-black text-presso-accent mr-2 italic inline-block transform -skew-x-12 leading-none">04</span>
+                            お見合い後も手厚いフォロー
+                        </h4>
+                        <p class="text-base text-gray-600 leading-relaxed">
+                            お見合いの振り返りや会話内容を一緒に整理し、次のお見合いやデートにつながる具体的なアドバイスを行います。<br></p>
+                    </div>
+                    <!-- Point 5 -->
+                    <div class="flex flex-col group">
+                        <div class="overflow-hidden mb-8">
+                            <img src="https://presso.happytry.website/img/service5.jpg" alt=""
+                                class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                        <h4 class="text-lg md:text-xl font-bold mb-4 flex items-start">
+                            <span
+                                class="text-3xl font-black text-presso-accent mr-2 italic inline-block transform -skew-x-12 leading-none">05</span>
+                            メッセージのやり取りも<br class="hidden lg:block">安心サポート
+                        </h4>
+                        <p class="text-base text-gray-600 leading-relaxed">
+                            メール・LINEの文面づくりや送るタイミングもプロがサポート。お見合い前後のコミュニケーションをしっかりフォローします。 </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section 2 -->
+        <section class="w-full bg-presso-green py-24 text-presso-text reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">成婚への第一歩を<br class="lg:hidden">踏み出しませんか？</h2>
+                <p class="text-presso-text/70 mb-12 tracking-[0.2em] text-sm md:text-lg">PRESSOがあなたの幸せな未来を<br
+                        class="lg:hidden">全力でサポートします</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8">
+                    <a href="tel:05054488140"
+                        class="group flex items-center justify-center gap-4 border-2 border-presso-accent/30 text-presso-accent px-10 py-5 rounded-full text-xl font-bold hover:bg-presso-accent hover:text-white transition-all duration-500 whitespace-nowrap w-full md:w-auto">
+                        <svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z" />
+                        </svg>
+                        050-5448-8140
+                    </a>
+                    <a href="https://presso.happytry.website/jumpweb.html"
+                        class="bg-presso-accent text-white px-10 py-6 rounded-full text-xl font-bold hover:bg-opacity-90 transition-all duration-500 shadow-2xl btn-hover-effect whitespace-nowrap w-full md:w-auto">
+                        無料カウンセリング予約
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu / Plan Section -->
+        <section id="menu" class="relative py-[120px] md:py-[200px] overflow-hidden reveal">
+            <div class="absolute inset-0 z-0 bg-fixed bg-cover bg-center"
+                style="background-image: url('https://presso.happytry.website/img/bg.jpg');">
+            </div>
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8 relative z-10">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Plan</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">料金プラン</p>
+                    </div>
+                </div>
+
+                <div
+                    class="max-w-[1100px] mx-auto bg-white/80 backdrop-blur-sm p-5 md:p-20 flex flex-col md:flex-row items-center gap-16 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.1)] relative">
+                    <div class="w-full md:w-[45%] relative group">
+                        <!-- Decorative Offset Frame (Matching stunning style) -->
+                        <div
+                            class="absolute top-4 -left-4 w-full h-full border-2 border-presso-accent -z-10 transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1">
+                        </div>
+                        <div class="absolute bottom-4 -right-4 w-full h-full bg-presso-green -z-20"></div>
+                        <img src="https://presso.happytry.website/img/plan.jpg" alt="Standard Plan"
+                            class="w-full h-auto object-cover relative z-10">
+                    </div>
+                    <div class="w-full md:w-[55%]">
+                        <h3 class="text-3xl font-bold mb-8 border-b-2 border-presso-accent pb-4 inline-block">スタンダード<br
+                                class="lg:hidden">プラン
+                        </h3>
+                        <div class="space-y-4 mb-10 text-gray-700">
+                            <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                                <span class="font-bold">入会金</span>
+                                <span class="font-bold text-xl">44,000<span
+                                        class="text-xs ml-1 font-normal text-gray-400">円（税込）</span></span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                                <span class="font-bold">登録料</span>
+                                <span class="font-bold text-xl">22,000<span
+                                        class="text-xs ml-1 font-normal text-gray-400">円（税込）</span></span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                                <span class="font-bold">月会費</span>
+                                <span class="font-bold text-xl">11,000<span
+                                        class="text-xs ml-1 font-normal text-gray-400">円（税込）</span></span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                                <span class="font-bold">お見合い費</span>
+                                <span class="font-bold text-xl">無料</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                                <span class="font-bold">ご成婚料</span>
+                                <span class="font-bold text-2xl text-presso-accent">220,000<span
+                                        class="text-xs ml-1 font-normal text-gray-400">円（税込）</span></span>
+                            </div>
+                        </div>
+
+                        <div class="bg-presso-green/50 p-6 rounded-lg mb-8">
+                            <p class="font-bold text-presso-accent mb-4 underline decoration-2 underline-offset-4">
+                                バランス重視で着実に婚活を進めたい方向けのプランです。</p>
+                            <ul class="space-y-2 text-gray-700 font-medium mb-4">
+                                <li class="flex items-center gap-2">● 月のお申し込み件数：150件</li>
+                                <li class="flex items-center gap-2">● 申し受け人数：無制限</li>
+                                <li class="flex items-center gap-2">● システム利用し放題</li>
+                                <li class="flex items-center gap-2">● メール・LINEサポート</li>
+                                <li class="flex items-center gap-2">● 月1回の対面（オンライン）カウンセリング</li>
+                                <li class="flex items-center gap-2">● プロフィール添削：無料</li>
+                            </ul>
+                            <p class="text-sm text-gray-600 leading-relaxed border-t border-white pt-4">
+                                プロフィール添削、定期面談、デートやLINEのアドバイスなどに加え、マッチングサポートも行います。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-12 md:mt-20">
+                    <a href="https://presso-bridal.jp/price/"
+                        class="inline-block bg-presso-accent text-white px-10 py-4 rounded-full font-bold hover:opacity-90 transition-all shadow-lg text-lg">
+                        その他メニューはコチラ→
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flow Section -->
+        <section id="flow" class="py-[80px] md:py-[120px] bg-presso-blue reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2 class="text-3xl md:text-4xl font-bold tracking-[0.1em] text-presso-accent uppercase">Flow
+                        </h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">無料相談からご成婚までの流れ
+                        </p>
+                    </div>
+                </div>
+
+                <div class="max-w-[900px] mx-auto relative">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            1</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">１．無料相談&<br
+                                    class="lg:hidden">カウンセリング</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">カウンセリングは無料で実施しております。
+                                まずは相談者さまのお悩みやご状況、お相手に求める条件などをお伺いします。</p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 2 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            2</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">２．入会手続き</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                当結婚相談所のサービス内容や料金プラン、方針にご納得いただき、ご入会の意思を確認できましたら、入会手続きを行います。</p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 3 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            3</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">３．必要書類のご準備</h4>
+                            <div class="text-gray-600 leading-relaxed text-sm md:text-base space-y-1">
+                                <p class="mb-2 font-bold">婚活を開始するにあたり、下記の書類のご準備をお願いしております。</p>
+                                <p>・住民票(3ヶ月以内のもの/マイナンバー記載のない書式)</p>
+                                <p>・独身証明書(3ヶ月以内のもの)</p>
+                                <p>・写真付き身分証明書(運転免許証等)</p>
+                                <p>・最終学歴証明書 ※短大卒以上の方(卒業証書のコピーまたは卒業証明書原本)</p>
+                                <p>・収入証明書</p>
+                                <p>・勤務先が確認できるもの(社員証、健康保険証等)</p>
+                                <p>・国家資格免許証コピーなど</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 4 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            4</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">４．プロフィール作成</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                婚活の成功は、プロフィール作成からと言っても過言ではありません。皆さまの魅力や個性が伝わるプロフィールを、カウンセラーと一緒につくりましょう。※プランによって写真撮影が含まれるケースもございます。
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 5 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            5</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">５．お相手探し</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                必要な書類やプロフィールが揃えば、本格的な活動をスタートできます。業界最大級の
+                                会員数を誇るIBJのデータベースから、会ってみたいと思うお相手を見つけて、お見合いを申し込みましょう。</p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 6 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            6</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">６．お見合い</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                お相手へのお見合い申し込みが合意されると、担当カウンセラーがお見合い日程を調整します。お見合い場所は、ホテルのラウンジを利用するケースが多いです。</p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 7 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            7</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">７．プレ交際</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                お見合い相手とさらにデートをしたい場合は、1ヶ月程度のプレ交際期間にうつります。プレ交際はいわゆる、お友達の関係となり、複数人とプレ交際をすすめて問題ございません。デートプランや服装などもアドバイスいたします。
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 8 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            8</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">８．真剣交際</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                プレ交際をして一定期間が経過したら、お一人の方にしぼっていただき、結婚を前提にした真剣交際の段階にうつります。お相手のお気持ちの確認作業やプロポーズのタイミングへのアドバイスなど、会員さまのお気持ちに寄り添い進めてまいります。
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="flex justify-center mb-12"><svg class="w-8 h-8 text-presso-accent/30" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7-7-7">
+                            </path>
+                        </svg></div>
+
+                    <!-- Step 9 -->
+                    <div class="flex flex-col md:flex-row items-center gap-6 mb-12 relative">
+                        <div
+                            class="w-16 h-16 rounded-full bg-presso-accent text-white flex items-center justify-center text-2xl font-bold shrink-0 z-10 shadow-lg">
+                            9</div>
+                        <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm flex-1 w-full">
+                            <h4 class="text-xl font-bold mb-3 border-b border-gray-100 pb-2">９．プロポーズ・ご成婚</h4>
+                            <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                結婚に向けてのお二人の意思が固まれば、ご成婚となります。ご成婚は、婚活におけるゴールとなります。 結婚後も夫婦生活における不安なことなどございましたら、お気軽にご相談ください。
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center">
+                    <a href="https://presso-bridal.jp/flow/" target="_blank"
+                        class="inline-block border-2 border-presso-accent text-presso-accent px-12 py-4 rounded-full font-bold hover:bg-presso-accent hover:text-white transition-all duration-300 shadow-xl">
+                        詳細はコチラ→
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-[80px] md:py-[120px] bg-white reveal">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2 class="text-3xl md:text-4xl font-bold tracking-[0.1em] text-presso-accent">よくある質問</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2 uppercase">FAQ
+                        </p>
+                    </div>
+                </div>
+
+                <div class="max-w-[800px] mx-auto space-y-4">
+                    <!-- Q1 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span
+                                    class="text-base md:text-lg font-bold leading-relaxed">詳しくお話を聞きたいのですが、カウンセリングで無理やり入会させられませんか？</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <p class="text-gray-600 leading-loose text-base">
+                                    カウンセリングで強引な勧誘などは一切行いませんので、安心してご相談くださいませ。じっくりご検討いただいた上で、ご入会について判断いただければと思います。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span
+                                    class="text-base md:text-lg font-bold leading-relaxed">カウンセリングでは、どんなことを聞かれるのでしょうか？</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <div class="text-gray-600 leading-loose text-base">
+                                    現在のご状況や結婚への思い、相手に望まれること等をお伺いいたします。<br>
+                                    一方で、結婚相談所に対する質問やご不明点があれば、どんなことでもお気軽にご質問ください。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span
+                                    class="text-base md:text-lg font-bold leading-relaxed">プライバシーはきちんと守られるのでしょうか？</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <p class="text-gray-600 leading-loose text-base">
+                                    お預かりした個人情報は、厳重に管理されており、外部に漏れるようなことは一切ございません。「秘密厳守」が会員さまとの信頼関係の第一歩だと考えております。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span
+                                    class="text-base md:text-lg font-bold leading-relaxed">家族に結婚相談所への入会を知られたくないです。</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <p class="text-gray-600 leading-loose text-base">
+                                    ご本人以外へのご連絡やコンタクトは一切ありませんので、ご安心くださいませ。連絡方法などは会員さまのご希望を尊重いたします。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span class="text-base md:text-lg font-bold leading-relaxed">再婚の場合でも入会できますか？</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <p class="text-gray-600 leading-loose text-base">会員さまには再婚の方も多数いらっしゃいます。どうぞご安心くださいませ。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q6 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span
+                                    class="text-base md:text-lg font-bold leading-relaxed">婚活は、どのくらいの期間を要するのでしょうか？</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <p class="text-gray-600 leading-loose text-base">
+                                    多くの結婚相談所が「1年」を婚活期間として想定しています。結婚はご縁であるものの、ダラダラと続けるとモチベーションも下がってしまいます。婚活ではスピードと密度が大切です。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q7 -->
+                    <div
+                        class="faq-item border border-gray-100 bg-presso-green/30 rounded-lg overflow-hidden transition-all duration-300">
+                        <button class="faq-toggle w-full flex items-center justify-between p-5 md:p-6 text-left group">
+                            <span class="flex items-start gap-4">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">Q.</span>
+                                <span class="text-base md:text-lg font-bold leading-relaxed">他都道府県からの入会は可能でしょうか？</span>
+                            </span>
+                            <span
+                                class="faq-icon shrink-0 ml-4 w-6 h-6 flex items-center justify-center rounded-full border border-presso-accent text-presso-accent transition-transform duration-300 group-[.active]:rotate-180">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </button>
+                        <div
+                            class="faq-content max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-5 md:p-6 pt-0 flex items-start gap-4 border-t border-white/50 mt-2">
+                                <span class="text-presso-accent font-cinzel text-xl md:text-2xl font-bold">A.</span>
+                                <p class="text-gray-600 leading-loose text-base">もちろん可能です。神奈川県以外の方からお申し込みも歓迎しております。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12 md:mt-16">
+                    <a href="https://presso-bridal.jp/faq/" target="_blank"
+                        class="inline-block border-2 border-presso-accent text-presso-accent px-12 py-4 rounded-full font-bold hover:bg-presso-accent hover:text-white transition-all duration-300 shadow-xl">
+                        その他のご質問→
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-[80px] md:py-[120px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Gallery</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">ギャラリー</p>
+                    </div>
+                </div>
+
+                <div class="swiper gallery-swiper overflow-hidden rounded-lg">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery1.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery2.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery3.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery4.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery5.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery6.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery7.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                        <div class="swiper-slide cursor-zoom-in"
+                            onclick="window.openModal(this.querySelector('img').src)">
+                            <img src="img/gallery8.jpg" alt=""
+                                class="w-full aspect-square object-cover transition-all duration-700">
+                        </div>
+                    </div>
+                    <div
+                        class="swiper-button-next !text-presso-accent !w-12 !h-12 !bg-white/90 rounded-full shadow-2xl after:!content-none flex items-center justify-center hover:bg-white transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </div>
+                    <div
+                        class="swiper-button-prev !text-presso-accent !w-12 !h-12 !bg-white/90 rounded-full shadow-2xl after:!content-none flex items-center justify-center hover:bg-white transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M7 16l-4-4m0 0l4-4m-4 4h18"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section id="voice" class="bg-presso-blue py-[80px] md:py-[120px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Voice</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">お客様の声</p>
+                    </div>
+                </div>
+
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-[1200px] mx-auto">
+                    <!-- Review 1: N A -->
+                    <div class="p-5 md:p-6 bg-white shadow-xl flex flex-col">
+                        <div class="flex items-center mb-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-presso-accent text-white flex items-center justify-center font-bold text-base mr-3 flex-shrink-0">
+                                NA
+                            </div>
+                            <div>
+                                <p class="font-bold text-base">N A</p>
+                                <div class="text-yellow-400 text-lg tracking-tighter">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-base leading-loose text-gray-700">
+                            婚活のためにお世話になっています。<br>料金が適正で、コストパフォーマンスが非常に良いです！<br>カウンセラーの方はとても親切で、丁寧に対応してくださいます。<br>安心して話すことができるので、Pressoで始めてよかったなと思います。<br>婚活を始めるにあたって、おすすめです！
+                        </p>
+                    </div>
+                    <!-- Review 2: ねるわた -->
+                    <div class="p-5 md:p-6 bg-white shadow-xl flex flex-col">
+                        <div class="flex items-center mb-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-presso-accent text-white flex items-center justify-center font-bold text-base mr-3 flex-shrink-0">
+                                ね
+                            </div>
+                            <div>
+                                <p class="font-bold text-base">ねるわた</p>
+                                <div class="text-yellow-400 text-lg tracking-tighter">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-base leading-loose text-gray-700">
+                            結婚相談所を利用しています。<br>カウンセラーの方も親切で、毎回熱心にアドバイスをいただいています。<br>困った時には直ぐに対応していただけるので安心です。<br>価格も良心的で、とてもコストパフォーマンスが高いと思います。<br>雰囲気の良い相談所なので気軽に足を運んでみてください。
+                        </p>
+                    </div>
+                    <!-- Review 3: ぶどうぱん -->
+                    <div class="p-5 md:p-6 bg-white shadow-xl flex flex-col">
+                        <div class="flex items-center mb-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-presso-accent text-white flex items-center justify-center font-bold text-base mr-3 flex-shrink-0">
+                                ぶ
+                            </div>
+                            <div>
+                                <p class="font-bold text-base">ぶどうぱん</p>
+                                <div class="text-yellow-400 text-lg tracking-tighter">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-base leading-loose text-gray-700">
+                            横浜で開催される婚活パーティーの相談をしました。<br>
+                            当日着て行く服装の相談や服のサイズに悩んでいたところ服の試着まで付き合ってくれる最高のカウンセラーさんです。<br>親身になって話を聞いてくれて、具体的なアドバイスもいただけたおかげで婚活パーティーで見事にマッチングすることができました。<br>おすすめのカウンセリングスポットです！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="py-[80px] md:py-[150px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Message</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">想い</p>
+                    </div>
+                </div>
+
+                <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-32">
+                    <div class="w-full md:w-[60%] order-2 md:order-1">
+                        <h3
+                            class="text-3xl md:text-4xl font-bold mb-12 leading-relaxed tracking-tight underline decoration-presso-accent decoration-4 underline-offset-8 text-center lg:text-left">
+                            すてきなご縁を<br class="lg:hidden">おつなぎしていきます。</h3>
+                        <div class="space-y-10 text-lg md:text-xl leading-loose text-gray-700">
+                            <p>
+                                PRESSOは、会員さま一人ひとりに寄り添い、幸せな未来へ進むための心強いパートナーでありたいと願っています。<br>恋愛経験が少ない方も、婚活に踏み出す勇気がなかなか出ない方も、どうかご安心ください。<br>真面目に働くあなたの努力が、人生の幸福にもつながるよう、丁寧にサポートいたします。<br>
+                            </p>
+                            <p>
+                                基本は直接お会いしてお話を重ねながら進めていきますが、遠方の方や忙しい方にはオンラインでのカウンセリングにも対応しております。<br>どうぞお気軽にご相談ください。<br>あなたの大切な未来に寄り添えることを心より願っています。<br>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-[40%] order-1 md:order-2">
+                        <img src="https://presso.happytry.website/img/message.jpg" alt="Representative Message"
+                            class="w-full h-auto shadow-[-30px_-30px_0_rgba(136,164,156,0.1)]">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Staff Section -->
+        <section id="staff" class="bg-presso-green py-[80px] md:py-[120px] reveal">
+            <div class="container mx-auto px-2 sm:px-4 lg:px-8">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Staff</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">スタッフ紹介</p>
+                    </div>
+                </div>
+
+                <div
+                    class="max-w-[1100px] mx-auto bg-white p-5 md:p-20 shadow-2xl flex flex-col md:flex-row items-center md:items-start gap-12 md:gap-16">
+                    <div
+                        class="w-48 h-48 md:w-52 md:h-52 shrink-0 overflow-hidden rounded-full border-8 border-presso-blue shadow-lg">
+                        <img src="https://presso.happytry.website/img/face.jpg" alt="Shiori Nomoto"
+                            class="w-full h-full object-cover grayscale-[10%]">
+                    </div>
+                    <div class="text-center md:text-left flex-1">
+                        <p class="text-presso-accent font-bold tracking-widest mb-2 uppercase italic">Representative
+                            Counselor</p>
+                        <h4 class="text-3xl font-bold mb-10">代表カウンセラー<br class="md:hidden">野本 詩織</h4>
+                        <div class="space-y-8 text-base md:text-lg leading-loose text-gray-700 text-left">
+                            <p>
+                                教育職に15年携わってきた経験を活かし、表に出るタイプでない方の魅力を見つけて引き出すことを得意としています。<br>
+                            </p>
+                            <p>
+                                控えめでも、誠実に努力を積み重ねる方、縁の下で支える力を持つ方――そんな“内に秘めた花”を咲かせるお手伝いが私の役目です。<br>
+                            </p>
+                            <p>
+                                お一人おひとりの良さを丁寧に見つめながら、人生のパートナー探しを前向きに、そして楽しみながら進めていけるよう全力でサポートいたします。<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Access Section -->
+        <section id="contact" class="py-[100px] md:py-[150px] reveal">
+            <div class="container mx-auto px-2 sm:px-4">
+                <div class="text-center mb-16 md:mb-24">
+                    <div class="flex flex-col items-center justify-center">
+                        <div class="w-[1px] h-16 bg-presso-accent mb-3"></div>
+                        <h2
+                            class="text-5xl md:text-7xl font-bold tracking-[0.1em] uppercase text-presso-accent leading-none">
+                            Access</h2>
+                        <p class="text-sm md:text-base font-bold text-presso-text tracking-[0.5em] mt-2">アクセス</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-12 lg:gap-24 max-w-[1200px] mx-auto mb-10">
+                    <!-- Left: Contact Details -->
+                    <div>
+                        <h4 class="text-3xl font-bold mb-10 tracking-wide text-presso-accent">PRESSO（プレッソ）</h4>
+                        <div class="space-y-6 text-lg">
+
+                            <div class="flex items-start">
+                                <span class="w-28 text-gray-400 text-sm font-bold tracking-widest mt-1">所在地</span>
+                                <p>〒225-0002<br>神奈川県横浜市青葉区美しが丘1-13-10<br>吉村ビル107号</p>
+                            </div>
+                            <div class="flex items-start text-2xl font-bold">
+                                <span class="w-28 text-gray-400 text-sm font-bold tracking-widest mt-3">電話番号</span>
+                                <p><a href="tel:05054488140"
+                                        class="hover:text-presso-accent transition-colors">050-5448-8140</a></p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="w-28 text-gray-400 text-sm font-bold tracking-widest mt-1">営業時間</span>
+                                <p>10:00 〜 20:00</p>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="w-28 text-gray-400 text-sm font-bold tracking-widest mt-1">定休日</span>
+                                <p>不定休</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Logistics & SNS -->
+                    <div class="flex flex-col space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <!-- Consultation Area -->
+                            <div class="bg-presso-green/20 p-8 rounded-xl border border-presso-accent/5">
+                                <h5 class="flex items-center text-xl font-bold text-presso-accent mb-6">
+                                    <svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                        </path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    ご相談場所
+                                </h5>
+                                <div class="text-base text-gray-700 space-y-2">
+                                    <p>・神奈川、東京(他地域も可)</p>
+                                    <p>・全国オンライン対応可能</p>
+                                </div>
+                            </div>
+                            <!-- Payment -->
+                            <div class="bg-presso-green/20 p-8 rounded-xl border border-presso-accent/5">
+                                <h5 class="flex items-center text-xl font-bold text-presso-accent mb-6">
+                                    <svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z">
+                                        </path>
+                                    </svg>
+                                    支払方法
+                                </h5>
+                                <div class="text-base text-gray-700 space-y-2">
+                                    <p>・現金</p>
+                                    <p>・銀行振込</p>
+                                    <p>・PayPay</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm">
+                            <div class="grid grid-cols-2 sm:grid-cols-5 gap-4">
+                                <a href="https://www.instagram.com/7presso?igsh=Nml4NnU5aTdoMG8x&utm_source=qr"
+                                    target="_blank"
+                                    class="flex flex-col items-center justify-center p-3 rounded-lg hover:bg-presso-green/10 transition-all group">
+                                    <svg class="w-6 h-6 text-presso-accent mb-2" fill="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4C18.39,20 20,18.39 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z" />
+                                    </svg>
+                                    <span class="text-[10px] font-bold uppercase tracking-tighter">Instagram</span>
+                                </a>
+                                <a href="https://x.com/7presso?s=21&t=hhtNlK_NvpiJDQeAZS1yJA" target="_blank"
+                                    class="flex flex-col items-center justify-center p-3 rounded-lg hover:bg-presso-green/10 transition-all group">
+                                    <svg class="w-6 h-6 text-presso-accent mb-2" fill="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                                    </svg>
+                                    <span class="text-[10px] font-bold uppercase tracking-tighter">X (Twitter)</span>
+                                </a>
+                                <a href="https://note.com/7presso" target="_blank"
+                                    class="flex flex-col items-center justify-center p-3 rounded-lg hover:bg-presso-green/10 transition-all group">
+                                    <svg class="w-6 h-6 text-presso-accent mb-2" fill="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" />
+                                    </svg>
+                                    <span class="text-[10px] font-bold uppercase tracking-tighter">note</span>
+                                </a>
+                                <a href="https://page.line.me/732gnofp" target="_blank"
+                                    class="flex flex-col items-center justify-center p-3 rounded-lg hover:bg-presso-green/10 transition-all group">
+                                    <svg class="w-6 h-6 text-presso-accent mb-2" fill="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M12,2C6.48,2,2,4.84,2,8.32c0,1.99,1.45,3.75,3.62,4.88c-0.34,1.24-1.22,4.35-1.4,4.98c-0.18,0.63,0.1,0.63,0.1,0.63 c0.37,0,1.06-0.34,1.49-0.57l4.35-2.61C10.74,15.86,11.37,16,12,16c5.52,0,10-2.84,10-6.32S17.52,2,12,2z M10.22,10.14h-1.1v-2.1 c0-0.41-0.33-0.74-0.74-0.74h-0.37c-0.41,0-0.74,0.33-0.74,0.74v2.1c0,0-0.33,0-0.37,0c-0.41,0-0.74,0.33-0.74,0.74v0.37 c0,0.41,0.33,0.74,0.74,0.74h1.1v2.1c0,0.41,0.33,0.74,0.74,0.74h0.37c0.41,0,0.74-0.33,0.74-0.74v-2.1c0,0,0.33,0,0.37,0 c0.41,0,0.74-0.33,0.74-0.74v-0.37C10.96,10.47,10.63,10.14,10.22,10.14v0z" />
+                                    </svg>
+                                    <span class="text-[10px] font-bold uppercase tracking-tighter">LINE</span>
+                                </a>
+                                <a href="https://presso.happytry.website/jumpweb.html" target="_blank"
+                                    class="flex flex-col items-center justify-center p-3 rounded-lg hover:bg-presso-green/10 transition-all group">
+                                    <svg class="w-6 h-6 text-presso-accent mb-2" fill="currentColor"
+                                        viewBox="0 0 24 24">
+                                        <path d="M12,2L4.5,20.29L5.21,21L12,18L18.79,21L19.5,20.29L12,2Z" />
+                                    </svg>
+                                    <span class="text-[10px] font-bold uppercase tracking-tighter">Website</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Full Width -->
+                <div class="max-w-[1200px] mx-auto w-full relative group">
+                    <div
+                        class="absolute -inset-2 bg-presso-blue/30 rounded-2xl scale-[1.01] group-hover:scale-[1.02] transition-transform duration-700">
+                    </div>
+                    <div
+                        class="w-full h-[200px] md:h-[250px] relative z-10 shadow-2xl overflow-hidden rounded-xl border border-white/50">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51931.78627011325!2d139.51794065!3d35.56020585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xaa21ac871e4cf1a9%3A0x43f1ac2be10c0b52!2z57WQ5ama55u46KuH5omAUFJFU1NP!5e0!3m2!1sja!2sjp!4v1770950266282!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-20 md:py-32 border-t border-gray-100 mb-[80px] lg:mb-0">
+        <div class="container mx-auto px-2 sm:px-4 text-center">
+            <h2 class="text-3xl font-bold tracking-[0.5em] mb-16 logo-glow">PRESSO</h2>
+
+            <nav
+                class="flex flex-wrap justify-center gap-x-12 gap-y-6 mb-20 text-sm font-bold uppercase tracking-widest">
+                <a href="#about"
+                    class="hover:text-presso-accent border-b border-transparent hover:border-presso-accent transition-all pb-1">About</a>
+                <a href="#service"
+                    class="hover:text-presso-accent border-b border-transparent hover:border-presso-accent transition-all pb-1">Service</a>
+                <a href="#menu"
+                    class="hover:text-presso-accent border-b border-transparent hover:border-presso-accent transition-all pb-1">Plan</a>
+                <a href="#message"
+                    class="hover:text-presso-accent border-b border-transparent hover:border-presso-accent transition-all pb-1">Message</a>
+                <a href="#contact"
+                    class="hover:text-presso-accent border-b border-transparent hover:border-presso-accent transition-all pb-1">Access</a>
+            </nav>
+
+            <p class="text-xs text-gray-300 tracking-[0.3em] uppercase">&copy; 2026 PRESSO. Created for perfection.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top"
+        class="fixed right-4 md:right-8 bottom-[100px] md:bottom-12 w-12 h-12 md:w-14 md:h-14 bg-presso-accent text-white flex items-center justify-center rounded-full shadow-2xl opacity-0 pointer-events-none transition-all duration-500 z-[60] hover:translate-y-[-5px]">
+        <span class="text-xl md:text-2xl font-bold">↑</span>
+    </a>
+
+    <!-- SP Bottom CTA Tracking -->
+    <div id="sp-bottom-cta"
+        class="lg:hidden fixed bottom-0 left-0 right-0 h-[80px] flex z-[9999] shadow-[0_-5px_20px_rgba(0,0,0,0.1)] box-border pb-[env(safe-area-inset-bottom)]"
+        style="background-color: #88A49C !important; width: 100%; max-width: 100%;">
+        <a href="https://presso.happytry.website/jumpweb.html"
+            class="w-full h-full flex items-center justify-center text-white font-bold tracking-widest text-xl no-underline hover:opacity-90 transition-opacity"
+            style="color: white !important; text-decoration: none;">
+            無料カウンセリング予約
+        </a>
+    </div>
+
+    <!-- Modal for Gallery -->
+    <div id="gallery-modal"
+        class="fixed inset-0 bg-black/95 z-[100000] opacity-0 pointer-events-none transition-all duration-500 backdrop-blur-md flex items-center justify-center p-4">
+
+        <!-- Close Button -->
+        <button id="modal-close"
+            class="absolute top-6 right-6 md:top-10 md:right-10 text-white hover:text-presso-accent transition-colors duration-300 z-[100001]"
+            aria-label="Close modal">
+            <svg class="w-10 h-10 md:w-16 md:h-16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+
+        <!-- Navigation Buttons -->
+        <button id="modal-prev"
+            class="absolute left-4 md:left-10 top-1/2 -translate-y-1/2 text-white hover:text-presso-accent transition-colors duration-300 z-[100001] bg-white/10 hover:bg-white/20 p-3 md:p-4 rounded-full"
+            aria-label="Previous image">
+            <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+        </button>
+
+        <button id="modal-next"
+            class="absolute right-4 md:right-10 top-1/2 -translate-y-1/2 text-white hover:text-presso-accent transition-colors duration-300 z-[100001] bg-white/10 hover:bg-white/20 p-3 md:p-4 rounded-full"
+            aria-label="Next image">
+            <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+        </button>
+
+        <!-- Image Container -->
+        <div class="relative w-full h-full flex items-center justify-center pointer-events-none">
+            <img id="modal-img" src="" alt="View"
+                class="max-w-full max-h-[80vh] md:max-h-[85vh] object-contain shadow-2xl transition-transform duration-500 pointer-events-auto">
+        </div>
+    </div>
+
+    <!-- Navigation Overlay (Moved to bottom for stacking fix) -->
+    <nav id="sp-nav-panel" class="lg:hidden">
+        <ul>
+            <li><a href="#about" class="sp-menu-item">About</a></li>
+            <li><a href="#service" class="sp-menu-item">Service</a></li>
+            <li><a href="#menu" class="sp-menu-item">Plan</a></li>
+            <li><a href="#message" class="sp-menu-item">Message</a></li>
+            <li><a href="#contact" class="sp-menu-item">Access</a></li>
+            <li class="mt-10 px-10">
+                <a href="https://presso.happytry.website/jumpweb.html"
+                    class="block text-center text-white bg-[#88A49C] rounded-full py-5 font-bold text-xl no-underline shadow-lg">WEB予約はこちら</a>
+            </li>
+        </ul>
+    </nav>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

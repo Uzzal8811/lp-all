@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>リフラック町田店 | 心と体をやさしく整える本格ボディケアサロン</title>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <meta name="description"
+        content="町田駅から徒歩3分。熟練スタッフによる本格リラクゼーションサロン「リフラック町田店」。お一人おひとりの体調やお悩みに合わせたオーダーメイド施術で、心も体もゆるむ上質なひとときをご提供します。">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="https://reflac-machida.happytry.org/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://reflac-machida.happytry.org/img/favicon.jpg">
+
+    <!-- Open Graph Protocol (OGP) -->
+    <meta property="og:site_name" content="リフラック町田店">
+    <meta property="og:title" content="リフラック町田店 | 心と体をやさしく整える本格ボディケアサロン">
+    <meta property="og:description" content="町田駅から徒歩3分。熟練スタッフによる本格リラクゼーションサロン。お一人おひとりの体調やお悩みに合わせたオーダーメイド施術。">
+    <meta property="og:url" content="https://reflac-machida.happytry.org/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://reflac-machida.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="リフラック町田店 | 心と体をやさしく整える本格ボディケアサロン">
+    <meta name="twitter:description" content="熟練スタッフによる本格リラクゼーションサロン。">
+    <meta name="twitter:image" content="https://reflac-machida.happytry.org/img/eyecatch.png">
+
+    <!-- CDN: Tailwind CSS, Swiper.js, Phosphor Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Outfit:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#C9A063', /* Muted Gold/Amber */
+                        secondary: '#8D7B68', /* Warm taupe */
+                        dark: '#3D3D3D', /* Soft Charcoal */
+                        bgTheme: '#FAF9F6', /* Off White / Cream */
+                        accent: '#E5D6C5',
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif JP"', 'serif'],
+                        sans: ['"Outfit"', '"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-bgTheme text-dark font-sans relative">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full bg-bgTheme/90 backdrop-blur-md z-[100] shadow-sm">
+        <div class="container flex justify-between items-center h-[70px] lg:h-[90px]">
+            <div class="logo">
+                <a href="#" class="text-xl lg:text-2xl font-bold text-dark font-serif tracking-wider">
+                    リフラック町田店
+                </a>
+            </div>
+
+            <nav class="hidden lg:block">
+                <ul class="flex gap-8 font-medium text-sm">
+                    <li><a href="#about" class="hover:text-primary transition-colors">当サロンについて</a></li>
+                    <li><a href="#service" class="hover:text-primary transition-colors">サービス内容</a></li>
+                    <li><a href="#menu" class="hover:text-primary transition-colors">メニュー・料金</a></li>
+                    <li><a href="#staff" class="hover:text-primary transition-colors">スタッフ</a></li>
+                    <li><a href="#gallery" class="hover:text-primary transition-colors">ギャラリー</a></li>
+                    <li><a href="#access" class="hover:text-primary transition-colors">店舗情報</a></li>
+                </ul>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="https://reflac-machida.happytry.org/jumpo.html"
+                    class="hidden md:block btn-primary px-6 py-2 font-bold text-sm lg:text-base">Web予約</a>
+                <button id="menu-btn" class="lg:hidden text-dark text-3xl">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Nav Overlay (Hamburger Menu) -->
+    <div id="nav-overlay">
+        <div class="nav-overlay-header">
+            <div class="logo">
+                <a href="#" class="text-xl font-bold text-dark font-serif tracking-wider">リフラック町田店</a>
+            </div>
+            <span id="close-btn" class="close-btn text-dark text-3xl cursor-pointer">
+                <i class="ph ph-x"></i>
+            </span>
+        </div>
+
+        <div class="nav-overlay-inner">
+            <nav class="flex flex-col items-center gap-2">
+                <a href="#about" class="nav-overlay-link transition-all">当サロンについて</a>
+                <a href="#service" class="nav-overlay-link transition-all">サービス内容</a>
+                <a href="#menu" class="nav-overlay-link transition-all">メニュー・料金</a>
+                <a href="#staff" class="nav-overlay-link transition-all">スタッフ紹介</a>
+                <a href="#gallery" class="nav-overlay-link transition-all">ギャラリー</a>
+                <a href="#access" class="nav-overlay-link transition-all">店舗情報・アクセス</a>
+
+                <a href="https://reflac-machida.happytry.org/jumpo.html"
+                    class="mt-10 btn-primary px-12 py-4 font-bold text-lg shadow-xl inline-block text-center">
+                    Web予約はこちら
+                </a>
+            </nav>
+            <div class="mt-10">
+                <a href="https://reflac-machida.happytry.org/jumpo2.html"
+                    class="flex items-center gap-2 text-dark font-bold hover:text-primary transition-colors">
+                    <i class="ph ph-instagram-logo text-3xl"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-spacer"></div>
+
+    <!-- First View (FV) -->
+    <section class="fv-swiper swiper relative">
+        <h1 class="sr-only">身体を見極める本格施術。熟練の技術と癒やしが融合する実力派サロン リフラック町田店</h1>
+
+        <div class="fv-overlay">
+            <div class="fv-content reveal-up max-w-[90%] md:max-w-xl lg:max-w-2xl">
+                <p class="fv-catchphrase">
+                    <span class="block text-secondary font-en text-sm tracking-[0.2em] mb-4 uppercase">Refluck
+                        Machida</span>
+                    身体を見極める本格施術。<br>
+                    熟練の技術と癒やしが融合する<br>実力派サロン
+                </p>
+                <div class="flex justify-start flex-wrap gap-3 mt-8 pt-6 border-t border-gray-300/50">
+                    <span
+                        class="text-dark bg-white shadow-sm px-4 py-2 text-xs lg:text-sm font-bold tracking-widest border border-secondary/20">リピーター率
+                        87％</span>
+                    <span
+                        class="text-dark bg-white shadow-sm px-4 py-2 text-xs lg:text-sm font-bold tracking-widest border border-secondary/20">顧客満足度
+                        95％</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper-wrapper">
+            <div class="swiper-slide fv-slide">
+                <img src="img/fv1.webp" alt="リフラック町田店 店内" class="w-full h-full">
+            </div>
+            <div class="swiper-slide fv-slide">
+                <img src="img/fv2.webp" alt="リフラック町田店 施術風景" class="w-full h-full">
+            </div>
+            <div class="swiper-slide fv-slide">
+                <img src="img/fv3.webp" alt="リフラック町田店 リラックス" class="w-full h-full">
+            </div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- CTA Section 1 -->
+        <section class="py-12 lg:py-20 bg-warm-dark bg-texture">
+            <div class="container animate-fade">
+                <div class="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-6 w-full">
+                    <a href="tel:050-5448-4980"
+                        class="btn-secondary px-6 py-4 flex items-center justify-center w-full lg:w-1/3 font-bold text-lg text-white hover:opacity-90">
+                        050-5448-4980
+                    </a>
+                    <a href="https://reflac-machida.happytry.org/jumpo.html"
+                        class="btn-primary px-6 py-4 flex items-center justify-center w-full lg:w-1/3 font-bold text-lg text-white hover:opacity-90">
+                        Web予約はこちら
+                    </a>
+                    <a href="https://reflac-machida.happytry.org/jumpo2.html"
+                        class="btn-sns px-6 py-4 flex items-center justify-center w-full lg:w-1/3 font-bold text-lg hover:opacity-90">
+                        公式Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV (Third View) -->
+        <section id="tv" class="section-cover bg-bone">
+            <div class="container">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Trouble</span>
+                        こんなお悩み<br class="lg:hidden">ありませんか？
+                    </h2>
+                </div>
+
+                <div class="flex flex-col lg:flex-row items-start justify-center gap-12 lg:gap-20 max-w-6xl mx-auto">
+                    <div class="w-full lg:w-[45%] reveal-left">
+                        <img src="img/2-1.jpg" alt="悩みイメージ"
+                            class="w-full shadow-xl rounded-tr-[60px] rounded-bl-[60px] border-[6px] border-white">
+                    </div>
+                    <div class="w-full lg:w-fit">
+                        <ul class="space-y-4 text-dark max-w-[500px] mx-auto lg:ml-0">
+                            <li class="flex items-start gap-4 problem-list-item p-5 reveal-up"
+                                style="transition-delay: 0.1s;">
+                                <i class="ph-fill ph-check-circle text-2xl text-secondary mt-1"></i>
+                                <p class="font-bold tracking-wide">首や肩のコリがつらい</p>
+                            </li>
+                            <li class="flex items-start gap-4 problem-list-item p-5 reveal-up"
+                                style="transition-delay: 0.2s;">
+                                <i class="ph-fill ph-check-circle text-2xl text-secondary mt-1"></i>
+                                <p class="font-bold tracking-wide">頭痛や眼精疲労が気になる</p>
+                            </li>
+                            <li class="flex items-start gap-4 problem-list-item p-5 reveal-up"
+                                style="transition-delay: 0.3s;">
+                                <i class="ph-fill ph-check-circle text-2xl text-secondary mt-1"></i>
+                                <p class="font-bold tracking-wide">足の疲れやむくみが抜けない</p>
+                            </li>
+                            <li class="flex items-start gap-4 problem-list-item p-5 reveal-up"
+                                style="transition-delay: 0.4s;">
+                                <i class="ph-fill ph-check-circle text-2xl text-secondary mt-1"></i>
+                                <p class="font-bold tracking-wide">眠りが浅い、<br class="lg:hidden">ストレスが溜まっている</p>
+                            </li>
+                            <li class="flex items-start gap-4 problem-list-item p-5 reveal-up"
+                                style="transition-delay: 0.5s;">
+                                <i class="ph-fill ph-check-circle text-2xl text-secondary mt-1"></i>
+                                <p class="font-bold tracking-wide">ストレスや緊張で<br class="lg:hidden">体がこわばっている</p>
+                            </li>
+                        </ul>
+                        <div class="text-center lg:text-left mt-10 reveal-up" style="transition-delay: 0.6s;">
+                            <p class="accent-right-box text-lg font-bold">
+                                そんなお悩みに、<br>やさしく寄り添いながら<br class="lg:hidden">整えていきます。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section-cover bg-bgTheme">
+            <div class="container">
+                <div class="flex flex-col lg:flex-row items-center justify-center lg:gap-20">
+                    <div class="w-full lg:w-1/2 reveal-left">
+                        <h2 class="editorial-title">
+                            <span class="en-accent">About us</span>
+                            癒しと技術が調和する、<br>上質なひととき
+                        </h2>
+
+                        <!-- SP Image -->
+                        <div class="block lg:hidden w-full relative mt-8 reveal-up">
+                            <img src="img/3-1.webp" alt="リフラック町田店について" class="w-full organic-img">
+                        </div>
+
+                        <div class="space-y-6 mt-8 text-gray-700 leading-loose">
+                            <p>町田駅から徒歩3分。<br>「癒しと技術の融合」を大切にした本格リラクゼーションサロンです。<br></p>
+                            <p>鍼灸師や柔道整復師などの国家資格保持者をはじめ、経験豊富な熟練スタッフが在籍し、お一人おひとりに寄り添った施術をご提供しています。<br></p>
+                            <p>丁寧なカウンセリングをもとに、その日の体調やお悩みに合わせて施術内容を調整。<br>その場だけの心地よさにとどまらず、身体の状態を見極めながら、より良いコンディションへ導きます。<br>
+                            </p>
+                            <p>落ち着いた空間の中で、心も体もゆるむ時間をお過ごしください。<br></p>
+                        </div>
+                    </div>
+                    <!-- PC Image -->
+                    <div class="hidden lg:block w-full lg:w-1/2 relative reveal-right">
+                        <img src="img/3-1.webp" alt="リフラック町田店について" class="w-full organic-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <!-- Service -->
+        <section id="service" class="section-cover bg-bone bg-texture relative">
+            <div class="container relative z-10">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Our Service</span>
+                        サービス内容
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16 lg:gap-y-20 max-w-5xl mx-auto mt-10">
+                    <!-- Point 01 -->
+                    <div class="relative transition-all hover:translate-y-[-5px] pt-4 pl-4 md:pt-0 md:pl-0 reveal-up"
+                        style="transition-delay: 0.1s;">
+                        <div class="service-number-badge shadow-[0_5px_15px_rgba(201,160,99,0.3)]">01</div>
+                        <div class="glass-card !p-0 overflow-hidden text-left h-full flex flex-col border border-white">
+                            <img src="img/6.jpg" alt="熟練スタッフによる安心の技術"
+                                class="w-full h-48 md:h-56 object-cover border-b-4 border-primary">
+                            <div class="p-8 flex-1">
+                                <h3
+                                    class="text-xl font-bold mb-4 text-dark font-serif tracking-wide border-b border-secondary/20 pb-3">
+                                    熟練スタッフによる安心の技術</h3>
+                                <p class="text-gray-700 leading-loose text-sm lg:text-base">
+                                    平均歴15年以上のベテランスタッフが在籍。<br>身体の状態を丁寧に見極めながら、確かな技術で施術を行います。<br>初めての方でも安心してお任せいただけます。<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 02 -->
+                    <div class="relative transition-all hover:translate-y-[-5px] pt-4 pl-4 md:pt-0 md:pl-0 md:mt-12 reveal-up"
+                        style="transition-delay: 0.2s;">
+                        <div class="service-number-badge shadow-[0_5px_15px_rgba(201,160,99,0.3)]">02</div>
+                        <div class="glass-card !p-0 overflow-hidden text-left h-full flex flex-col border border-white">
+                            <img src="img/5-1.webp" alt="自由度の高いオーダーメイド施術"
+                                class="w-full h-48 md:h-56 object-cover border-b-4 border-primary">
+                            <div class="p-8 flex-1">
+                                <h3
+                                    class="text-xl font-bold mb-4 text-dark font-serif tracking-wide border-b border-secondary/20 pb-3">
+                                    自由度の高いオーダーメイド施術</h3>
+                                <p class="text-gray-700 leading-loose text-sm lg:text-base">
+                                    決まった施術にとらわれず、その日の体調やお疲れに合わせて柔軟に対応。<br>手技の種類や強さ、時間配分まで細やかに調整し、最適なケアをご提供します。<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 03 -->
+                    <div class="relative transition-all hover:translate-y-[-5px] pt-4 pl-4 md:pt-0 md:pl-0 reveal-up"
+                        style="transition-delay: 0.3s;">
+                        <div class="service-number-badge shadow-[0_5px_15px_rgba(201,160,99,0.3)]">03</div>
+                        <div class="glass-card !p-0 overflow-hidden text-left h-full flex flex-col border border-white">
+                            <img src="img/5-2.webp" alt="多彩なメニューで幅広く対応"
+                                class="w-full h-48 md:h-56 object-cover border-b-4 border-primary">
+                            <div class="p-8 flex-1">
+                                <h3
+                                    class="text-xl font-bold mb-4 text-dark font-serif tracking-wide border-b border-secondary/20 pb-3">
+                                    多彩なメニューで幅広く対応</h3>
+                                <p class="text-gray-700 leading-loose text-sm lg:text-base">
+                                    ボディケア・整体・ヘッドスパ・アロマオイルなど豊富なメニューをご用意。<br>リラックスしたい方から不調を整えたい方まで、幅広いニーズにお応えします。<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 04 -->
+                    <div class="relative transition-all hover:translate-y-[-5px] pt-4 pl-4 md:pt-0 md:pl-0 md:mt-12 reveal-up"
+                        style="transition-delay: 0.4s;">
+                        <div class="service-number-badge shadow-[0_5px_15px_rgba(201,160,99,0.3)]">04</div>
+                        <div class="glass-card !p-0 overflow-hidden text-left h-full flex flex-col border border-white">
+                            <img src="img/5-3.webp" alt="通いやすい安心のサロン環境"
+                                class="w-full h-48 md:h-56 object-cover border-b-4 border-primary">
+                            <div class="p-8 flex-1">
+                                <h3
+                                    class="text-xl font-bold mb-4 text-dark font-serif tracking-wide border-b border-secondary/20 pb-3">
+                                    通いやすい安心のサロン環境</h3>
+                                <p class="text-gray-700 leading-loose text-sm lg:text-base">
+                                    女性スタッフも在籍し、幅広い年代のお客様にご利用いただいています。<br>妊婦の方にも対応しており、安心して施術を受けていただける環境です。<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section 2 -->
+        <section class="py-12 lg:py-20 bg-warm-dark bg-texture">
+            <div class="container">
+                <div class="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-6 w-full">
+                    <a href="tel:050-5448-4980"
+                        class="btn-secondary px-6 py-4 flex items-center justify-center w-full lg:w-1/3 font-bold text-lg text-white hover:opacity-90 reveal-up"
+                        style="transition-delay: 0.1s;">
+                        050-5448-4980
+                    </a>
+                    <a href="https://reflac-machida.happytry.org/jumpo.html"
+                        class="btn-primary px-6 py-4 flex items-center justify-center w-full lg:w-1/3 font-bold text-lg text-white hover:opacity-90 reveal-up"
+                        style="transition-delay: 0.2s;">
+                        Web予約はこちら
+                    </a>
+                    <a href="https://reflac-machida.happytry.org/jumpo2.html"
+                        class="btn-sns px-6 py-4 flex items-center justify-center w-full lg:w-1/3 font-bold text-lg hover:opacity-90 reveal-up"
+                        style="transition-delay: 0.3s;">
+                        公式Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Menu/Recommend -->
+        <section id="menu" class="section-cover bg-bgTheme">
+            <div class="container">
+                <div class="text-center mb-12 reveal-up">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Recommend</span>
+                        人気No.1メニュー
+                    </h2>
+                </div>
+
+                <div
+                    class="max-w-4xl mx-auto glass-card flex flex-col md:flex-row gap-10 items-center border border-gray-200 !bg-white reveal-up">
+                    <div class="w-full md:w-[45%]">
+                        <a href="img/6-1.webp" target="_blank" class="block overflow-hidden rounded-2xl group">
+                            <img src="img/6-1.webp" alt="おすすめメニュー：ボディケア ＋ オイルフット"
+                                class="w-full transition-transform duration-500 group-hover:scale-[1.05]">
+                        </a>
+                    </div>
+                    <div class="w-full md:w-[55%] text-left">
+                        <h3 class="text-2xl font-bold text-dark font-serif mb-2">ボディケア <br class="lg:hidden">＋ <br
+                                class="lg:hidden">オイルフットコース</h3>
+
+                        <div class="flex items-baseline gap-2 mt-4 pb-4 border-b border-primary/20">
+                            <span class="text-lg font-bold text-secondary">60分 ｜</span>
+                            <span class="text-4xl font-bold text-primary tracking-wide">4,500<span
+                                    class="text-xl">円</span></span>
+                        </div>
+
+                        <div class="space-y-4 text-gray-700 text-sm leading-loose mt-6">
+                            <p>上半身のもみほぐし（30分）＋足裏～膝まわりのオイルフット（30分）を組み合わせた人気コース。<br>
+                                しっかりコリをほぐしながら、足元から全身の巡りを整え、バランスよく疲れをケアしていきます。<br></p>
+
+                            <ul
+                                class="space-y-2 font-medium bg-bone/50 py-6 px-4 rounded-xl border border-secondary/10">
+                                <li class="flex gap-2"><i
+                                        class="ph-fill ph-check-circle text-primary text-lg shrink-0 mt-1"></i>
+                                    上半身＋足元を同時にケアできる<br class="lg:hidden">満足度の高い内容</li>
+                                <li class="flex gap-2"><i
+                                        class="ph-fill ph-check-circle text-primary text-lg shrink-0 mt-1"></i>
+                                    足裏～膝周りまでしっかり流して<br class="lg:hidden">スッキリ感アップ</li>
+                                <li class="flex gap-2"><i
+                                        class="ph-fill ph-check-circle text-primary text-lg shrink-0 mt-1"></i>
+                                    時間配分の変更OK<br class="lg:hidden">（例：ボディ多めなど）</li>
+                                <li class="flex gap-2"><i
+                                        class="ph-fill ph-check-circle text-primary text-lg shrink-0 mt-1"></i>
+                                    オイル不使用で、<br class="lg:hidden">もみほぐしのみへの変更も可能</li>
+                            </ul>
+                        </div>
+
+                        <!-- Full Menu PDF Link -->
+                        <div class="mt-8">
+                            <a href="img/menu.pdf" target="_blank"
+                                class="inline-flex items-center gap-3 bg-warm-dark text-white px-8 py-3 rounded-full font-bold shadow-lg hover:bg-opacity-80 transition-all w-full md:w-fit justify-center">
+                                <i class="ph ph-file-pdf text-2xl"></i>
+                                その他メニューはこちら
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-cover bg-bone">
+            <div class="container">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Gallery</span>
+                        ギャラリー
+                    </h2>
+                </div>
+
+                <div class="marquee-container reveal-up">
+                    <div class="marquee-wrapper">
+                        <!-- Group 1 -->
+                        <div class="marquee-item gallery-item"><img src="img/gallery1.webp" alt="Gallery 1"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery2.webp" alt="Gallery 2"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery3.webp" alt="Gallery 3"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery4.webp" alt="Gallery 4"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery5.webp" alt="Gallery 5"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery6.webp" alt="Gallery 6"></div>
+                        <!-- Group 2 (Cloned for seamless effect) -->
+                        <div class="marquee-item gallery-item"><img src="img/gallery1.webp" alt="Gallery 1"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery2.webp" alt="Gallery 2"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery3.webp" alt="Gallery 3"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery4.webp" alt="Gallery 4"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery5.webp" alt="Gallery 5"></div>
+                        <div class="marquee-item gallery-item"><img src="img/gallery6.webp" alt="Gallery 6"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Voice (Reviews) -->
+        <section id="voice" class="section-cover bg-voice-custom">
+            <div class="container">
+                <div class="text-center mb-12 reveal-up">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Review</span>
+                        お客様の声
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+                    <!-- Review 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-primary relative reveal-up"
+                        style="transition-delay: 0.1s;">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i class="ph-fill ph-user-circle text-4xl text-secondary opacity-50"></i>
+                            <div>
+                                <p class="font-bold text-gray-800 text-sm">ぶっさん</p>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                                        class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                                        class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-loose italic">
+                            最初は予約の時間が折り合わず諦めて他を探していましたが、調整していただきすぐに入ることができました。<br>マッサージも全身しっかりとやっていただき疲れが取れました
+                        </p>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-primary relative reveal-up"
+                        style="transition-delay: 0.2s;">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i class="ph-fill ph-user-circle text-4xl text-secondary opacity-50"></i>
+                            <div>
+                                <p class="font-bold text-gray-800 text-sm">かねゆき</p>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                                        class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                                        class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-loose italic">
+                            疲れた時に何時も利用させて頂いています✨<br>
+                            その都度調子しがよくない箇所を丁寧にほぐしていただいてスッキリしてその日はとっても良く眠れます✨<br>
+                            また宜しくお願い致します✨
+                        </p>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-primary relative reveal-up"
+                        style="transition-delay: 0.3s;">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i class="ph-fill ph-user-circle text-4xl text-secondary opacity-50"></i>
+                            <div>
+                                <p class="font-bold text-gray-800 text-sm">ダイチャーン</p>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                                        class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                                        class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-loose italic">
+                            コリや張りがある所を的確にほぐしてくださいました!<br>　施術後はとても身体が軽くなり、またお伺いしたいと思います </p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12 reveal-up">
+                    <a href="https://www.google.com/search?q=%E3%83%AA%E3%83%95%E3%83%A9%E3%83%83%E3%82%AF%E7%94%BA%E7%94%B0&sca_esv=cc8ec0ad96f8d793&rlz=1C1TMBY_jaJP1190JP1190&sxsrf=ANbL-n51oiV9WYYOUmr2dKh-jCsJj0VDPA%3A1776055635856&ei=U3XcaaL5M5ml0-kPjOjakAI&biw=1389&bih=874&ved=0ahUKEwji7prqguqTAxWZ0jQHHQy0FiIQ4dUDCBE&uact=5&oq=%E3%83%AA%E3%83%95%E3%83%A9%E3%83%83%E3%82%AF%E7%94%BA%E7%94%B0&gs_lp=Egxnd3Mtd2l6LXNlcnAiFeODquODleODqeODg-OCr-eUuueUsDIEECMYJzIFEAAYgAQyBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBhAAGAcYHjIIEAAYCBgHGB4yAhAmSKoPUABYnAxwAHgBkAEBmAGvAqABygmqAQc4LjAuMS4xuAEDyAEA-AEBmAIGoAKuBMICCBAAGAcYBBgewgIIEAAYgAQYogTCAgkQABiABBgEGCXCAgoQABgIGAcYBBgemAMAkgcBNqAHvhiyBwE2uAeuBMIHAzEuNcgHCoAIAQ&sclient=gws-wiz-serp"
+                        target="_blank"
+                        class="inline-block bg-white text-dark border border-gray-300 px-12 py-3 rounded-full font-bold hover:bg-gray-50 transition-all shadow-sm">
+                        Googleの口コミをもっと見る
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message -->
+        <section id="message" class="section-cover bg-bgTheme">
+            <div class="container">
+                <div
+                    class="flex flex-col-reverse lg:flex-row-reverse items-center justify-between gap-12 lg:gap-20 max-w-5xl mx-auto">
+                    <!-- Text Area (Right side visually because of row-reverse) -->
+                    <div class="w-full lg:w-1/2 reveal-left">
+                        <h2 class="editorial-title">
+                            <span class="en-accent">Message</span>
+                            日常に、<br class="lg:hidden">やさしく整う時間を
+                        </h2>
+                        <div class="space-y-6 mt-8 text-gray-700 leading-loose">
+                            <p>日々の忙しさの中で、気づかないうちに積み重なる疲れや不調。<br></p>
+                            <p>当サロンでは、その時々の状態に寄り添いながら、「気持ちよさ」と「整う実感」の両方を大切にした施術をご提供しています。<br></p>
+                            <p>長年培ってきた技術と経験をもとに、お一人おひとりに合ったケアを丁寧に行うことで、心も体も軽くなる時間をお届けできればと思っています。<br></p>
+                            <p>無理のないやさしい施術で、毎日を少し心地よく過ごせるお手伝いを。<br></p>
+                            <p class="font-bold text-lg text-dark mt-6">どうぞ安心して、お越しください。<br></p>
+                        </div>
+                    </div>
+                    <!-- Image collage -->
+                    <div class="w-full lg:w-1/2 relative h-[320px] sm:h-[400px] lg:min-h-[450px]">
+                        <img src="img/1.webp" alt="リフラック町田店 スタッフ一同"
+                            class="w-[65%] lg:w-[70%] absolute top-0 left-0 rounded-tl-[60px] rounded-br-[60px] lg:rounded-tl-[80px] lg:rounded-br-[80px] border-4 lg:border-[6px] border-white shadow-xl z-20 reveal-right"
+                            style="transition-delay: 0.2s;">
+                        <img src="img/3.jpg" alt="丁寧な施術風景"
+                            class="w-[55%] lg:w-[60%] absolute bottom-0 right-0 rounded-tr-[50px] rounded-bl-[50px] lg:rounded-tr-[60px] lg:rounded-bl-[60px] border-4 lg:border-[6px] border-white shadow-lg z-10 reveal-right"
+                            style="transition-delay: 0.4s;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Staff -->
+        <section id="staff" class="section-cover bg-bone bg-texture">
+            <div class="container">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Staff</span>
+                        スタッフ紹介
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- Staff 1 -->
+                    <div class="bg-white rounded-3xl p-8 shadow-sm flex flex-col items-center text-center border-t-4 border-primary transition-all hover:translate-y-[-5px] reveal-up"
+                        style="transition-delay: 0.1s;">
+                        <img src="img/9-1.jpg" alt="スタッフ菅原"
+                            class="w-24 h-24 rounded-full staff-avatar mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-dark font-serif tracking-widest mb-1">菅原</h3>
+                        <p class="text-sm text-secondary font-bold mb-6 tracking-widest uppercase">セラピスト</p>
+                        <p class="text-gray-600 text-sm leading-loose text-left w-full border-t border-gray-100 pt-6">
+                            大きな手で包み込むように丁寧にもみほぐす施術が特長です。<br>ボディケアもアロマトリートメントも、やさしさと心地よさを大切にしながら、短めのコースでもしっかり効果を感じていただけるよう心を込めて施術しています。<br>お身体はもちろん、心までほっとゆるむような時間をご提供いたします。<br>
+                        </p>
+                    </div>
+
+                    <!-- Staff 2 -->
+                    <div class="bg-white rounded-3xl p-8 shadow-sm flex flex-col items-center text-center border-t-4 border-primary transition-all hover:translate-y-[-5px] reveal-up"
+                        style="transition-delay: 0.2s;">
+                        <img src="img/9-2.jpg" alt="スタッフみよし"
+                            class="w-24 h-24 rounded-full staff-avatar mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-dark font-serif tracking-widest mb-1">みよし</h3>
+                        <p class="text-sm text-secondary font-bold mb-6 tracking-widest uppercase">セラピスト</p>
+                        <p class="text-gray-600 text-sm leading-loose text-left w-full border-t border-gray-100 pt-6">
+                            安心感と信頼感を大切に、心と身体のバランスを整える施術を心がけています。<br>アロマトリートメントを中心に、エステ・フェイシャル経験を活かしたお顔まわりのケアやヘッドスパ、オイルフットも得意です。<br>コリや疲れが強い方には、ゆったりとしたストレッチ手技を加えながら、心身ともに楽になっていただける施術をご提案します。<br>
+                        </p>
+                    </div>
+
+                    <!-- Staff 3 -->
+                    <div class="bg-white rounded-3xl p-8 shadow-sm flex flex-col items-center text-center border-t-4 border-primary transition-all hover:translate-y-[-5px] reveal-up"
+                        style="transition-delay: 0.3s;">
+                        <img src="img/9-3.jpg" alt="スタッフ孫"
+                            class="w-24 h-24 rounded-full staff-avatar mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-dark font-serif tracking-widest mb-1">孫</h3>
+                        <p class="text-sm text-secondary font-bold mb-6 tracking-widest uppercase">セラピスト</p>
+                        <p class="text-gray-600 text-sm leading-loose text-left w-full border-t border-gray-100 pt-6">
+                            中国・大連出身。<br>中国式ならではのしっかりめの圧と手技で、全身を深くほぐしていく施術が特長です。<br>エステやフェイシャルの経験も長く、足先からお顔、頭までトータルでケアが可能。<br>しっかり圧を感じたい方や、ゆったり長めのコースで深くリフレッシュしたい方におすすめです。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Contact/Access -->
+        <section id="access" class="section-cover bg-bgTheme fade-in-section">
+            <div class="container">
+                <div class="text-center mb-12">
+                    <h2 class="editorial-title mx-auto">
+                        <span class="en-accent">Access</span>
+                        店舗情報・アクセス
+                    </h2>
+                </div>
+
+                <div class="max-w-5xl mx-auto flex flex-col lg:flex-row items-center justify-center gap-10 mt-10">
+                    <!-- Contact Info Card -->
+                    <div class="w-full lg:w-1/2 p-8 lg:p-12 bg-white shadow-xl rounded-2xl border border-gray-100">
+                        <h3
+                            class="text-2xl font-bold text-dark font-serif mb-8 pb-4 border-b border-primary/20 tracking-wider">
+                            リフラック町田店
+                        </h3>
+                        <dl class="space-y-6">
+                            <div class="flex flex-col md:flex-row pb-4 border-b border-gray-50">
+                                <dt
+                                    class="w-full md:w-32 font-bold text-secondary mb-2 md:mb-0 text-sm tracking-widest">
+                                    住所</dt>
+                                <dd class="flex-1 text-gray-700 text-sm leading-loose">
+                                    〒194-0013<br>東京都町田市原町田６丁目７−１４<br>竹内ビル ２Ｆ</dd>
+                            </div>
+                            <div class="flex flex-col md:flex-row pb-4 border-b border-gray-50">
+                                <dt
+                                    class="w-full md:w-32 font-bold text-secondary mb-2 md:mb-0 text-sm tracking-widest">
+                                    電話番号</dt>
+                                <dd class="flex-1 font-bold text-xl text-dark"><a href="tel:050-5448-4980"
+                                        class="hover:text-primary hover:underline transition-colors">050-5448-4980</a>
+                                </dd>
+                            </div>
+                            <div class="flex flex-col md:flex-row pb-4 border-b border-gray-50">
+                                <dt
+                                    class="w-full md:w-32 font-bold text-secondary mb-2 md:mb-0 text-sm tracking-widest">
+                                    営業時間</dt>
+                                <dd class="flex-1 text-gray-700 text-sm leading-loose">月～木、土： 10:00～22:30<br>金・日：
+                                    10:00～23:00</dd>
+                            </div>
+                            <div class="flex flex-col md:flex-row pb-4">
+                                <dt
+                                    class="w-full md:w-32 font-bold text-secondary mb-2 md:mb-0 text-sm tracking-widest">
+                                    定休日</dt>
+                                <dd class="flex-1 text-gray-700 text-sm leading-loose">年中無休<br><span
+                                        class="text-xs text-gray-500">（年末年始のみ、短縮営業または臨時休業）</span></dd>
+                            </div>
+                        </dl>
+                        <div class="mt-8 pt-6 border-t border-gray-100 flex gap-4">
+                            <a href="https://reflac-machida.happytry.org/jumpo2.html"
+                                class="flex items-center justify-center gap-2 w-full py-3 bg-gray-50 hover:bg-gray-100 rounded-lg text-dark font-bold text-sm transition-colors">
+                                <i class="ph ph-instagram-logo text-xl"></i> Instagram
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Map Container -->
+                    <div class="w-full lg:w-1/2 map-container border-[8px] border-white shadow-xl">
+                        <!-- Updated Map logic. It uses the new address to generate Google maps Embed -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3246.4515708126787!2d139.4473798!3d35.542548200000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f94b39073aa1%3A0xd254c8ecd45d6531!2z44Oq44OV44Op44OD44Kv55S655Sw5bqX!5e0!3m2!1sja!2sjp!4v1776064091385!5m2!1sja!2sjp"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-warm-dark py-16 border-t border-white/10">
+        <div class="container text-center">
+            <div class="mb-12">
+                <h2 class="text-white text-2xl font-bold mb-2 font-serif tracking-wider">リフラック町田店</h2>
+                <p class="text-white/50 text-xs tracking-widest uppercase font-en">Refluck Machida - Body Care Salon</p>
+            </div>
+            <ul class="flex flex-wrap justify-center gap-6 lg:gap-10 text-sm font-medium mb-12">
+                <li><a href="#about" class="text-white/80 hover:text-white transition-colors">当サロンについて</a></li>
+                <li><a href="#service" class="text-white/80 hover:text-white transition-colors">サービス内容</a></li>
+                <li><a href="#menu" class="text-white/80 hover:text-white transition-colors">メニュー</a></li>
+                <li><a href="#staff" class="text-white/80 hover:text-white transition-colors">スタッフ</a></li>
+                <li><a href="#gallery" class="text-white/80 hover:text-white transition-colors">ギャラリー</a></li>
+                <li><a href="#access" class="text-white/80 hover:text-white transition-colors">アクセス</a></li>
+            </ul>
+            <p class="text-[10px] text-white/40 tracking-widest">&copy;
+                <script>document.write(new Date().getFullYear())</script> 株式会社リフレッシュグループ All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="ページトップへ戻る">
+        <i class="ph ph-caret-up"></i>
+    </button>
+
+    <!-- SP Fixed CTA -->
+    <div class="sp-fixed-cta">
+        <a href="tel:050-5448-4980" class="sp-cta-btn sp-cta-tel">
+            <i class="ph ph-phone-call text-2xl mb-1"></i>
+            <span>電話予約</span>
+        </a>
+        <a href="https://reflac-machida.happytry.org/jumpo.html" class="sp-cta-btn sp-cta-web">
+            <i class="ph ph-calendar-check text-2xl mb-1"></i>
+            <span>WEB予約</span>
+        </a>
+        <a href="https://reflac-machida.happytry.org/jumpo2.html" class="sp-cta-btn sp-cta-sns">
+            <i class="ph ph-instagram-logo text-2xl mb-1"></i>
+            <span>Instagram</span>
+        </a>
+    </div>
+
+    <!-- Gallery Modal (Lightbox) -->
+    <div id="gallery-modal">
+        <div id="modal-container">
+            <button id="modal-close" aria-label="閉じる"><i class="ph ph-x"></i></button>
+            <button class="modal-nav modal-prev" aria-label="前へ"><i class="ph ph-caret-left"></i></button>
+            <img id="modal-img" src="" alt="拡大画像">
+            <button class="modal-nav modal-next" aria-label="次へ"><i class="ph ph-caret-right"></i></button>
+        </div>
+    </div>
+
+    <!-- External JS -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

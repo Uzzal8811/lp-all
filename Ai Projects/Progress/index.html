@@ -1,0 +1,783 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北九州市のデイサービス・介護・生活支援 | 株式会社 Progress (三幸)</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="株式会社Progressは、北九州市小倉北区を拠点にデイサービス（御温・御友）、お弁当の配達（おはる食堂）、福祉用具提供、居宅介護支援、不用品回収など多岐にわたるサービスを展開しています。">
+
+    <!-- Favicon & Touch Icon (Demo) -->
+    <link rel="icon" href="img/favicon.jpg">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <!-- OGP Settings -->
+    <meta property="og:site_name" content="株式会社 Progress">
+    <meta property="og:title" content="北九州市のデイサービス・介護・生活支援 | 株式会社 Progress">
+    <meta property="og:description" content="北九州市小倉北区を拠点に地域密着型デイサービスやお弁当の配達、福祉用具の提供など、多岐にわたるサービスを展開しております。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://progress.happytry.org/">
+    <meta property="og:image" content="https://progress.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card Settings -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://progress.happytry.org/img/eyecatch.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Libraries CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#003670',
+                        primaryLight: '#004a99',
+                        accent: '#347daf',
+                        accentHover: '#28628a',
+                        ctaBg: '#F0F4F8',
+                        textDark: '#001a36',
+                        textMuted: '#5a7694',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="font-sans text-textDark bg-white antialiased disable-copy relative">
+
+    <!-- HEADER -->
+    <header id="header"
+        class="sticky top-0 w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur shadow-sm h-20">
+        <div class="max-w-[1400px] mx-auto px-[10px] md:px-8 h-full flex items-center justify-between">
+            <!-- Logo -->
+            <div class="text-2xl font-bold tracking-normal md:tracking-widest text-primary">
+                <a href="#" class="flex items-center gap-2">
+                    <span class="text-accent">Progress</span>
+                </a>
+            </div>
+
+            <!-- PC Navigation -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#about" class="text-sm font-medium hover:text-accent transition">About</a>
+                <a href="#service" class="text-sm font-medium hover:text-accent transition">Service</a>
+                <a href="#menu" class="text-sm font-medium hover:text-accent transition">Menu</a>
+                <a href="#voice" class="text-sm font-medium hover:text-accent transition">Voice</a>
+                <a href="#contact" class="text-sm font-medium hover:text-accent transition">Contact</a>
+
+                <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                    class="bg-accent text-white px-6 py-3 rounded-sm text-sm font-bold tracking-wider hover:bg-accentHover transition shadow-md">
+                    Web予約
+                </a>
+            </nav>
+
+            <!-- SP Hamburger Button -->
+            <button id="hamburger-btn"
+                class="lg:hidden flex flex-col justify-center items-center w-10 h-10 space-y-1.5 z-[60]">
+                <span class="block w-6 h-[2px] bg-primary transition-transform duration-300"></span>
+                <span class="block w-6 h-[2px] bg-primary transition-opacity duration-300"></span>
+                <span class="block w-6 h-[2px] bg-primary transition-transform duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Full Screen Menu -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-primary/95 backdrop-blur-md z-[55] flex flex-col items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <button id="close-menu-btn"
+            class="absolute top-6 right-6 text-white flex items-center gap-2 text-[14px] md:text-[16px] tracking-widest">
+            <i class="fa-solid fa-xmark text-2xl"></i> 閉じる
+        </button>
+        <nav class="flex flex-col items-center gap-8 text-white">
+            <a href="#about" class="text-xl tracking-widest sp-menu-link">About</a>
+            <a href="#service" class="text-xl tracking-widest sp-menu-link">Service</a>
+            <a href="#menu" class="text-xl tracking-widest sp-menu-link">Menu</a>
+            <a href="#voice" class="text-xl tracking-widest sp-menu-link">Voice</a>
+            <a href="#contact" class="text-xl tracking-widest sp-menu-link">Contact</a>
+
+            <div class="flex flex-col gap-4 mt-8 w-full px-[10px] md:px-8 text-center">
+                <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                    class="bg-accent text-white px-8 py-4 w-full rounded-sm font-bold tracking-widest shadow-md">Web予約</a>
+                <a href="tel:05054488028"
+                    class="bg-white text-primary px-8 py-4 w-full rounded-sm font-bold tracking-widest"><i
+                        class="fa-solid fa-phone mr-2"></i>050-5448-8028</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- FIRST VIEW (FV) -->
+    <!-- Put FV below header height (80px) and make it take remaining viewport height -->
+    <section class="relative w-full h-[calc(100svh-80px)] overflow-hidden bg-primary" id="fv">
+        <div class="swiper fv-swiper w-full h-full absolute inset-0 z-0">
+            <div class="swiper-wrapper w-full h-full">
+                <!-- Slide 1 -->
+                <div class="swiper-slide w-full h-full relative">
+                    <img src="img/1.jpg" alt="Hero Image 1" class="w-full h-full object-cover align-bottom">
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide w-full h-full relative">
+                    <img src="img/2.jpg" alt="Hero Image 2" class="w-full h-full object-cover align-bottom">
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide w-full h-full relative">
+                    <img src="img/3.jpg" alt="Hero Image 3" class="w-full h-full object-cover object-[70%_center]">
+                </div>
+            </div>
+        </div>
+
+        <!-- FV Text Overlay -->
+        <div class="absolute inset-0 z-10 pointer-events-none bg-black/30">
+            <div class="relative w-full h-full max-w-[1200px] mx-auto overflow-hidden">
+
+                <!-- Main Catchphrase (Vertical, Right Aligned) -->
+                <div class="absolute top-[8%] md:top-[12%] right-[5%] md:right-[8%]" data-aos="fade-up"
+                    data-aos-duration="2000" data-aos-delay="300">
+                    <h2 class="text-white drop-shadow-2xl m-0 p-0"
+                        style="writing-mode: vertical-rl; font-family: 'Noto Serif JP', serif;">
+                        <!-- 右側の行 -->
+                        <span
+                            class="block text-[15px] md:text-[26px] tracking-[0.2em] md:tracking-[0.3em] font-normal leading-[2] md:leading-[2.5]">地域と共に歩み、</span>
+                        <!-- 左側の行 -->
+                        <span
+                            class="block text-[22px] md:text-[40px] tracking-[0.2em] md:tracking-[0.3em] font-bold leading-[1.8] md:leading-[2.5] mt-8 md:mt-16">多様なサービスで<br>暮らしを支える</span>
+                    </h2>
+                </div>
+
+                <!-- Sub Catchphrase & Logo Text (Horizontal, Bottom Left) -->
+                <div class="absolute bottom-[6%] md:bottom-[8%] left-[5%] md:left-[8%] flex flex-col gap-4 md:gap-6 drop-shadow-xl"
+                    data-aos="fade-up" data-aos-duration="2000" data-aos-delay="800">
+
+                    <div
+                        class="text-[26px] md:text-[48px] font-sans text-white tracking-normal md:tracking-[0.2em] uppercase font-light">
+                        Pr<span class="text-accent">o</span>gress
+                    </div>
+
+                    <div class="flex flex-col gap-3 md:gap-4 text-white text-[12px] md:text-[16px] font-medium tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">
+                        <p class="flex items-center gap-3 md:gap-4">
+                            <span class="w-6 md:w-10 h-[1px] bg-accent"></span>
+                            北九州の地域密着支援
+                        </p>
+                        <p class="flex items-center gap-3 md:gap-4">
+                            <span class="w-6 md:w-10 h-[1px] bg-accent"></span>
+                            多彩な介護・生活事業
+                        </p>
+                        <p class="flex items-center gap-3 md:gap-4">
+                            <span class="w-6 md:w-10 h-[1px] bg-accent"></span>
+                            栄養満点の手作り食事
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Animated Wave Bottom -->
+        <div class="wave-container">
+            <svg class="editorial" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave"
+                        d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="wave-parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(240, 244, 248, 0.3)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(240, 244, 248, 0.5)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(240, 244, 248, 0.7)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="#F0F4F8" />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- CTA 1 -->
+    <section class="bg-ctaBg py-12 px-[10px] md:px-4 border-b border-white/20">
+        <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center justify-center gap-6"
+            data-aos="fade-up">
+            <a href="tel:05054488028"
+                class="group flex items-center justify-center gap-3 w-full md:w-auto bg-white border border-primary text-primary px-8 py-4 hover:bg-primary hover:text-white transition-all duration-300">
+                <i class="fa-solid fa-phone text-xl group-hover:animate-pulse"></i>
+                <span class="font-bold tracking-wider text-[14px] md:text-[16px]">050-5448-8028</span>
+            </a>
+            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                class="group flex items-center justify-center gap-3 w-full md:w-auto bg-accent text-white px-8 py-4 hover:bg-accentHover transition-all duration-300">
+                <i class="fa-regular fa-envelope text-xl"></i>
+                <span class="font-bold tracking-wider text-[14px] md:text-[16px]">Web予約・お問い合わせ</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Second View (SV) -->
+    <section class="relative h-[490px] w-full parallax-bg" style="background-image: url('img/2.jpg');" id="sv">
+        <div class="absolute inset-0 bg-primary/40 mix-blend-multiply"></div>
+        <div class="max-w-[1200px] mx-auto px-[10px] md:px-4 relative z-10 text-center text-white h-full flex flex-col items-center justify-center"
+            data-aos="fade-in" data-aos-duration="1500">
+
+
+        </div>
+    </section>
+
+    <!-- Third View (TV) -->
+    <section class="py-[70px] px-[10px] md:px-4 bg-[#F8F5F2] text-textDark overflow-hidden" id="tv">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2
+                    class="text-[24px] md:text-[32px] font-bold tracking-widest text-primary inline-block relative pb-4">
+                    こんなお悩みありませんか？
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-12 md:gap-20 items-center">
+                <div class="w-full md:w-[40%]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="img/13.jpg" alt="お悩みイメージ" class="w-full h-auto object-cover no-shadow-radius">
+                </div>
+                <div class="w-full md:w-[60%]" data-aos="fade-up" data-aos-delay="200">
+                    <p class="text-accent font-bold tracking-widest mb-6 text-[16px] md:text-[18px]">こんな方におすすめ</p>
+                    <ul class="space-y-4 mb-8 text-[14px] md:text-[16px] leading-relaxed">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-accent mt-1.5"></i>
+                            <span>北九州市内で安心して<br class="md:hidden">通えるデイサービスをお探しの方</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-accent mt-1.5"></i>
+                            栄養バランスの取れた<br class="md:hidden">お弁当の配達を希望される方<br>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-accent mt-1.5"></i>
+                            介護保険の申請や<br class="md:hidden">ケアプラン作成について相談したい方<br>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-accent mt-1.5"></i>
+                            福祉用具の導入や<br class="md:hidden">住まいの改修を検討されている方<br>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-accent mt-1.5"></i>
+                            不用品回収や遺品整理、<br class="md:hidden">家屋の解体など住環境を整えたい方<br>
+                        </li>
+                    </ul>
+                    <p
+                        class="text-[16px] md:text-[20px] font-bold leading-relaxed tracking-wider border-l-2 border-accent pl-6">
+                        地域の皆様の暮らしを、<br>
+                        Progressが多角的な視点から誠心誠意<br class="md:hidden">サポートいたします。<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="relative py-[80px] px-[10px] md:px-4 parallax-bg text-textDark overflow-hidden"
+        style="background-image: url('img/bg.jpg');" id="about">
+        <div class="absolute inset-0 bg-white/40"></div>
+        <div class="max-w-[1200px] mx-auto relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2
+                    class="text-[24px] md:text-[32px] font-bold tracking-widest text-primary inline-block relative pb-4">
+                    About Us
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-12 items-center relative">
+                <div class="w-full md:w-[55%] md:pr-12 md:pb-12 z-10 md:-mr-12" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-white/90 backdrop-blur p-6 md:p-10 border border-gray-100">
+                        <h3 class="text-[20px] md:text-[24px] font-bold tracking-widest mb-6 leading-tight">
+                            地域密着型の総合支援<br>
+                        </h3>
+                        <p class="text-[14px] md:text-[16px] leading-loose">
+                            株式会社Progressは、北九州市小倉北区を拠点に地域密着型デイサービスやお弁当の配達、福祉用具の提供、居宅介護支援、ハンディーズ事業など、多岐にわたるサービスを展開しております。<br>
+                            <br>
+                            高齢化が進む地域社会への貢献を軸に、若い世代の方々にも利便性を提供できるよう努めています。<br>
+                            様々なサービスを通じて、地域の皆様がより豊かで快適な生活を送れるよう誠実にサポートいたします。<br>
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full md:w-[55%] z-0" data-aos="fade-up" data-aos-delay="200">
+                    <img src="img/5.jpg" alt="地域密着型の総合支援"
+                        class="w-full h-[300px] md:h-[500px] object-cover no-shadow-radius">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section class="py-[70px] px-[10px] md:px-4 bg-[#F4F2F0] text-textDark overflow-hidden" id="service">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2
+                    class="text-[24px] md:text-[32px] font-bold tracking-widest text-primary inline-block relative pb-4">
+                    Service
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col gap-24 md:gap-32">
+                <!-- Service 1 -->
+                <div class="flex flex-col-reverse md:flex-row items-center gap-10 md:gap-16">
+                    <div class="w-full md:w-[50%]" data-aos="fade-up" data-aos-delay="100">
+                        <h3
+                            class="text-[18px] md:text-[22px] font-bold tracking-widest mb-6 leading-relaxed border-b border-gray-300 pb-4">
+                            多彩なレクリエーションと<br>温かい食事のデイサービス運営<br>
+                        </h3>
+                        <p class="text-[14px] md:text-[16px] leading-loose">
+                            小倉北区の「御温（おはる）」と「御友（おとも）」の2拠点で地域密着型デイサービスを運営しています。<br>
+                            アットホームな空間で、季節の行事や栄養満点の食事を楽しみながら、ゆったりとした時間をお過ごしいただけます。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[50%]" data-aos="fade-up" data-aos-delay="200">
+                        <img src="img/4.jpg" alt="デイサービス"
+                            class="w-full h-[250px] md:h-[400px] object-cover no-shadow-radius">
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16">
+                    <div class="w-full md:w-[50%]" data-aos="fade-up" data-aos-delay="100">
+                        <img src="img/9.png" alt="お弁当配達"
+                            class="w-full h-[250px] md:h-[400px] object-cover no-shadow-radius">
+                    </div>
+                    <div class="w-full md:w-[50%]" data-aos="fade-up" data-aos-delay="200">
+                        <h3
+                            class="text-[18px] md:text-[22px] font-bold tracking-widest mb-6 leading-relaxed border-b border-gray-300 pb-4">
+                            栄養バランスに配慮した<br>「おはる食堂」のお弁当配達<br>
+                        </h3>
+                        <p class="text-[14px] md:text-[16px] leading-loose">
+                            デイサービス施設への食事提供に加え、北九州市内各地へ手作りのお弁当をお届けしています。<br>
+                            健康を考えた栄養バランスの良いメニューは、地域の皆様からご好評をいただいており、毎日の食生活を支えます。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="flex flex-col-reverse md:flex-row items-center gap-10 md:gap-16">
+                    <div class="w-full md:w-[50%]" data-aos="fade-up" data-aos-delay="100">
+                        <h3
+                            class="text-[18px] md:text-[22px] font-bold tracking-widest mb-6 leading-relaxed border-b border-gray-300 pb-4">
+                            快適な住環境を<br>トータルで支える生活・介護支援<br>
+                        </h3>
+                        <p class="text-[14px] md:text-[16px] leading-loose">
+                            福祉用具のレンタル・販売から住宅改修、ケアプラン作成、さらには不用品回収や遺品整理を行うハンディーズ事業まで幅広く対応します。<br>
+                            介護と生活の両面から、お客様の環境向上を追求します。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[50%]" data-aos="fade-up" data-aos-delay="200">
+                        <img src="img/8.jpg" alt="生活・介護支援"
+                            class="w-full h-[250px] md:h-[400px] object-cover no-shadow-radius">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 2 -->
+    <section class="bg-ctaBg py-12 px-[10px] md:px-4 border-y border-white/20">
+        <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center justify-center gap-6"
+            data-aos="fade-up">
+            <a href="tel:05054488028"
+                class="group flex items-center justify-center gap-3 w-full md:w-auto bg-white border border-primary text-primary px-8 py-4 hover:bg-primary hover:text-white transition-all duration-300">
+                <i class="fa-solid fa-phone text-xl group-hover:animate-pulse"></i>
+                <span class="font-bold tracking-wider text-[14px] md:text-[16px]">050-5448-8028</span>
+            </a>
+            <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                class="group flex items-center justify-center gap-3 w-full md:w-auto bg-accent text-white px-8 py-4 hover:bg-accentHover transition-all duration-300">
+                <i class="fa-regular fa-envelope text-xl"></i>
+                <span class="font-bold tracking-wider text-[14px] md:text-[16px]">Web予約・お問い合わせ</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Menu / Recommend -->
+    <section class="relative py-[70px] px-[10px] md:px-4 overflow-hidden" id="menu">
+        <div class="absolute inset-0 bg-cover bg-center parallax-bg" style="background-image: url('img/9.png');"></div>
+        <div class="absolute inset-0 bg-primary/85 backdrop-blur-sm"></div>
+
+        <div class="relative z-10 max-w-[1200px] mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-[24px] md:text-[32px] font-bold tracking-widest text-white inline-block relative pb-4">
+                    Recommend
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-12 md:gap-20">
+                <div class="w-full md:w-[45%]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="img/10.jpg" alt="おすすめプラン"
+                        class="w-full h-[300px] md:h-[450px] object-cover no-shadow-radius">
+                </div>
+                <div class="w-full md:w-[55%] text-white" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-[20px] md:text-[24px] font-bold tracking-widest mb-6 leading-tight">
+                        お客様のニーズに合わせた<br>最適なサポートプランをご提案<br>
+                    </h3>
+
+                    <p class="text-[14px] md:text-[16px] leading-loose text-white/90">
+                        デイサービス、配食、福祉用具、ケアプラン作成、不用品回収・解体まで、暮らしのあらゆるお困りごとにワンストップで対応いたします。<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Links -->
+    <section class="py-[80px] px-[10px] md:px-4 bg-[#FDFDFD] text-textDark overflow-hidden">
+        <div class="max-w-[1000px] mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2
+                    class="text-[24px] md:text-[32px] font-bold tracking-widest text-primary inline-block relative pb-4">
+                    Service Links
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col items-center bg-white shadow-xl rounded-sm overflow-hidden" data-aos="fade-up"
+                data-aos-delay="100">
+                <!-- Top Image -->
+                <div class="w-full relative h-[250px] md:h-[400px]">
+                    <img src="img/2.jpg" alt="サービスリンク" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Bottom Content -->
+                <div class="w-full p-8 md:p-12 text-center">
+                    <h3
+                        class="text-[20px] md:text-[24px] font-bold tracking-widest mb-10 text-primary border-b border-gray-200 pb-6 inline-block w-full max-w-[600px]">
+                        各サービスの詳細はこちら
+                    </h3>
+
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-4 md:gap-6 text-[14px] md:text-[16px] w-full">
+                        <a href="jump03.html" target="_blank" rel="noopener noreferrer"
+                            class="group flex items-center justify-center p-6 min-h-[100px] border border-gray-200 hover:border-accent bg-gray-50 hover:bg-accent hover:shadow-md transition-all duration-300 h-full">
+                            <span
+                                class="font-bold tracking-wider group-hover:text-white transition-colors">デイサービス<br>御温（おはる）</span>
+                        </a>
+                        <a href="jump04.html" target="_blank" rel="noopener noreferrer"
+                            class="group flex items-center justify-center p-6 min-h-[100px] border border-gray-200 hover:border-accent bg-gray-50 hover:bg-accent hover:shadow-md transition-all duration-300 h-full">
+                            <span
+                                class="font-bold tracking-wider group-hover:text-white transition-colors">デイサービス<br>御友（おとも）</span>
+                        </a>
+                        <a href="jump05.html" target="_blank" rel="noopener noreferrer"
+                            class="group flex items-center justify-center p-6 min-h-[100px] border border-gray-200 hover:border-accent bg-gray-50 hover:bg-accent hover:shadow-md transition-all duration-300 h-full">
+                            <span class="font-bold tracking-wider group-hover:text-white transition-colors">おはる食堂</span>
+                        </a>
+                        <a href="jump06.html" target="_blank" rel="noopener noreferrer"
+                            class="group flex items-center justify-center p-6 min-h-[100px] border border-gray-200 hover:border-accent bg-gray-50 hover:bg-accent hover:shadow-md transition-all duration-300 h-full">
+                            <span
+                                class="font-bold tracking-wider group-hover:text-white transition-colors">福祉用具事業</span>
+                        </a>
+                        <a href="jump07.html" target="_blank" rel="noopener noreferrer"
+                            class="group flex items-center justify-center p-6 min-h-[100px] border border-gray-200 hover:border-accent bg-gray-50 hover:bg-accent hover:shadow-md transition-all duration-300 h-full">
+                            <span
+                                class="font-bold tracking-wider group-hover:text-white transition-colors">居宅介護支援事業</span>
+                        </a>
+                        <a href="jump08.html" target="_blank" rel="noopener noreferrer"
+                            class="group flex items-center justify-center p-6 min-h-[100px] border border-gray-200 hover:border-accent bg-gray-50 hover:bg-accent hover:shadow-md transition-all duration-300 h-full">
+                            <span
+                                class="font-bold tracking-wider group-hover:text-white transition-colors">ハンディーズ事業</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="py-[70px] bg-primary text-white overflow-hidden" id="gallery">
+        <div class="px-[10px] md:px-4 max-w-[1200px] mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-[24px] md:text-[32px] font-bold tracking-widest text-white inline-block relative pb-4">
+                    Gallery
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+        </div>
+
+        <!-- Pure CSS Marquee Infinite Gallery -->
+        <!-- Never pauses on hover, focus, or click -->
+        <div class="marquee-container w-full overflow-hidden flex py-4 pointer-events-auto">
+            <!-- Track 1 -->
+            <div class="marquee-track flex items-center shrink-0">
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/12.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/12.jpg" alt="ギャラリー1"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/13.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/13.jpg" alt="ギャラリー2"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/1.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/1.jpg" alt="ギャラリー3"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/2.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/2.jpg" alt="ギャラリー4"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/3.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/3.jpg" alt="ギャラリー5"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/4.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/4.jpg" alt="ギャラリー6"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Track 2 (Clone for seamless loop) -->
+            <div class="marquee-track flex items-center shrink-0" aria-hidden="true">
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/12.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/12.jpg" alt="ギャラリー1"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/13.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/13.jpg" alt="ギャラリー2"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/1.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/1.jpg" alt="ギャラリー3"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/2.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/2.jpg" alt="ギャラリー4"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/3.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/3.jpg" alt="ギャラリー5"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+                <div class="w-[280px] md:w-[350px] mx-[10px] md:mx-[15px] shrink-0">
+                    <a href="img/4.jpg" class="glightbox block relative group">
+                        <div
+                            class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center pointer-events-none">
+                            <i class="fa-solid fa-magnifying-glass-plus text-white text-3xl"></i>
+                        </div>
+                        <img src="img/4.jpg" alt="ギャラリー6"
+                            class="w-full h-[220px] md:h-[280px] object-cover no-shadow-radius transition duration-500 group-hover:scale-105 pointer-events-auto">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact & Access -->
+    <section class="py-[70px] px-[10px] md:px-4 bg-[#EBE7E0] text-textDark overflow-hidden" id="contact">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2
+                    class="text-[24px] md:text-[32px] font-bold tracking-widest text-primary inline-block relative pb-4">
+                    Contact & Access
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-accent"></span>
+                </h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-12 lg:gap-20">
+                <div class="w-full md:w-[45%]" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-[20px] md:text-[24px] font-bold tracking-widest mb-6 border-b border-gray-300 pb-4">
+                        【店舗名】Progress<br></h3>
+
+                    <dl class="mb-8 space-y-4 text-[14px] md:text-[16px] leading-relaxed">
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <dt class="font-bold min-w-[100px] text-primary">【住所】</dt>
+                            <dd>〒803-0827<br>福岡県北九州市小倉北区<br>緑ケ丘１丁目４−２５−２０２<br></dd>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <dt class="font-bold min-w-[100px] text-primary">【電話番号】</dt>
+                            <dd><a href="tel:05054488028" class="hover:text-accent transition">050-5448-8028</a><br>
+                            </dd>
+                        </div>
+                    </dl>
+
+                    <div class="mb-10 space-y-3 text-[14px] md:text-[16px]">
+                        <h4 class="font-bold text-primary mb-4 border-l-4 border-accent pl-3">デイサービス御温（おはる）<br></h4>
+                        <p>〒803-0861<br> 北九州市小倉北区篠崎5丁目15-27 2階<br>TEL: <a href="tel:0935833019"
+                                class="hover:text-accent transition">093-583-3019</a> / FAX: 093-967-1510<br>営業日: 月〜土
+                            (日・年末年始休) 8:00〜17:00<br></p>
+                    </div>
+
+                    <div class="mb-10 space-y-3 text-[14px] md:text-[16px]">
+                        <h4 class="font-bold text-primary mb-4 border-l-4 border-accent pl-3">デイサービス御友（おとも）<br></h4>
+                        <p>〒803-0831 <br>北九州市小倉北区日明2丁目4-1<br>TEL: <a href="tel:0934823511"
+                                class="hover:text-accent transition">093-482-3511</a><br>営業日: 月〜土 8:00〜17:00<br></p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4 mt-8 md:justify-start justify-center">
+                        <a href="jump09.html" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 bg-primary text-white px-4 py-2 hover:bg-primaryLight transition text-[12px] md:text-[14px]">
+                            <i class="fa-solid fa-globe"></i> 公式サイト
+                        </a>
+                        <a href="jump10.html" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 bg-[#E1306C] text-white px-4 py-2 hover:opacity-80 transition text-[12px] md:text-[14px]">
+                            <i class="fa-brands fa-instagram"></i> 御温(おはる)
+                        </a>
+                        <a href="jump11.html" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 bg-[#E1306C] text-white px-4 py-2 hover:opacity-80 transition text-[12px] md:text-[14px]">
+                            <i class="fa-brands fa-instagram"></i> 御友(おとも)
+                        </a>
+                        <a href="jump02.html" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 bg-[#E1306C] text-white px-4 py-2 hover:opacity-80 transition text-[12px] md:text-[14px]">
+                            <i class="fa-brands fa-instagram"></i> おはる食堂
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-[55%]" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-full h-[400px] md:h-full min-h-[400px] bg-gray-200">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.0139059900857!2d130.86109439999998!3d33.889295700000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3543b91f524f4b1d%3A0xdc5a9aa5ba7c1a91!2sProgress!5e0!3m2!1sja!2sjp!4v1777344059500!5m2!1sja!2sjp"
+                            class="w-full h-full border-0" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-16 px-[10px] md:px-4 pb-32 md:pb-16 border-t border-white/10">
+        <div
+            class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center md:items-start gap-10">
+            <div class="text-center md:text-left">
+                <div class="text-2xl font-bold tracking-normal md:tracking-widest mb-4">
+                    <a href="#"><span class="text-accent">P</span>rogress</a>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-4 text-[14px] md:text-[16px]">
+                <a href="#about" class="hover:text-accent transition">About</a>
+                <a href="#service" class="hover:text-accent transition">Service</a>
+                <a href="#menu" class="hover:text-accent transition">Menu</a>
+                <a href="#gallery" class="hover:text-accent transition">Gallery</a>
+                <a href="#voice" class="hover:text-accent transition">Voice</a>
+                <a href="#contact" class="hover:text-accent transition">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-[1200px] mx-auto mt-12 text-center text-[12px] text-gray-500 border-t border-gray-700 pt-8">
+            &copy; 2026 Progress All Rights Reserved.<br>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top"
+        class="fixed right-6 bottom-32 md:bottom-10 w-12 h-12 bg-accent text-white flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 z-40 shadow-lg hover:bg-accentHover">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- SP Floating CTA -->
+    <div class="fixed bottom-0 left-0 w-full z-50 md:hidden flex shadow-[0_-4px_10px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054488028"
+            class="w-1/2 bg-white text-primary flex flex-col items-center justify-center py-3 border-t border-primary font-bold text-[12px]">
+            <i class="fa-solid fa-phone mb-1"></i>
+            電話する
+        </a>
+        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+            class="w-1/2 bg-accent text-white flex flex-col items-center justify-center py-3 font-bold text-[12px]">
+            <i class="fa-regular fa-envelope mb-1"></i>
+            Web予約
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>
