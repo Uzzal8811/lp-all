@@ -1,0 +1,634 @@
+﻿<!DOCTYPE html>
+<html lang="ja" class="no-context">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ＣＯＷ　ＢＯＯ | 山形の中古車・買取・車検ならお任せください</title>
+    <meta name="description" content="山形県山形市の中古車販売・買取「ＣＯＷ　ＢＯＯ」。お手頃な中古車から車検、メンテナンスまで、お乗り換えまで安心サポート。最低買取保証も実施中！">
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" href="https://cowboo.happytry.org/img/favicon.jpg" type="image/png">
+    <link rel="apple-touch-icon" href="https://cowboo.happytry.org/img/favicon.jpg">
+
+    <!-- OGP (Open Graph Protocol) Settings -->
+    <meta property="og:site_name" content="ＣＯＷ　ＢＯＯ">
+    <meta property="og:title" content="ＣＯＷ　ＢＯＯ | 山形の中古車・買取・車検ならお任せください">
+    <meta property="og:description" content="山形県山形市の中古車販売・買取「ＣＯＷ　ＢＯＯ」。お手頃な中古車から車検、メンテナンスまで、お乗り換えまで安心サポート。最低買取保証も実施中！">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cowboo.happytry.org/jumpo3.html">
+    <meta property="og:image" content="https://cowboo.happytry.org/img/eyecatch.jpg">
+
+    <!-- Twitter Card Settings -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ＣＯＷ　ＢＯＯ | 山形の中古車・買取・車検ならお任せください">
+    <meta name="twitter:description" content="山形県山形市の中古車販売・買取「ＣＯＷ　ＢＯＯ」。お手頃な中古車から車検、メンテナンスまで、お乗り換えまで安心サポート。最低買取保証も実施中！">
+    <meta name="twitter:image" content="https://cowboo.happytry.org/img/eyecatch.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1a1a1a',
+                        accent: '#E60012', // A sophisticated Red
+                        bgLight: '#fafafa',
+                        textMain: '#333333',
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- GLightbox (Professional Lightbox) CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="text-textMain bg-bgLight antialiased font-sans">
+
+    <!-- ==============================================
+         Header
+    =============================================== -->
+    <header class="header-fixed flex items-center justify-between px-4 md:px-8 py-4">
+        <!-- Logo -->
+        <h1 class="text-xl md:text-2xl font-bold tracking-widest uppercase">
+            <a href="#">ＣＯＷＢＯＯ</a>
+        </h1>
+
+        <!-- PC Navigation -->
+        <nav class="hidden md:flex items-center space-x-6">
+            <a href="#about" class="text-xs lg:text-sm font-bold tracking-wide hover:text-accent transition">ABOUT</a>
+            <a href="#service"
+                class="text-xs lg:text-sm font-bold tracking-wide hover:text-accent transition">SERVICE</a>
+            <a href="#menu" class="text-xs lg:text-sm font-bold tracking-wide hover:text-accent transition">MENU</a>
+            <a href="#gallery"
+                class="text-xs lg:text-sm font-bold tracking-wide hover:text-accent transition">GALLERY</a>
+            <a href="#message"
+                class="text-xs lg:text-sm font-bold tracking-wide hover:text-accent transition">MESSAGE</a>
+            <a href="#contact"
+                class="text-xs lg:text-sm font-bold tracking-wide hover:text-accent transition">ACCESS</a>
+
+        </nav>
+
+        <!-- Right Side (PC Buttons / SP Hamburger) -->
+        <div class="flex items-center space-x-4">
+            <!-- PC CTA Buttons -->
+            <div class="hidden md:flex space-x-2">
+                <a href="https://cowboo.happytry.org/jumpo.html"
+                    class="btn-cta btn-carview text-xs py-2 px-3 shadow rounded min-w-[70px] text-center"
+                    target="_blank" rel="noopener">carview</a>
+                <a href="https://cowboo.happytry.org/jumpo2.html"
+                    class="btn-cta btn-carsensor text-xs py-2 px-3 shadow rounded min-w-[70px] text-center"
+                    target="_blank" rel="noopener">カーセンサー</a>
+
+            </div>
+
+            <!-- SP Hamburger Icon -->
+            <button id="hamburger-btn" class="hamburger md:hidden z-10">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation Overlay (SP only) -->
+    <div id="sp-nav-overlay" class="sp-nav-overlay">
+        <button id="sp-nav-close" class="sp-nav-close">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+            <span class="text-sm">閉じる</span>
+        </button>
+        <div class="flex flex-col items-center space-y-6 text-xl tracking-widest">
+            <a href="#about" class="sp-nav-link hover:text-accent">ABOUT</a>
+            <a href="#service" class="sp-nav-link hover:text-accent">SERVICE</a>
+            <a href="#menu" class="sp-nav-link hover:text-accent">MENU</a>
+            <a href="#gallery" class="sp-nav-link hover:text-accent">GALLERY</a>
+            <a href="#message" class="sp-nav-link hover:text-accent">MESSAGE</a>
+            <a href="#contact" class="sp-nav-link hover:text-accent">ACCESS</a>
+            <div class="w-20 border-t border-gray-600 my-2"></div>
+
+            <div class="pt-8 flex flex-col items-center space-y-4 w-full px-6">
+                <!-- Links in SP nav mirror headers and footers -->
+                <a href="https://cowboo.happytry.org/jumpo.html" class="w-full btn-cta btn-carview shadow"
+                    target="_blank" rel="noopener">carview</a>
+                <a href="https://cowboo.happytry.org/jumpo2.html" class="w-full btn-cta btn-carsensor shadow"
+                    target="_blank" rel="noopener">カーセンサー</a>
+                <a href="tel:05054489635" class="w-full btn-cta btn-tel shadow text-xl flex justify-center gap-2"><span
+                        class="text-2xl">📞</span>050-5448-9635</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==============================================
+         First View (FV)
+    =============================================== -->
+    <section class="fv-section section-gap">
+        <div class="swiper fv-swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <picture>
+                        <!-- max-width 767px: show SP image -->
+                        <source media="(max-width: 767px)" srcset="img/spfv01.jpg">
+                        <img src="img/pcfv01.jpg" alt="FV Image 1">
+                    </picture>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==============================================
+         CTA Block 1
+    =============================================== -->
+    <section class="section-gap px-4 py-[50px] max-w-7xl mx-auto relative z-20">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-4">
+            <a href="https://cowboo.happytry.org/jumpo.html"
+                class="flex-1 btn-cta btn-carview text-lg md:text-xl shadow" target="_blank" rel="noopener">carview
+            </a>
+            <a href="https://cowboo.happytry.org/jumpo2.html"
+                class="flex-1 btn-cta btn-carsensor text-lg md:text-xl shadow" target="_blank" rel="noopener">カーセンサー</a>
+            <a href="tel:05054489635"
+                class="flex-1 btn-cta btn-tel text-xl md:text-2xl shadow flex gap-2 justify-center items-center"><span
+                    class="text-3xl">📞</span>050-5448-9635</a>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Third View (TV) - Problem
+    =============================================== -->
+    <section class="section-gap px-4 bg-gradient-to-br from-[#ffffff] to-[#f3f4f6] py-8 md:py-12 shadow-inner">
+        <div class="section-title-wrapper">
+            <h2 class="section-title" data-en="PROBLEM">こんなお悩みありませんか？</h2>
+        </div>
+
+        <div class="max-w-5xl mx-auto asym-layout text-lg">
+            <div class="asym-left">
+                <img src="img/1.jpg" alt="トラブル画像" class="w-full aspect-square object-cover shadow-sm">
+            </div>
+            <div class="asym-right flex flex-col justify-center">
+                <p class="font-bold text-xl md:text-2xl mb-6 tracking-wide">中古車選びで、こんな「モヤモヤ」ありませんか？</p>
+                <ul class="list-disc pl-5 space-y-3 leading-relaxed text-gray-700">
+                    <li>支払総額がいくらになるか不安…</li>
+                    <li>買った後のメンテナンスが面倒…</li>
+                    <li>安い中古車は、中が汚そう…</li>
+                    <li>廃車手数料など今の車を手放すのが<br class="md:hidden">大変そう…</li>
+                </ul>
+                <p class="mt-8 font-bold text-accent text-xl">そのお悩み、<br>すべて「ＣＯＷＢＯＯ」が<br class="md:hidden">解決します！</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         About (Broken Grid)
+    =============================================== -->
+    <section id="about" class="section-gap px-4 py-8 bg-gradient-to-r from-red-50 to-transparent">
+        <div class="section-title-wrapper">
+            <h2 class="section-title" data-en="About">会社概要</h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto broken-grid-wrap relative">
+            <div
+                class="broken-grid-text bg-white/70 backdrop-blur-md border border-white/60 p-6 md:p-12 order-2 md:order-1 relative shadow-xl rounded-sm">
+                <h3 class="text-xl md:text-3xl font-bold mb-6 text-primary leading-tight">
+                    お手頃な中古車をお乗り換えまで<br>安心サポート
+                </h3>
+                <p class="text-gray-700 leading-loose">
+                    私たちは、ただ車を販売するだけの店ではありません。<br>
+                    お手頃な中古車を最高のコンディションでお渡しし、「次の車に乗りかえる日まで徹底的にサポートすることを約束します。<br><br>
+                    「小さな会社だからこそ、お客様一人ひとりにどこよりも手厚く」<br>
+                    安心してお乗りいただける環境を整え、あなたのカーライフに寄り添い続けます。
+                </p>
+            </div>
+            <div class="broken-grid-img order-1 md:order-2">
+                <img src="img/2.jpg" alt="About US Image"
+                    class="w-full aspect-square object-cover shadow-sm relative z-10">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Service
+    =============================================== -->
+    <section id="service" class="section-gap px-4 bg-primary text-white py-8 md:py-12 shadow-2xl">
+        <div class="section-title-wrapper">
+            <h2 class="section-title text-white" data-en="SERVICE">サービス内容</h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto space-y-12 md:space-y-16">
+            <!-- Row 1 (Odd) -->
+            <div class="service-row flex flex-col md:flex-row gap-8 items-center asym-layout">
+                <div class="asym-left">
+                    <h3 class="text-xl md:text-2xl font-bold mb-4 tracking-wider"><span
+                            class="text-accent text-3xl md:text-4xl pr-2">POINT 1</span><br>買った後も「0円」が<br
+                            class="md:hidden">続くメンテナンス</h3>
+                    <p class="text-gray-300 leading-loose">
+                        車を維持する上で避けて通れないのがメンテナンス費用。<br>
+                        当店で購入いただいたお車は、夏・冬のタイヤ交換工賃がずっと無料。<br>
+                        さらにオイルお持ち込みなら交換工賃も無料です。<br>お乗り換えまで、余計な維持費は一切かけさせません。
+                    </p>
+                </div>
+                <div class="asym-right">
+                    <img src="img/3.jpg" alt="Point 1 Image"
+                        class="w-full aspect-square object-cover shadow-sm rounded-sm">
+                </div>
+            </div>
+
+            <!-- Row 2 (Even) -->
+            <div class="service-row flex flex-col md:flex-row gap-8 items-center asym-layout">
+                <div class="asym-left">
+                    <h3 class="text-xl md:text-2xl font-bold mb-4 tracking-wider"><span
+                            class="text-accent text-3xl md:text-4xl pr-2">POINT 2</span><br>クルマのことなら「全部」<br
+                            class="md:hidden">お任せの安心感</h3>
+                    <p class="text-gray-300 leading-loose">
+                        全国各地からの車両お取り寄せはもちろん、全車内外装クリーニングを徹底。<br>
+                        さらに車検、修理、板金まで自社で対応可能です。<br>
+                        愛車に傷がついた時も、プロの技術でスピーディーに解決します。
+                    </p>
+                </div>
+                <div class="asym-right">
+                    <img src="img/4.jpg" alt="Point 2 Image"
+                        class="w-full aspect-square object-cover shadow-sm rounded-sm">
+                </div>
+            </div>
+
+            <!-- Row 3 (Odd) -->
+            <div class="service-row flex flex-col md:flex-row gap-8 items-center asym-layout">
+                <div class="asym-left">
+                    <h3 class="text-xl md:text-2xl font-bold mb-4 tracking-wider"><span
+                            class="text-accent text-3xl md:text-4xl pr-2">POINT 3</span><br>業界驚きの「最低買取保証」と<br
+                            class="md:hidden">誠実査定</h3>
+                    <p class="text-gray-300 leading-loose">
+                        当店は最低買取保証（軽：2万円〜 / 普通車：4万円〜）を実施中！<br>
+                        出張査定は15〜30分と短時間で、その場で金額を提示。<br>
+                        提示後のしつこいセールスも一切ありませんので、相場を知りたいだけでもお気軽にご相談ください。
+                    </p>
+                </div>
+                <div class="asym-right">
+                    <img src="img/5.jpg" alt="Point 3 Image"
+                        class="w-full aspect-square object-cover shadow-sm rounded-sm">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         CTA Block 2
+    =============================================== -->
+    <section id="cta-block-2" class="section-gap px-4 py-[50px] max-w-7xl mx-auto">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-4">
+            <a href="https://cowboo.happytry.org/jumpo.html"
+                class="flex-1 btn-cta btn-carview text-lg md:text-xl shadow" target="_blank" rel="noopener">carview
+            </a>
+            <a href="https://cowboo.happytry.org/jumpo2.html"
+                class="flex-1 btn-cta btn-carsensor text-lg md:text-xl shadow" target="_blank" rel="noopener">カーセンサー</a>
+            <a href="tel:05054489635"
+                class="flex-1 btn-cta btn-tel text-xl md:text-2xl shadow flex gap-2 justify-center items-center"><span
+                    class="text-3xl">📞</span>050-5448-9635</a>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Menu/Recommend (Parallax)
+    =============================================== -->
+    <section id="menu" class="section-gap parallax-bg py-10 md:py-12 px-4" style="background-image: url('img/7.jpg');">
+        <div class="section-title-wrapper">
+            <h2 class="section-title text-white" data-en="RECOMMEND">おすすめメニュー</h2>
+        </div>
+
+        <div
+            class="max-w-5xl mx-auto bg-white/75 backdrop-blur-xl border border-white/50 p-6 md:p-12 shadow-2xl rounded-md">
+            <h3 class="text-center text-xl md:text-2xl font-bold mb-6 tracking-wide border-b border-gray-300 pb-4">
+                「ここまでやる？」<br class="md:hidden">COW BOOの0円宣言</h3>
+
+            <div class="asym-layout items-center">
+                <div class="asym-left">
+                    <img src="img/6-1.jpg" alt="0円宣言画像" class="w-full aspect-square object-cover shadow-sm">
+                </div>
+                <div class="asym-right space-y-6">
+                    <div class="border-l-4 border-accent pl-4 pr-4 md:pr-0">
+                        <h4 class="font-bold flex justify-between items-baseline mb-2">
+                            <span class="text-xl">①出張査定・相談</span>
+                            <span class="text-accent text-2xl">0円</span>
+                        </h4>
+                        <p class="text-sm md:text-base text-gray-700 text-justify">
+                            現在の買取り相場を知りたいだけでもお声がけください<br>査定額提示後にセールスなど一切行いません！</p>
+                    </div>
+
+                    <div class="border-l-4 border-accent pl-4 pr-4 md:pr-0">
+                        <h4 class="font-bold flex justify-between items-baseline mb-2">
+                            <span class="text-xl">②全車無料保証付き</span>
+                            <span class="text-accent text-2xl">0円</span>
+                        </h4>
+                        <p class="text-sm md:text-base text-gray-700 text-justify">納車後の「もしも」に安心備えることができます。</p>
+                    </div>
+
+                    <div class="border-l-4 border-accent pl-4 pr-4 md:pr-0">
+                        <h4 class="font-bold flex justify-between items-baseline mb-2">
+                            <span class="text-xl">③夏・冬タイヤ、<br class="md:hidden">オイル交換</span>
+                            <span class="text-accent text-2xl">0円</span>
+                        </h4>
+                        <p class="text-sm md:text-base text-gray-700 text-justify">当店での購入車両なら、次のお乗り換えまで無料。</p>
+                    </div>
+
+                    <div class="border-l-4 border-accent pl-4 pr-4 md:pr-0">
+                        <h4 class="font-bold flex justify-between items-baseline mb-2">
+                            <span class="text-xl">④廃車手続き</span>
+                            <span class="text-accent text-2xl">0円</span>
+                        </h4>
+                        <p class="text-sm md:text-base text-gray-700 text-justify">
+                            名義変更や廃車手数料、廃タイヤ処分も無料。<br>手放した後の手続きコストもかかりません</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Menu/Price (Slider + Link)
+    =============================================== -->
+    <section
+        class="section-gap px-4 bg-gradient-to-br from-gray-50 via-red-50 to-white py-8 md:py-12 shadow-inner border-y border-red-50/50">
+        <div class="section-title-wrapper">
+            <h2 class="section-title" data-en="PRICE">価格・保証</h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center asym-layout">
+            <div class="asym-left relative overflow-hidden">
+                <!-- Swiper -->
+                <div class="swiper price-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="img/13.webp" alt="Price Image 1"
+                                class="w-full aspect-[4/5] object-cover shadow-sm"></div>
+                        <div class="swiper-slide"><img src="img/14.webp" alt="Price Image 2"
+                                class="w-full aspect-[4/5] object-cover shadow-sm"></div>
+                        <div class="swiper-slide"><img src="img/15.webp" alt="Price Image 3"
+                                class="w-full aspect-[4/5] object-cover shadow-sm"></div>
+                        <div class="swiper-slide"><img src="img/16.webp" alt="Price Image 4"
+                                class="w-full aspect-[4/5] object-cover shadow-sm"></div>
+                        <div class="swiper-slide"><img src="img/17.webp" alt="Price Image 5"
+                                class="w-full aspect-[4/5] object-cover shadow-sm"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="asym-right flex flex-col items-center justify-center text-center p-8">
+                <h3 class="text-xl md:text-3xl font-bold mb-6 leading-relaxed">
+                    表示価格で安心！<br>無料保証付き！
+                </h3>
+                <a href="https://www.carsensor.net/shop/yamagata/324245001/stocklist/"
+                    class="inline-block bg-primary hover:bg-gray-700 text-white font-bold py-4 px-10 rounded-full transition shadow-lg text-lg tracking-wider"
+                    target="_blank" rel="noopener">
+                    販売中の車を見る
+                    <svg class="w-4 h-4 inline ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Gallery
+    =============================================== -->
+    <section id="gallery" class="section-gap overflow-hidden">
+        <div class="section-title-wrapper">
+            <h2 class="section-title" data-en="GALLERY">ギャラリー</h2>
+        </div>
+
+        <div class="w-full">
+            <div class="swiper gallery-swiper pb-10">
+                <div class="swiper-wrapper flex items-center">
+                    <div class="swiper-slide">
+                        <a href="img/18.webp" class="glightbox" data-gallery="gallery"><img src="img/18.webp"
+                                alt="Gallery 1"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/19.webp" class="glightbox" data-gallery="gallery"><img src="img/19.webp"
+                                alt="Gallery 2"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/20.jpg" class="glightbox" data-gallery="gallery"><img src="img/20.jpg"
+                                alt="Gallery 3"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/21.jpg" class="glightbox" data-gallery="gallery"><img src="img/21.jpg"
+                                alt="Gallery 4"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/22.jpg" class="glightbox" data-gallery="gallery"><img src="img/22.jpg"
+                                alt="Gallery 5"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/23.jpg" class="glightbox" data-gallery="gallery"><img src="img/23.jpg"
+                                alt="Gallery 6"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <!-- Duplicated for seamless loop -->
+                    <div class="swiper-slide">
+                        <a href="img/18.webp" class="glightbox" data-gallery="gallery"><img src="img/18.webp"
+                                alt="Gallery 1"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/19.webp" class="glightbox" data-gallery="gallery"><img src="img/19.webp"
+                                alt="Gallery 2"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/20.jpg" class="glightbox" data-gallery="gallery"><img src="img/20.jpg"
+                                alt="Gallery 3"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/21.jpg" class="glightbox" data-gallery="gallery"><img src="img/21.jpg"
+                                alt="Gallery 4"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/22.jpg" class="glightbox" data-gallery="gallery"><img src="img/22.jpg"
+                                alt="Gallery 5"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="img/23.jpg" class="glightbox" data-gallery="gallery"><img src="img/23.jpg"
+                                alt="Gallery 6"
+                                class="shadow-md ml-auto mr-auto block rounded-none w-full aspect-square object-cover"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Message
+    =============================================== -->
+    <section id="message" class="section-gap px-4 bg-[#232323] text-white py-8 md:py-12 shadow-lg">
+        <div class="section-title-wrapper">
+            <h2 class="section-title text-white" data-en="MESSAGE">代表メッセージ</h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto asym-layout items-center">
+            <div class="asym-left order-2 md:order-1 flex flex-col justify-center">
+                <h3 class="text-xl md:text-3xl font-bold mb-6 text-white leading-tight">
+                    あなたのカーライフの<br>「一番身近な相談相手」に。
+                </h3>
+                <p class="text-gray-300 leading-loose">
+                    ＣＯＷ　ＢＯＯは、大きなショールームはありませんが、お客様お一人おひとりに寄り添い、ここでよかったと思っていただけるよう、全力でサポートさせていただきます。<br><br>
+                    車選びのワクワクも、維持する際の手間も、手放す時の不安も。<br>
+                    お乗り換えまでのすべてのプロセスで、あなたのパートナーでありたい。<br>
+                    どんな些細なことでも、まずはお気軽にご相談ください！
+                </p>
+            </div>
+            <div class="asym-right order-1 md:order-2">
+                <img src="img/24.jpg" alt="Message from Representative"
+                    class="w-full aspect-square object-cover shadow-sm">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Contact/Access
+    =============================================== -->
+    <section id="contact" class="section-gap px-4 content-gap py-8 md:py-12 bg-gradient-to-tr from-gray-100 to-gray-50">
+        <div class="section-title-wrapper">
+            <h2 class="section-title" data-en="CONTACT">店舗情報・アクセス</h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto asym-layout bg-white/90 backdrop-blur-md p-6 md:p-12 shadow-2xl rounded-sm">
+            <div class="asym-left flex flex-col justify-center space-y-6">
+                <!-- Info block -->
+                <div>
+                    <div class="space-y-4 text-sm md:text-md text-gray-800">
+                        <div class="flex items-baseline">
+                            <span class="font-bold w-[90px] shrink-0 tracking-wider text-primary">【店舗名】</span>
+                            <span class="text-lg md:text-xl font-bold">ＣＯＷ ＢＯＯ</span>
+                        </div>
+                        <div class="flex items-baseline">
+                            <span class="font-bold w-[90px] shrink-0 tracking-wider">【住所】</span>
+                            <span class="text-xs md:text-base">〒990-0064<br>山形県山形市和合町２－５－４１－２</span>
+                        </div>
+                        <div class="flex items-baseline">
+                            <span class="font-bold w-[90px] shrink-0 tracking-wider">【電話番号】</span>
+                            <span class="text-xs md:text-base">050-5448-9635</span>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="font-bold w-[90px] shrink-0 tracking-wider">【営業時間】</span>
+                            <span class="text-xs md:text-base">10:00～17:00 平日<br>10:00～18:00 土曜祝日</span>
+                        </div>
+                        <div class="flex items-baseline">
+                            <span class="font-bold w-[90px] shrink-0 tracking-wider">【定休日】</span>
+                            <span class="text-xs md:text-base">毎週日曜</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SNS Buttons block -->
+                <div
+                    class="border-t border-gray-200 mt-6 pt-6 flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                    <a href="https://cowboo.happytry.org/jumpo3.html"
+                        class="flex justify-center items-center bg-primary hover:bg-gray-700 text-white font-bold py-3 px-6 transition text-sm text-center shadow-md w-full md:w-auto"
+                        target="_blank" rel="noopener">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9">
+                            </path>
+                        </svg>
+                        WEB
+                    </a>
+
+                    <a href="https://cowboo.happytry.org/jumpo.html"
+                        class="flex justify-center items-center bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold py-3 px-6 transition text-sm text-center border shadow-sm w-full md:w-auto"
+                        target="_blank" rel="noopener">
+                        carview
+                    </a>
+
+                    <a href="https://cowboo.happytry.org/jumpo2.html"
+                        class="flex justify-center items-center bg-[#F39C12] hover:opacity-90 text-white font-bold py-3 px-6 transition text-sm text-center shadow-sm w-full md:w-auto"
+                        target="_blank" rel="noopener">
+                        カーセンサー
+                    </a>
+                </div>
+
+            </div>
+            <div class="asym-right">
+                <div class="relative w-full pb-[75%] h-0">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3132.908794474115!2d140.3594992!3d38.258421299999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8bc95613e96b43%3A0xbb4fc5ceb6388ff2!2z44Kv44Or44Oe6LK35Y-WQ09XQk9P!5e0!3m2!1sja!2sjp!4v1772073008041!5m2!1sja!2sjp"
+                        class="absolute top-0 left-0 w-full h-full border-0 shadow-inner" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         Footer
+    =============================================== -->
+    <footer class="bg-primary text-white py-12 px-4 pb-32 md:pb-12 text-center text-sm md:text-base">
+        <div
+            class="max-w-4xl mx-auto flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-8 mb-8">
+            <a href="#about" class="hover:text-accent transition tracking-wide">ABOUT</a>
+            <a href="#service" class="hover:text-accent transition tracking-wide">SERVICE</a>
+            <a href="#menu" class="hover:text-accent transition tracking-wide">MENU</a>
+            <a href="#gallery" class="hover:text-accent transition tracking-wide">GALLERY</a>
+            <a href="#message" class="hover:text-accent transition tracking-wide">MESSAGE</a>
+            <a href="#contact" class="hover:text-accent transition tracking-wide">ACCESS</a>
+        </div>
+        <p class="text-gray-400 text-xs tracking-widest">&copy; 2026 ＣＯＷ　ＢＯＯ. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Fixed Page Top -->
+    <div id="page-top" class="shadow-lg">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11l7-7 7 7M12 4v16"></path>
+        </svg>
+    </div>
+
+    <!-- SP Fixed Under CTA -->
+    <div class="sp-fixed-cta">
+        <a href="tel:05054489635"
+            class="bg-primary text-white flex items-center justify-center gap-1 border-r border-gray-600">
+            <span class="text-xl">📞</span>TEL
+        </a>
+        <a href="https://cowboo.happytry.org/jumpo.html"
+            class="bg-accent text-white flex items-center justify-center gap-1" target="_blank" rel="noopener">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7">
+                </path>
+            </svg>WEB予約
+        </a>
+    </div>
+
+    <!-- Swiper JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <!-- GLightbox JS CDN -->
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <!-- Custom JS -->
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

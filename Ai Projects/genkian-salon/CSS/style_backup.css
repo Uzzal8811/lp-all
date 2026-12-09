@@ -1,0 +1,683 @@
+/* CSS Reset & Core */
+:root {
+    --primary-beige: #f9f7f2;
+    --accent-red: #9c3d3d;
+    --onzs-dark: #2c2c2c;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FFFCF2;
+    color: var(--onzs-dark);
+    font-family: 'Noto Sans JP', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+
+}
+
+/* FV Section - 2 Column Layout */
+.fv-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #FFFCF2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 100px 0 60px;
+}
+
+.fv-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 60px;
+    display: grid;
+    grid-template-columns: 0.35fr 0.65fr;
+    /* 35:65 ratio for spacious left, dense right */
+    gap: 80px;
+    align-items: center;
+}
+
+/* Left Column - Spacious with breathing room */
+.fv-left {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 600px;
+    padding-left: 20px;
+}
+
+/* Background Decorations */
+.fv-decorations {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.fv-deco {
+    position: absolute;
+    opacity: 0;
+    transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.fv-deco.show {
+    opacity: 0.45;
+}
+
+/* Decoration positioning based on reference image */
+/* fv_01.png - upper center-right area */
+.fv-deco-01 {
+    top: 8%;
+    right: 15%;
+    width: clamp(150px, 28%, 220px);
+}
+
+/* fv_02.png - large circle at bottom left */
+.fv-deco-02 {
+    bottom: 0%;
+    left: -15%;
+    width: clamp(200px, 50%, 320px);
+}
+
+/* fv_03.png - center bottom */
+.fv-deco-03 {
+    bottom: 12%;
+    left: 45%;
+    transform: translateX(-50%);
+    width: clamp(180px, 42%, 300px);
+}
+
+/* fv_04.png - center right */
+.fv-deco-04 {
+    top: 28%;
+    right: 10%;
+    width: clamp(120px, 22%, 180px);
+}
+
+/* fv_05.png - right side */
+.fv-deco-05 {
+    top: 32%;
+    right: -8%;
+    width: clamp(160px, 32%, 240px);
+}
+
+.fv-left-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 520px;
+    text-align: left;
+}
+
+.fv-catch,
+.fv-sub,
+.fv-logo,
+.fv-read-more {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.fv-catch.is-active,
+.fv-sub.is-active,
+.fv-logo.is-active {
+    opacity: 1;
+    --opacity: 1;
+    --translate-y: 0;
+}
+
+.fv-read-more.is-visible {
+    opacity: 1;
+}
+
+.char {
+    display: inline-block;
+    opacity: var(--opacity, 0);
+    transform: translateY(var(--translate-y, 15px));
+    transition: opacity 0.6s cubic-bezier(0.77, 0, 0.175, 1),
+        transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+    transition-delay: calc(0.04s * var(--char-index));
+    white-space: pre;
+}
+
+.fv-catch {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.4rem, 2.8vw, 2rem);
+    line-height: 1.75;
+    color: #333;
+    letter-spacing: 0.08em;
+    margin-bottom: 1.2rem;
+}
+
+.fv-catch-line {
+    display: block;
+}
+
+.fv-catch-line:nth-child(2) {
+    white-space: nowrap;
+}
+
+.fv-sub {
+    font-size: clamp(0.85rem, 1.3vw, 1rem);
+    letter-spacing: 0.18em;
+    color: #666;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+}
+
+.fv-logo {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 500;
+    color: #333;
+    letter-spacing: 0.2em;
+    margin-bottom: 2.8rem;
+    line-height: 1.2;
+}
+
+.fv-logo .char {
+    transition-delay: calc(0.06s * var(--char-index));
+}
+
+/* Read More - Fixed at bottom left of text block */
+.fv-read-more {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-top: auto;
+}
+
+.fv-read-more-line {
+    width: 1px;
+    height: 0;
+    background-color: #333;
+}
+
+.fv-read-more-line.animate {
+    animation: lineGrow 1.2s ease-out forwards;
+}
+
+@keyframes lineGrow {
+    from {
+        height: 0;
+    }
+
+    to {
+        height: 70px;
+    }
+}
+
+.fv-read-more-text {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    color: #666;
+    text-transform: lowercase;
+}
+
+/* Right Column - Dense image grid with "chunk" feeling */
+.fv-right {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+.fv-image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 160px 280px 180px;
+    /* Increased heights to fill vertical space */
+    gap: 10px;
+    width: 100%;
+    align-self: center;
+}
+
+.fv-grid-item {
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fv-grid-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fv-grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Grid Layout Pattern (matching reference image) */
+/* Grid structure: 
+   Row 1 (140px): [empty] [grid-1: food_06 small] [grid-2: food_05 tall - row 1-3]
+   Row 2 (240px): [grid-3: food_04 wide - col 1-2] [grid-2 continues]
+   Row 3 (160px): [grid-4: food_01] [grid-5: food_02] [grid-6: food_03]
+*/
+
+/* Top right - small image (food_06) */
+.fv-grid-1 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+}
+
+/* Right side - tall image spanning 2 rows (food_05) */
+.fv-grid-2 {
+    grid-column: 3 / 4;
+    grid-row: 1 / 3;
+}
+
+/* Middle - wide image (food_04) */
+.fv-grid-3 {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+}
+
+/* Bottom row - 3 equal images */
+.fv-grid-4 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+}
+
+.fv-grid-5 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
+
+.fv-grid-6 {
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+}
+
+/* PC - Expand image grid to fill right side */
+@media (min-width: 1025px) {
+    .fv-right {
+        width: 150%;
+        max-width: 150%;
+        margin-left: -10%;
+    }
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .fv-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 0 30px;
+    }
+
+    .fv-left {
+        min-height: auto;
+        justify-content: center;
+        padding-left: 0;
+    }
+
+    .fv-left-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    /* Show decorations on mobile but adjust sizes */
+    .fv-decorations {
+        display: block;
+        opacity: 0.6;
+        /* Slightly lighter on mobile */
+    }
+
+    .fv-deco-01 {
+        width: 100px;
+        top: 5%;
+        right: 5%;
+    }
+
+    .fv-deco-02 {
+        width: 150px;
+        bottom: -5%;
+        left: -10%;
+    }
+
+    .fv-deco-03 {
+        width: 140px;
+        bottom: 10%;
+        left: 50%;
+    }
+
+    .fv-deco-04 {
+        width: 80px;
+        top: 20%;
+        right: 0%;
+    }
+
+    .fv-deco-05 {
+        width: 120px;
+        top: 25%;
+        right: -5%;
+    }
+
+    .fv-catch {
+        font-size: clamp(1.3rem, 4vw, 1.8rem);
+        margin-bottom: 1rem;
+    }
+
+    .fv-sub {
+        margin-bottom: 2rem;
+    }
+
+    .fv-logo {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+        margin-bottom: 2rem;
+    }
+
+    .fv-read-more {
+        align-items: center;
+        margin: 0 auto;
+    }
+
+    .fv-right {
+        min-height: 500px;
+    }
+
+    .fv-image-grid {
+        min-height: 500px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .fv-section {
+        padding: 80px 0 40px;
+    }
+
+    .fv-container {
+        padding: 0 20px;
+        gap: 30px;
+    }
+
+    .fv-left {
+        padding: 0;
+    }
+
+    .fv-catch {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+    .fv-sub {
+        font-size: 0.85rem;
+    }
+
+    .fv-logo {
+        font-size: 2.5rem;
+    }
+
+    .fv-read-more-line.animate {
+        animation: lineGrowMobile 1.2s ease-out forwards;
+    }
+
+    @keyframes lineGrowMobile {
+        from {
+            height: 0;
+        }
+
+        to {
+            height: 50px;
+        }
+    }
+
+    .fv-read-more-text {
+        font-size: 0.8rem;
+    }
+
+    .fv-right {
+        min-height: 400px;
+    }
+
+    .fv-image-grid {
+        min-height: 400px;
+        gap: 8px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .fv-catch {
+        font-size: 1.1rem;
+    }
+
+    .fv-logo {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .fv-right {
+        min-height: 350px;
+    }
+
+    .fv-image-grid {
+        min-height: 350px;
+        gap: 6px;
+    }
+}
+
+/* CTA & Reservation */
+.reservation-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--onzs-dark);
+}
+
+@media (max-width: 768px) {
+    .reservation-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Menu Course Card */
+.course-menu-card {
+    background:
+        radial-gradient(circle at 90% 10%, #FFF9E6, transparent 50%),
+        radial-gradient(circle at 10% 90%, #FFF9E6, transparent 50%),
+        #FFF;
+}
+
+/* About Section Customization */
+#about {
+    background-image: url('../img/about_bg01.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+    color: white !important;
+}
+
+#about .section-title h2,
+#about p,
+#about span {
+    color: white !important;
+}
+
+#about .section-title h2::after {
+    background: white !important;
+}
+
+img {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+header.scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 0;
+}
+
+.section-title h2 {
+    color: var(--onzs-dark);
+    position: relative;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    width: 40px;
+    height: 1px;
+    background: var(--accent-red);
+    transform: translateX(-50%);
+}
+
+.gallery-swiper .swiper-slide {
+    width: 300px;
+}
+
+@media (max-width: 768px) {
+    .gallery-swiper .swiper-slide {
+        width: 80%;
+    }
+}
+
+#back-to-top.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+}
+
+main {
+    padding-bottom: 72px;
+}
+
+@media (min-width: 768px) {
+    main {
+        padding-bottom: 0;
+    }
+}
+
+/* Scroll Animation */
+.scroll-fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-fade-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+/* ==========================================================================
+   Gallery Modal (Lightbox)
+   ========================================================================== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    cursor: zoom-out;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modal.active {
+    display: flex;
+    opacity: 1;
+}
+
+.modal img {
+    max-width: 95%;
+    max-height: 95%;
+    object-fit: contain;
+    border-radius: 4px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.modal.active img {
+    transform: scale(1);
+}
+
+.modal__close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 2100;
+    transition: transform 0.2s ease;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal__close:hover {
+    transform: scale(1.1);
+}
+
+.gallery-item img {
+    cursor: pointer;
+}
+
+/* Map height on mobile */
+@media (max-width: 768px) {
+    #access iframe {
+        min-height: 550px !important;
+    }
+}
+
+/* Review content adjustment */
+.review-content-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.review-content-wrapper[style*="max-height: none"]::after {
+    opacity: 0;
+}

@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>焙煎豆 Cher's Coffee（チェルズコーヒー） | 淹れたての一杯を身近に楽しめる珈琲専門店</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="香川県三豊市高瀬町にある新鮮な珈琲豆の専門店「焙煎豆 Cher's Coffee（チェルズコーヒー）」。焙煎から数日の新鮮な豆を販売。ご注文後その場で抽出する淹れたての美味しさをお届けします。">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="img/favicon.jpg">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="焙煎豆 Cher's Coffee">
+    <meta property="og:title" content="焙煎豆 Cher's Coffee | 淹れたての一杯を身近に楽しめる珈琲専門店">
+    <meta property="og:description" content="香川県三豊市高瀬町の新鮮な珈琲豆の専門店。焙煎したての新鮮な豆、まったり過ごせる空間、その場で淹れる美味しさをご堪能ください。">
+    <meta property="og:image" content="https://chers-coffee.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cherscoffee.base.shop/">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#fdfaf6',       /* Warm cream background */
+                            text: '#2f1d13',     /* Deep roasted coffee brown text */
+                            orange: '#ff8d00',   /* Brand Orange */
+                            orangeHover: '#ffa700',
+                            brown: '#5c3a21',    /* Cozy Coffee brown */
+                            cream: '#efe5d9',    /* Light creamy beige */
+                            white: '#ffffff',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-brand-bg text-brand-text font-sans leading-relaxed tracking-wider antialiased">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 py-4 px-[10px] md:px-12 flex items-center justify-between transition-all duration-500">
+        <div class="logo">
+            <h1 class="text-md md:text-lg font-bold tracking-[0.1em] text-brand-text flex items-center gap-2">
+                <img src="img/logo.jpg" alt="Cher's Coffee Logo"
+                    class="h-9 w-9 rounded-full object-cover border border-brand-cream/60 shadow-sm">
+                <a href="#" class="hover:opacity-80 transition">焙煎豆 Cher's Coffee</a>
+            </h1>
+        </div>
+
+        <!-- PC Navigation -->
+        <nav class="hidden lg:block">
+            <ul class="flex space-x-8 text-sm font-bold tracking-[0.1em]">
+                <li><a href="#about" class="hover:text-brand-orange transition">ABOUT</a></li>
+                <li><a href="#service" class="hover:text-brand-orange transition">SERVICE</a></li>
+                <li><a href="#recommend" class="hover:text-brand-orange transition">RECOMMEND</a></li>
+                <li><a href="#menu" class="hover:text-brand-orange transition">MENU</a></li>
+                <li><a href="#message" class="hover:text-brand-orange transition">MESSAGE</a></li>
+                <li><a href="#contact" class="hover:text-brand-orange transition">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <div class="flex items-center space-x-4">
+            <a href="jump02.html" target="_blank"
+                class="hidden sm:inline-block bg-brand-orange text-white px-6 py-2.5 text-xs font-bold tracking-widest hover:bg-brand-orangeHover transition rounded-full shadow-sm">ONLINE
+                SHOP</a>
+
+            <!-- Hamburger Menu Icon -->
+            <button id="menu-toggle" class="lg:hidden flex flex-col space-y-1.5 focus:outline-none z-50">
+                <span class="w-7 h-0.5 bg-brand-text transition-transform duration-300"></span>
+                <span class="w-7 h-0.5 bg-brand-text transition-opacity duration-300"></span>
+                <span class="w-7 h-0.5 bg-brand-text transition-transform duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-brand-bg z-[60] translate-x-full transition-transform duration-500">
+        <button id="menu-close"
+            class="absolute top-6 right-6 text-brand-text text-sm flex items-center space-x-2 z-[70] focus:outline-none">
+            <span class="text-2xl">&times;</span>
+            <span class="tracking-widest">閉じる</span>
+        </button>
+
+        <div class="w-full h-full overflow-y-auto flex flex-col items-center justify-start pt-24 pb-12 px-6">
+            <ul class="text-center space-y-8 text-xl font-medium tracking-[0.15em] my-auto w-full max-w-sm">
+                <li><a href="#about" class="mobile-link block w-full py-2 border-b border-brand-cream/50">ABOUT</a></li>
+                <li><a href="#service" class="mobile-link block w-full py-2 border-b border-brand-cream/50">SERVICE</a>
+                </li>
+                <li><a href="#recommend"
+                        class="mobile-link block w-full py-2 border-b border-brand-cream/50">RECOMMEND</a></li>
+                <li><a href="#menu" class="mobile-link block w-full py-2 border-b border-brand-cream/50">MENU</a></li>
+                <li><a href="#message" class="mobile-link block w-full py-2 border-b border-brand-cream/50">MESSAGE</a>
+                </li>
+                <li><a href="#contact" class="mobile-link block w-full py-2 border-b border-brand-cream/50">CONTACT</a>
+                </li>
+                <li class="pt-8 flex flex-col space-y-4">
+                    <a href="jump02.html" target="_blank"
+                        class="block bg-brand-orange text-white py-4 rounded-full text-md font-bold tracking-widest w-full shadow-sm hover:bg-brand-orangeHover transition">ONLINE
+                        SHOP</a>
+                    <a href="jump01.html" target="_blank"
+                        class="block border border-brand-orange text-brand-orange py-4 rounded-full text-md font-bold tracking-widest w-full hover:bg-brand-orange hover:text-white transition">INSTAGRAM</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <main class="pt-[60px] md:pt-[80px]">
+        <!-- Split-Screen FV (First View) with Sticky Image -->
+        <section id="fv"
+            class="relative w-full flex flex-col lg:flex-row bg-gradient-to-br from-[#ffa700] to-[#ff8d00]">
+
+            <!-- Left Side: Content & CTA (Scrolling) -->
+            <div
+                class="w-full lg:w-[30%] flex flex-col items-center justify-center gap-10 lg:gap-14 py-[50px] md:py-[80px] px-4 md:px-6 lg:px-4 xl:px-8 z-20 order-2 lg:order-1">
+                <!-- Top Catchphrase -->
+                <div class="text-center fade-in">
+                    <span
+                        class="inline-block bg-white/20 text-white text-xs md:text-sm font-bold tracking-[0.2em] px-4 py-1.5 rounded-full mb-4">自家焙煎
+                        豆専門店</span>
+                    <h2
+                        class="text-xl md:text-2xl lg:text-lg xl:text-xl 2xl:text-2xl font-bold tracking-[0.1em] leading-relaxed text-brand-text">
+                        淹れたての一杯を<br>
+                        身近に楽しめる珈琲専門店
+                    </h2>
+                </div>
+
+                <!-- Center: Logo/Symbol (Vertical Style) -->
+                <div class="hidden lg:flex flex-col items-center fade-in">
+                    <div class="logo-symbol mb-6 relative">
+                        <!-- Stylized Vertical Logo Text -->
+                        <div class="writing-vertical flex items-center text-brand-brown relative z-10 font-bold">
+                            <span class="text-4xl md:text-5xl tracking-[0.25em] font-outfit">Cher's Coffee</span>
+                            <span class="text-lg md:text-xl tracking-[0.4em] mt-4 font-normal text-white">焙煎豆
+                                チェルズコーヒー</span>
+                        </div>
+                        <!-- Decorative Vertical Line -->
+                        <div class="absolute -left-6 top-0 h-full w-[2px] bg-brand-brown/40"></div>
+                    </div>
+                </div>
+
+                <!-- Small Gallery Grid (Rounded Coffee Vibe) -->
+                <div
+                    class="grid grid-cols-2 gap-4 lg:gap-3 xl:gap-4 w-full max-w-[340px] lg:max-w-[250px] xl:max-w-[280px] 2xl:max-w-[340px] mt-4 fade-in">
+                    <div class="flex flex-col items-center">
+                        <img src="img/7.jpg" alt="Roaster Machine"
+                            class="w-28 h-28 md:w-32 md:h-32 lg:w-24 lg:h-24 xl:w-28 xl:h-28 2xl:w-32 2xl:h-32 rounded-2xl object-cover border-2 border-brand-brown/20 shadow-md hover:scale-105 transition duration-500 animate-float-slow">
+                    </div>
+                    <div class="flex flex-col items-center mt-6 lg:mt-4 xl:mt-6">
+                        <img src="img/22.jpg" alt="Interior Seating"
+                            class="w-28 h-28 md:w-32 md:h-32 lg:w-24 lg:h-24 xl:w-28 xl:h-28 2xl:w-32 2xl:h-32 rounded-2xl object-cover border-2 border-brand-brown/20 shadow-md hover:scale-105 transition duration-500 animate-float-mid">
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="img/5.webp" alt="Roasted Coffee Beans"
+                            class="w-28 h-28 md:w-32 md:h-32 lg:w-24 lg:h-24 xl:w-28 xl:h-28 2xl:w-32 2xl:h-32 rounded-2xl object-cover border-2 border-brand-brown/20 shadow-md hover:scale-105 transition duration-500 animate-float-fast">
+                    </div>
+                    <div class="flex flex-col items-center mt-6 lg:mt-4 xl:mt-6">
+                        <img src="img/21.jpg" alt="Cher's Coffee Package"
+                            class="w-28 h-28 md:w-32 md:h-32 lg:w-24 lg:h-24 xl:w-28 xl:h-28 2xl:w-32 2xl:h-32 rounded-2xl object-cover border-2 border-brand-brown/20 shadow-md hover:scale-105 transition duration-500 animate-float-slow">
+                    </div>
+                </div>
+
+                <!-- Bottom: CTA Area -->
+                <div class="w-full max-w-sm lg:max-w-[250px] xl:max-w-[280px] 2xl:max-w-sm space-y-4 mt-6">
+                    <div
+                        class="border border-brand-cream bg-white/60 backdrop-blur-sm p-4 lg:p-3 xl:p-4 text-center rounded-xl">
+                        <p
+                            class="text-[10px] lg:text-[8px] xl:text-[10px] tracking-[0.2em] mb-1 text-brand-brown/70 font-bold uppercase">
+                            お電話でのお問い合わせ
+                        </p>
+                        <a href="tel:050-5795-3528"
+                            class="text-xl md:text-2xl lg:text-[1.05rem] xl:text-lg 2xl:text-2xl font-bold tracking-wider text-brand-orange hover:opacity-85 transition">050-5795-3528</a>
+                        <p class="text-[9px] lg:text-[8px] xl:text-[9px] text-brand-brown/60 mt-1">※お客様対応中は電話に出られません</p>
+                    </div>
+                    <div class="grid grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3">
+                        <a href="jump02.html" target="_blank"
+                            class="block bg-brand-brown text-white py-3.5 text-center text-xs font-bold tracking-widest hover:bg-brand-text transition rounded-full shadow-sm">
+                            ONLINE SHOP
+                        </a>
+                        <a href="jump01.html" target="_blank"
+                            class="block border border-brand-brown text-brand-brown py-3.5 text-center text-xs font-bold tracking-widest hover:bg-brand-brown hover:text-white transition rounded-full">
+                            INSTAGRAM
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Image Slider (Sticky) -->
+            <div
+                class="relative w-full h-[45vh] md:h-[70vh] lg:h-[calc(100vh-80px)] lg:w-[70%] lg:sticky lg:top-[80px] overflow-hidden order-1 lg:order-2">
+                <div class="swiper fv-swiper h-full w-full">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 01 -->
+                        <div class="swiper-slide">
+                            <img src="img/fv_01.jpg" alt="焙煎豆 Cher's Coffee 店舗外観" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Slide 02 -->
+                        <div class="swiper-slide">
+                            <img src="img/fv_02.jpg" alt="木の温もりのあるアットホームな店内" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Slide 03 -->
+                        <div class="swiper-slide">
+                            <img src="img/fv3.webp" alt="淹れたてのホットコーヒー" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Tags (Right Side Overlays) -->
+                <div
+                    class="absolute top-1/2 -translate-y-1/2 right-4 md:right-8 z-30 flex flex-row space-x-3 md:space-x-6 pointer-events-none">
+                    <div
+                        class="writing-vertical bg-brand-orange text-white px-2 py-5 md:px-4 md:py-8 text-xs md:text-sm font-bold tracking-[0.25em] flex items-center rounded-full shadow-lg animate-float-slow">
+                        焙煎したての新鮮な豆
+                    </div>
+                    <div
+                        class="writing-vertical bg-brand-white/90 text-brand-brown border border-brand-cream px-2 py-5 md:px-4 md:py-8 text-xs md:text-sm font-bold tracking-[0.25em] flex items-center rounded-full shadow-lg animate-float-mid">
+                        まったり過ごせる空間
+                    </div>
+                    <div
+                        class="writing-vertical bg-brand-brown text-white px-2 py-5 md:px-4 md:py-8 text-xs md:text-sm font-bold tracking-[0.25em] flex items-center rounded-full shadow-lg animate-float-fast">
+                        注文後その場で抽出
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section id="concept" class="section- relative overflow-hidden py-[80px]">
+            <div class="absolute inset-0 z-0">
+                <img src="img/1.webp" alt="" class="w-full h-full object-cover opacity-15 animate-slow-zoom">
+                <div class="absolute inset-0 bg-brand-bg/80"></div>
+            </div>
+            <div class="relative z-10 max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">
+                        CONCEPT</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        コンセプト</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+                    <div class="fade-in order-1 lg:order-1">
+                        <div class="img-style-tv">
+                            <div class="inner">
+                                <img src="img/30.jpg" alt="新鮮な自家焙煎豆のディスプレイ" class="w-full aspect-square object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in order-2 lg:order-2">
+                        <div
+                            class="inline-block bg-brand-orange text-white px-6 py-2 text-md font-bold mb-6 rounded-lg shadow-sm">
+                            珈琲選びやお店に悩んでいませんか？
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li
+                                class="bg-white/80 border-l-4 border-brand-orange p-4 rounded-r-lg shadow-sm transition hover:bg-white/100 group">
+                                <p
+                                    class="text-sm md:text-base leading-relaxed font-bold text-brand-text group-hover:text-brand-orange transition">
+                                    ・静かなところでひと息つきたい
+                                </p>
+                            </li>
+                            <li
+                                class="bg-white/80 border-l-4 border-brand-orange p-4 rounded-r-lg shadow-sm transition hover:bg-white/100 group">
+                                <p
+                                    class="text-sm md:text-base leading-relaxed font-bold text-brand-text group-hover:text-brand-orange transition">
+                                    ・何を選べば良いかわからない
+                                </p>
+                            </li>
+                            <li
+                                class="bg-white/80 border-l-4 border-brand-orange p-4 rounded-r-lg shadow-sm transition hover:bg-white/100 group">
+                                <p
+                                    class="text-sm md:text-base leading-relaxed font-bold text-brand-text group-hover:text-brand-orange transition">
+                                    ・珈琲専門店に入り難いと感じる
+                                </p>
+                            </li>
+                            <li
+                                class="bg-white/80 border-l-4 border-brand-orange p-4 rounded-r-lg shadow-sm transition hover:bg-white/100 group">
+                                <p
+                                    class="text-sm md:text-base leading-relaxed font-bold text-brand-text group-hover:text-brand-orange transition">
+                                    ・新たな珈琲豆を試してみたい
+                                </p>
+                            </li>
+                        </ul>
+                        <p
+                            class="text-lg md:text-xl font-bold tracking-[0.1em] leading-loose border-l-3 border-brand-orange pl-6 text-brand-brown">
+                            あなたにぴったりの、<br>
+                            美味しい味わいを<br>
+                            見つけるお手伝いをいたします。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section- bg-white py-[80px]">
+            <div class="max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">ABOUT
+                        US</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        店舗について</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+                    <div class="w-full lg:w-[50%] z-10 mb-6 lg:mb-0 fade-in order-2 lg:order-1">
+                        <p class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase mb-2">Aromas &
+                            Freshness</p>
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 text-brand-brown leading-relaxed">
+                            香川県三豊市高瀬町にある<br>新鮮な珈琲店
+                        </h3>
+                        <div class="space-y-6 text-brand-brown text-sm md:text-base leading-[2]">
+                            <p>香川県三豊市高瀬町にある珈琲店です。美味しい珈琲を飲みたい、新鮮な珈琲豆を買いたいという様々なお客様にご愛顧いただいております。</p>
+                            <p>焙煎から数日しか経っていない新鮮な状態で販売しているため、香り・鮮度良くお持ち帰りいただけます。</p>
+                            <p>ホット・アイス共に選ぶ楽しさがあり、その場でご注文をお受けしてから淹れる為、出来立ての美味しい状態でご提供いたします。</p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-[50%] fade-in order-1 lg:order-2">
+                        <div class="img-style-about group">
+                            <div class="inner">
+                                <img src="img/12.jpg" alt="店内の椅子と本棚の待合・飲食スペース" class="w-full h-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="service" class="section- relative overflow-hidden bg-brand-bg py-[80px]">
+            <div class="absolute inset-0 z-0">
+                <img src="img/19.webp" alt=""
+                    class="w-full h-full object-cover opacity-15 md:opacity-20 animate-slow-zoom">
+                <div class="absolute inset-0 bg-brand-bg/70"></div>
+            </div>
+            <div class="relative z-10 max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">
+                        SERVICE</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        こだわり</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div class="space-y-20 md:space-y-28">
+                    <!-- Point 01 -->
+                    <div class="grid grid-cols-1 lg:grid-cols-[45%_55%] gap-8 lg:gap-16 items-center relative">
+                        <div
+                            class="absolute -top-10 -left-6 text-[80px] md:text-[140px] font-bold text-brand-cream/40 pointer-events-none select-none font-outfit">
+                            01</div>
+                        <div class="order-2 lg:order-1 fade-in relative z-10">
+                            <div class="mb-3 flex items-center">
+                                <span class="text-brand-orange font-bold mr-4 tracking-widest text-sm font-outfit">POINT
+                                    01</span>
+                                <div class="h-[1px] flex-grow bg-brand-cream"></div>
+                            </div>
+                            <h3 class="text-lg md:text-2xl font-bold mb-5 text-brand-brown leading-normal">
+                                様々な国の新鮮な<br>珈琲豆をご用意</h3>
+                            <div class="space-y-4 text-brand-brown/90 text-sm md:text-base leading-relaxed">
+                                <p>焙煎から数日しか経っていない、香り高い新鮮な珈琲豆を販売しております。</p>
+                                <p>様々な国の珈琲豆をお取り扱いしており、その日の気分やお好みに合わせて選ぶ楽しさを味わっていただけます。</p>
+                            </div>
+                        </div>
+                        <div class="order-1 lg:order-2 fade-in">
+                            <div class="img-style-service">
+                                <img src="img/13.jpg" alt="様々な国の珈琲豆が入ったガラスボトルディスプレイ">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 02 -->
+                    <div class="grid grid-cols-1 lg:grid-cols-[55%_45%] gap-8 lg:gap-16 items-center relative">
+                        <div
+                            class="absolute -top-10 -right-6 text-[80px] md:text-[140px] font-bold text-brand-cream/40 text-right pointer-events-none select-none font-outfit">
+                            02</div>
+                        <div class="order-2 lg:order-2 fade-in relative z-10">
+                            <div class="mb-3 flex items-center">
+                                <span class="text-brand-orange font-bold mr-4 tracking-widest text-sm font-outfit">POINT
+                                    02</span>
+                                <div class="h-[1px] flex-grow bg-brand-cream"></div>
+                            </div>
+                            <h3 class="text-lg md:text-2xl font-bold mb-5 text-brand-brown leading-normal">
+                                喫茶とは違う<br>専門店の静かな空間</h3>
+                            <div class="space-y-4 text-brand-brown/90 text-sm md:text-base leading-relaxed">
+                                <p>日常の喧騒から離れ、心からまったりと過ごせる時間と空間をご用意しています。</p>
+                                <p>一般的な賑やかな喫茶店とは一味違う、珈琲専門店ならではの静かな雰囲気のなかで、ゆっくりとお寛ぎください。</p>
+                            </div>
+                        </div>
+                        <div class="order-1 lg:order-1 fade-in">
+                            <div class="img-style-service">
+                                <img src="img/22.jpg" alt="木製棚に並ぶドリップ関連ツールとインテリア">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Point 03 -->
+                    <div class="grid grid-cols-1 lg:grid-cols-[45%_55%] gap-8 lg:gap-16 items-center relative">
+                        <div
+                            class="absolute -top-10 -left-6 text-[80px] md:text-[140px] font-bold text-brand-cream/40 pointer-events-none select-none font-outfit">
+                            03</div>
+                        <div class="order-2 lg:order-1 fade-in relative z-10">
+                            <div class="mb-3 flex items-center">
+                                <span class="text-brand-orange font-bold mr-4 tracking-widest text-sm font-outfit">POINT
+                                    03</span>
+                                <div class="h-[1px] flex-grow bg-brand-cream"></div>
+                            </div>
+                            <h3 class="text-lg md:text-2xl font-bold mb-5 text-brand-brown leading-normal">
+                                ご注文後にその場で<br>淹れる美味しさ</h3>
+                            <div class="space-y-4 text-brand-brown/90 text-sm md:text-base leading-relaxed">
+                                <p>お好みの珈琲豆をお選びいただいた後、その場でご注文をお受けしてから丁寧にハンドドリップで抽出します。</p>
+                                <p>出来立ての最も香り高い、最高に美味しい状態でお客様にご提供いたします。</p>
+                            </div>
+                        </div>
+                        <div class="order-1 lg:order-2 fade-in">
+                            <div class="img-style-service">
+                                <img src="img/20.jpg" alt="テーブルの上のホットコーヒー2杯">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section
+            class="bg-brand-orange py-10 px-4 md:px-12 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12 shadow-inner">
+            <h2 class="text-lg md:text-xl font-bold text-center md:text-left text-white tracking-wider leading-relaxed">
+                新鮮な香りに包まれる、<br class="inline md:hidden">身近な珈琲体験を。<br>
+                オンラインショップでも<br class="inline md:hidden">お買い求めいただけます。
+            </h2>
+            <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                <a href="jump02.html" target="_blank"
+                    class="w-full sm:w-[200px] inline-flex items-center justify-center bg-white text-brand-orange hover:bg-brand-brown hover:text-white px-6 py-3.5 rounded-full text-sm font-bold tracking-widest transition shadow-md">
+                    ONLINE SHOP
+                </a>
+                <a href="jump01.html" target="_blank"
+                    class="w-full sm:w-[200px] inline-flex items-center justify-center border-2 border-white text-white hover:bg-white hover:text-brand-orange px-6 py-3.5 rounded-full text-sm font-bold tracking-widest transition">
+                    INSTAGRAM
+                </a>
+            </div>
+        </section>
+
+        <!-- Recommend Section -->
+        <section id="recommend" class="section- bg-white py-[80px]">
+            <div class="max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">
+                        RECOMMEND</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        初めての方へおすすめ</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div
+                    class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch p-4 md:p-8 border border-brand-cream bg-brand-bg/50 rounded-2xl shadow-sm">
+                    <div class="fade-in h-full flex items-center justify-center">
+                        <div class="swiper recommend-swiper h-full w-full overflow-hidden">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="img/11.webp" alt="チェルズブレンド オリジナルパッケージ" class="w-full h-full object-cover">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/18.avif" alt="自家焙煎された3種のパッケージバッグ" class="w-full h-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fade-in flex flex-col justify-center py-4">
+                        <span class="text-brand-orange font-bold text-xs uppercase tracking-widest mb-1">SIGNATURE
+                            BLEND</span>
+                        <h3 class="text-xl md:text-2xl font-bold mb-4 text-brand-brown flex items-baseline gap-2">
+                            チェルズブレンド
+                            <span class="text-sm font-normal text-brand-orange">100g ¥800</span>
+                        </h3>
+                        <p class="text-brand-brown/90 text-sm md:text-base leading-relaxed mb-6">
+                            当店オリジナルのチェルズブレンドです。<br>
+                            しっかりとした苦味の後に残るほのかな甘味と酸味。甘いお菓子やケーキにぴったり合うよう、中深煎りと深煎りをバランス良くミックスしました。<br>
+                            初めてご来店のお客様は、ぜひ一度ご賞味ください。
+                        </p>
+
+                        <!-- Taste Parameter -->
+                        <div class="space-y-3 bg-white p-5 rounded-xl border border-brand-cream/60">
+                            <h4
+                                class="text-xs font-bold text-brand-brown/80 tracking-widest border-b border-brand-cream pb-2 mb-3">
+                                ［味わいの目安］</h4>
+                            <div class="grid grid-cols-2 gap-4 text-xs font-bold">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-brand-brown">甘み</span>
+                                    <span class="star-rating">★★★☆☆</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-brand-brown">酸味</span>
+                                    <span class="star-rating">★★☆☆☆</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-brand-brown">苦味</span>
+                                    <span class="star-rating">★★★★☆</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-brand-brown">コク</span>
+                                    <span class="star-rating">★★★★☆</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bean Lineup Section -->
+        <section class="section- relative overflow-hidden bg-brand-bg py-[80px]">
+            <div class="absolute inset-0 z-0">
+                <img src="img/5.webp" alt=""
+                    class="w-full h-full object-cover opacity-15 md:opacity-20 animate-slow-zoom">
+                <div class="absolute inset-0 bg-brand-bg/70"></div>
+            </div>
+            <div class="relative z-10 max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">BEAN
+                        LINEUP</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        こだわりの自家焙煎豆ラインナップ</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+
+                <p
+                    class="text-center text-sm md:text-base text-brand-brown/95 max-w-2xl mx-auto mb-10 leading-relaxed fade-in">
+                    種類によって金額が異なります<br class="inline md:hidden">（100gあたり¥700〜¥1,200）。<br>当店は中深煎り、深煎りでお出ししております。
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-stretch">
+                    <!-- Bean 1 -->
+                    <div
+                        class="bg-white p-5 rounded-2xl border border-brand-cream/80 flex flex-col justify-between shadow-sm hover:shadow-md hover:scale-[1.01] transition duration-300 fade-in">
+                        <div>
+                            <img src="img/bean01.jpg" alt="Cher's ブレンド"
+                                class="w-full h-36 object-cover rounded-xl mb-4 border border-brand-cream/40">
+                            <span class="text-[10px] font-bold text-brand-orange tracking-widest uppercase">ORIGINAL
+                                BLEND</span>
+                            <h4 class="text-md font-bold text-brand-brown border-b border-brand-cream pb-2 mt-1 mb-3">
+                                Cher's ブレンド</h4>
+                            <p class="text-xs text-brand-brown/80 mb-4 leading-relaxed">
+                                中深煎りと深煎りMIX。しっかりとした苦味の効いた、当店のオリジナルブレンド！<br>甘いお菓子やケーキに合います。
+                            </p>
+                        </div>
+                        <div>
+                            <div class="bg-brand-bg p-3 rounded-lg text-[10px] space-y-1 mb-4">
+                                <div class="flex justify-between"><span>甘み</span><span class="star-rating">★★★☆☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>酸味</span><span class="star-rating">★★☆☆☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>苦味</span><span class="star-rating">★★★★☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>コク</span><span class="star-rating">★★★★☆</span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-bold text-brand-orange block text-right">100g ¥800</span>
+                        </div>
+                    </div>
+
+                    <!-- Bean 2 -->
+                    <div
+                        class="bg-white p-5 rounded-2xl border border-brand-cream/80 flex flex-col justify-between shadow-sm hover:shadow-md hover:scale-[1.01] transition duration-300 fade-in">
+                        <div>
+                            <img src="img/bean02.jpg" alt="モンスーン AA"
+                                class="w-full h-36 object-cover rounded-xl mb-4 border border-brand-cream/40">
+                            <span class="text-[10px] font-bold text-brand-orange tracking-widest uppercase">STRAIGHT
+                                (INDIA)</span>
+                            <h4 class="text-md font-bold text-brand-brown border-b border-brand-cream pb-2 mt-1 mb-3">
+                                モンスーン AA</h4>
+                            <p class="text-xs text-brand-brown/80 mb-4 leading-relaxed">
+                                インド特有の風化したコーヒー豆を使用した、独特な香味と豊かなコク・苦味をお楽しみください。
+                            </p>
+                        </div>
+                        <div>
+                            <div class="bg-brand-bg p-3 rounded-lg text-[10px] space-y-1 mb-4">
+                                <div class="flex justify-between"><span>甘み</span><span class="star-rating">★★★★★</span>
+                                </div>
+                                <div class="flex justify-between"><span>酸味</span><span class="star-rating">★★☆☆☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>苦味</span><span class="star-rating">★☆☆☆☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>コク</span><span class="star-rating">★★☆☆☆</span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-bold text-brand-orange block text-right">100g ¥900</span>
+                        </div>
+                    </div>
+
+                    <!-- Bean 3 -->
+                    <div
+                        class="bg-white p-5 rounded-2xl border border-brand-cream/80 flex flex-col justify-between shadow-sm hover:shadow-md hover:scale-[1.01] transition duration-300 fade-in">
+                        <div>
+                            <img src="img/17.jpg" alt="グァテマラ"
+                                class="w-full h-36 object-cover rounded-xl mb-4 border border-brand-cream/40">
+                            <span class="text-[10px] font-bold text-brand-orange tracking-widest uppercase">STRAIGHT
+                                (GUATEMALA)</span>
+                            <h4 class="text-md font-bold text-brand-brown border-b border-brand-cream pb-2 mt-1 mb-3">
+                                グァテマラ</h4>
+                            <p class="text-xs text-brand-brown/80 mb-4 leading-relaxed">
+                                しっかりとした苦味が特徴で、酸味が少なく飲みやすい！お食事のお供にもぴったりな味わいです。
+                            </p>
+                        </div>
+                        <div>
+                            <div class="bg-brand-bg p-3 rounded-lg text-[10px] space-y-1 mb-4">
+                                <div class="flex justify-between"><span>甘み</span><span class="star-rating">★★★★☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>酸味</span><span class="star-rating">★★☆☆☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>苦味</span><span class="star-rating">★★☆☆☆</span>
+                                </div>
+                                <div class="flex justify-between"><span>コク</span><span class="star-rating">★★★★☆</span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-bold text-brand-orange block text-right">100g ¥900</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Straight Coffee info card -->
+                <div
+                    class="mt-8 bg-white p-5 rounded-2xl border border-brand-cream/80 text-center shadow-sm max-w-3xl mx-auto flex flex-col md:flex-row items-center gap-6 fade-in text-left">
+                    <img src="img/4.webp" alt="その他の豆ディスプレイ"
+                        class="w-full md:w-32 h-24 object-cover rounded-xl border border-brand-cream/40">
+                    <div>
+                        <span class="text-[10px] font-bold text-brand-orange tracking-widest uppercase block mb-1">OTHER
+                            BEANS</span>
+                        <h4 class="text-md font-bold text-brand-brown mb-2">その他のストレートコーヒー</h4>
+                        <p class="text-xs text-brand-brown/85 leading-relaxed">
+                            タンザニア（エーデルワイス AA）、<br class="inline md:hidden">ブラジル（トミオ・フクダ ブルボン）、<br
+                                class="inline md:hidden">コロンビア（アピア
+                            エスペシャル）など、<br class="inline md:hidden">各国の新鮮な珈琲豆を種類豊富に取り揃えております。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu/Price Section -->
+        <section id="menu" class="section- bg-white py-[80px]">
+            <div class="max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">DRINK
+                        & FOOD MENU</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        カフェメニュー</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-10 lg:gap-16 items-stretch">
+                    <!-- Swiper (Left Side) -->
+                    <div class="fade-in h-full">
+                        <div class="lg:sticky lg:top-32 h-[350px] lg:h-[480px]">
+                            <div class="swiper menu-swiper h-full overflow-hidden">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide bg-brand-cream/10 flex items-center justify-center">
+                                        <img src="img/3.webp" alt="特製コーヒーゼリー"
+                                            class="w-full h-full object-cover menu-popup-item cursor-pointer">
+                                    </div>
+                                    <div class="swiper-slide bg-brand-cream/10 flex items-center justify-center">
+                                        <img src="img/6.webp" alt="レイヤードカフェオーレフロート"
+                                            class="w-full h-full object-cover menu-popup-item cursor-pointer">
+                                    </div>
+                                    <div class="swiper-slide bg-brand-cream/10 flex items-center justify-center">
+                                        <img src="img/2.jpg" alt="ソフトクリームデザート"
+                                            class="w-full h-full object-cover menu-popup-item cursor-pointer">
+                                    </div>
+                                    <div class="swiper-slide bg-brand-cream/10 flex items-center justify-center">
+                                        <img src="img/24.jpg" alt="イートインコーヒーとデザート"
+                                            class="w-full h-full object-cover menu-popup-item cursor-pointer">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu list (Right Side) -->
+                    <div class="space-y-10 fade-in">
+                        <!-- Category: Takeout -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 pb-2 border-b border-brand-orange/30">
+                                <span class="text-lg text-brand-orange font-bold font-outfit">TAKEOUT</span>
+                                <h4 class="text-md font-bold text-brand-brown">テイクアウト</h4>
+                            </div>
+                            <div class="space-y-5 text-sm md:text-base">
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">ホットコーヒー</span>
+                                        <span class="font-bold text-brand-orange">¥500</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">
+                                        取り扱いの豆から、お好みに合わせて抽出致します。<br>（少々お時間いただきます）</p>
+                                </div>
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">アイスコーヒー</span>
+                                        <span class="font-bold text-brand-orange">¥550</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">当店のアイスブレンドで抽出したアイスコーヒー。</p>
+                                </div>
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">カフェオレ</span>
+                                        <span class="font-bold text-brand-orange">¥600</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">
+                                        当店のブレンドコーヒーに牛乳を入れております。<br>アイスオーレも可能ですが、こちらはアイスブレンドに牛乳を入れてお出しします。</p>
+                                </div>
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">焙煎豆各種</span>
+                                        <span class="font-bold text-brand-orange">100g ¥700 〜 ¥1,200</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">
+                                        種類によって金額が異なります。<br>当店は中深煎り、深煎りでお出ししております。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Category: Eat-in -->
+                        <div>
+                            <div class="flex items-center gap-3 mb-6 pb-2 border-b border-brand-orange/30">
+                                <span class="text-lg text-brand-orange font-bold font-outfit">EAT-IN</span>
+                                <h4 class="text-md font-bold text-brand-brown">イートイン</h4>
+                            </div>
+                            <div class="space-y-5 text-sm md:text-base">
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">ホットコーヒー</span>
+                                        <span class="font-bold text-brand-orange">¥500</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">
+                                        お好みに沿えるような豆を選び、抽出致します。<br>マグカップでお出し致しますので、ゆっくりとお過ごしください。</p>
+                                </div>
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">アイスコーヒー</span>
+                                        <span class="font-bold text-brand-orange">¥500</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">当店のアイスブレンドコーヒー。</p>
+                                </div>
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">カフェオレ</span>
+                                        <span class="font-bold text-brand-orange">¥600</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">
+                                        ホット、アイスございます。<br>基本的には当店のブレンドコーヒーに牛乳を合わせますが、希望がございましたら、豆を変更して抽出致します。<br>アイスの場合はアイスブレンドと合わせてお出し致します。
+                                    </p>
+                                </div>
+                                <div class="border-b border-brand-cream/50 pb-3">
+                                    <div class="flex justify-between items-baseline mb-1">
+                                        <span class="font-bold text-brand-brown">コーヒーゼリー</span>
+                                        <span class="font-bold text-brand-orange">¥600</span>
+                                    </div>
+                                    <p class="text-xs text-brand-brown/70 leading-relaxed">
+                                        当店のブレンドコーヒーで作ったゼリー。<br>バニラアイスをのせ、挽いた珈琲豆をかけてお出しいたします。<br>シロップが必要な方はお申し付けください。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section (Marquee) -->
+        <section id="gallery" class="section- bg-brand-bg py-[80px] overflow-hidden">
+            <div class="text-center mb-10 fade-in">
+                <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">GALLERY
+                </h2>
+                <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">ギャラリー
+                </p>
+                <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+            </div>
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <img src="img/8.webp" alt="Cher's Coffee Exterior" class="gallery-item" data-index="0">
+                    <img src="img/1.webp" alt="Cher's Coffee Interior" class="gallery-item" data-index="1">
+                    <img src="img/7.jpg" alt="Roasting Machine" class="gallery-item" data-index="2">
+                    <img src="img/13.jpg" alt="Bean Display" class="gallery-item" data-index="3">
+                    <img src="img/21.jpg" alt="Coffee Package" class="gallery-item" data-index="4">
+                    <img src="img/11.webp" alt="Hot Coffee Mug" class="gallery-item" data-index="5">
+                    <img src="img/3.webp" alt="Coffee Jelly" class="gallery-item" data-index="6">
+                    <img src="img/6.webp" alt="Iced Coffee Float" class="gallery-item" data-index="7">
+                    <img src="img/15.webp" alt="Roaster Machine" class="gallery-item" data-index="8">
+                    <img src="img/20.jpg" alt="Coffee Mugs" class="gallery-item" data-index="9">
+
+                    <!-- Duplicate for seamless scroll -->
+                    <img src="img/8.webp" alt="Cher's Coffee Exterior" class="gallery-item" data-index="0">
+                    <img src="img/1.webp" alt="Cher's Coffee Interior" class="gallery-item" data-index="1">
+                    <img src="img/7.jpg" alt="Roasting Machine" class="gallery-item" data-index="2">
+                    <img src="img/13.jpg" alt="Bean Display" class="gallery-item" data-index="3">
+                    <img src="img/21.jpg" alt="Coffee Package" class="gallery-item" data-index="4">
+                    <img src="img/11.webp" alt="Hot Coffee Mug" class="gallery-item" data-index="5">
+                    <img src="img/3.webp" alt="Coffee Jelly" class="gallery-item" data-index="6">
+                    <img src="img/6.webp" alt="Iced Coffee Float" class="gallery-item" data-index="7">
+                    <img src="img/15.webp" alt="Roaster Machine" class="gallery-item" data-index="8">
+                    <img src="img/20.jpg" alt="Coffee Mugs" class="gallery-item" data-index="9">
+                </div>
+            </div>
+        </section>
+
+        <!-- Voice Section -->
+        <section class="section- bg-white py-[80px]">
+            <div class="max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">
+                        CUSTOMER VOICE</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        お客様の声</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div class="swiper voice-swiper fade-in">
+                    <div class="swiper-wrapper">
+                        <!-- Voice 01 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-brand-bg/50 p-6 md:p-8 border border-brand-cream rounded-2xl h-full flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center mb-4">
+                                        <div
+                                            class="w-10 h-10 bg-brand-orange text-white rounded-full flex items-center justify-center text-md font-bold mr-3 font-outfit">
+                                            T</div>
+                                        <div>
+                                            <p class="font-bold text-sm text-brand-brown">多田郁美 様</p>
+                                            <div class="text-brand-orange flex text-xs">★★★★★</div>
+                                        </div>
+                                    </div>
+                                    <p class="text-brand-brown/85 text-xs md:text-sm leading-relaxed italic">
+                                        コーヒーが好きで、オープンしたの聞いたので行ってきました
+                                        コーヒーの香りは良く、飲みやすかったです
+                                        コーヒーの余韻も楽しめました
+                                        また、是非コーヒー飲みに行きたいです
+                                        コーヒーゼリーは、バニラアイスにコーヒー豆を挽いたものをパラリと
+                                        組合せが良く、美味しかったです
+                                        マスターも優しく、色々教えてくれました
+                                        また、行きたいお店です
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Voice 02 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-brand-bg/50 p-6 md:p-8 border border-brand-cream rounded-2xl h-full flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center mb-4">
+                                        <div
+                                            class="w-10 h-10 bg-brand-brown text-white rounded-full flex items-center justify-center text-md font-bold mr-3 font-outfit">
+                                            H</div>
+                                        <div>
+                                            <p class="font-bold text-sm text-brand-brown">排世。 様</p>
+                                            <div class="text-brand-orange flex text-xs">★★★★★</div>
+                                        </div>
+                                    </div>
+                                    <p class="text-brand-brown/85 text-xs md:text-sm leading-relaxed italic">
+                                        最近高瀬にOPENしたコーヒー屋さんです。
+                                        店内(4人席が二つだったかな？)、テイクアウト両方出来ます。<br>
+                                        アイスコーヒー500円をテイクアウトで注文しました。<br>
+                                        苦味がしっかりあって美味しく頂きました。<br>
+
+                                        駐車場は3台分、お店横にあります。<br>
+                                        支払いはPayPayや交通系ICカード、クレジットカード使えます。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Voice 03 -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-brand-bg/50 p-6 md:p-8 border border-brand-cream rounded-2xl h-full flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center mb-4">
+                                        <div
+                                            class="w-10 h-10 bg-brand-orange text-white rounded-full flex items-center justify-center text-md font-bold mr-3 font-outfit">
+                                            I</div>
+                                        <div>
+                                            <p class="font-bold text-sm text-brand-brown">石田龍馬 様</p>
+                                            <div class="text-brand-orange flex text-xs">★★★★★</div>
+                                        </div>
+                                    </div>
+                                    <p class="text-brand-brown/85 text-xs md:text-sm leading-relaxed italic">
+                                        店の雰囲気もよく、
+                                        居心地よかったです。<br>
+                                        気さくなマスターが
+                                        丁寧に説明してくれるので、
+                                        コーヒーに詳しくなくても
+                                        楽しめると思います。<br>
+                                        モンスーン最高！
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Google Reviews Button -->
+                <div class="text-center mt-10 fade-in">
+                    <a href="jump05.html" target="_blank"
+                        class="inline-flex items-center justify-center bg-brand-orange text-white hover:bg-brand-orangeHover px-8 py-3.5 rounded-full text-xs md:text-sm font-bold tracking-widest transition shadow-md gap-2">
+                        <span>Googleマップでクチコミをもっと見る</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section id="message" class="section- bg-brand-cream/50 py-[80px]">
+            <div class="max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-orange text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">
+                        MESSAGE</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] opacity-70 uppercase font-bold text-brand-brown">
+                        メッセージ</p>
+                    <div class="w-10 h-[2px] bg-brand-orange mx-auto mt-3"></div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-10 lg:gap-16 items-center">
+                    <div class="fade-in order-1 lg:order-1 flex justify-center">
+                        <div class="img-style-message-round overflow-hidden w-64 h-64 md:w-80 md:h-80 shadow-md">
+                            <img src="img/19.webp" alt="ロースターと焙煎豆の陳列棚"
+                                class="w-full h-full object-cover animate-slow-zoom">
+                        </div>
+                    </div>
+                    <div class="fade-in order-2 lg:order-2">
+                        <p class="text-brand-orange text-xs font-bold tracking-[0.2em] uppercase mb-2">GREETING</p>
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 text-brand-brown leading-relaxed">
+                            身近に手軽に楽しめるよう<br>心を込めて</h3>
+                        <div class="space-y-5 text-brand-brown/95 text-sm md:text-base leading-loose">
+                            <p>自分の好きな珈琲を美味しく、お客様の皆様にも感じていただけるよう、身近に、手軽に楽しめるように心を込めて焙煎・抽出しております。<br></p>
+                            <p>当店が厳選した豆、その日の出来立ての美味しさが、皆様の日常に寄り添う心地よい一杯になれば幸いです。<br>気に入っていただけますと幸いです。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section- bg-gradient-to-br from-[#ffa700] to-[#ff8d00] py-[80px]">
+            <div class="max-w-6xl mx-auto px-4 md:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-brand-brown text-2xl md:text-3xl font-bold tracking-[0.2em] mb-2 font-outfit">
+                        CONTACT</h2>
+                    <p class="text-[10px] md:text-xs tracking-[0.3em] text-brand-brown/90 uppercase font-bold">
+                        店舗情報・お問い合わせ</p>
+                    <div class="w-10 h-[2px] bg-brand-brown mx-auto mt-3"></div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
+                    <div
+                        class="space-y-6 fade-in bg-white/90 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-brand-cream/80 shadow-md">
+                        <div class="flex items-center gap-4 mb-4">
+                            <img src="img/logo.jpg" alt="Cher's Coffee Logo"
+                                class="h-16 w-16 rounded-full border border-brand-cream shadow-sm">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-bold text-brand-brown">焙煎豆 Cher's Coffee</h3>
+                                <p class="text-[10px] text-brand-orange font-bold uppercase tracking-wider font-outfit">
+                                    Fresh Coffee Beans Shop</p>
+                            </div>
+                        </div>
+                        <div>
+                            <dl class="space-y-4 text-brand-brown text-sm md:text-base">
+                                <div class="flex border-b border-brand-cream/60 pb-3">
+                                    <dt
+                                        class="w-24 md:w-32 flex-shrink-0 text-brand-orange font-bold text-xs uppercase tracking-wider">
+                                        ADDRESS</dt>
+                                    <dd class="leading-relaxed">〒767-0011<br> 香川県三豊市<br
+                                            class="inline md:hidden">高瀬町下勝間２６７９−１</dd>
+                                </div>
+                                <div class="flex border-b border-brand-cream/60 pb-3">
+                                    <dt
+                                        class="w-24 md:w-32 flex-shrink-0 text-brand-orange font-bold text-xs uppercase tracking-wider">
+                                        TEL</dt>
+                                    <dd><a href="tel:050-5795-3528"
+                                            class="hover:text-brand-orange font-bold transition">050-5795-3528</a><br><span
+                                            class="text-[10px] text-brand-brown/60">※お客様対応中は電話に出られません</span></dd>
+                                </div>
+                                <div class="flex border-b border-brand-cream/60 pb-3">
+                                    <dt
+                                        class="w-24 md:w-32 flex-shrink-0 text-brand-orange font-bold text-xs uppercase tracking-wider">
+                                        OPEN</dt>
+                                    <dd class="space-y-1">
+                                        <div>日9：00～17：00</div>
+
+                                    </dd>
+                                </div>
+                                <div class="flex border-b border-brand-cream/60 pb-3">
+                                    <dt
+                                        class="w-24 md:w-32 flex-shrink-0 text-brand-orange font-bold text-xs uppercase tracking-wider">
+                                        CLOSED</dt>
+                                    <dd class="leading-relaxed">木曜日<br><span
+                                            class="text-[10px] text-brand-brown/60">※都合により急遽休みの可能性あり</span></dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Social buttons -->
+                        <div class="pt-4 grid grid-cols-2 gap-3">
+                            <a href="jump01.html" target="_blank"
+                                class="block bg-[#e1306c] text-white text-center py-3.5 rounded-full text-xs font-bold tracking-widest hover:opacity-90 transition shadow-sm">INSTAGRAM</a>
+                            <a href="jump03.html" target="_blank"
+                                class="block bg-[#06c755] text-white text-center py-3.5 rounded-full text-xs font-bold tracking-widest hover:opacity-90 transition shadow-sm">LINE公式</a>
+                            <a href="jump02.html" target="_blank"
+                                class="block bg-brand-orange text-white text-center py-3.5 rounded-full text-xs font-bold tracking-widest hover:opacity-90 transition shadow-sm col-span-2">ONLINE
+                                SHOP (BASE)</a>
+                            <a href="jump04.html" target="_blank"
+                                class="block bg-[#1877f2] text-white text-center py-3.5 rounded-full text-xs font-bold tracking-widest hover:opacity-90 transition shadow-sm col-span-2">FACEBOOK</a>
+                        </div>
+                    </div>
+                    <div
+                        class="h-[300px] lg:h-auto bg-white border border-brand-cream/80 rounded-2xl overflow-hidden shadow-md fade-in">
+                        <iframe class="w-full h-full"
+                            src="https://maps.google.com/maps?q=焙煎豆%20Cher's%20Coffee%20香川県三豊市高瀬町下勝間2679-1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-brown text-white py-12 px-[10px] md:px-12 border-t border-brand-cream/10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0">
+            <div class="text-center md:text-left flex flex-col md:flex-row items-center gap-4">
+                <img src="img/logo.jpg" alt="Cher's Coffee Logo"
+                    class="h-12 w-12 rounded-full border border-brand-cream/20 shadow-sm">
+                <div>
+                    <p class="text-md font-bold tracking-widest mb-1">焙煎豆 Cher's Coffee</p>
+                    <p class="text-[9px] opacity-50 uppercase tracking-widest">&copy; Cher's Coffee All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+            <nav>
+                <ul
+                    class="flex flex-wrap justify-center md:justify-end gap-6 text-[10px] tracking-widest uppercase opacity-80">
+                    <li><a href="#about" class="hover:text-brand-orange transition">About</a></li>
+                    <li><a href="#service" class="hover:text-brand-orange transition">Service</a></li>
+                    <li><a href="#recommend" class="hover:text-brand-orange transition">Recommend</a></li>
+                    <li><a href="#menu" class="hover:text-brand-orange transition">Menu</a></li>
+                    <li><a href="#message" class="hover:text-brand-orange transition">Message</a></li>
+                    <li><a href="#contact" class="hover:text-brand-orange transition">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top"
+        class="fixed bottom-24 right-6 w-11 h-11 bg-brand-orange text-white flex items-center justify-center rounded-full opacity-0 translate-y-10 transition-all duration-300 z-40 hover:bg-brand-brown shadow-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd"
+                d="M8 12a.5.5 0 0 0 .5-.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 .5.5z" />
+        </svg>
+    </button>
+
+    <!-- Sticky CTA (Mobile) -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full grid grid-cols-2 z-50 shadow-lg">
+        <a href="tel:050-5795-3528"
+            class="bg-brand-brown text-white py-3.5 text-center font-bold text-xs tracking-wider flex items-center justify-center gap-1">📞
+            050-5795-3528</a>
+        <a href="jump02.html" target="_blank"
+            class="bg-brand-orange text-white py-3.5 text-center font-bold text-xs tracking-wider flex items-center justify-center gap-1">🛒
+            ONLINE SHOP</a>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4">
+        <button id="lightbox-close"
+            class="absolute top-8 right-8 text-white text-4xl z-[110] focus:outline-none">&times;</button>
+        <button id="lightbox-prev"
+            class="absolute left-4 md:left-8 text-white text-4xl z-[110] focus:outline-none">&larr;</button>
+        <button id="lightbox-next"
+            class="absolute right-4 md:right-8 text-white text-4xl z-[110] focus:outline-none">&rarr;</button>
+        <div class="relative w-full h-full flex items-center justify-center">
+            <img id="lightbox-img" src="" alt="Zoomed Image"
+                class="w-full max-w-[90vw] md:max-w-[80vh] aspect-square object-cover">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

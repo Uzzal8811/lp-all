@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音癒サロン 元氣庵</title>
+    <meta name="description" content="こころと身体、同時にゆるめるオーダーメイド施術。音癒サロン 元氣庵（げんきあん）は、男性も通いやすい出張サロンです。">
+
+    <!-- favicon & OGP -->
+    <link rel="icon" href="img/favicon.jpg">
+    <meta property="og:title" content="音癒サロン 元氣庵">
+    <meta property="og:description" content="こころと身体、同時にゆるめるオーダーメイド施術。">
+    <meta property="og:url" content="https://genkian-salon.happytry.org/">
+    <meta property="og:image" content="https://genkian-salon.happytry.org/img/PCFV.jpeg">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-beige': '#fcfbf9',
+                        'soft-green': '#f1f5f2',
+                        'botanical-green': '#588157',
+                        'deep-green': '#2F5D50',
+                        'dark-forest': '#1b2e2a',
+                        'warm-orange': '#889674', /* Mapped to botanical olive */
+                        'accent-red': '#588157', /* Mapped to botanical green */
+                        'onzs-dark': '#1b2e2a',
+                        'dark-brown': '#2c3632',
+                    },
+                    fontFamily: {
+                        'sans': ['"Noto Sans JP"', 'sans-serif'],
+                        'serif': ['"Noto Serif JP"', 'serif'],
+                    },
+                    spacing: {
+                        'section-sp': '50px',
+                        'section-pc': '120px',
+                    },
+                    animation: {
+                        'draw-top': 'drawWidth 1s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+                        'draw-right': 'drawHeight 1s cubic-bezier(0.22, 1, 0.36, 1) 1s forwards',
+                        'draw-bottom': 'drawWidth 1s cubic-bezier(0.22, 1, 0.36, 1) 2s forwards',
+                        'draw-left': 'drawHeight 1s cubic-bezier(0.22, 1, 0.36, 1) 3s forwards',
+                        'fade-in-up': 'fadeInUp 1s ease-out 3.5s forwards',
+                        'slow-zoom': 'slowZoom 20s linear infinite',
+                    },
+                    keyframes: {
+                        drawWidth: {
+                            '0%': { width: '0%' },
+                            '100%': { width: '100%' }
+                        },
+                        drawHeight: {
+                            '0%': { height: '0%' },
+                            '100%': { height: '100%' }
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        slowZoom: {
+                            '0%': { transform: 'scale(1)' },
+                            '100%': { transform: 'scale(1.2)' }
+                        },
+                        swooshDiagonal: {
+                            '0%': {
+                                opacity: '0',
+                                transform: 'translate(-50%, 50%) rotate(-10deg) scale(1.2)'
+                            },
+                            '20%': { opacity: '0.6' },
+                            '80%': { opacity: '0.6' },
+                            '100%': {
+                                opacity: '0',
+                                transform: 'translate(50%, -50%) rotate(-10deg) scale(1.2)'
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="CSS/style.css?v=9">
+    <link rel="stylesheet" href="CSS/machine.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-746863011"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'AW-746863011');
+    </script>
+    <!-- Event snippet for ページビュー conversion page -->
+    <script>
+        gtag('event', 'conversion', { 'send_to': 'AW-746863011/ObhYCNKRiIIcEKPzkOQC' });
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DCET2ZLME"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-9DCET2ZLME');
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+</head>
+
+<body class="bg-primary-beige text-dark-brown font-sans leading-relaxed tracking-wider overflow-x-hidden select-none"
+    oncontextmenu="return false;" oncopy="return false;" onselectstart="return false;" ondragstart="return false;">
+
+    <!-- Header -->
+    <!-- Top Info Bar (Removed per request) -->
+    <div id="top-info" class="w-full bg-white border-b border-gray-100 z-50 relative hidden">
+        <div
+            class="container mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center text-xs md:text-sm tracking-wide text-dark-brown font-medium">
+        </div>
+    </div>
+
+    <!-- Full Screen Overlay Menu -->
+    <div id="overlay-menu"
+        class="fixed inset-0 bg-white z-[1001] flex flex-col items-center justify-center translate-x-full transition-transform duration-500 overflow-y-auto">
+        <button id="menu-close" class="absolute top-8 right-8 text-sm tracking-widest flex items-center">
+            <span class="mr-2">×</span> 閉じる
+        </button>
+        <ul class="text-center space-y-6">
+            <li>
+                <a href="#about" class="flex flex-col items-center menu-link group">
+                    <span class="text-xl font-bold text-dark-brown mb-1">当サロンについて</span>
+                    <span class="text-xs font-serif tracking-widest text-warm-orange">ABOUT</span>
+                </a>
+            </li>
+            <li>
+                <a href="#service" class="flex flex-col items-center menu-link group">
+                    <span class="text-xl font-bold text-dark-brown mb-1">サービス</span>
+                    <span class="text-xs font-serif tracking-widest text-warm-orange">SERVICE</span>
+                </a>
+            </li>
+            <li>
+                <a href="#menu" class="flex flex-col items-center menu-link group">
+                    <span class="text-xl font-bold text-dark-brown mb-1">メニュー</span>
+                    <span class="text-xs font-serif tracking-widest text-warm-orange">MENU</span>
+                </a>
+            </li>
+            <li>
+                <a href="#access" class="flex flex-col items-center menu-link group">
+                    <span class="text-xl font-bold text-dark-brown mb-1">アクセス</span>
+                    <span class="text-xs font-serif tracking-widest text-warm-orange">ACCESS</span>
+                </a>
+            </li>
+        </ul>
+        <div class="mt-12 flex flex-col items-center space-y-4 px-8 w-full">
+            <a href="https://genkian-salon.happytry.org/jumpo.html" target="_blank"
+                class="bg-deep-green text-white w-full py-4 text-center tracking-widest">ご予約・お問い合わせ</a>
+        </div>
+    </div>
+
+    <!-- New FV Section (Outside Main or Preceding Content) -->
+    <section id="fv" class="fv-section-new relative min-h-[85vh] flex flex-col justify-center">
+        <!-- Background -->
+        <div class="absolute inset-0 w-full h-full z-0 overflow-hidden">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-white/60 z-10 pointer-events-none"></div>
+            <!-- Images -->
+            <div class="hidden md:block w-full h-full bg-cover bg-center absolute inset-0"
+                style="background-image: url('img/PCFV.jpeg');"></div>
+            <div class="md:hidden w-full h-full bg-cover bg-center absolute inset-0"
+                style="background-image: url('img/SPFV.jpeg');"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="fv-content-wrapper p-4 w-full bg-transparent relative z-20 py-16 md:py-24">
+            <div class="w-full text-center mb-2 md:mb-4">
+                <span class="fv-catch-line text-2xl md:text-3xl lg:text-4xl font-serif tracking-widest leading-relaxed">
+                    <span class="block">こころと身体、</span>
+                    <span class="block">同時にゆるめる</span>
+                </span>
+                <span
+                    class="fv-catch-line block text-2xl md:text-3xl lg:text-4xl font-serif tracking-widest leading-relaxed mt-2 md:mt-4">オーダーメイド施術</span>
+            </div>
+            <p class="fv-sub text-sm md:text-base tracking-widest mb-6 md:mb-16 font-medium" id="fv-sub">
+                男性も通いやすい出張サロン</p>
+
+            <div class="fv-logo font-serif text-center leading-none mb-10 md:mb-16 flex flex-col md:flex-row items-center md:items-baseline justify-center md:gap-4"
+                id="fv-logo">
+                <span
+                    class="text-3xl md:text-4xl lg:text-5xl tracking-[0.2em] block md:inline mb-2 md:mb-0">音癒サロン</span>
+                <span class="text-3xl md:text-4xl lg:text-5xl tracking-[0.2em] block md:inline font-bold">元氣庵</span>
+            </div>
+
+            <div class="fv-read-more flex flex-col items-center gap-4 cursor-pointer hover:opacity-70 transition-opacity"
+                id="fv-read-more">
+                <div class="fv-read-more-line w-[1px] h-[50px] bg-onzs-dark"></div>
+                <div class="fv-read-more-text text-sm tracking-[0.2em] uppercase font-serif">read more</div>
+            </div>
+        </div>
+
+
+
+        <!-- Content -->
+
+
+
+
+        <!-- Wave Animation -->
+        <div class="wave-container">
+            <svg class="wave-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                    opacity=".25" class="shape-fill" fill="#FFFFFF"></path>
+                <path
+                    d="M0,0V15.81C13,36.92,46,62.34,87,71c88,19,166,4,228-36A238,238,0,0,1,365.17,9C425.43,2.44,484.52,24.22,546,47c87.31,32.44,171,43.23,254.43,15.69,72.11-23.77,138.69-26.69,199.57-12.72v-50Z"
+                    opacity=".5" class="shape-fill" fill="#FFFFFF"></path>
+                <path
+                    d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                    class="shape-fill wave-path" fill="#FFFFFF"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Header / Navigation (Moved Below FV) -->
+    <header id="header"
+        class="sticky-nav bg-white z-[100] transition-all duration-300 py-3 md:py-4 border-b border-gray-100 shadow-sm">
+        <div class="container mx-auto px-4 md:px-8 flex items-center justify-between h-auto">
+            <div class="logo">
+                <a href="#" class="text-xl md:text-2xl font-serif font-bold tracking-[0.1em] text-dark-brown">音癒サロン
+                    元氣庵</a>
+            </div>
+
+            <!-- PC Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex lg:space-x-4 xl:space-x-8 items-center text-dark-brown">
+                    <li>
+                        <a href="#trouble"
+                            class="block text-center hover:text-warm-orange transition-colors relative group">
+                            <span class="block text-xs lg:text-sm font-bold mb-0.5">お悩み</span>
+                            <span
+                                class="block text-[10px] font-serif tracking-widest opacity-70 leading-none">trouble</span>
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-[1px] bg-warm-orange transition-all group-hover:w-full"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about"
+                            class="block text-center hover:text-warm-orange transition-colors relative group">
+                            <span class="block text-xs lg:text-sm font-bold mb-0.5">当サロンについて</span>
+                            <span
+                                class="block text-[10px] font-serif tracking-widest opacity-70 leading-none">about</span>
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-[1px] bg-warm-orange transition-all group-hover:w-full"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#service"
+                            class="block text-center hover:text-warm-orange transition-colors relative group">
+                            <span class="block text-xs lg:text-sm font-bold mb-0.5">サービス</span>
+                            <span
+                                class="block text-[10px] font-serif tracking-widest opacity-70 leading-none">SERVICE</span>
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-[1px] bg-warm-orange transition-all group-hover:w-full"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#menu"
+                            class="block text-center hover:text-warm-orange transition-colors relative group">
+                            <span class="block text-xs lg:text-sm font-bold mb-0.5">メニュー</span>
+                            <span
+                                class="block text-[10px] font-serif tracking-widest opacity-70 leading-none">Menu</span>
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-[1px] bg-warm-orange transition-all group-hover:w-full"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#access"
+                            class="block text-center hover:text-warm-orange transition-colors relative group">
+                            <span class="block text-xs lg:text-sm font-bold mb-0.5">アクセス</span>
+                            <span
+                                class="block text-[10px] font-serif tracking-widest opacity-70 leading-none">Access</span>
+                            <span
+                                class="absolute -bottom-1 left-0 w-0 h-[1px] bg-warm-orange transition-all group-hover:w-full"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="flex items-center space-x-2 md:space-x-4">
+                <a href="tel:05054484995"
+                    class="flex items-center gap-2 bg-white text-dark-forest border border-dark-forest px-3 py-2 text-xs md:text-sm tracking-widest hover:bg-soft-green transition-all shadow-sm rounded-sm">
+                    <img src="https://img.icons8.com/ios-filled/50/1b2e2a/phone.png" alt="Phone"
+                        class="w-4 h-4 md:w-5 md:h-5">
+                    <span class="font-bold">電話予約</span>
+                </a>
+                <a href="https://genkian-salon.happytry.org/jumpo.html"
+                    class="hidden sm:inline-flex items-center gap-2 bg-deep-green text-white px-4 lg:px-6 py-3 text-xs md:text-sm tracking-widest hover:bg-opacity-80 transition-all shadow-md rounded-sm">
+                    <img src="https://img.icons8.com/ios-filled/50/ffffff/calendar.png" alt="お問い合わせ"
+                        class="w-6 h-6 md:w-8 md:h-8">
+                    <span class="hidden xl:inline">お問い合わせ</span>
+                    <span class="xl:hidden">フォーム</span>
+                </a>
+
+                <!-- Hamburger Trigger -->
+                <button id="menu-trigger"
+                    class="lg:hidden flex flex-col justify-between w-6 h-5 focus:outline-none p-1">
+                    <span class="w-full h-0.5 bg-onzs-dark transition-all"></span>
+                    <span class="w-full h-0.5 bg-onzs-dark transition-all"></span>
+                    <span class="w-full h-0.5 bg-onzs-dark transition-all"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="w-full overflow-hidden">
+
+
+
+
+
+
+
+        <!-- Troubles section -->
+        <section id="trouble" class="py-section-sp md:py-section-pc bg-fixed bg-cover bg-center"
+            style="background-image: url('img/trouble.jpeg');">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <div class="section-title mb-12 md:mb-20 text-center">
+                    <h2 class="text-3xl md:text-5xl font-serif tracking-[0.2em] uppercase mb-4 text-dark-forest">Trouble
+                    </h2>
+                    <p class="text-base md:text-xl font-medium text-botanical-green">こんなお悩みありませんか？</p>
+                </div>
+
+                <div class="max-w-2xl mx-auto">
+                    <ul class="space-y-4">
+                        <li
+                            class="flex items-start gap-4 bg-white p-5 md:p-6 rounded-lg shadow-sm border-l-4 border-botanical-green transition-all hover:shadow-md">
+                            <span class="text-botanical-green mt-1 text-xl">●</span>
+                            <span class="text-base md:text-lg font-bold text-dark-forest">休んでも疲れが抜けにくい</span>
+                        </li>
+                        <li
+                            class="flex items-start gap-4 bg-white p-5 md:p-6 rounded-lg shadow-sm border-l-4 border-botanical-green transition-all hover:shadow-md">
+                            <span class="text-botanical-green mt-1 text-xl">●</span>
+                            <span class="text-base md:text-lg font-bold text-dark-forest">首・肩・腰のこわばりが<br
+                                    class="md:hidden">続いている</span>
+                        </li>
+                        <li
+                            class="flex items-start gap-4 bg-white p-5 md:p-6 rounded-lg shadow-sm border-l-4 border-botanical-green transition-all hover:shadow-md">
+                            <span class="text-botanical-green mt-1 text-xl">●</span>
+                            <span class="text-base md:text-lg font-bold text-dark-forest">仕事終わりや早朝など、<br
+                                    class="md:hidden">時間を有効に使いたい</span>
+                        </li>
+                        <li
+                            class="flex items-start gap-4 bg-white p-5 md:p-6 rounded-lg shadow-sm border-l-4 border-botanical-green transition-all hover:shadow-md">
+                            <span class="text-botanical-green mt-1 text-xl">●</span>
+                            <span class="text-base md:text-lg font-bold text-dark-forest">自宅で落ち着いて施術を受けたい</span>
+                        </li>
+                        <li
+                            class="flex items-start gap-4 bg-white p-5 md:p-6 rounded-lg shadow-sm border-l-4 border-botanical-green transition-all hover:shadow-md">
+                            <span class="text-botanical-green mt-1 text-xl">●</span>
+                            <span class="text-base md:text-lg font-bold text-dark-forest">どの施術が合うか分からない</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="py-section-sp md:py-section-pc bg-onzs-dark overflow-hidden">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="section-title mb-12 md:mb-20 text-center">
+                    <h2 class="text-3xl md:text-5xl font-serif tracking-[0.2em] uppercase mb-4"
+                        style="color: #ffffff !important;">About
+                        Us</h2>
+                    <p class="text-base md:text-xl font-medium text-white/80">音癒サロン 元氣庵</p>
+                </div>
+
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                        <h3
+                            class="text-2xl md:text-3xl font-serif tracking-widest leading-snug text-white mb-8 text-left">
+                            中村橋拠点の出張サロン<br>自宅でもホテルでも<br class="md:hidden">“整う時間”を
+                        </h3>
+                        <div class="space-y-6 text-white/90 leading-loose text-sm md:text-base text-justify max-w-2xl">
+                            <p>
+                                中村橋駅より徒歩約9分の拠点から、ご自宅や外出先のホテルなど、お客様がもっともリラックスできる場所へお伺いいたします。<br>移動の手間がなく、慣れ親しんだ空間で施術を受けられることが当サロンの最大の特長です。<br>
+                            </p>
+                            <p>
+                                もちろん、ご自宅以外への出張や、拠点での施術をご希望の方も柔軟に承っております。<br>あなたの日常に「静寂と癒し」をお届けいたします。<br>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5 order-1 lg:order-2">
+                        <div class="relative">
+                            <div
+                                class="absolute -top-4 -right-4 w-full h-full border border-white/20 rounded-2xl -z-10">
+                            </div>
+                            <div class="rounded-2xl overflow-hidden shadow-2xl transform">
+                                <img src="img/about.jpeg" alt="ABOUT 元氣庵" class="w-full h-auto object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Service Section -->
+        <section id="service" class="py-section-sp md:py-section-pc bg-primary-beige">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="section-title mb-12 md:mb-20 text-center">
+                    <h2 class="text-3xl md:text-5xl font-serif tracking-[0.2em] uppercase mb-4 text-dark-forest">Our
+                        Service</h2>
+                    <p class="text-base md:text-xl font-medium text-botanical-green">サービス内容</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+                    <!-- Service 01 -->
+                    <div
+                        class="bg-white p-6 md:p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col group">
+                        <div class="relative mb-8 rounded-xl overflow-hidden h-48">
+                            <img src="img/service1.jpeg" alt="オーダーメイド施術"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div
+                                class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 font-serif text-botanical-green font-bold">
+                                01</div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-6 text-dark-forest min-h-[3.5rem] flex items-center">
+                            状態に合わせる<br>オーダーメイド施術</h3>
+                        </h3>
+                        <p class="text-sm leading-relaxed text-dark-forest/80">
+                            整体や音響振動を取り入れたセラピーを組み合わせ、身体の状態に合わせたオーダーメイド施術をご提案します。<br>
+                            体調や生活習慣は人それぞれ。<br>こわばりや疲れの出方を丁寧に確認し、無理のないケアで心地よさとリラックスを大切にします。<br>
+                        </p>
+                    </div>
+
+                    <!-- Service 02 -->
+                    <div
+                        class="bg-white p-6 md:p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col group">
+                        <div class="relative mb-8 rounded-xl overflow-hidden h-48">
+                            <img src="img/service2.jpeg" alt="バッチフラワー"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div
+                                class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 font-serif text-botanical-green font-bold">
+                                02</div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-6 text-dark-forest min-h-[3.5rem] flex items-center">
+                            バッチフラワーで<br>心のコンディションにも<br>寄り添う</h3>
+                        <p class="text-sm leading-relaxed text-dark-forest/80">
+                            バッチフラワーを活用したケアも組み合わせ可能です。<br>自然由来の植物のエッセンスを用いた方法として海外でも取り入れられています。<br>施術と合わせて、緊張しやすさや気持ちの揺らぎに寄り添い、落ち着ける状態づくりをサポート。<br>
+                        </p>
+                    </div>
+
+                    <!-- Service 03 -->
+                    <div
+                        class="bg-white p-6 md:p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col group">
+                        <div class="relative mb-8 rounded-xl overflow-hidden h-48">
+                            <img src="img/service3.jpeg" alt="出張ケア"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div
+                                class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 font-serif text-botanical-green font-bold">
+                                03</div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-6 text-dark-forest min-h-[3.5rem] flex items-center">
+                            男性も通いやすい、<br>同性スタッフが寄り添う<br>出張ケア</h3>
+                        <p class="text-sm leading-relaxed text-dark-forest/80">
+                            忙しさで心身のケアを後回しにしがちな方にも、安心してご利用いただける出張中心のサロンです。<br>慣れた場所で受けられるため、サロンに抵抗がある方にもおすすめ。<br>同性の男性スタッフが対応し、仕事や家庭の悩みも気兼ねなく話せる雰囲気づくりを心がけています。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+        <!-- Contact CTA -->
+        <section class="py-20 bg-dark-forest text-white relative">
+            <div class="container mx-auto px-4 text-center relative z-10">
+                <h3 class="text-3xl md:text-4xl font-serif tracking-widest mb-6">Reservation</h3>
+                <p class="text-sm md:text-base mb-12 text-white/80 font-medium">
+                    ご予約・お問い合わせは公式LINEまたは<br class="md:hidden">お電話にて承っております。<br>お気軽にお問い合わせください。<br></p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12">
+                    <a href="https://genkian-salon.happytry.org/jumpo.html" target="_blank"
+                        class="w-full md:min-w-[320px] bg-deep-green text-white px-8 py-5 tracking-widest hover:bg-opacity-80 transition-all flex items-center justify-center gap-4 shadow-lg rounded-sm text-lg font-bold">
+                        <img src="https://img.icons8.com/ios-filled/50/ffffff/calendar.png" alt="予約"
+                            class="w-8 h-8 md:w-10 md:h-10">
+                        <span>お問い合わせフォーム</span>
+                    </a>
+                    <a href="tel:05054484995"
+                        class="w-full md:min-w-[320px] bg-white text-dark-forest border-2 border-dark-forest px-8 py-5 tracking-widest hover:bg-soft-green transition-all flex items-center justify-center gap-4 shadow-lg rounded-sm text-lg font-bold">
+                        <img src="https://img.icons8.com/ios-filled/50/1b2e2a/phone.png" alt="Phone"
+                            class="w-8 h-8 md:w-10 md:h-10">
+                        <span>電話で予約</span>
+                    </a>
+                </div>
+                <p class="text-[10px] md:text-xs mt-6 text-white opacity-60">※施術中はお電話に出られない場合がございます。<br>
+                </p>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-section-sp md:py-section-pc bg-primary-beige">
+            <div class="container mx-auto px-4 max-w-5xl">
+                <div class="section-title mb-12 md:mb-20 text-center">
+                    <h2 class="text-3xl md:text-5xl font-serif tracking-[0.2em] uppercase mb-4 text-dark-forest">Menu
+                    </h2>
+                    <p class="text-base md:text-xl font-medium text-botanical-green">施術メニューのご案内</p>
+                </div>
+
+                <!-- Recommended Menu -->
+                <div class="mb-16 md:mb-24">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="h-px bg-botanical-green flex-grow"></span>
+                        <h3 class="text-xl md:text-2xl font-serif tracking-widest text-botanical-green font-bold">
+                            Recommended</h3>
+                        <span class="h-px bg-botanical-green flex-grow"></span>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-3xl p-8 md:p-12 relative overflow-hidden shadow-sm border border-botanical-green/10">
+                        <div
+                            class="absolute top-0 right-0 py-2 px-6 bg-deep-green text-white text-xs md:text-sm tracking-widest font-bold">
+                            看板メニュー</div>
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-8">
+                            <h4 class="text-xl md:text-2xl font-bold text-dark-forest leading-relaxed">
+                                イーマサウンドセラピー＋<br class="md:hidden">整体<br>
+                                <span class="text-sm md:text-base font-normal opacity-80">（初回／2時間30分）</span>
+                            </h4>
+                            <div class="text-2xl md:text-3xl font-serif text-onzs-dark font-bold whitespace-nowrap">
+                                16,000<span class="text-sm ml-1">円</span></div>
+                        </div>
+                        <p class="text-sm md:text-base leading-loose text-dark-forest/90 mb-0">
+                            音響振動×整体をまとめて受けられる“看板感”のあるコース。<br class="hidden md:block">
+                            体のこわばりとリラックスの両方に寄せて提案しやすく、初回の満足度を作りやすいメニューです。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Menu List -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
+                    <div>
+                        <div class="flex items-center gap-3 mb-8">
+                            <span class="w-1.5 h-6 bg-botanical-green rounded-full"></span>
+                            <h3 class="text-xl font-bold text-dark-forest">メニュー一覧</h3>
+                        </div>
+                        <div class="space-y-8">
+                            <!-- Item 1 -->
+                            <div class="border-b border-gray-100 pb-4">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="font-bold text-dark-forest">バッチフラワーセッション</h4>
+                                    <div class="font-serif text-onzs-dark font-bold">1,000<span
+                                            class="text-xs ml-1">円</span></div>
+                                </div>
+                                <p class="text-xs text-botanical-green font-bold">先着100名様限定</p>
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="border-b border-gray-100 pb-4">
+                                <div
+                                    class="flex flex-col md:flex-row justify-between items-start md:items-baseline mb-2 gap-2">
+                                    <h4 class="font-bold text-dark-forest">イーマサウンドセラピー</h4>
+                                    <div class="font-serif text-onzs-dark font-bold text-right w-full md:w-auto">
+                                        <div class="text-sm font-normal mb-1">初回／1時間30分 <span
+                                                class="font-bold">13,000円</span></div>
+                                        <div class="text-sm font-normal">2回目以降／1時間 <span
+                                                class="font-bold">11,000円</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="border-b border-gray-100 pb-4">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h4 class="font-bold text-dark-forest">整体</h4>
+                                    <div class="font-serif text-onzs-dark font-bold">1時間 4,000<span
+                                            class="text-xs ml-1">円</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex items-center gap-3 mb-8">
+                            <span class="w-1.5 h-6 bg-botanical-green rounded-full"></span>
+                            <h3 class="text-xl font-bold text-dark-forest">出張費用</h3>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="bg-white p-6 rounded-2xl border border-botanical-green/5">
+                                <div class="flex justify-between items-baseline mb-4">
+                                    <h4 class="font-bold text-dark-forest">東京都・埼玉県の一部</h4>
+                                    <div class="font-serif text-onzs-dark font-bold">1,000<span
+                                            class="text-xs ml-1">円</span></div>
+                                </div>
+                                <p class="text-xs md:text-sm text-dark-forest/70 leading-relaxed mb-6">
+                                    練馬区・杉並区・中野区・板橋区・新宿区<br>
+                                    武蔵野市・三鷹市・西東京市<br>
+                                    和光市・新座市
+                                </p>
+                                <div
+                                    class="flex justify-between items-baseline pt-4 border-t border-botanical-green/10">
+                                    <h4 class="font-bold text-dark-forest">その他東京都内</h4>
+                                    <div class="font-serif text-onzs-dark font-bold">3,000<span
+                                            class="text-xs ml-1">円</span></div>
+                                </div>
+                            </div>
+                            <p class="text-[10px] md:text-xs text-dark-forest/50">※上記以外のエリアについては、お気軽にご相談ください。<br></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section id="access" class="py-section-sp md:py-section-pc bg-white">
+            <div class="container mx-auto px-4 max-w-6xl">
+                <div class="section-title mb-12 md:mb-20 text-center">
+                    <h2 class="text-3xl md:text-5xl font-serif tracking-[0.2em] uppercase mb-4"
+                        style="color: #4A3B32 !important;">Access</h2>
+                    <p class="text-base md:text-xl font-medium" style="color: #4A3B32 !important;">アクセス・店舗情報</p>
+                </div>
+
+                <div
+                    class="flex flex-col lg:flex-row items-stretch bg-white rounded-3xl overflow-hidden shadow-xl border border-botanical-green/10">
+                    <div class="w-full lg:w-1/2 p-8 md:p-12 lg:p-16 space-y-12">
+                        <div>
+                            <h3 class="text-xl font-bold mb-8 flex items-center gap-3"
+                                style="color: #4A3B32 !important;">
+                                <span class="w-1.5 h-8 bg-botanical-green rounded-full"></span>
+                                サロン情報
+                            </h3>
+                            <dl class="grid grid-cols-[85px_1fr] md:grid-cols-[100px_1fr] gap-y-6 md:gap-y-8 gap-x-2 md:gap-x-4 text-sm md:text-base leading-relaxed"
+                                style="color: #4A3B32 !important;">
+                                <dt class="font-bold whitespace-nowrap" style="color: #4A3B32 !important;">【店舗名】</dt>
+                                <dd>音癒サロン 元氣庵</dd>
+
+                                <dt class="font-bold whitespace-nowrap" style="color: #4A3B32 !important;">【住所】</dt>
+                                <dd>〒176-0021 <br>東京都練馬区貫井3丁目12-30 101</dd>
+
+                                <dt class="font-bold whitespace-nowrap" style="color: #4A3B32 !important;">【電話番号】</dt>
+                                <dd><a href="tel:05054484995"
+                                        class="font-bold border-b border-botanical-green/30 pb-0.5"
+                                        style="color: #4A3B32 !important;">050-5448-4995</a></dd>
+
+                                <dt class="font-bold whitespace-nowrap" style="color: #4A3B32 !important;">【営業時間】</dt>
+                                <dd>10時00分～22時00分</dd>
+
+                                <dt class="font-bold whitespace-nowrap" style="color: #4A3B32 !important;">【定休日】</dt>
+                                <dd>不定休</dd>
+
+                                <dt class="font-bold whitespace-nowrap" style="color: #4A3B32 !important;">【コラム】</dt>
+                                <dd><a href="https://genkian-salon.happytry.org/jumpo2.html" target="_blank"
+                                        class="hover:underline break-all"
+                                        style="color: #4A3B32 !important;">https://genkian-salon.happytry.org/jumpo2.html</a>
+                                </dd>
+                            </dl>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 min-h-[400px] bg-soft-green/30">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3238.1678225579!2d139.6256495!3d35.736361!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018ed0047b90af1:0x965b817f3999d9b5!2z6Z-z5o癒4pS14pS_4pS_4pS74pS7IOWFpeamsOW6te_8iOOBkeOCi-OBv-OCk-WGhe_8iQ!5e0!3m2!1sja!2sjp!4v1771295994866!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="w-full h-full block min-h-[400px]"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-onzs-dark text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <div class="text-2xl md:text-4xl font-serif tracking-[0.2em] mb-4">音癒サロン 元氣庵</div>
+            <p class="text-[10px] tracking-widest text-gray-500 uppercase mt-12">&copy; 音癒サロン 元氣庵 All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="back-to-top"
+        class="fixed bottom-24 right-4 md:right-8 w-12 h-12 bg-onzs-dark text-white rounded-full flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 z-40">
+        ↑
+    </button>
+
+    <!-- SP Fixed CTA -->
+    <div id="sp-cta" class="fixed bottom-0 left-0 w-full bg-deep-green flex md:hidden z-[100]">
+        <a href="https://genkian-salon.happytry.org/jumpo.html" target="_blank"
+            class="w-full py-4 text-white flex flex-col items-center justify-center font-bold tracking-widest">
+            <span class="text-base font-serif">ご予約・お問い合わせ</span>
+        </a>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

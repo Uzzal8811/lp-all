@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="ja" style="overflow-x: hidden;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社Ｇａｌｌｏｐｉｎｔｏ | ニカラグア産コーヒー専門カフェ</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="「世界一まずいコーヒー」から世界を知るニカラグア産コーヒー専門カフェ。福島県田村市から世界と繋がる企業です。">
+
+    <!-- Open Graph Protocol -->
+    <meta property="og:title" content="株式会社Ｇａｌｌｏｐｉｎｔｏ">
+    <meta property="og:description" content="「世界一まずいコーヒー」から世界を知るニカラグア産コーヒー専門カフェ。">
+    <meta property="og:image" content="https://gallopinto.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gallopinto.happytry.org/">
+    <!-- Favicon -->
+    <link rel="icon" href="https://gallopinto.happytry.org/img/favicon.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CDN Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/gh/nextapps-de/spotlight@0.7.8/dist/spotlight.bundle.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E3A8A',
+                        accent: '#3B82F6',
+                        base: '#FFFFFF',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-base text-slate-800 overflow-x-hidden" oncontextmenu="return false;" oncopy="return false;"
+    onselectstart="return false;">
+
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-[100] flex flex-col items-center justify-center p-8 lg:hidden">
+        <button id="menu-close" class="absolute top-6 right-6 text-3xl">&times; 閉じる</button>
+        <nav class="flex flex-col gap-6 text-xl font-bold text-center">
+            <a href="#about">About</a>
+            <a href="#service">Service</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#voice">Voice</a>
+            <a href="#access">Access</a>
+            <div class="mt-8 flex flex-col gap-3 w-full max-w-[280px]">
+                <a href="./jump01.html"
+                    class="btn-accent flex items-center justify-center gap-2 px-4 py-2 text-sm min-w-0">
+                    <i class="fa-brands fa-line text-lg"></i>
+                    <span>LINEで営業日時確認・問合せ</span>
+                </a>
+                <a href="./jump02.html" target="_blank"
+                    class="flex items-center justify-center gap-2 px-4 py-2 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white font-bold rounded-full hover:opacity-80 transition-all text-sm shadow-md">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                    <span>Instagramで営業日時確認</span>
+                </a>
+                <a href="tel:05057953523"
+                    class="btn-primary flex items-center justify-center gap-2 px-4 py-2 text-sm min-w-0">
+                    <i class="fa-solid fa-phone text-base"></i>
+                    <span>電話でお問い合わせ</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Premium Header -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-accent lg:bg-transparent transition-all duration-300">
+        <div class="container-custom">
+            <!-- Mobile Header -->
+            <div class="flex lg:hidden items-center justify-between py-4">
+                <div class="w-[100px]">
+                    <img src="img/logo.png" alt="Logo">
+                </div>
+                <div class="flex items-center gap-3 md:gap-4">
+                    <a href="./jump01.html" target="_blank" class="text-white text-2xl">
+                        <i class="fa-brands fa-line"></i>
+                    </a>
+                    <a href="./jump03.html" target="_blank" class="text-white text-2xl">
+                        <i class="fa-solid fa-store"></i>
+                    </a>
+                    <a href="./jump02.html" target="_blank" class="text-white text-2xl">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <button id="menu-toggle" class="flex flex-col gap-1.5 ml-1 md:ml-2">
+                        <span class="w-6 h-0.5 bg-white"></span>
+                        <span class="w-6 h-0.5 bg-white"></span>
+                        <span class="w-6 h-0.5 bg-white"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Desktop Premium Navbar -->
+            <div class="hidden lg:flex items-center justify-center gap-4 py-2 border-b border-white/20">
+                <nav class="flex items-center">
+                    <a href="#about" class="nav-item">
+                        <i class="fa-regular fa-heart text-white text-xl"></i>
+                        <span>私たちの想い</span>
+                    </a>
+                    <a href="#service" class="nav-item border-l border-white/20">
+                        <i class="fa-regular fa-star text-white text-xl"></i>
+                        <span>サービスの特徴</span>
+                    </a>
+                    <a href="#menu" class="nav-item border-l border-white/20">
+                        <i class="fa-solid fa-yen-sign text-white text-xl"></i>
+                        <span>メニュー料金</span>
+                    </a>
+
+                    <a href="#gallery" class="nav-item border-l border-white/20">
+                        <i class="fa-solid fa-arrow-right-to-bracket text-white text-xl"></i>
+                        <span>ギャラリー</span>
+                    </a>
+
+                    <!-- Logo in Center -->
+                    <div class="px-8 flex-shrink-0">
+                        <img src="img/logo.png" alt="Logo" class="w-[15rem] h-auto">
+                    </div>
+
+
+                    <a href="#access" class="nav-item border-l border-white/20">
+                        <i class="fa-solid fa-location-dot text-white text-xl"></i>
+                        <span>アクセス</span>
+                    </a>
+                    <a href="./jump01.html" target="_blank" class="nav-item border-l border-white/20">
+                        <i class="fa-brands fa-line text-white text-2xl mb-1"></i>
+                        <span>LINE</span>
+                    </a>
+                    <a href="./jump03.html" target="_blank" class="nav-item border-l border-white/20">
+                        <i class="fa-solid fa-store text-white text-2xl mb-1"></i>
+                        <span>ストア</span>
+                    </a>
+                    <a href="./jump02.html" target="_blank" class="nav-item border-l border-white/20">
+                        <i class="fa-brands fa-instagram text-white text-2xl mb-1"></i>
+                        <span>Instagram</span>
+                    </a>
+                </nav>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- New Premium FV -->
+    <section id="fv" class="bg-white m-0 p-0">
+
+
+        <div class="relative w-full h-[100vh]">
+
+            <div class="fv-container w-full h-full relative">
+
+                <!-- Vertical Pagination numbers (visible on PC) -->
+                <div class="fv-pagination">
+                    <span class="pag-num">1</span>
+                    <span class="pag-num active">2</span>
+                    <span class="pag-num">3</span>
+                    <div class="w-2 h-20 bg-primary/20 relative">
+                        <div class="absolute top-1/3 left-0 w-full h-1/3 bg-primary"></div>
+                    </div>
+                </div>
+
+                <!-- Rounded Frame for Slider -->
+                <div class="fv-frame w-full h-full">
+                    <div class="swiper fv-swiper h-full w-full">
+                        <div class="swiper-wrapper h-full w-full">
+                            <div class="swiper-slide relative h-full">
+                                <img src="img/fv1.jpg" alt="Main 1" class="w-full h-full object-cover">
+                                <div class="fv-slide-content">
+                                    <h2 class="fv-title-en">
+                                        <span style="animation-delay: 0.1s">G</span><span
+                                            style="animation-delay: 0.15s">a</span><span
+                                            style="animation-delay: 0.2s">l</span><span
+                                            style="animation-delay: 0.25s">l</span><span
+                                            style="animation-delay: 0.3s">o</span><span
+                                            style="animation-delay: 0.35s">p</span><span
+                                            style="animation-delay: 0.4s">i</span><span
+                                            style="animation-delay: 0.45s">n</span><span
+                                            style="animation-delay: 0.5s">t</span><span
+                                            style="animation-delay: 0.55s">o</span>
+                                    </h2>
+                                    <p class="fv-title-jp">「世界一まずいコーヒー」から<br
+                                            class="lg:hidden">世界を知る。<br>ニカラグア産スペシャリティコーヒー専門カフェ<br></p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide relative h-full">
+                                <img src="img/fv2.webp" alt="Main 2" class="w-full h-full object-cover">
+                                <div class="fv-slide-content">
+                                    <h2 class="fv-title-en">
+                                        <span style="animation-delay: 0.1s">G</span><span
+                                            style="animation-delay: 0.15s">a</span><span
+                                            style="animation-delay: 0.2s">l</span><span
+                                            style="animation-delay: 0.25s">l</span><span
+                                            style="animation-delay: 0.3s">o</span><span
+                                            style="animation-delay: 0.35s">p</span><span
+                                            style="animation-delay: 0.4s">i</span><span
+                                            style="animation-delay: 0.45s">n</span><span
+                                            style="animation-delay: 0.5s">t</span><span
+                                            style="animation-delay: 0.55s">o</span>
+                                    </h2>
+                                    <p class="fv-title-jp">「世界一まずいコーヒー」から<br
+                                            class="lg:hidden">世界を知る。<br>ニカラグア産スペシャリティコーヒー専門カフェ<br></p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide relative h-full">
+                                <img src="img/fv3.jpg" alt="Main 3" class="w-full h-full object-cover">
+                                <div class="fv-slide-content">
+                                    <h2 class="fv-title-en">
+                                        <span style="animation-delay: 0.1s">G</span><span
+                                            style="animation-delay: 0.15s">a</span><span
+                                            style="animation-delay: 0.2s">l</span><span
+                                            style="animation-delay: 0.25s">l</span><span
+                                            style="animation-delay: 0.3s">o</span><span
+                                            style="animation-delay: 0.35s">p</span><span
+                                            style="animation-delay: 0.4s">i</span><span
+                                            style="animation-delay: 0.45s">n</span><span
+                                            style="animation-delay: 0.5s">t</span><span
+                                            style="animation-delay: 0.55s">o</span>
+                                    </h2>
+                                    <p class="fv-title-jp">「世界一まずいコーヒー」から<br
+                                            class="lg:hidden">世界を知る。<br>ニカラグア産スペシャリティコーヒー専門カフェ<br></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Selling Points -->
+                <div class="absolute bottom-10 lg:bottom-16 left-0 w-full z-20 flex justify-center px-4 fade-in">
+                    <div class="flex flex-wrap justify-center gap-3 md:gap-6">
+                        <div
+                            class="bg-white/95 backdrop-blur-sm shadow-xl rounded-2xl py-3 px-5 md:px-6 flex items-center gap-3 border border-white font-bold text-slate-800 transition-all hover:-translate-y-1 hover:shadow-2xl">
+                            <div
+                                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent shrink-0">
+                                <i class="fa-solid fa-child-reaching"></i>
+                            </div>
+                            <span class="text-xs md:text-sm whitespace-nowrap">子連れ大歓迎の環境</span>
+                        </div>
+                        <div
+                            class="bg-white/95 backdrop-blur-sm shadow-xl rounded-2xl py-3 px-5 md:px-6 flex items-center gap-3 border border-white font-bold text-slate-800 transition-all hover:-translate-y-1 hover:shadow-2xl">
+                            <div
+                                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent shrink-0">
+                                <i class="fa-solid fa-utensils"></i>
+                            </div>
+                            <span
+                                class="text-[11px] md:text-sm leading-snug text-left">絶品中米料理と日本唯一の<br>ニカラグア料理が食べられるカフェ</span>
+                        </div>
+                        <div
+                            class="bg-white/95 backdrop-blur-sm shadow-xl rounded-2xl py-3 px-5 md:px-6 flex items-center gap-3 border border-white font-bold text-slate-800 transition-all hover:-translate-y-1 hover:shadow-2xl">
+                            <div
+                                class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent shrink-0">
+                                <i class="fa-solid fa-ticket"></i>
+                            </div>
+                            <span class="text-xs md:text-sm whitespace-nowrap">誰かが先払い「お互いさまチケット」</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA 1 -->
+    <div class="bg-accent/10 py-[20px] fade-in">
+        <div class="container-custom text-center">
+            <div class="mb-10">
+                <h3 class="text-3xl font-bold text-accent mb-4">Gallopinto<br class="md:hidden">（ガジョピント）</h3>
+                <p class="text-slate-600 font-bold">営業時間、定休日に関して</p>
+                <p class="text-slate-500 text-xs md:text-sm mt-2">
+                    店舗営業だけでなく、キッチンカーでの出店、イベント、<br>予約等で不定のため最新情報は公式LINE、<br class="md:hidden">Instagramでご確認ください。</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="./jump01.html" class="btn-accent flex items-center justify-center gap-2 w-full md:w-auto px-6">
+                    <i class="fa-brands fa-line text-xl"></i>
+                    <span>LINEで営業日時確認・問合せ</span>
+                </a>
+                <a href="./jump02.html" target="_blank"
+                    class="flex items-center justify-center gap-2 w-full md:w-auto min-w-[260px] px-6 py-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white font-bold rounded-full hover:opacity-80 hover:-translate-y-0.5 transition-all shadow-md">
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                    <span>Instagramで営業日時確認</span>
+                </a>
+                <a href="tel:05057953523"
+                    class="btn-primary flex items-center justify-center gap-2 w-full md:w-auto px-6">
+                    <i class="fa-solid fa-phone text-lg"></i>
+                    <span>電話でお問い合わせ</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- TV (Third View) -->
+    <section id="tv" class="fade-in bg-primary/5">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">CONCERNS</span>
+                こんな方におすすめ
+            </h2>
+
+        </div>
+        <div class="container-custom flex flex-col lg:flex-row items-center gap-12">
+            <div class="w-full lg:w-2/5 tv-img-wrap">
+                <img src="img/5-1.jpg" alt="お子様の笑顔">
+            </div>
+            <div class="w-full lg:w-3/5 space-y-4">
+                <ul class="space-y-4 text-lg lg:pl-8">
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>コーヒーの味の違いを体験してみたい方</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>異文化や海外のことに興味がある方</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>子連れで食事も遊びもできる場を求めている方</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>新しい食事メニューを探している方</p>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="text-accent font-bold">・</span>
+                        <p>社会課題や社会貢献に関心をお持ちの方</p>
+                    </li>
+                </ul>
+                <div class="mt-8 font-bold text-accent text-xl leading-relaxed lg:pl-8">
+                    あなたの日常に新しい発見と、<br>温かな繋がりをお届けします。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-in bg-white">
+        <!-- Neon Background Elements -->
+        <div class="about-neon-container">
+            <div class="neon-blob bg-primary top-[-50px] left-[-50px]"></div>
+            <div class="neon-blob bg-accent bottom-[-80px] right-[-20px] animation-delay-2000"></div>
+            <div class="neon-blob bg-[#e0f2fe] top-[40%] left-[60%]"></div>
+        </div>
+
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">ABOUT US</span>
+                当店について
+            </h2>
+        </div>
+        <div class="container-custom flex flex-col lg:flex-row items-center gap-20">
+            <div class="w-full lg:asymmetric-col-40 about-img-wrap">
+                <img src="img/about.webp" alt="店内の様子">
+            </div>
+            <div class="w-full lg:asymmetric-col-60">
+
+                <h3 class="text-2xl font-bold text-accent mb-6 leading-relaxed">一杯のコーヒーから<br>地域と世界とつながるカフェ</h3>
+                <div class="space-y-6 text-slate-700">
+                    <p>
+                        Gallopintoは、ニカラグアでの出会いや経験をキッカケに生まれ、地域やニカラグアの課題の解決を目指し、始まった場所。<br>
+                        「世界一まずいコーヒー」とニカラグア産スペシャリティコーヒーの飲み比べ、
+                        タコス、ブリトー、ニカラグアのモーニング、
+                        地域の素材を活かした限定メニューなど
+                        ここでしか楽しめない飲食と経験を通して
+                        地域の魅力や新たな世界を知る楽しさを味合うことができます。
+                    </p>
+                    <p>
+                        多文化×多世代の交流を大切にしながら新たな出会い・つながりが生まれる場づくりに取り組み、<br>
+                        田村市初の「お互いさまチケット」導入店として、誰かのための先払いで無料で飲食ができる「恩送り」の取り組みも行っています。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="relative bg-fixed bg-center bg-cover"
+        style="background-image: url('img/servicebg.jpg');">
+        <!-- Frosted Glass Overlay -->
+        <div class="absolute inset-0 bg-white/85 backdrop-blur-sm"></div>
+
+        <div class="relative z-10 py-16">
+            <div class="section-title-wrap">
+                <h2 class="section-title">
+                    <span class="en text-primary/80">SERVICE POINT</span>
+                    サービスポイント
+                </h2>
+            </div>
+
+            <div class="container-custom space-y-12">
+                <!-- Point 1 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 fade-in">
+                    <div class="w-full lg:w-3/5">
+                        <p
+                            class="inline-block bg-accent text-white px-4 py-1 rounded-sm text-sm font-bold mb-4 tracking-widest shadow-sm">
+                            POINT 1</p>
+                        <h3 class="text-2xl font-bold mb-6 pt-2"><span class="marker-yellow">二つの味で楽しむ<br
+                                    class="lg:hidden">特別な飲み比べ</span></h3>
+                        <p class="text-slate-800 leading-relaxed font-medium">
+                            「世界一まずいコーヒー」とニカラグア産のスペシャリティコーヒーの飲み比べができる唯一無二のカフェです。<br>この体験を通して、遠い国の暮らしや文化、社会課題を知るキッカケをお届けしています。<br>
+                        </p>
+                    </div>
+                    <div class="w-full lg:w-2/5 service-img-wrap">
+                        <img src="img/9-1.jpg" alt="スフレパンケーキ" class="shadow-xl rounded-2xl">
+                    </div>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-12 fade-in">
+                    <div class="w-full lg:w-3/5">
+                        <p
+                            class="inline-block bg-accent text-white px-4 py-1 rounded-sm text-sm font-bold mb-4 tracking-widest shadow-sm">
+                            POINT 2</p>
+                        <h3 class="text-2xl font-bold mb-6 pt-2"><span class="marker-yellow">自然と異文化に触れる<br
+                                    class="lg:hidden">寛ぎの空間</span></h3>
+                        <p class="text-slate-800 leading-relaxed font-medium">
+                            自然に囲まれた環境で、晴れた日はウッドデッキで、雨の日は中で読書をお楽しみいただけます。<br>絵本やおもちゃもあり様々な世代にご利用いただけるほか、中米ニカラグアにルーツを持つオーナー夫妻が交わすスペイン語を通して、日本にいながら海外気分も味わえます。<br>
+                        </p>
+                    </div>
+                    <div class="w-full lg:w-2/5 service-img-wrap">
+                        <img src="img/10-1.jpg" alt="ギャラリー" class="shadow-xl rounded-2xl">
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="flex flex-col lg:flex-row items-center gap-12 fade-in">
+                    <div class="w-full lg:w-3/5">
+                        <p
+                            class="inline-block bg-accent text-white px-4 py-1 rounded-sm text-sm font-bold mb-4 tracking-widest shadow-sm">
+                            POINT 3</p>
+                        <h3 class="text-2xl font-bold mb-6 pt-2"><span class="marker-yellow">多種多様な使い方</span></h3>
+                        <p class="text-slate-800 leading-relaxed font-medium">
+                            店舗はコミュニティスペースとして、事前のご予約によりワークショップや集会、会議等でもご利用可能です。<br>
+                            また、子ども向けの職業体験の機会を提供したり、
+                            カフェ開業に興味のある方向けの開業のご相談、新たな趣味として「焙煎してみたい！」という方、
+                            「自分の商品を作って販売してみたい」という方のご相談や挑戦の場にもなっています。<br>
+                            企業様ランチタイムや懇親会、地域のイベント等への出店も承っております。<br>
+                            お気軽にお問合せください。
+                        </p>
+                    </div>
+                    <div class="w-full lg:w-2/5">
+                        <img src="img/service3.webp" alt="キッチンカー" class="rounded-2xl shadow-xl w-full"
+                            style="aspect-ratio:4/3;object-fit:cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 2 -->
+    <div class="bg-accent/10 py-[20px] fade-in">
+        <div class="container-custom text-center">
+            <div class="mb-10">
+                <h3 class="text-3xl font-bold text-accent mb-4">Gallopinto<br class="md:hidden">（ガジョピント）</h3>
+                <p class="text-slate-600 font-bold">営業時間、定休日に関して</p>
+                <p class="text-slate-500 text-xs md:text-sm mt-2">
+                    店舗営業だけでなく、キッチンカーでの出店、イベント、<br>予約等で不定のため最新情報は公式LINE、<br class="md:hidden">Instagramでご確認ください。</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="./jump01.html" class="btn-accent flex items-center justify-center gap-2 w-full md:w-auto px-6">
+                    <i class="fa-brands fa-line text-xl"></i>
+                    <span>LINEで営業日時確認・問合せ</span>
+                </a>
+                <a href="./jump02.html" target="_blank"
+                    class="flex items-center justify-center gap-2 w-full md:w-auto min-w-[260px] px-6 py-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white font-bold rounded-full hover:opacity-80 hover:-translate-y-0.5 transition-all shadow-md">
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                    <span>Instagramで営業日時確認</span>
+                </a>
+                <a href="tel:05057953523"
+                    class="btn-primary flex items-center justify-center gap-2 w-full md:w-auto px-6">
+                    <i class="fa-solid fa-phone text-lg"></i>
+                    <span>電話でお問い合わせ</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Recommend (Parallax) -->
+    <section id="recommend">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">RECOMMEND</span>
+                おすすめメニュー
+            </h2>
+        </div>
+
+        <div class="relative w-full overflow-hidden">
+            <!-- Parallax Background Layer -->
+            <div class="parallax-bg min-h-[400px] py-12 flex items-center justify-center"
+                style="background-image: url('img/11-2.jpg');">
+                <div
+                    class="bg-white/95 px-[10px] py-8 lg:p-12 shadow-xl max-w-4xl mx-[10px] flex flex-col md:flex-row gap-8 fade-in">
+                    <div class="w-full md:w-1/2">
+                        <img src="img/12-1.jpg" alt="おすすめメニュー" class="w-full shadow-none">
+                    </div>
+                    <div class="w-full md:w-1/2 flex flex-col justify-center">
+                        <div class="flex flex-wrap justify-between items-baseline gap-2 mb-4">
+                            <h3 class="text-2xl font-bold">タコス・<br class="md:hidden">ミニブリトーセット</h3>
+                            <span
+                                class="text-xl lg:text-2xl font-bold text-accent whitespace-nowrap ml-auto">1,200円</span>
+
+                        </div>
+                        <p class="text-slate-700 leading-relaxed">
+                            ニカラグア人が作る、大人気のブリトーやタコスをお楽しみいただけます！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- 期間限定メニュー -->
+    <section id="menu" class="bg-accent/10">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">OTHER MENU</span>
+                その他メニュー
+            </h2>
+            <p class="text-slate-500 mt-6 text-sm">月毎・季節毎の限定メニューです。</p>
+        </div>
+        <div class="container-custom">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Menu Card 1 -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group fade-in border border-slate-50">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="img/12.jpg" alt="コーヒー"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="py-[20px] px-[10px]">
+                        <div class="flex flex-wrap justify-between items-baseline gap-2 mb-3">
+                            <h3 class="text-lg font-bold text-slate-800">コーヒー</h3>
+                            <span class="text-lg font-bold text-accent ml-auto">500円</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            ニカラグア産のこだわりコーヒー。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Menu Card 2 -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group fade-in border border-slate-50">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="img/16.jpg" alt="アイスコーヒー"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="py-[20px] px-[10px]">
+                        <div class="flex flex-wrap justify-between items-baseline gap-2 mb-3">
+                            <h3 class="text-lg font-bold text-slate-800">アイスコーヒー</h3>
+                            <span class="text-lg font-bold text-accent ml-auto">550円</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            すっきりとしたアイスコーヒーです。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Menu Card 3 -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group fade-in border border-slate-50">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="img/13-1.jpg" alt="カスカラオレ"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="py-[20px] px-[10px]">
+                        <div class="flex flex-wrap justify-between items-baseline gap-2 mb-3">
+                            <h3 class="text-lg font-bold text-slate-800">カスカラオレ</h3>
+                            <span class="text-lg font-bold text-accent ml-auto">600円</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            コーヒーの果実部分から作られた甘酸っぱいカスカラとミルクの組み合わせ。<br>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Menu Card 4 -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group fade-in border border-slate-50">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <!-- TODO: replace with proper image if available -->
+                        <img src="img/8.avif" alt="カスカラソーダ"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="py-[20px] px-[10px]">
+                        <div class="flex flex-wrap justify-between items-baseline gap-2 mb-3">
+                            <h3 class="text-lg font-bold text-slate-800">カスカラソーダ</h3>
+                            <span class="text-lg font-bold text-accent ml-auto">600円</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">
+                            コーヒーの果実部分から作られた甘酸っぱいカスカラをソーダで割った爽やかな一杯。<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-slate-600 mt-6 text-sm font-medium text-center">
+                「困ったときはお互いさま」の精神に基づく「お互いさまチケット」を使えば、無料でご飲食も可能です。<br>
+                贈る側・使う側、どちらの恩送りもぜひ一度体験してみてください。
+            </p>
+        </div>
+    </section>
+
+    <!-- スフレパンケーキメニュー -->
+
+
+    <!-- フードメニュー -->
+
+
+    <!-- キッズメニュー -->
+
+
+    <!-- ドリンクメニュー -->
+
+
+    <!-- Kids Space Gallery (Swiper Slideshow) -->
+    <section id="gallery" class="fade-in bg-white pt-[30px] lg:pt-[40px]">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">GALLERY</span>
+                ギャラリー
+            </h2>
+
+        </div>
+
+        <!-- Seamless Infinite Marquee Gallery -->
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <!-- Original set -->
+                <div class="marquee-item"><a href="img/g1.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g1.jpg" alt="Gallery 1"></a></div>
+                <div class="marquee-item"><a href="img/g2.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g2.jpg" alt="Gallery 2"></a></div>
+                <div class="marquee-item"><a href="img/g3.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g3.jpg" alt="Gallery 3"></a></div>
+                <div class="marquee-item"><a href="img/g4.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g4.jpg" alt="Gallery 4"></a></div>
+                <div class="marquee-item"><a href="img/g5.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g5.jpg" alt="Gallery 5"></a></div>
+                <div class="marquee-item"><a href="img/g6.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g6.jpg" alt="Gallery 6"></a></div>
+                <div class="marquee-item"><a href="img/g7.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g7.jpg" alt="Gallery 7"></a></div>
+                <div class="marquee-item"><a href="img/g8.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g8.jpg" alt="Gallery 8"></a></div>
+                <!-- Duplicate for seamless loop -->
+                <div class="marquee-item"><a href="img/g1.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g1.jpg" alt="Gallery 1"></a></div>
+                <div class="marquee-item"><a href="img/g2.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g2.jpg" alt="Gallery 2"></a></div>
+                <div class="marquee-item"><a href="img/g3.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g3.jpg" alt="Gallery 3"></a></div>
+                <div class="marquee-item"><a href="img/g4.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g4.jpg" alt="Gallery 4"></a></div>
+                <div class="marquee-item"><a href="img/g5.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g5.jpg" alt="Gallery 5"></a></div>
+                <div class="marquee-item"><a href="img/g6.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g6.jpg" alt="Gallery 6"></a></div>
+                <div class="marquee-item"><a href="img/g7.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g7.jpg" alt="Gallery 7"></a></div>
+                <div class="marquee-item"><a href="img/g8.jpg" class="spotlight" data-gallery="voice-gallery"><img
+                            src="img/g8.jpg" alt="Gallery 8"></a></div>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+
+
+    <!-- Voice -->
+    <section id="voice" class="fade-in bg-primary/5">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">VOICE</span>
+                お客様の声
+            </h2>
+        </div>
+
+        <div class="container-custom">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col fade-in hover:-translate-y-1 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center text-accent text-xl font-bold">
+                            福
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800">福島産サラブレッドいだでん</h4>
+                            <div class="text-yellow-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed text-sm flex-grow">
+                        たまたま近くの仕事で来て、こんな所にあるとは驚きました。これまでも色々な喫茶店☕︎に行ってますが、他にはない魅力を感じることができました。
+                    </p>
+                </div>
+
+                <!-- Review 2 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col fade-in hover:-translate-y-1 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center text-accent text-xl font-bold">
+                            花
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800">花咲</h4>
+                            <div class="text-yellow-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed text-sm flex-grow">
+                        素敵なお店でした
+                        ありがとうございます
+                        田村市に来たらおすすめ
+                    </p>
+                </div>
+
+                <!-- Review 3 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col fade-in hover:-translate-y-1 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div
+                            class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center text-accent text-xl font-bold">
+                            ま
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-800">まろたん</h4>
+                            <div class="text-yellow-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed text-sm flex-grow">
+                        オーナーご夫妻があたたかく迎え入れてくれます☺︎
+                        コーヒーもフードも美味しかったです！ </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-10 fade-in">
+                <a href="https://www.google.com/search?q=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E7%84%99%E7%85%8E%E6%89%80%E3%83%BB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9Gallopinto&rlz=1C1TMBY_jaJP1190JP1190&oq=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E7%84%99%E7%85%8E%E6%89%80%E3%83%BB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9Gallopinto&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABjvBTIHCAIQABjvBTIHCAMQABjvBTIHCAQQABjvBTIHCAUQABjvBdIBBzU0M2owajeoAgCwAgA&sourceid=chrome&ie=UTF-8#lrd=0x602059eaed6e0269:0x59b36ef4ff24f59b,1,,,,"
+                    target="_blank"
+                    class="inline-flex items-center gap-2 text-accent font-bold hover:opacity-80 transition-opacity">
+                    <i class="fa-brands fa-google"></i>
+                    Googleで口コミをもっと見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience"
+        class="fade-in relative overflow-hidden py-24 bg-gradient-to-br from-[#e0f2fe] via-[#dbeafe] to-[#f3e8ff]">
+        <!-- Decorative blur blobs -->
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-accent/20 blur-[80px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-[#c084fc]/20 blur-[80px]"></div>
+
+        <div class="container-custom relative z-10">
+            <div
+                class="bg-white/40 backdrop-blur-xl p-8 lg:p-12 rounded-3xl shadow-[0_8px_32px_rgba(0,0,0,0.1)] border border-white/60 flex flex-col fade-in max-w-4xl mx-auto">
+                <h3 class="text-2xl lg:text-3xl font-bold mb-6 text-accent text-center drop-shadow-sm">異文化×探求×<br
+                        class="md:hidden">自然体験</h3>
+                <div class="flex-grow text-center">
+                    <p class="text-slate-700 leading-relaxed font-medium mb-8 text-[14px] lg:text-lg">
+                        スマホ・ゲームを置いて自然の中での、<br class="md:hidden">非日常体験と探究と異文化体験。<br>
+                        「消費」から「創造」へ。<br>
+                        知識ではなく、リアルな体験から学び、<br class="md:hidden">生きる力を身につける。
+                    </p>
+                    <a href="./jump05.html" target="_blank"
+                        class="inline-block bg-accent/90 backdrop-blur-md text-white font-bold py-4 px-10 rounded-full hover:bg-primary transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+                        参加者募集中：詳細は<br class="md:hidden">こちら
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message -->
+    <section id="message" class="fade-in bg-white">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">MESSAGE</span>
+                代表メッセージ
+            </h2>
+        </div>
+
+        <div class="container-custom flex flex-col lg:flex-row items-center gap-12">
+            <div class="w-full lg:w-3/5 order-2 lg:order-1">
+                <h3 class="text-2xl font-bold text-accent mb-6">遠い国と地域を繋ぐ<br>架け橋として</h3>
+                <div class="space-y-6 text-slate-700 leading-offset">
+                    <p>約7年住んだニカラグアで、職を失い、子どもを置いて海外へ出稼ぎに行く元同僚らに何もできなかった悔しさから始まった、「ニカラグアで雇用や収入を生みだせるようになりたい」という思い、田村に住みながら様々な「場」や「機会」の不足、これらを解決するために生まれたGallopinto（ガジョピント）。
+                    </p>
+                    <p>コーヒーや飲食を通して遠い世界のことを知り、興味関心を広げるキッカケ、様々な世代、文化の人が繋がることでの、新たな学びや出会い、自然の中での体験や様々な人との関りを通して育まれる生きる力、現地のスタディツアー。
+                    </p>
+                    <p>ただのカフェではない取り組みを通して、来てよかった！元気になれた！また来たい！そんな場所を目指しています！ぜひお気軽にお越しください^^</p>
+                </div>
+            </div>
+            <div class="w-full lg:w-2/5 order-1 lg:order-2 message-img-wrap">
+                <img src="img/14-1.jpg" alt="オーナーメッセージ">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Staff -->
+    <section id="staff" class="bg-accent/10">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">STAFF</span>
+                スタッフ紹介
+            </h2>
+        </div>
+        <div class="container-custom">
+            <div class="flex flex-col lg:flex-row items-center gap-10 fade-in">
+                <div class="w-full lg:w-2/5">
+                    <img src="img/14-2.jpg" alt="Alex" class="rounded-2xl shadow-md w-full"
+                        style="aspect-ratio:4/3;object-fit:cover;">
+                </div>
+                <div class="w-full lg:w-3/5">
+                    <h3 class="text-2xl font-bold mb-4 text-accent">Alex</h3>
+                    <p class="font-bold text-slate-600 mb-4">調理・ホール、ニカラグア出身</p>
+                    <p class="text-slate-700 leading-relaxed mb-4">
+                        Gallopintoで大人気の美味しい料理を作ってくれるAlex。<br>
+                        手先が器用で、パソコンでも、洗濯機でも、扇風機でも、なんでも直しちゃうすごい人。<br>
+                        実はカメラマン。<br>
+                        Gallopintoの付近で、毎日様々な顔を見せてくれる自然と共に写真撮影もおすすめです。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Access -->
+    <section id="access" class="fade-in bg-white">
+        <div class="section-title-wrap">
+            <h2 class="section-title">
+                <span class="en">ACCESS</span>
+                アクセス
+            </h2>
+        </div>
+
+        <!-- Address and Map Unified Container -->
+        <div
+            class="container-custom flex flex-col lg:flex-row gap-0 items-stretch bg-white shadow-xl rounded-2xl overflow-hidden mb-12">
+            <div class="w-full lg:w-1/2 px-[10px] py-10 lg:p-16 flex flex-col justify-center">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-8 text-accent">Gallopinto</h3>
+                        <dl class="space-y-6">
+                            <div class="flex pb-6 border-b border-slate-100">
+                                <dt class="w-24 shrink-0 font-bold text-slate-400">住所</dt>
+                                <dd class="flex-grow">〒963-3602<br> 福島県田村市<br class="md:hidden">滝根町神俣和貢３２２−３</dd>
+                            </div>
+                            <div class="flex pb-6 border-b border-slate-100">
+                                <dt class="w-24 shrink-0 font-bold text-slate-400">電話番号</dt>
+                                <dd class="flex-grow font-bold"><a href="tel:05057953523"
+                                        class="hover:text-primary transition-colors">050-5795-3523</a></dd>
+                            </div>
+                            <div class="flex pb-6 border-b border-slate-100">
+                                <dt class="w-24 shrink-0 font-bold text-slate-400">営業時間</dt>
+                                <dd class="flex-grow">
+                                    店舗営業だけでなく、キッチンカーでの出店、イベント、予約等で不定のため最新情報は公式LINE、Instagramでご確認ください。</dd>
+                            </div>
+                            <div class="flex pb-6 border-b border-slate-100">
+                                <dt class="w-24 shrink-0 font-bold text-slate-400">定休日</dt>
+                                <dd class="flex-grow">不定休<br><span class="text-xs">（※Instagramのカレンダー、公式LINE<br
+                                            class="md:hidden">でご確認の上お越しください）</span></dd>
+                            </div>
+
+
+
+
+                            <div class="mt-8 flex flex-col md:flex-row flex-wrap gap-4">
+                                <a href="./jump04.html" target="_blank"
+                                    class="inline-flex items-center justify-center w-full md:w-auto gap-2 px-6 py-3 bg-[#06C755] text-white font-bold rounded-full hover:opacity-80 transition-all shadow-md">
+                                    <i class="fa-brands fa-line text-xl"></i>
+                                    LINE
+                                </a>
+                                <a href="./jump02.html" target="_blank"
+                                    class="inline-flex items-center justify-center w-full md:w-auto gap-2 px-6 py-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white font-bold rounded-full hover:opacity-80 transition-all shadow-md">
+                                    <i class="fa-brands fa-instagram text-xl"></i>
+                                    Instagram
+                                </a>
+                                <a href="./jump03.html" target="_blank"
+                                    class="inline-flex items-center justify-center w-full md:w-auto gap-2 px-6 py-3 bg-slate-800 text-white font-bold rounded-full hover:opacity-80 transition-all shadow-md">
+                                    <i class="fa-solid fa-store text-xl"></i>
+                                    Online Shop
+                                </a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full lg:w-1/2 h-[300px] lg:h-auto">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3172.465646927461!2d140.6736111!3d37.3314833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x602059eaed6e0269%3A0x59b36ef4ff24f59b!2sGallopinto!5e0!3m2!1sja!2sjp!4v1779718878872!5m2!1sja!2sjp"
+                    class="w-full h-full min-h-[300px] lg:min-h-full" style="border:0;" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-accent text-white py-16">
+        <div class="container-custom">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="w-48">
+                    <img src="img/logo.png" alt="Logo">
+                </div>
+                <nav class="flex flex-wrap justify-center gap-6 text-sm font-bold mb-6">
+                    <a href="#about" class="hover:opacity-80 transition-opacity">About</a>
+                    <a href="#service" class="hover:opacity-80 transition-opacity">Service</a>
+                    <a href="#menu" class="hover:opacity-80 transition-opacity">Menu</a>
+                    <a href="#gallery" class="hover:opacity-80 transition-opacity">Gallery</a>
+                    <a href="#access" class="hover:opacity-80 transition-opacity">Access</a>
+                </nav>
+                <div class="flex justify-center gap-6 text-2xl mb-4">
+                    <a href="./jump04.html" target="_blank" class="hover:opacity-80 transition-opacity" title="LINE"><i
+                            class="fa-brands fa-line"></i></a>
+                    <a href="./jump02.html" target="_blank" class="hover:opacity-80 transition-opacity"
+                        title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="./jump03.html" target="_blank" class="hover:opacity-80 transition-opacity"
+                        title="Online Shop"><i class="fa-solid fa-store"></i></a>
+                </div>
+            </div>
+            <p class="text-center opacity-70 text-sm">&copy; 2026 Gallopinto All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- Scroll to Top -->
+    <button id="top-btn"
+        class="fixed bottom-24 right-6 w-12 h-12 bg-accent text-white flex items-center justify-center rounded-full shadow-lg z-40 opacity-0 pointer-events-none transition-opacity duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Mobile Fixed CTA -->
+    <div class="fixed-cta">
+        <a href="tel:05057953523" class="fixed-cta-tel">
+            <i class="fa-solid fa-phone text-base"></i>
+            <span>電話で問合せ</span>
+        </a>
+        <a href="./jump02.html" target="_blank" class="fixed-cta-instagram">
+            <i class="fa-brands fa-instagram text-lg"></i>
+            <span>Instagramで営業日時確認</span>
+        </a>
+        <a href="./jump01.html" target="_blank" class="fixed-cta-line">
+            <i class="fa-brands fa-line text-lg"></i>
+            <span>LINEで営業日時<br class="md:hidden">確認・問合せ</span>
+        </a>
+    </div>
+
+    <!-- Script Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+
+    <!-- Spotlight Custom Close Script -->
+    <script>
+        document.addEventListener('click', function (e) {
+            var spotlight = document.getElementById('spotlight');
+            if (spotlight && spotlight.classList.contains('show')) {
+                // Ignore if clicking on a trigger link
+                if (e.target.closest('.spotlight')) return;
+                // Ignore if clicking on navigation arrows
+                if (e.target.closest('.spl-next') || e.target.closest('.spl-prev')) return;
+
+                if (window.Spotlight) window.Spotlight.close();
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dogsalon Andante | 福岡県春日市星見ヶ丘のドッグサロン</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .site-header {
+      background: rgba(253, 248, 240, 0.85);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+    }
+  </style>
+
+  <!-- OGP Tags -->
+  <meta property="og:site_name" content="Dogsalon Andante | 福岡県春日市星見ヶ丘のドッグサロン">
+  <meta property="og:title" content="Dogsalon Andante | 福岡県春日市星見ヶ丘のドッグサロン">
+  <meta property="og:description" content="福岡県春日市星見ヶ丘にあるDogsalon Andanteは、わんちゃん一頭一頭に寄り添った丁寧なトリミングを大切にしているサロンです。">
+  <meta property="og:url" content="https://dogsalon-andante.happytry.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dogsalon-andante.happytry.org/img/eyecatch.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+</head>
+
+<body oncontextmenu="return false;">
+
+  <!-- ══════════════════════════════
+     HEADER
+     ══════════════════════════════ -->
+  <header class="site-header" id="siteHeader">
+    <ul class="nav-group left">
+      <li><a href="#about">
+          <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7">
+              <path
+                d="M12 21C12 21 3 14.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.93 12 5C12.09 3.93 13.76 3 15.5 3C18.58 3 21 5.42 21 8.5C21 14.5 12 21 12 21Z" />
+            </svg></div><span class="nav-ja">私たちの想い</span>
+        </a></li>
+      <li><a href="#services">
+          <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg></div><span class="nav-ja">メニュー・料金</span>
+        </a></li>
+      <li><a href="#voice">
+          <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg></div><span class="nav-ja">お客様の声</span>
+        </a></li>
+    </ul>
+
+    <a href="#" class="header-logo">
+      <div class="logo-emblem">
+        <img src="img/logo.jpg" alt="Dogsalon Andante">
+      </div>
+      <span class="logo-ja">Dogsalon Andante</span>
+      <span class="logo-en">Dogsalon Andante</span>
+    </a>
+
+    <ul class="nav-group right">
+      <li><a href="#voice">
+          <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg></div><span class="nav-ja">お客様の声</span>
+        </a></li>
+      <li><a href="#styles">
+          <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg></div><span class="nav-ja">スタイル</span>
+        </a></li>
+      <li><a href="#access">
+          <div class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.7">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+              <circle cx="12" cy="9" r="2.5" />
+            </svg></div><span class="nav-ja">アクセス</span>
+        </a></li>
+    </ul>
+
+    <button class="hamburger" id="spHamburger" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+  </header>
+
+
+  <!-- ══════════════════════════════
+     FV
+     ══════════════════════════════ -->
+  <section class="fv">
+    <div class="fv-stage">
+      <div class="fv-stage-inner">
+        <div class="slide active">
+          <div class="slide-bg" style="background-image:url('img/FV2.jpeg')">
+          </div>
+        </div>
+        <div class="fv-copy">
+          <div class="copy-main">Dogsalon Andante</div>
+          <div class="copy-divider"></div>
+          <p class="copy-sub">大切な家族だから安心して任せられる場所を</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="https://dogsalon-andante.happytry.org/jumpo4.html" class="blog-btn" target="_blank" rel="noopener">
+      <div class="blog-inner">
+        <div class="blog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+            <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" />
+          </svg></div>
+        <span class="blog-ja">EPARK予約</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- ══════════════════════════════
+     TROUBLES SECTION
+     ══════════════════════════════ -->
+  <section class="troubles" id="troubles">
+    <div class="troubles-inner">
+      <h2 class="troubles-heading">こんなお悩みありませんか？</h2>
+      <ul class="troubles-list">
+        <li class="reveal-delay-1">初めてのトリミングで不安</li>
+        <li class="reveal-delay-2">高齢犬でも対応してくれる<br class="sp-only">サロンを探している</li>
+        <li class="reveal-delay-3">わんちゃんに負担の少ない<br class="sp-only">トリミングをお願いしたい</li>
+        <li class="reveal-delay-1">相談しやすいトリマーさんを<br class="sp-only">探している</li>
+        <li class="reveal-delay-2">安心して任せられるサロンを<br class="sp-only">見つけたい</li>
+        <li class="reveal-delay-3">わんちゃんに合ったカットを<br class="sp-only">提案してほしい</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     ABOUT SECTION
+     ══════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="scallop-wrap scallop-cream"></div>
+    <div class="about-text reveal reveal-right">
+      <div class="about-label">
+        <span class="about-label-en">CONCEPT</span>
+        <span class="about-label-ja">Dogsalon Andanteの想い</span>
+      </div>
+      <h2 class="about-heading">わんちゃんに寄り添う<br>トリミングサロン</h2>
+      <div class="about-divider"></div>
+      <p class="about-body">
+        福岡県春日市星見ヶ丘にあるDogsalon Andanteは、わんちゃん一頭一頭に寄り添った丁寧なトリミングを大切にしているサロンです。<br>住宅街に位置し、落ち着いた環境の中で安心してご利用いただけます。
+      </p>
+      <p class="about-body">
+        わんちゃんの性格や体調にも配慮しながら、負担の少ないトリミングを心がけています。<br>飼い主様とわんちゃんが安心して通える場所として、日常のお手入れからスタイルづくりまでサポートしています。
+      </p>
+    </div>
+
+    <div class="about-images">
+      <div class="about-img-main reveal reveal-delay-1">
+        <div class="about-img-inner" style="background-image:url('img/about1.webp')">
+        </div>
+      </div>
+      <div class="about-img-sub reveal reveal-delay-2">
+        <div class="about-img-inner" style="background-image:url('img/about2.png')">
+        </div>
+      </div>
+      <div class="about-img-sub reveal reveal-delay-3">
+        <div class="about-img-inner" style="background-image:url('img/about3.png')">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     SERVICES (POINTS) SECTION
+     ══════════════════════════════ -->
+  <section class="points" id="points">
+    <div class="section-title">
+      <span class="title-en">COMMITMENT</span>
+      <h2 class="title-ja">3つのこだわり</h2>
+    </div>
+
+    <div class="points-grid">
+      <div class="point-item reveal reveal-right">
+        <div class="point-visual">
+          <div class="point-img reveal reveal-zoom" style="background-image:url('img/service1.png')">
+          </div>
+          <div class="point-num">01</div>
+        </div>
+        <div class="point-content">
+          <h3 class="reveal reveal-right delay-100">パピーからシニアまで<br>やさしく寄り添うトリミング</h3>
+          <p class="reveal reveal-right delay-200">
+            当店では年齢による制限を設けず、その子の体調や性格、年齢に合わせたやさしい施術を大切にしています。<br>無理をせず、その子のペースに寄り頼いながら、安心して過ごせるトリミング時間をご提供。<br>持病があるわんちゃんも、種類や程度によって対応可能な場合がございますので、まずはお気軽にご相談ください。
+          </p>
+        </div>
+      </div>
+      <div class="point-item reveal reveal-left">
+        <div class="point-visual">
+          <div class="point-img reveal reveal-zoom" style="background-image:url('img/service2.png')">
+          </div>
+          <div class="point-num">02</div>
+        </div>
+        <div class="point-content">
+          <h3 class="reveal reveal-left delay-100">木のぬくもりを感じる空間と<br>わんちゃん想いのアイテム</h3>
+          <p class="reveal reveal-left delay-200">
+            サロンの目印は、オーナー自らデザインした手作りの看板。<br>店内は、わんちゃんも飼い主さまもほっと落ち着ける、木の温もりを感じるやさしい空間です。<br>可愛いリードや、体にやさしい無添加おやつなど、毎日の暮らしに取り入れたくなるアイテムもご用意。
+          </p>
+        </div>
+      </div>
+      <div class="point-item reveal reveal-right">
+        <div class="point-visual">
+          <div class="point-img reveal reveal-zoom" style="background-image:url('img/service3.png')">
+          </div>
+          <div class="point-num">03</div>
+        </div>
+        <div class="point-content">
+          <h3 class="reveal reveal-right delay-100">一頭一頭に向き合う<br>信頼を大切にしたケア</h3>
+          <p class="reveal reveal-right delay-200">
+            流れ作業ではなく、それぞれの性格やコンディションに合わせて施術を行い、わんちゃんが安心して過ごせる時間を大切にしています。<br>トリミングのご希望はもちろん、普段の様子や気になることも丁寧にお伺いしながら、その子に合ったケアをご提案。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     COMMITMENT-MENU BANNER
+     ══════════════════════════════ -->
+  <section class="banner-section reveal reveal-zoom">
+    <picture>
+      <source media="(max-width: 768px)" srcset="img/SPcommitment-menu.png">
+      <img src="img/commitment-menu.png" alt="Commitment to Menu Banner">
+    </picture>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     MENU SECTION
+     ══════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="section-title"><span class="title-en">MENU</span>
+      <h2 class="title-ja">メニュー・料金</h2>
+    </div>
+    <div class="service-grid">
+      <div class="service-card reveal reveal-zoom delay-100">
+        <div class="service-img" style="background-image:url('img/menu1.png')">
+        </div>
+        <div class="service-content">
+          <h3>単品メニュー</h3>
+          <p>爪切り・肛門腺絞り・耳掃除・歯磨き・<br class="sp-only">足周りカット・部分カット・ヒゲカット・<br class="sp-only">ブラッシング</p>
+          <div class="price-list">
+            <div class="price-row"><span class="price-label">小型犬</span><span class="price-val">¥600〜</span></div>
+            <div class="price-row"><span class="price-label">中型犬</span><span class="price-val">¥700〜</span></div>
+          </div>
+          <div class="copy-divider" style="margin: 20px auto; background: rgba(58,46,34,0.1);"></div>
+          <p>足元バリカン・耳掃除（毛抜き込み）</p>
+          <div class="price-list">
+            <div class="price-row"><span class="price-label">小型犬</span><span class="price-val">¥800〜</span></div>
+            <div class="price-row"><span class="price-label">中型犬</span><span class="price-val">¥900〜</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-zoom delay-200">
+        <div class="service-img" style="background-image:url('img/menu2.png')">
+        </div>
+        <div class="service-content">
+          <h3>エステメニュー 01</h3>
+          <p>炭酸泉・クマザサ温浴</p>
+          <p style="font-weight: 700; color: var(--orange); margin-top: 10px;">炭酸泉</p>
+          <div class="price-list">
+            <div class="price-row"><span class="price-label">小型犬</span><span class="price-val">¥1,500〜</span></div>
+            <div class="price-row"><span class="price-label">中型犬</span><span class="price-val">¥2,500〜</span></div>
+          </div>
+          <p style="font-weight: 700; color: var(--orange); margin-top: 20px;">クマザサ温浴</p>
+          <div class="price-list">
+            <div class="price-row"><span class="price-label">小型犬</span><span class="price-val">¥800〜</span></div>
+            <div class="price-row"><span class="price-label">中型犬</span><span class="price-val">¥1,200〜</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-zoom delay-300">
+        <div class="service-img" style="background-image:url('img/menu3.png')">
+        </div>
+        <div class="service-content">
+          <h3>エステメニュー 02</h3>
+          <p>はちみつ泡パック</p>
+          <p style="font-weight: 700; color: var(--orange); margin-top: 10px;">はちみつ泡パック</p>
+          <div class="price-list">
+            <div class="price-row"><span class="price-label">小型犬</span><span class="price-val">¥1,500〜</span></div>
+            <div class="price-row"><span class="price-label">中型犬</span><span class="price-val">¥2,500〜</span></div>
+          </div>
+          <p style="font-size: 13px; margin-top: 20px;">※上記価格は税込価格です。わんちゃんの状態や毛量により価格が前後する場合がございます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     STAFF SECTION
+     ══════════════════════════════ -->
+  <section class="voice" id="voice">
+    <div class="section-title"><span class="title-en">VOICE</span>
+      <h2 class="title-ja">お客様の声</h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card reveal reveal-delay-1">
+        <div class="voice-name">T様</div>
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">
+          トイプードル6カ月の子犬。初めてのトリミングだったのですごくドキドキしてたんですが、とても可愛くカットして頂きました。細かいとこまで要望聞いてくれるので安心してお願いできます。スタッフの方の人柄もあったかくてうちの愛犬もすぐに懐いていました。またよろしくお願いします。
+        </p>
+      </div>
+      <div class="voice-card reveal reveal-delay-2">
+        <div class="voice-name">1031suu様</div>
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">
+          お店の雰囲気も良く、ご夫婦どちらも優しく丁寧で、安心してお任せ出来るので毎月お世話になっています。頻繁にお手入れが必要な犬種なので料金がお安いのも助かります。いつもキレイに仕上げていただき感謝です！</p>
+      </div>
+      <div class="voice-card reveal reveal-delay-3">
+        <div class="voice-name">Y N様</div>
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">
+          優しい雰囲気が漂うドッグサロンで、我が家のビビリなわんちゃんもリラックスして過ごたと思います。スタッフの方々は、わんちゃんを大切に扱ってくれて、信頼感があります。特にカットの丁寧さには驚きました！清潔感のある店内で、安心して預けられるのが嬉しいです。またぜひ利用したいと思います！
+        </p>
+      </div>
+    </div>
+    <a href="https://www.google.com/search?q=Dogsalon+Andante+%E7%A6%8F%E5%B2%A1%E7%9C%8C%E6%98%A5%E6%97%A5%E5%B8%82&rlz=1C1JCYX_jaJP1065JP1065&oq=Dogsalon+Andante%E3%80%80%E7%A6%8F%E5%B2%A1%E7%9C%8C%E6%98%A5%E6%97%A5%E5%B8%82&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABjvBTIKCAIQABiiBBiJBTIKCAMQABiiBBiJBTIHCAQQABjvBTIHCAUQABjvBdIBCjEzMDc5ajBqMTWoAgiwAgE&sourceid=chrome&ie=UTF-8#lrd=0x354197367d843003:0x343eed5b36a5174a,1,,,,"
+      target="_blank" rel="noopener" class="btn-google">
+      その他口コミはこちら
+    </a>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     STYLE GALLERY SECTION
+     ══════════════════════════════ -->
+  <section class="styles" id="styles">
+    <div class="scallop-wrap scallop-white"></div>
+    <div class="section-title"><span class="title-en">STYLES</span>
+      <h2 class="title-ja">スタイルギャラリー</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal reveal-zoom delay-100"><img src="img/Gallery1.png" alt="Style 1"></div>
+      <div class="gallery-item reveal reveal-zoom delay-200"><img src="img/Gallery2.png" alt="Style 2"></div>
+      <div class="gallery-item reveal reveal-zoom delay-300"><img src="img/Gallery3.png" alt="Style 3">
+      </div>
+      <div class="gallery-item reveal reveal-zoom delay-400"><img src="img/Gallery4.png" alt="Style 4"></div>
+    </div>
+    <div class="gallery-cta">
+      <a href="https://dogsalon-andante.happytry.org/jumpo.html" target="_blank" rel="noopener" class="btn-insta">
+        Instagramで最新スタイルを見る
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     FOLLOW CTA
+     ══════════════════════════════ -->
+  <section class="follow-cta">
+    <div class="fcta-inner">
+      <h2>皆様のご来店を、<br>心よりお待ちしております！</h2>
+      <p>ご予約やお問い合わせは、<br class="sp-only">お電話または公式LINEより<br class="sp-only">お気軽にご連絡ください。<br></p>
+      <div class="fcta-btns">
+        <a href="tel:05054485206" class="btn-tel">お電話で予約</a>
+        <a href="https://dogsalon-andante.happytry.org/jumpo2.html" class="btn-line" target="_blank"
+          rel="noopener">LINEで相談・予約</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════
+     ACCESS SECTION
+     ══════════════════════════════ -->
+  <section class="access" id="access">
+    <div class="section-title"><span class="title-en">ACCESS</span>
+      <h2 class="title-ja">アクセス</h2>
+    </div>
+    <div class="access-inner">
+      <div class="access-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3326.657519992383!2d130.45785057635677!3d33.51860604561073!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354197367d843003%3A0x343eed5b36a5174a!2sDogsalon%20Andante!5e0!3m2!1sja!2sjp!4v1743577782390!5m2!1sja!2sjp"
+          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="access-info">
+        <ul class="access-list">
+          <li><span class="label">店舗名</span><span class="val">Dogsalon Andante</span></li>
+          <li><span class="label">住所</span><span class="val">〒816-0849<br>福岡県春日市星見ヶ丘６丁目２番地 豊州ビル 1階</span></li>
+          <li><span class="label">電話番号</span><span class="val">050-5448-5206</span></li>
+          <li><span class="label">営業時間</span><span class="val">10時00分～19時00分</span></li>
+          <li><span class="label">定休日</span><span class="val">月曜日</span></li>
+          <li><span class="label">WEB</span><span class="val"><a
+                href="https://dogsalon-andante.happytry.org/jumpo3.html" target="_blank" rel="noopener"
+                style="color: var(--orange); text-decoration: none;">https://dogsalon-andante.studio.site/</a></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-info">
+        <h3>Dogsalon Andante</h3>
+        <p>〒816-0849 福岡県春日市星見ヶ丘６丁目２番地 豊州ビル 1階</p>
+        <p>電話：050-5448-5206 / 営業時間：10:00 - 19:00（月曜定休）</p>
+      </div>
+      <div class="footer-copy">&copy; 2026 Dogsalon Andante. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- TOPに戻るボタン -->
+  <button class="back-to-top" id="backToTop" aria-label="ページトップへ戻る">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- 固定電話ボタン（SP用）などは既存のsp-bottom-ctaを使用 -->
+  <div class="sp-bottom-cta" id="spBottomCta">
+    <a href="tel:05054485206" class="sp-bcta-btn sp-bcta-tel"><svg viewBox="0 0 24 24" fill="#fff">
+        <path
+          d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+      </svg>電話予約</a>
+    <a href="https://dogsalon-andante.happytry.org/jumpo4.html" class="sp-bcta-btn sp-bcta-web" target="_blank"
+      rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>WEB予約</a>
+  </div>
+
+  <div class="sp-drawer" id="spDrawer">
+    <div class="sp-drawer-overlay" id="spDrawerOverlay"></div>
+    <div class="sp-drawer-panel">
+      <div class="sp-drawer-head">
+        <a href="#" class="sp-drawer-logo"><span class="sp-drawer-logo-name">アンダンテ</span></a>
+        <button class="sp-drawer-close" id="spDrawerClose">✕</button>
+      </div>
+      <ul class="sp-drawer-nav">
+        <li><a href="#about" onclick="closeDrawer()">私たちの想い</a></li>
+        <li><a href="#services" onclick="closeDrawer()">メニュー・料金</a></li>
+        <li><a href="#voice" onclick="closeDrawer()">お客様の声</a></li>
+        <li><a href="#styles" onclick="closeDrawer()">スタイル</a></li>
+        <li><a href="#access" onclick="closeDrawer()">アクセス</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <!-- ライトボックス用オーバーレイ -->
+  <div class="lightbox-overlay" id="lightbox">
+    <span class="lightbox-close">✕</span>
+    <img src="" alt="Enlarged view" class="lightbox-img">
+  </div>
+</body>
+
+</html>

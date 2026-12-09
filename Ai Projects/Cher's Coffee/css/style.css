@@ -1,0 +1,463 @@
+/* Custom CSS for 焙煎豆 Cher's Coffee LP */
+
+:root {
+    --brand-bg: #fdfaf6;
+    /* Warm cream background */
+    --brand-text: #2f1d13;
+    /* Deep roasted coffee brown text */
+    --brand-orange: #d96a36;
+    /* Brand Orange */
+    --brand-brown: #5c3a21;
+    /* Cozy Coffee brown */
+    --brand-cream: #efe5d9;
+    /* Light creamy beige */
+    --brand-white: #ffffff;
+}
+
+/* Base Settings */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--brand-bg);
+    color: var(--brand-text);
+    overflow-x: clip;
+    user-select: none;
+    /* Copy protection */
+    font-size: 16px;
+    /* PC Default */
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+.writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+/* Floating Animations */
+.animate-float-slow {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-mid {
+    animation: float 5s ease-in-out infinite;
+}
+
+.animate-float-fast {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.py-\[100px\] {
+    padding-top: 70px !important;
+    padding-bottom: 100px !important;
+}
+
+.fv-text.active {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* FV Scroll Animation */
+.scroll-line {
+    animation: scrollMove 2.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+@keyframes scrollMove {
+    0% {
+        transform: translateY(-100%);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+@media (max-width: 767px) {
+    body {
+        font-size: 14px;
+        /* SP Default */
+    }
+
+    img.w-full.h-full.object-cover {
+        object-position: center;
+    }
+
+    .text-2xl {
+        font-size: 1.4rem !important;
+    }
+
+    .px-4 {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .p-5 {
+        padding: 10px !important;
+    }
+}
+
+/* Section Padding */
+.section- {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    overflow-x: clip;
+}
+
+#fv {
+    overflow-x: clip;
+}
+
+/* SP Left/Right Padding */
+@media (max-width: 767px) {
+
+    .px-\[10px\],
+    header,
+    footer,
+    section:not(#fv) {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    #fv {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+}
+
+/* Typography */
+h2,
+h3,
+h4 {
+    letter-spacing: 0.12em;
+    line-height: 1.5;
+}
+
+p,
+dd,
+li {
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+}
+
+/* Fade-in Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Mobile Menu Active State */
+#mobile-menu.active {
+    transform: translateX(0) !important;
+}
+
+/* Marquee Gallery (Infinite Scroll) */
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    padding: 20px 0;
+}
+
+.marquee-content {
+    display: inline-flex;
+    animation: marquee 30s linear infinite;
+    gap: 20px;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.gallery-item {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
+    border: 1px solid var(--brand-cream);
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(92, 58, 33, 0.1);
+}
+
+@media (max-width: 767px) {
+    .gallery-item {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+/* Image Styles */
+.img-style-tv {
+    position: relative;
+    padding: 15px;
+}
+
+.img-style-tv::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 90%;
+    height: 90%;
+    border: 2px solid var(--brand-orange);
+    z-index: 0;
+    transition: all 0.5s ease;
+    border-radius: 8px;
+}
+
+.img-style-tv .inner {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.img-style-tv:hover::before {
+    top: 15px;
+    left: 15px;
+}
+
+.img-style-tv img {
+    transition: transform 1s ease;
+}
+
+.img-style-tv:hover img {
+    transform: scale(1.08);
+}
+
+.img-style-about {
+    position: relative;
+    padding: 20px;
+}
+
+.img-style-about::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 85%;
+    height: 85%;
+    background-color: var(--brand-orange);
+    opacity: 0.08;
+    z-index: 0;
+    border-radius: 12px;
+}
+
+.img-style-about .inner {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    border: 1px solid var(--brand-cream);
+    border-radius: 12px;
+}
+
+.img-style-about img {
+    transition: transform 1s ease;
+}
+
+.img-style-about:hover img {
+    transform: scale(1.05);
+}
+
+.img-style-service {
+    position: relative;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    border: 1px solid var(--brand-cream);
+    border-radius: 12px;
+}
+
+.img-style-service::after {
+    content: "";
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    z-index: 1;
+    pointer-events: none;
+    border-radius: 8px;
+}
+
+.img-style-service img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s ease;
+}
+
+.img-style-service:hover img {
+    transform: scale(1.08);
+}
+
+.recommend-swiper {
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--brand-cream);
+    border-radius: 12px;
+}
+
+.recommend-swiper img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+@media (max-width: 767px) {
+    .recommend-swiper {
+        min-height: 250px;
+    }
+
+    .recommend-swiper img {
+        height: 350px;
+    }
+}
+
+/* Header Styling */
+header {
+    background-color: rgba(253, 250, 246, 0.95);
+    transition: all 0.5s ease;
+    border-bottom: 1px solid var(--brand-cream);
+    height: 60px;
+}
+
+@media (min-width: 768px) {
+    header {
+        height: 80px;
+    }
+}
+
+header .logo h1 a {
+    color: var(--brand-text) !important;
+}
+
+header nav ul li a {
+    color: var(--brand-text) !important;
+}
+
+header nav ul li a:hover {
+    color: var(--brand-orange) !important;
+}
+
+header #menu-toggle span {
+    background-color: var(--brand-text);
+}
+
+.menu-swiper {
+    height: 100%;
+    border: 1px solid var(--brand-cream);
+    border-radius: 12px;
+}
+
+.menu-swiper img {
+    filter: brightness(0.98);
+    transition: filter 0.5s ease;
+}
+
+.menu-swiper:hover img {
+    filter: brightness(1.02);
+}
+
+/* Representative/Message image */
+.img-style-message-round img {
+    border-radius: 50%;
+    border: 3px solid var(--brand-cream);
+}
+
+/* Lightbox */
+#lightbox {
+    display: none;
+}
+
+#lightbox.flex {
+    display: flex;
+}
+
+#lightbox-img {
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.6);
+    transition: opacity 0.3s ease;
+    border-radius: 8px;
+}
+
+#lightbox button {
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+#lightbox button:hover {
+    opacity: 0.7;
+}
+
+/* Slow zoom animation */
+.animate-slow-zoom {
+    animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+@keyframes slowZoom {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+/* Custom styles for stars */
+.star-rating {
+    color: var(--brand-orange);
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+}
+
+@media (min-width: 1024px) {
+    .lg\:gap-16 {
+        gap: 1rem !important;
+    }
+}

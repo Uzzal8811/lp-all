@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bell carlife produce | 鮖ｿ蜈仙ｳｶ蟶ゅ・荳ｭ蜿､霆願ｲｩ螢ｲ蠎・/title>
+    <meta name="description"
+        content="鮖ｿ蜈仙ｳｶ蟶ゅ・蝮ゆｹ倶ｸ翫お繝ｪ繧｢縺ｮ荳ｭ蜿､霆願ｲｩ螢ｲ蠎・Bell carlife produce縲ゅき繝輔ぉ諢溯ｦ壹〒豌苓ｻｽ縺ｫ逶ｸ隲・〒縺阪ｋ縲りｻ翫・雋ｩ螢ｲ繝ｻ霆頑､懊・謨ｴ蛯吶・繧ｳ繝ｼ繝・ぅ繝ｳ繧ｰ縺ｾ縺ｧ蟷・ｺ・￥繧ｵ繝昴・繝医・>
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://bellcarlife.happytry.org/img/favicon.jpg" type="image/png">
+    <link rel="apple-touch-icon" href="https://bellcarlife.happytry.org/img/favicon.jpg">
+
+    <!-- OGP (Open Graph Protocol) -->
+    <meta property="og:site_name" content="Bell carlife produce">
+    <meta property="og:title" content="Bell carlife produce | 鮖ｿ蜈仙ｳｶ蟶ゅ・荳ｭ蜿､霆願ｲｩ螢ｲ蠎・>
+    <meta property="og:description"
+        content="鮖ｿ蜈仙ｳｶ蟶ゅ・蝮ゆｹ倶ｸ翫お繝ｪ繧｢縺ｮ荳ｭ蜿､霆願ｲｩ螢ｲ蠎・Bell carlife produce縲ゅき繝輔ぉ諢溯ｦ壹〒豌苓ｻｽ縺ｫ逶ｸ隲・〒縺阪ｋ縲りｻ翫・雋ｩ螢ｲ繝ｻ霆頑､懊・謨ｴ蛯吶・繧ｳ繝ｼ繝・ぅ繝ｳ繧ｰ縺ｾ縺ｧ蟷・ｺ・￥繧ｵ繝昴・繝医・>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bell-carlife.com/">
+    <meta property="og:image" content="https://bellcarlife.happytry.org/img/eyecatch.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bell carlife produce | 鮖ｿ蜈仙ｳｶ蟶ゅ・荳ｭ蜿､霆願ｲｩ螢ｲ蠎・>
+    <meta name="twitter:description" content="鮖ｿ蜈仙ｳｶ蟶ゅ・蝮ゆｹ倶ｸ翫お繝ｪ繧｢縺ｮ荳ｭ蜿､霆願ｲｩ螢ｲ蠎・Bell carlife produce縲ゅき繝輔ぉ諢溯ｦ壹〒豌苓ｻｽ縺ｫ逶ｸ隲・〒縺阪ｋ霆雁ｱ九＆繧薙・>
+    <meta name="twitter:image" content="https://bellcarlife.happytry.org/img/eyecatch.jp">
+
+    <!-- Font Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body oncontextmenu="return false;">
+
+    <!-- Header -->
+    <header>
+        <a href="#" class="logo">
+            <img src="img/Logo.jpg" alt="Bell carlife produce">
+        </a>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#service">SERVICE</a></li>
+                <li><a href="#menu">MENU</a></li>
+                <li><a href="#voice">VOICE</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta">
+            <a href="https://bellcarlife.happytry.org/jumpo.html" class="btn-reserve">縺雁撫縺・粋繧上○</a>
+        </div>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <button class="close-btn" id="closeMenu">
+            <span class="close-text">CLOSE</span>
+            <span class="close-icon">ﾃ・/span>
+        </button>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#about" class="menu-link"><span class="en">ABOUT</span><span class="jp">遘√◆縺｡縺ｫ縺､縺・※</span></a>
+                </li>
+                <li><a href="#service" class="menu-link"><span class="en">SERVICE</span><span class="jp">繧ｵ繝ｼ繝薙せ</span></a>
+                </li>
+                <li><a href="#menu" class="menu-link"><span class="en">MENU</span><span class="jp">繝｡繝九Η繝ｼ</span></a></li>
+                <li><a href="#voice" class="menu-link"><span class="en">VOICE</span><span class="jp">縺雁ｮ｢讒倥・螢ｰ</span></a>
+                </li>
+                <li><a href="#gallery" class="menu-link"><span class="en">GALLERY</span><span
+                            class="jp">螳溽ｸｾ繧ｮ繝｣繝ｩ繝ｪ繝ｼ</span></a></li>
+                <li><a href="#contact" class="menu-link"><span class="en">CONTACT</span><span
+                            class="jp">縺雁撫縺・粋繧上○</span></a></li>
+            </ul>
+        </nav>
+        <div class="mobile-menu-cta">
+            <a href="https://bellcarlife.happytry.org/jumpo.html" class="m-btn-reserve">縺雁撫縺・粋繧上○</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- FV -->
+        <section class="fv-section">
+            <div class="swiper fv-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <picture>
+                            <source media="(max-width: 768px)" srcset="img/spfv01.jpg">
+                            <img src="img/pcfv01.jpg" alt="First View 1">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-buttons">
+                        莠育ｴ・/a>
+                    <a href="https://bellcarlife.happytry.org/jumpo.html" class="btn-cta line">LINE 蜈ｬ蠑上い繧ｫ繧ｦ繝ｳ繝・/a>
+                    <a href="tel:050-5448-6687" class="btn-cta tel">縺企崕隧ｱ縺ｧ縺ｮ縺雁撫縺・粋繧上○</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV (Third View) -->
+        <section id="tv">
+            <div class="container">
+                <div class="section-header">
+                    <span class="en-title">PROBLEMS</span>
+                    <h2>霆翫・謔ｩ縺ｿ縲√≠繧翫∪縺帙ｓ縺具ｼ・/h2>
+                </div>
+                <div class="problems-layout">
+                    <!-- Left: Gallery Slider -->
+                    <div class="problems-gallery">
+                        <div class="main-viewer">
+                            <img src="img/font.jpg" alt="Main Photo" id="main-problem-img">
+                        </div>
+                        <div class="thumbnail-track">
+                            <div class="thumb active" data-src="img/font.jpg"><img src="img/font.jpg" alt="繝輔Ο繝ｳ繝・></div>
+                            <div class="thumb" data-src="img/15.jpg"><img src="img/15.jpg" alt="螳､蜀・></div>
+                            <div class="thumb" data-src="img/coating.jpg"><img src="img/coating.jpg" alt="繝懊Φ繝阪ャ繝・></div>
+                            <div class="thumb" data-src="img/back.jpg"><img src="img/back.jpg" alt="繝ｪ繧｢"></div>
+                            <div class="thumb" data-src="img/7.jpg"><img src="img/7.jpg" alt="菴懈･ｭ鬚ｨ譎ｯ"></div>
+                            <div class="thumb" data-src="img/8.jpg"><img src="img/8.jpg" alt="蠎苓・蜀・ｦｳ"></div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Checklist Content -->
+                    <div class="problems-list">
+                        <div class="problem-item">
+                            <span class="problem-icon">笨・/span>
+                            <p>霆翫・謔ｩ縺ｿ繧呈ｰ苓ｻｽ縺ｫ逶ｸ隲・〒縺阪ｋ<br class="sp">霆雁ｱ九＆繧薙ｒ謗｢縺励※繧・/p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="problem-icon">笨・/span>
+                            <p>霆翫・謨ｴ蛯吶ｄ繝｡繝ｳ繝・リ繝ｳ繧ｹ遲峨・br class="sp">繧上°繧峨↑縺・％縺ｨ縺ｯ蜈ｨ驛ｨ縺贋ｻｻ縺帙＠縺溘＞</p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="problem-icon">笨・/span>
+                            <p>荳ｭ蜿､霆翫・迥ｶ諷九ｒ<br class="sp">遏･縺｣縺滉ｸ翫〒霆翫ｒ雉ｼ蜈･縺励◆縺・/p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="problem-icon">笨・/span>
+                            <p>莠育ｮ励ｄ霆顔ｨｮ縲∬｣・ｙ縺ｪ縺ｩ閾ｪ蛻・・<br class="sp">繝ｩ繧､繝輔せ繧ｿ繧､繝ｫ縺ｫ蜷医▲縺溯ｻ翫ｒ謗｢縺励◆縺・/p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="problem-icon">笨・/span>
+                            <p>荳ｭ蜿､霆翫・雉ｼ蜈･縺ｫ荳榊ｮ峨′縺ゅｋ</p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="problem-icon">笨・/span>
+                            <p>縺ｨ縺ｫ縺九￥邯ｺ鮗励↑霆翫↓荵励ｊ縺溘＞</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="en-title">ABOUT US</span>
+                    <h2>遘√◆縺｡縺ｮ諠ｳ縺・/h2>
+                </div>
+                <div class="about-layout">
+                    <!-- Left: Slanted Image -->
+                    <div class="about-visual slanted-left">
+                        <div class="slanted-box">
+                            <img src="img/2.jpg" alt="Work Detail">
+                        </div>
+                    </div>
+
+                    <!-- Middle: Text Content -->
+                    <div class="about-content">
+                        <div class="text-box">
+                            <h2>繧ｫ繝輔ぉ諢溯ｦ壹〒豌苓ｻｽ縺ｫ<br>逶ｸ隲・〒縺阪ｋ霆雁ｱ九＆繧・/h2>
+
+                            <p>
+                                Bell carlife produce 縺ｯ縲・br>鮖ｿ蜈仙ｳｶ蟶ゅ・蝮ゆｹ倶ｸ翫お繝ｪ繧｢縺ｫ縺ゅｋ荳ｭ蜿､霆願ｲｩ螢ｲ蠎励〒縺吶・br>
+                                JR蝮ゆｹ倶ｸ企ｧ・°繧牙ｾ呈ｭｩ邏・蛻・・br>髢鷹撕縺ｪ菴丞ｮ・｡玲ｲｿ縺・↓縺ゅｊ縲・br>蛻昴ａ縺ｦ縺ｮ譁ｹ繧よｰ苓ｻｽ縺ｫ遶九■蟇・ｌ繧狗ｫ句慍縺ｧ縺吶・br>
+
