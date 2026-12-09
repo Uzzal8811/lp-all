@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>便利屋 Task. | 滋賀県守山市の小さなお困りごと解決</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description" content="滋賀県守山市を拠点に、ハウスクリーニング、庭掃除、買い物代行など、日々の「ちょっとした不便」を丁寧に解決します。女性スタッフ在籍。お気軽にご相談ください。">
+
+    <!-- FAVICON & OGP -->
+    <link rel="icon" href="https://benriya-task.happytry.org/img/favicon.jpg" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://benriya-task.happytry.org/img/favicon.jpg">
+    <meta property="og:site_name" content="便利屋 Task.">
+    <meta property="og:title" content="便利屋 Task. | 滋賀県守山市の小さなお困りごと解決">
+    <meta property="og:description" content="滋賀県守山市を拠点に、日々の「ちょっとした不便」を丁寧に解決します。">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://benriya-task.happytry.org/img/eyecatch.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://benriya-task.happytry.org/img/eyecatch.png">
+
+    <!-- CSS Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D5A27',
+                        accent: '#FFD700',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased" oncontextmenu="return false;" onselectstart="return false;">
+
+    <!-- Header -->
+    <header
+        class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md z-[1000] py-3 lg:py-4 transition-all duration-300">
+        <div class="container flex justify-between items-center">
+            <div class="logo">
+                <a href="#"
+                    class="flex items-center gap-2 lg:gap-3 text-lg lg:text-2xl font-bold tracking-tighter text-primary whitespace-nowrap">
+                    <div class="logo-wrapper overflow-hidden rounded-full flex-shrink-0"
+                        style="width: 40px !important; height: 40px !important; min-width: 40px; min-height: 40px;">
+                        <img src="img/favicon.jpg" alt="Logo" class="nav-logo" width="40" height="40"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <span class="logo-text">便利屋 Task.</span>
+                </a>
+            </div>
+            <nav class="hidden lg:flex items-center space-x-4 xl:space-x-8 font-medium text-sm tracking-widest">
+                <a href="#about" class="hover:text-primary transition">ABOUT</a>
+                <a href="#service" class="hover:text-primary transition">SERVICE</a>
+                <a href="#price" class="hover:text-primary transition">PRICE</a>
+                <a href="#menu" class="hover:text-primary transition">CAMPAIGN</a>
+                <a href="#gallery" class="hover:text-primary transition">GALLERY</a>
+                <a href="#contact" class="hover:text-primary transition">CONTACT</a>
+                <a href="tel:05054489675" class="nav-tel flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                        </path>
+                    </svg>
+                    050-5448-9675
+                </a>
+                <a href="jump01.html" target="_blank" class="nav-btn">Instagram</a>
+            </nav>
+            <button class="hamburger-btn lg:hidden text-primary focus:outline-none flex items-center justify-center">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu-overlay">
+        <div class="close-menu">×</div>
+        <a href="#about">ABOUT</a>
+        <a href="#service">SERVICE</a>
+        <a href="#price">PRICE</a>
+        <a href="#menu">CAMPAIGN</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#contact">CONTACT</a>
+        <a href="tel:05054489675" class="mt-8 text-primary font-bold">Tel: 050-5448-9675</a>
+        <a href="jump01.html" target="_blank" class="btn-insta-mobile">Instagram</a>
+    </div>
+
+    <!-- FV (First View) -->
+    <section id="fv">
+        <div class="fv-container">
+            <div class="swiper swiper-fv">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="img/18.jpg" alt="滋賀県守山市の便利屋 Task."></div>
+                    <div class="swiper-slide"><img src="img/1.jpg" alt="ハウスクリーニングならお任せ"></div>
+                    <div class="swiper-slide"><img src="img/20.jpg" alt="お庭掃除・草刈り"></div>
+                </div>
+            </div>
+
+            <!-- Meaningful Content Overlay -->
+            <div class="fv-overlay-content">
+                <div class="container relative h-full flex flex-col justify-center">
+                    <div class="catchphrase-wrapper">
+                        <p class="sub-catch fade-in-up delay-300">小さなことでもお任せください！</p>
+
+                        <h1 class="main-catch">
+                            <span class="block text-reveal line-1">滋賀県守山市の</span>
+                            <span class="block text-reveal line-2 delay-200">暮らしをサポート</span>
+                        </h1>
+
+                        <!-- Service Circles Grid -->
+                        <div class="service-circles-grid fade-in-up delay-600">
+                            <div class="service-circle-item">
+                                <div class="circle-img"><img src="img/6.jpg" alt="ハウスクリーニング"></div>
+                                <p>ハウスクリーニング</p>
+                            </div>
+                            <div class="service-circle-item">
+                                <div class="circle-img"><img src="img/9.jpg" alt="エアコンクリーニング"></div>
+                                <p>エアコンクリーニング</p>
+                            </div>
+                            <div class="service-circle-item">
+                                <div class="circle-img"><img src="img/23.jpg" alt="グリストラップ"></div>
+                                <p>グリストラップ</p>
+                            </div>
+                            <div class="service-circle-item">
+                                <div class="circle-img"><img src="img/4.jpg" alt="庭掃除"></div>
+                                <p>庭掃除</p>
+                            </div>
+                            <div class="service-circle-item">
+                                <div class="circle-img"><img src="img/21.jpg" alt="買い物代行"></div>
+                                <p>買い物代行</p>
+                            </div>
+                            <div class="service-circle-item">
+                                <div class="circle-img"><img src="img/22.jpg" alt="高齢者支援"></div>
+                                <p>高齢者支援</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-12 fade-in-up delay-900">
+                            <a href="#contact" class="fv-cta">無料相談・お見積りはこちら</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FV Promotional Banner - Redesigned as a Stamp Badge -->
+            <a href="#menu" class="fv-promo-stamp fade-in">
+                <div class="stamp-inner">
+                    <span class="stamp-tag">初回限定</span>
+                    <span class="stamp-main">ハウスクリーニング</span>
+                    <div class="stamp-off">
+                        <span class="amount">5,000</span><span class="unit">円</span>
+                        <span class="off-label">OFF</span>
+                    </div>
+                </div>
+            </a>
+
+
+        </div>
+    </section>
+
+
+
+    <!-- CTA 1 -->
+    <section class="bg-primary text-white py-20">
+        <div class="container text-center">
+            <p class="mb-6 text-lg font-medium tracking-widest">お急ぎの方、ご相談はこちらから</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="tel:05054489675"
+                    class="bg-accent text-white px-6 py-6 text-xl sm:text-2xl font-black hover:bg-primary transition-all duration-300 w-full sm:w-[400px] text-center shadow-2xl hover:scale-105 transform flex items-center justify-center gap-2">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                        </path>
+                    </svg>
+                    050-5448-9675
+                </a>
+                <a href="jump01.html" target="_blank"
+                    class="bg-white text-primary px-6 py-6 text-xl sm:text-2xl font-black hover:bg-accent hover:text-white transition-all duration-300 w-full sm:w-[400px] text-center shadow-2xl hover:scale-105 transform flex items-center justify-center gap-2">
+                    Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- TV - Introduction -->
+    <section id="tv" class="bg-[#f0f4f0]">
+        <div class="container fade-in">
+            <div class="section-title reveal reveal-up">
+                <h2><span>PROBLEMS</span>こんなお悩み<br class="sp-only">ありませんか？</h2>
+            </div>
+            <div class="asymmetry-grid ratio-5-5 items-center">
+                <div class="img-style-1 reveal reveal-left">
+                    <img src="img/19.jpg" alt="TV Image">
+                </div>
+                <div class="space-y-6 reveal reveal-right delay-200">
+                    <ul class="problem-list">
+                        <li>業者に頼むほどで<br class="sp-only">はないけど手伝ってほしい。</li>
+                        <li>掃除や庭の手入れが<br class="sp-only">追いつかなくて困っている。</li>
+                        <li>忙しくて家事が溜まっていく。</li>
+                        <li>些細なことを依頼してもいいのか不安。</li>
+                    </ul>
+                    <p class="text-xl font-bold text-primary mt-8">
+                        日々の「困った」を解消し、<br>
+                        ゆとりある暮らしを一緒に作りましょう。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-white relative overflow-hidden">
+        <!-- Decorative background text -->
+        <div class="about-bg-text">ABOUT US</div>
+
+        <div class="container">
+            <div class="section-title reveal reveal-up">
+                <h2><span>ABOUT US</span>私たちについて</h2>
+            </div>
+            <div class="asymmetry-grid ratio-6-4 items-center">
+                <div class="space-y-8 relative z-10 reveal reveal-left">
+                    <div class="border-l-4 border-primary pl-6">
+                        <h3 class="text-3xl font-bold text-primary mb-6 leading-tight">
+                            守山市の皆様の<br>小さな困りごとを解決
+                        </h3>
+                        <p class="text-lg text-text-light leading-relaxed mb-6">
+                            滋賀県守山市を拠点に活動する当便利屋は、地域の皆様が日々の生活の中で感じる「ちょっとした不便」を解消するために活動しております。
+                        </p>
+                    </div>
+                    <p class="text-lg text-text-light leading-relaxed">
+                        どんなに小さな内容でも丁寧に対応することを大切にしており、地域の皆様に寄り添った誠実なサービス提供を心がけております。
+                    </p>
+                </div>
+                <div class="relative mt-12 lg:mt-0 reveal reveal-right delay-300">
+                    <div class="about-image-wrapper">
+                        <img src="img/15.jpg" alt="About" class="img-style-premium">
+                        <div class="about-badge">
+                            <span class="number">Task.</span>
+                            <span class="label">Convenience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="parallax-bg"
+        style="background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('img/bg1.jpg');">
+        <div class="container">
+            <div class="section-title reveal reveal-up">
+                <h2><span>OUR SERVICES</span>サービス紹介</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Service 1 -->
+                <div class="service-card reveal reveal-left delay-100">
+                    <div class="service-img-wrapper">
+                        <img src="img/8.jpg" alt="Service 1">
+                        <span class="service-tag">POINT 01</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="text-xl font-bold mb-4 text-primary">プロの技術で汚れを落とす<br>ハウスクリーニング</h3>
+                        <p class="text-sm text-text-light leading-relaxed">
+                            エアコンやキッチンのグリストラップなど、ご家庭では落としきれない頑固な汚れを丁寧に清掃いたします。</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card reveal reveal-up delay-300">
+                    <div class="service-img-wrapper">
+                        <img src="img/4.jpg" alt="Service 2">
+                        <span class="service-tag">POINT 02</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="text-xl font-bold mb-4 text-primary">お庭掃除から買い物代行まで<br>幅広く生活を支援</h3>
+                        <p class="text-sm text-text-light leading-relaxed">
+                            お庭の手入れや日用品の買い物代行など、忙しいご家庭や外出が困難な方に代わって日常の作業を承ります。</p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card reveal reveal-right delay-100">
+                    <div class="service-img-wrapper">
+                        <img src="img/21.jpg" alt="Service 3">
+                        <span class="service-tag">POINT 03</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="text-xl font-bold mb-4 text-primary">高齢者の方の<br>自立した暮らしを支える支援</h3>
+                        <p class="text-sm text-text-light leading-relaxed">
+                            お一人では難しい家事や作業をお手伝いし、高齢者の方が住み慣れたご自宅で安心して過ごせるようサポートします。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 2 -->
+    <section class="bg-primary text-white py-20">
+        <div class="container text-center">
+            <p class="mb-6 text-lg font-medium tracking-widest">お急ぎの方、ご相談はこちらから</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="tel:05054489675"
+                    class="bg-accent text-white px-6 py-6 text-xl sm:text-2xl font-black hover:bg-primary transition-all duration-300 w-full sm:w-[400px] text-center shadow-2xl hover:scale-105 transform flex items-center justify-center gap-2">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                        </path>
+                    </svg>
+                    050-5448-9675
+                </a>
+                <a href="jump01.html" target="_blank"
+                    class="bg-white text-primary px-6 py-6 text-xl sm:text-2xl font-black hover:bg-accent hover:text-white transition-all duration-300 w-full sm:w-[400px] text-center shadow-2xl hover:scale-105 transform flex items-center justify-center gap-2">
+                    Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Recommend -->
+    <section id="menu" class="parallax-bg py-24"
+        style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/9.jpg');">
+        <div class="container">
+            <div class="bg-white/90 p-8 lg:p-16 max-w-[800px] mx-auto text-center reveal reveal-scale">
+                <div class="section-title reveal reveal-up">
+                    <h2><span>CAMPAIGN</span>初回限定</h2>
+                </div>
+                <div class="space-y-6">
+                    <div class="reveal reveal-left">
+                        <img src="img/10.jpg" alt="Menu" class="w-full h-auto mb-6">
+                    </div>
+                    <h3 class="text-2xl font-bold reveal reveal-right delay-200">ハウスクリーニング<br class="sp-only"><span
+                            class="bg-red-600 text-white px-3 py-1 rounded-full inline-block mt-2">5,000円OFF</span>
+                    </h3>
+                    <p class="reveal reveal-up delay-300">
+                        初めての方限定で、ハウスクリーニングを<br class="sp-only">通常価格より5,000円引きで承ります。<br>プロの清掃をぜひこの機会にご体験ください。</p>
+                    <a href="jump01.html" target="_blank" class="btn-reserve mt-4 reveal reveal-up delay-400">詳細を見る</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price List -->
+    <section id="price" class="py-24 bg-[#f0f4f0]">
+        <div class="container">
+            <div class="section-title reveal reveal-up">
+                <h2><span>PRICE</span>料金表</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 mb-16 items-stretch">
+                <!-- Cleaning & General -->
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 reveal reveal-up h-full flex flex-col">
+                    <h3 class="text-xl font-bold text-primary border-b-2 border-accent pb-4 mb-6">清掃・一般作業</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <span class="font-medium">エアコンクリーニング</span>
+                            <span class="text-red-600 font-bold">10,000円〜</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <span class="font-medium">グリストラップ</span>
+                            <span class="text-red-600 font-bold">15,000円〜</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <span class="font-medium">汚水桝</span>
+                            <span class="text-red-600 font-bold">10,000円〜</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="font-medium">草刈り・軽作業 (1H)</span>
+                            <span class="text-red-600 font-bold">3,500円〜</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Move-out Cleaning -->
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 reveal reveal-up delay-200 h-full flex flex-col">
+                    <h3 class="text-xl font-bold text-primary border-b-2 border-accent pb-4 mb-6">退去清掃</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <span class="font-medium">1R・1K・1LDK</span>
+                            <span class="text-red-600 font-bold text-sm">10,000〜30,000円</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <span class="font-medium">2DK・2LDK</span>
+                            <span class="text-red-600 font-bold text-sm">30,000〜50,000円</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="font-medium text-xs">3DK・3LDK・4DK</span>
+                            <span class="text-red-600 font-bold text-sm">50,000〜100,000円</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Regular Cleaning -->
+                <div
+                    class="bg-white p-10 rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 reveal reveal-up delay-400 h-full flex flex-col">
+                    <h3 class="text-xl font-bold text-primary border-b-2 border-accent pb-4 mb-6">日常清掃</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <span class="font-medium">週1回</span>
+                            <span class="text-red-600 font-bold">15,000円</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="font-medium">週2回</span>
+                            <span class="text-red-600 font-bold">25,000円</span>
+                        </li>
+                    </ul>
+                    <div class="mt-8 pt-6 border-t border-gray-100">
+                        <p class="text-xs text-gray-400 text-center">【税抜き】【作業内容によって変動】</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price Images -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 items-stretch">
+                <div class="reveal reveal-scale h-full">
+                    <a href="img/menu1.jpg" class="gallery-link">
+                        <img src="img/menu1.jpg" alt="Menu 1"
+                            class="w-full h-full min-h-[300px] object-cover rounded-2xl shadow-lg">
+                    </a>
+                </div>
+                <div class="reveal reveal-scale delay-200 h-full">
+                    <a href="img/menu2.jpg" class="gallery-link">
+                        <img src="img/menu2.jpg" alt="Menu 2"
+                            class="w-full h-full min-h-[300px] object-cover rounded-2xl shadow-lg">
+                    </a>
+                </div>
+                <div class="reveal reveal-scale delay-400 h-full">
+                    <a href="img/menu3.jpg" class="gallery-link">
+                        <img src="img/menu3.jpg" alt="Menu 3"
+                            class="w-full h-full min-h-[300px] object-cover rounded-2xl shadow-lg">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery - Seamless Marquee -->
+    <section id="gallery" class="bg-white">
+        <div class="section-title reveal reveal-up">
+            <h2><span>GALLERY</span>ギャラリー</h2>
+        </div>
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <div class="marquee-item"><a href="img/11.jpg" class="gallery-link"><img src="img/11.jpg" alt="G1"></a>
+                </div>
+                <div class="marquee-item"><a href="img/12.jpg" class="gallery-link"><img src="img/12.jpg" alt="G2"></a>
+                </div>
+                <div class="marquee-item"><a href="img/13.jpg" class="gallery-link"><img src="img/13.jpg" alt="G3"></a>
+                </div>
+                <div class="marquee-item"><a href="img/14.jpg" class="gallery-link"><img src="img/14.jpg" alt="G4"></a>
+                </div>
+                <div class="marquee-item"><a href="img/15.jpg" class="gallery-link"><img src="img/15.jpg" alt="G5"></a>
+                </div>
+                <div class="marquee-item"><a href="img/16.jpg" class="gallery-link"><img src="img/16.jpg" alt="G6"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="message" class="parallax-bg relative overflow-hidden py-24"
+        style="background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('img/bg1.jpg');">
+        <div class="container">
+            <div class="section-title reveal reveal-up">
+                <h2><span>MESSAGE</span>代表挨拶</h2>
+            </div>
+            <div class="asymmetry-grid ratio-5-5 items-center">
+                <div class="relative reveal reveal-left">
+                    <div class="message-img-wrapper">
+                        <img src="img/17.jpg" alt="Representative" class="img-message-arch">
+
+                    </div>
+                </div>
+                <div class="space-y-8 pl-0 reveal reveal-right delay-200">
+                    <div class="message-text-content">
+                        <h3 class="text-3xl font-bold text-primary leading-tight mb-8">
+                            どんな小さなことでも<br class="sp-only">お気軽にご相談ください
+                        </h3>
+                        <div class="text-lg text-text-light leading-loose">
+                            <p>滋賀県で便利屋を営んでおります。<br>業者に頼むほどではないかもしれないと迷われるような「小さな困った」こそ、私たちの出番です。<br>女性スタッフも在籍しておりますので、どなたでも安心してご相談いただけます。<br>皆様の暮らしが少しでも楽になるよう、真心込めてお手伝いいたします。
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-[#f8faf8] py-24">
+        <div class="container">
+            <div class="section-title reveal reveal-up">
+                <h2><span>ACCESS</span>店舗情報・アクセス</h2>
+            </div>
+            <div class="asymmetry-grid ratio-4-6 items-stretch gap-0 bg-white shadow-2xl overflow-hidden rounded-2xl">
+                <div class="p-10 lg:p-16 space-y-10 reveal reveal-left">
+                    <div class="space-y-2">
+                        <h3 class="text-3xl font-bold text-primary tracking-tighter">便利屋 Task.</h3>
+                        <p class="text-accent font-bold tracking-widest text-sm uppercase">Benriya Task.</p>
+                    </div>
+
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="w-12 h-12 bg-primary/10 flex items-center justify-center rounded-xl flex-shrink-0">
+                                <span class="text-primary font-bold text-xl">A</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-400 text-xs uppercase mb-1">Address</p>
+                                <p class="text-lg leading-snug">〒524-0041<br>滋賀県守山市勝部二丁目5-75</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="w-12 h-12 bg-primary/10 flex items-center justify-center rounded-xl flex-shrink-0">
+                                <span class="text-primary font-bold text-xl">T</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-400 text-xs uppercase mb-1">Hours / Holiday</p>
+                                <p class="text-lg leading-snug">09:00 ～ 18:00<br>定休日：月曜, 水曜, 金曜</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="w-12 h-12 bg-primary/10 flex items-center justify-center rounded-xl flex-shrink-0">
+                                <span class="text-primary font-bold text-xl">M</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-400 text-xs uppercase mb-1">Mail</p>
+                                <a href="mailto:benriya.task.1013@gmail.com"
+                                    class="text-base font-bold hover:underline">benriya.task.1013@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="w-12 h-12 bg-primary/10 flex items-center justify-center rounded-xl flex-shrink-0">
+                                <span class="text-primary font-bold text-xl">P</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-400 text-xs uppercase mb-1">Phone</p>
+                                <a href="tel:05054489675" class="text-lg font-bold hover:underline">050-5448-9675</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="w-12 h-12 bg-[#E1306C]/10 flex items-center justify-center rounded-xl flex-shrink-0">
+                                <span class="text-[#E1306C] font-bold text-xl">I</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-400 text-xs uppercase mb-1">Follow Us</p>
+                                <a href="jump01.html" target="_blank"
+                                    class="text-lg font-bold text-[#E1306C] hover:underline">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="h-[552px] reveal reveal-right overflow-hidden">
+                    <img src="img/MAP準備中.png" alt="Map Placeholder" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-10">
+                <div class="footer-logo">
+                    <a href="#" class="flex items-center gap-3 text-3xl font-bold tracking-tighter text-white">
+                        <div class="logo-wrapper overflow-hidden rounded-lg flex-shrink-0"
+                            style="width: 48px; height: 48px;">
+                            <img src="img/favicon.jpg" alt="Logo" class="nav-logo" width="48" height="48"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <span>便利屋 Task.</span>
+                    </a>
+                </div>
+                <nav class="footer-nav">
+                    <ul class="flex flex-wrap justify-center gap-x-8 gap-y-4 font-medium text-sm tracking-widest">
+                        <li><a href="#about" class="hover:text-accent transition">ABOUT</a></li>
+                        <li><a href="#service" class="hover:text-accent transition">SERVICE</a></li>
+                        <li><a href="#price" class="hover:text-accent transition">PRICE</a></li>
+                        <li><a href="#menu" class="hover:text-accent transition">CAMPAIGN</a></li>
+                        <li><a href="#gallery" class="hover:text-accent transition">GALLERY</a></li>
+                        <li><a href="#message" class="hover:text-accent transition">MESSAGE</a></li>
+                        <li><a href="#contact" class="hover:text-accent transition">ACCESS</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-xs">
+                <p>&copy; 2026 便利屋 Task. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="back-to-top">↑</div>
+    <div class="sticky-cta-sp">
+        <a href="tel:05054489675" class="cta-tel">お電話で相談</a>
+        <a href="jump01.html" target="_blank" class="cta-insta">Instagram</a>
+    </div>
+
+    <!-- JS Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

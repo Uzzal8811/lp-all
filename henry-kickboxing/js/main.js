@@ -910,13 +910,29 @@
       });
     });
 
-    // 3.11 CONTACT SECTION: Converging Split (Info Left + Alternating Rows, Map Right + Chips Bottom)
+    // 3.11 CONTACT SECTION: Converging Split (Info Left + Alternating Rows, Exterior & Map Right + Chips Bottom)
     const contactSec = document.getElementById("contact");
     if (contactSec) {
       const infoBox = contactSec.querySelector(".contact-info");
+      const extBox = contactSec.querySelector(".contact-exterior");
       const mapBox = contactSec.querySelector(".contact-map");
       const infoRows = contactSec.querySelectorAll(".info-row");
       const chips = contactSec.querySelectorAll(".sub-link-chip");
+
+      if (extBox) {
+        gsap.fromTo(
+          extBox,
+          { x: dx, opacity: 0 },
+          {
+            x: 0,
+            opacity: 1,
+            duration: 0.78,
+            ease: "power3.out",
+            clearProps: "transform",
+            scrollTrigger: { trigger: contactSec, start: "top 84%", once: true },
+          }
+        );
+      }
 
       if (infoBox) {
         gsap.fromTo(
