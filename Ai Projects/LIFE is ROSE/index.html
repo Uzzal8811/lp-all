@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFE is ROSE ライフイズローズ | 短期間で引き締まった身体へ</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="大阪府岸和田市土生町にあるパーソナルジム「LIFE is ROSE（ライフイズローズ）」。短期間で引き締まった身体を目指す、完全予約制のプライベート空間。初心者の方や子連れも大歓迎です。">
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <!-- OGP Meta Tags -->
+    <meta property="og:site_name" content="LIFE is ROSE ライフイズローズ">
+    <meta property="og:title" content="LIFE is ROSE ライフイズローズ | 短期間で引き締まった身体へ">
+    <meta property="og:description"
+        content="大阪府岸和田市土生町にあるパーソナルジム「LIFE is ROSE（ライフイズローズ）」。短期間で引き締まった身体を目指す、完全予約制のプライベート空間。初心者の方や子連れも大歓迎です。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lifeisrose-personal-gym.happytry.org/">
+    <meta property="og:image" content="https://lifeisrose-personal-gym.happytry.org/img/eyecatch.png">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LIFE is ROSE ライフイズローズ | 短期間で引き締まった身体へ">
+    <meta name="twitter:description"
+        content="大阪府岸和田市土生町にあるパーソナルジム「LIFE is ROSE（ライフイズローズ）」。短期間で引き締まった身体を目指す、完全予約制のプライベート空間。初心者の方や子連れも大歓迎です。">
+    <meta name="twitter:image" content="https://lifeisrose-personal-gym.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#C5A059',
+                            light: '#D4AF37',
+                            dark: '#AA8529',
+                        },
+                        black: '#111111',
+                        gray: {
+                            dark: '#2C2C2C',
+                            DEFAULT: '#4A4A4A',
+                            light: '#F5F5F5',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="font-sans text-gray-dark bg-gray-light antialiased">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 header-glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-50">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-serif text-2xl tracking-widest font-semibold text-black">
+                        LIFE is ROSE<br>
+                        <span class="font-sans text-xs tracking-normal font-normal text-gray">ライフイズローズ</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-sm font-medium text-black hover:text-gold transition">ABOUT</a>
+                    <a href="#service" class="text-sm font-medium text-black hover:text-gold transition">SERVICE</a>
+                    <a href="#menu" class="text-sm font-medium text-black hover:text-gold transition">MENU</a>
+                    <a href="#staff" class="text-sm font-medium text-black hover:text-gold transition">STAFF</a>
+                    <a href="#contact" class="text-sm font-medium text-black hover:text-gold transition">CONTACT</a>
+                    <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                        class="ml-4 px-6 py-2 bg-black text-white text-sm tracking-wide rounded-sm hover:bg-gold transition duration-300">
+                        ご予約・お問い合わせ
+                    </a>
+                </nav>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="hamburger-btn" class="focus:outline-none" aria-label="Menu">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden">
+            <div class="w-full max-w-[280px] text-center space-y-4">
+                <a href="#about"
+                    class="block py-3 text-lg font-bold text-black border-b border-gray-100 mobile-link tracking-widest">ABOUT</a>
+                <a href="#service"
+                    class="block py-3 text-lg font-bold text-black border-b border-gray-100 mobile-link tracking-widest">SERVICE</a>
+                <a href="#menu"
+                    class="block py-3 text-lg font-bold text-black border-b border-gray-100 mobile-link tracking-widest">MENU</a>
+                <a href="#staff"
+                    class="block py-3 text-lg font-bold text-black border-b border-gray-100 mobile-link tracking-widest">STAFF</a>
+                <a href="#contact"
+                    class="block py-3 text-lg font-bold text-black border-b border-gray-100 mobile-link tracking-widest">CONTACT</a>
+                <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                    class="block mt-6 text-center py-3.5 bg-gold text-white text-sm font-bold tracking-widest rounded-sm hover:bg-black transition-all duration-300">
+                    Instagramで予約する
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- First View (FV) : 20% Base / 80% Image Layout with Floating Text -->
+        <section id="fv"
+            class="relative w-full h-auto md:h-screen md:min-h-[600px] pt-20 overflow-hidden flex flex-col md:flex-row bg-black">
+            <!-- Left 20% Base (Dark Gradient block with staggered floating images, visible only on desktop) -->
+            <div
+                class="hidden md:flex md:w-[20%] h-full moving-gradient-dark z-10 shadow-2xl relative flex-col justify-center space-y-6 px-4">
+                <!-- Floating Image 1 -->
+                <div
+                    class="w-[75%] aspect-[4/3] p-1 bg-neutral-950 border-2 border-gold/75 shadow-[0_8px_30px_rgba(0,0,0,0.6)] transform -rotate-2 hover:rotate-0 hover:scale-105 hover:border-gold transition-all duration-300 self-start">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="img/3.jpg" alt="Training 1" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <!-- Floating Image 2 -->
+                <div
+                    class="w-[75%] aspect-[4/3] p-1 bg-neutral-950 border-2 border-gold/75 shadow-[0_8px_30px_rgba(0,0,0,0.6)] transform rotate-3 hover:rotate-0 hover:scale-105 hover:border-gold transition-all duration-300 self-end">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="img/gallery6.jpg" alt="Training 2" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <!-- Floating Image 3 -->
+                <div
+                    class="w-[75%] aspect-[4/3] p-1 bg-neutral-950 border-2 border-gold/75 shadow-[0_8px_30px_rgba(0,0,0,0.6)] transform -rotate-1 hover:rotate-0 hover:scale-105 hover:border-gold transition-all duration-300 self-start">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="img/6.jpg" alt="Training 3" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <!-- Floating Image 4 -->
+                <div
+                    class="w-[75%] aspect-[4/3] p-1 bg-neutral-950 border-2 border-gold/75 shadow-[0_8px_30px_rgba(0,0,0,0.6)] transform rotate-2 hover:rotate-0 hover:scale-105 hover:border-gold transition-all duration-300 self-end">
+                    <div class="w-full h-full overflow-hidden">
+                        <img src="img/12.jpg" alt="Training 4" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 80% Image Area with Swiper Slider (Top gallery on mobile, 80% relative on desktop) -->
+            <div
+                class="relative w-full h-[300px] xs:h-[350px] sm:h-[400px] md:relative md:w-[80%] md:h-full overflow-hidden z-0">
+                <div class="swiper fv-swiper h-full w-full">
+                    <div class="swiper-wrapper h-full">
+                        <div class="swiper-slide h-full">
+                            <img src="img/fv3.jpg" alt="トレーニング風景1" class="w-full h-full object-cover object-center">
+                        </div>
+                        <div class="swiper-slide h-full">
+                            <img src="img/fv2.jpg" alt="トレーニング風景2" class="w-full h-full object-cover object-center">
+                        </div>
+                        <div class="swiper-slide h-full">
+                            <img src="img/fv1.jpg" alt="トレーニング風景3" class="w-full h-full object-cover object-center">
+                        </div>
+                    </div>
+                </div>
+                <!-- Gradient fade to transition slider into background content below it -->
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent md:bg-gradient-to-r md:from-black/85 md:via-black/45 md:to-black/25 z-10">
+                </div>
+            </div>
+
+            <!-- Floating Text Area (Positioned absolute across the whole section on desktop, relative content block below image on mobile) -->
+            <div
+                class="relative w-full z-20 flex flex-col px-4 py-8 md:absolute md:inset-0 md:flex-row md:items-center md:px-8 md:max-w-7xl md:mx-auto md:pointer-events-none md:pt-20 md:pb-0">
+                <div
+                    class="max-w-2xl text-white py-4 px-0 pointer-events-auto md:-translate-x-[30px] drop-shadow-[0_2px_12px_rgba(0,0,0,0.85)] flex flex-col">
+                    <!-- Premium Category Label -->
+                    <div class="flex items-center space-x-2 md:space-x-3 mb-3 md:mb-4 fade-in">
+                        <span class="w-6 md:w-8 h-[1.5px] bg-gold"></span>
+                        <span
+                            class="font-serif text-gold text-xs md:text-base tracking-widest uppercase font-bold">PERSONAL
+                            GYM</span>
+                    </div>
+
+                    <!-- Main Heading (Larger and Highlighted) -->
+                    <h1 class="text-3xl md:text-5xl lg:text-[4.2rem] font-extrabold leading-[1.2] md:leading-[1.15] mb-4 md:mb-6 tracking-wide fade-in"
+                        style="transition-delay: 0.1s;">
+                        短期間で、<br>
+                        <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-gold via-yellow-300 to-gold">引き締まった身体</span>へ<br>
+                        <span
+                            class="text-lg md:text-2xl lg:text-3xl font-light mt-2.5 md:mt-4 block tracking-wider text-gray-200">
+                            あなたに合わせたボディメイクを。
+                        </span>
+                    </h1>
+
+                    <!-- Designed Lists (Custom Gold Icons) -->
+                    <div class="space-y-2.5 md:space-y-4 mb-6 md:mb-10 fade-in" style="transition-delay: 0.2s;">
+                        <div class="flex items-center space-x-2.5 md:space-x-3">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor"
+                                stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <p class="text-sm md:text-lg tracking-wide font-medium">満足度100% / リピーター率98%</p>
+                        </div>
+                        <div class="flex items-center space-x-2.5 md:space-x-3">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor"
+                                stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <p class="text-sm md:text-lg tracking-wide font-medium">引き締め人気No.1ボクササイズ</p>
+                        </div>
+                        <div class="flex items-center space-x-2.5 md:space-x-3">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 text-gold flex-shrink-0" fill="none" stroke="currentColor"
+                                stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <p class="text-sm md:text-lg tracking-wide font-medium">特別価格回数券あり</p>
+                        </div>
+                    </div>
+
+                    <!-- Mobile-Only 2x2 Grid of 4 Images (Hidden on Desktop, Stacks beautifully on Mobile) -->
+                    <div class="grid grid-cols-2 gap-2.5 mb-6 md:hidden">
+                        <div
+                            class="aspect-[4/3] p-0.5 bg-neutral-950 border border-gold/70 shadow-[0_4px_12px_rgba(0,0,0,0.5)] rounded-sm">
+                            <div class="w-full h-full overflow-hidden">
+                                <img src="img/3.jpg" alt="Training 1" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div
+                            class="aspect-[4/3] p-0.5 bg-neutral-950 border border-gold/77 shadow-[0_4px_12px_rgba(0,0,0,0.5)] rounded-sm">
+                            <div class="w-full h-full overflow-hidden">
+                                <img src="img/gallery6.jpg" alt="Training 2" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div
+                            class="aspect-[4/3] p-0.5 bg-neutral-950 border border-gold/70 shadow-[0_4px_12px_rgba(0,0,0,0.5)] rounded-sm">
+                            <div class="w-full h-full overflow-hidden">
+                                <img src="img/6.jpg" alt="Training 3" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div
+                            class="aspect-[4/3] p-0.5 bg-neutral-950 border border-gold/77 shadow-[0_4px_12px_rgba(0,0,0,0.5)] rounded-sm">
+                            <div class="w-full h-full overflow-hidden">
+                                <img src="img/12.jpg" alt="Training 4" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Glowing Premium Button -->
+                    <div class="fade-in" style="transition-delay: 0.3s;">
+                        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center w-full sm:w-auto px-8 md:px-10 py-3.5 md:py-4 bg-gradient-to-r from-gold via-yellow-600 to-gold text-white hover:from-white hover:to-white hover:text-gold border border-gold hover:border-gold rounded-sm shadow-[0_0_15px_rgba(212,175,55,0.3)] hover:shadow-[0_0_25px_rgba(212,175,55,0.6)] transform hover:-translate-y-0.5 transition-all duration-300 tracking-widest text-xs md:text-sm uppercase font-bold">
+                            <svg class="w-4 h-4 md:w-5 md:h-5 mr-2 md:mr-2.5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                            Instagram DM予約
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="moving-gradient-gold py-16 px-4 text-center">
+            <div class="max-w-3xl mx-auto fade-in">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 tracking-wide">理想の身体を手に<br
+                        class="md:hidden">入れる第一歩を。</h2>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-white text-gold font-bold rounded-sm shadow-xl hover:shadow-2xl transform hover:-translate-y-1 transition duration-300">
+                        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                        Instagramご予約
+                    </a>
+                    <a href="tel:05054485048"
+                        class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-black text-white hover:bg-neutral-900 border border-gold hover:border-gold font-bold rounded-sm shadow-xl hover:shadow-2xl transform hover:-translate-y-1 transition duration-300">
+                        <svg class="w-6 h-6 mr-2 text-gold" fill="none" stroke="currentColor" stroke-width="2.5"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        電話でお問い合わせ
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TV: こんなお悩みありませんか？ -->
+        <section id="trouble" class="py-24 relative bg-fixed bg-center bg-cover"
+            style="background-image: url('img/tv.jpg');">
+            <!-- Background Overlay -->
+            <div class="absolute inset-0 bg-black/65 backdrop-blur-[2px]"></div>
+
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 fade-in">
+                <div class="text-center mb-12">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-2">TROUBLE</span>
+                    <h2 class="text-2xl md:text-3xl font-bold leading-relaxed text-white">
+                        「本気で痩せたい」でも、<br class="md:hidden">パーソナルジムは<br class="md:hidden">初めてで不安…
+                    </h2>
+                </div>
+
+                <div class="bg-white/95 backdrop-blur-md p-8 md:p-12 shadow-2xl border-t-4 border-gold rounded-sm">
+                    <div class="max-w-md mx-auto">
+                        <ul class="space-y-5 mb-8">
+                            <li class="flex items-start text-lg">
+                                <svg class="w-6 h-6 text-gold mr-3 mt-0.5 flex-shrink-0" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="text-black font-medium">料金が高くて続けられるか心配</span>
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-6 h-6 text-gold mr-3 mt-0.5 flex-shrink-0" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="text-black font-medium">トレーナーと良好な<br class="md:hidden">関係が築けるか不安</span>
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-6 h-6 text-gold mr-3 mt-0.5 flex-shrink-0" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="text-black font-medium">結果が出てもリバウンドしそう</span>
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-6 h-6 text-gold mr-3 mt-0.5 flex-shrink-0" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="text-black font-medium">初心者でも通えるのか不安</span>
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-6 h-6 text-gold mr-3 mt-0.5 flex-shrink-0" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="text-black font-medium">食事制限が厳しそうで不安</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="text-center pt-8 border-t border-gray-200">
+                        <p class="text-xl md:text-2xl font-bold text-black mb-4">そんなお悩みは、LIFE is ROSEへ。</p>
+                        <p class="text-gray-dark leading-relaxed">
+                            初心者の方も安心して始められる、<br class="md:hidden">通いやすいパーソナルジムです。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT : 40% Text / 60% Image Strict Layout -->
+        <section id="about" class="flex flex-col md:flex-row w-full">
+            <!-- Left 40%: Text Area with Moving Gradient -->
+            <div
+                class="w-full md:w-[40%] moving-gradient-dark text-white flex flex-col justify-center px-8 py-20 md:px-12 lg:px-16 order-2 md:order-1 relative">
+                <div class="fade-in">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-4">ABOUT US</span>
+                    <h2 class="text-2xl md:text-3xl font-bold leading-tight mb-8">清潔感とおしゃれな<br
+                            class="md:hidden">雰囲気が魅力の<br>パーソナルジム</h2>
+
+                    <div class="space-y-4 text-gray-300 leading-relaxed text-sm md:text-base">
+                        <p>大阪府岸和田市土生町にあるパーソナルジムです。<br>ダイエットや体づくりに悩む方へ、一人ひとりの目的に合わせたトレーニングをサポート。</p>
+                        <p>初心者の方も通いやすく、お子様連れでのご利用も可能です。</p>
+                        <p>「美脚・美尻・くびれづくり」など、理想のボディラインを目指すメニューもご用意。<br>ニーズに合わせた丁寧な指導で、身体づくりをお手伝いします。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 60%: Image Area -->
+            <div class="w-full md:w-[60%] h-[400px] md:h-auto img-wrap order-1 md:order-2">
+                <img src="img/about.jpg" alt="清潔感のあるジム内装" class="w-full h-full object-cover object-center">
+            </div>
+        </section>
+
+        <!-- SERVICE : 3つのポイント (Image Card Design) -->
+        <section id="service" class="py-24 moving-gradient-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-2">SERVICE</span>
+                    <h2 class="text-3xl font-bold text-black">LIFE is ROSEが<br class="md:hidden">選ばれる理由</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+                    <!-- Point 1 -->
+                    <div
+                        class="bg-white shadow-lg hover:shadow-2xl transition-shadow duration-300 group fade-in flex flex-col">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="img/service1.jpg" alt="完全予約制のプライベート空間"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute top-0 left-0 bg-gold text-white font-serif text-2xl font-bold px-4 py-2">
+                                01</div>
+                        </div>
+                        <div
+                            class="p-8 flex-1 border-t-2 border-gold/20 group-hover:border-gold transition-colors duration-300">
+                            <h3 class="text-xl font-bold mb-4 leading-snug">完全予約制の<br>プライベート空間</h3>
+                            <p class="text-gray-dark text-sm leading-relaxed">
+                                他人の目を気にせず集中できる、完全プライベートのパーソナルジム。清潔感のある空間で、初心者の方も安心して通えます。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 2 -->
+                    <div class="bg-white shadow-lg hover:shadow-2xl transition-shadow duration-300 group fade-in flex flex-col"
+                        style="transition-delay: 0.1s;">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="img/service2.jpg" alt="目的に合わせたダイエットサポート"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute top-0 left-0 bg-gold text-white font-serif text-2xl font-bold px-4 py-2">
+                                02</div>
+                        </div>
+                        <div
+                            class="p-8 flex-1 border-t-2 border-gold/20 group-hover:border-gold transition-colors duration-300">
+                            <h3 class="text-xl font-bold mb-4 leading-snug">目的に合わせた<br>ダイエットサポート</h3>
+                            <p class="text-gray-dark text-sm leading-relaxed">
+                                短期で身体を引き締めたい方や、理想のボディラインを目指したい方へ。トレーニング後のヒアリングも行い、継続をサポートします。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 3 -->
+                    <div class="bg-white shadow-lg hover:shadow-2xl transition-shadow duration-300 group fade-in flex flex-col"
+                        style="transition-delay: 0.2s;">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="img/service3.jpg" alt="通いやすい回数券制とボクササイズ"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute top-0 left-0 bg-gold text-white font-serif text-2xl font-bold px-4 py-2">
+                                03</div>
+                        </div>
+                        <div
+                            class="p-8 flex-1 border-t-2 border-gold/20 group-hover:border-gold transition-colors duration-300">
+                            <h3 class="text-xl font-bold mb-4 leading-snug">通いやすい回数券制と<br>充実設備</h3>
+                            <p class="text-gray-dark text-sm leading-relaxed">
+                                割引付きの回数券制で、自分のペースに合わせて通いやすいのが魅力。シャワー室・駐車場も完備し、満足度の高いボクササイズも取り扱っています。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="moving-gradient-gold py-16 px-4 text-center">
+            <div class="max-w-3xl mx-auto fade-in">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 tracking-wide">理想の身体を手に<br
+                        class="md:hidden">入れる第一歩を。</h2>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-white text-gold font-bold rounded-sm shadow-xl hover:shadow-2xl transform hover:-translate-y-1 transition duration-300">
+                        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                        Instagramご予約
+                    </a>
+                    <a href="tel:05054485048"
+                        class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-black text-white hover:bg-neutral-900 border border-gold hover:border-gold font-bold rounded-sm shadow-xl hover:shadow-2xl transform hover:-translate-y-1 transition duration-300">
+                        <svg class="w-6 h-6 mr-2 text-gold" fill="none" stroke="currentColor" stroke-width="2.5"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        電話でお問い合わせ
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MENU Section -->
+        <section id="menu" class="py-24 relative bg-fixed bg-center bg-cover"
+            style="background-image: url('img/menubg.avif');">
+            <!-- Background Overlay to ensure text readability -->
+            <div class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-16 fade-in">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-2">MENU & PRICE</span>
+                    <h2 class="text-3xl font-bold text-white">メニュー・料金</h2>
+                </div>
+
+                <!-- おすすめメニュー -->
+                <div
+                    class="moving-gradient-dark text-white p-8 md:p-12 shadow-2xl mb-16 relative overflow-hidden fade-in rounded-sm border border-gold/30">
+                    <div
+                        class="absolute top-0 right-0 bg-gold text-white text-xs font-bold px-4 py-2 uppercase tracking-widest">
+                        Recommended</div>
+                    <div class="text-center mb-6">
+                        <p class="text-gold font-bold tracking-widest mb-2">イチオシコース</p>
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4">月6回コース</h3>
+                        <p class="font-serif text-gold font-bold tracking-tighter leading-none mt-4 mb-4"
+                            style="font-size: 70px !important;">
+                            35,000<span class="text-white font-sans ml-4 tracking-normal font-normal align-middle"
+                                style="font-size: 30px !important;">円（税込）</span>
+                        </p>
+                    </div>
+                    <div class="max-w-2xl mx-auto text-center border-t border-gray-600 pt-6">
+                        <p class="leading-relaxed text-gray-300">
+                            週1回以上のペースでしっかり通いたい方に<br class="md:hidden">おすすめのコースです。<br>
+                            ダイエットや身体の引き締めを目指しながら、<br class="md:hidden">無理なく継続しやすい内容となっています。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- その他メニュー -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 fade-in">
+                    <div
+                        class="bg-white/95 backdrop-blur-md p-8 text-center hover:border-gold border-2 border-transparent transition duration-300 shadow-xl rounded-sm flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3 text-black">月2回コース</h4>
+                            <p class="text-gold font-serif font-bold mb-4"
+                                style="font-size: 50px !important; line-height: 1;">12,600<span
+                                    class="text-black font-sans font-normal ml-2 tracking-normal align-middle"
+                                    style="font-size: 18px !important;">円（税込）</span>
+                            </p>
+                        </div>
+                        <p class="text-sm text-gray-dark leading-relaxed mt-2">まずは気軽に始めたい方におすすめ。</p>
+                    </div>
+                    <div
+                        class="bg-white/95 backdrop-blur-md p-8 text-center hover:border-gold border-2 border-transparent transition duration-300 shadow-xl rounded-sm flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3 text-black">月4回コース</h4>
+                            <p class="text-gold font-serif font-bold mb-4"
+                                style="font-size: 50px !important; line-height: 1;">24,000<span
+                                    class="text-black font-sans font-normal ml-2 tracking-normal align-middle"
+                                    style="font-size: 18px !important;">円（税込）</span>
+                            </p>
+                        </div>
+                        <p class="text-sm text-gray-dark leading-relaxed mt-2">週1回ペースで無理なく続けたい方におすすめ。</p>
+                    </div>
+                    <div
+                        class="bg-white/95 backdrop-blur-md p-8 text-center hover:border-gold border-2 border-transparent transition duration-300 shadow-xl rounded-sm flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3 text-black">月8回コース</h4>
+                            <p class="text-gold font-serif font-bold mb-4"
+                                style="font-size: 50px !important; line-height: 1;">45,600<span
+                                    class="text-black font-sans font-normal ml-2 tracking-normal align-middle"
+                                    style="font-size: 18px !important;">円（税込）</span>
+                            </p>
+                        </div>
+                        <p class="text-sm text-gray-dark leading-relaxed mt-2">短期集中で引き締めを目指したい方におすすめ。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY Section -->
+        <section id="gallery" class="py-24 bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 fade-in">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-2">GALLERY</span>
+                    <h2 class="text-3xl font-bold text-black">ジムの雰囲気・設備</h2>
+                </div>
+            </div>
+
+            <!-- Swiper Slider -->
+            <div class="swiper gallery-swiper fade-in relative">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery.jpg" alt="ジム風景1" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery1.jpg" alt="ジム風景2" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery2.jpg" alt="ジム風景3" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery3.jpg" alt="ジム風景4" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery4.jpg" alt="ジム風景5" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery5.jpg" alt="ジム風景6" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 7 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery6.jpg" alt="ジム風景7" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 8 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery7.jpg" alt="ジム風景8" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 9 -->
+                    <div class="swiper-slide">
+                        <div class="img-wrap h-64 md:h-96 relative group">
+                            <img src="img/gallery8.jpg" alt="ジム風景9" class="w-full h-full object-cover">
+                            <div
+                                class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination mt-8"></div>
+
+                <!-- Navigation -->
+                <div class="swiper-button-prev hidden md:flex"></div>
+                <div class="swiper-button-next hidden md:flex"></div>
+            </div>
+
+            <div class="text-center mt-6 fade-in">
+                <p class="text-gray-dark text-sm md:text-base">清潔感のある開放的な空間で、<br
+                        class="md:hidden">リラックスしてトレーニングに集中していただけます。</p>
+            </div>
+        </section>
+
+        <!-- MESSAGE : 40% Text / 60% Image Strict Layout -->
+        <section id="message" class="flex flex-col md:flex-row w-full">
+            <!-- Left 40%: Text Area with Moving Gradient -->
+            <div
+                class="w-full md:w-[40%] moving-gradient-light text-black flex flex-col justify-center px-8 py-20 md:px-12 lg:px-16 order-2 md:order-1 relative border-r border-gray-200">
+                <div class="fade-in">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-4">MESSAGE</span>
+                    <h2 class="text-2xl md:text-3xl font-bold leading-tight mb-8">やさしく通いやすい<br
+                            class="md:hidden">雰囲気づくりを大切に</h2>
+
+                    <div class="space-y-4 text-gray-dark leading-relaxed text-sm md:text-base">
+                        <p>初めてパーソナルジムに通う方にも安心してご来店いただけるよう、やさしく通いやすい雰囲気づくりを大切にしています。</p>
+                        <p>短期間で身体の変化を目指しながら、無理なく続けられるジムとして、一人ひとりに寄り添ったサポートを行ってまいります。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 60%: Image Area -->
+            <div class="w-full md:w-[60%] h-[400px] md:h-auto img-wrap order-1 md:order-2">
+                <img src="img/message.jpg" alt="優しい雰囲気のジム設備" class="w-full h-full object-cover object-center">
+            </div>
+        </section>
+
+        <!-- STAFF : 40% Text / 60% Image Strict Layout (Reversed layout for variety, but still 40/60 rule) -->
+        <section id="staff" class="flex flex-col-reverse md:flex-row-reverse w-full bg-black">
+            <!-- Text 40% -->
+            <div
+                class="w-full md:w-[40%] moving-gradient-dark text-white flex flex-col justify-center px-8 py-20 md:px-12 lg:px-16 relative">
+                <div class="fade-in">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-4">TRAINER</span>
+                    <h2 class="text-3xl font-bold mb-2">杉田 将三</h2>
+                    <p class="text-sm text-gray-400 mb-8">スギタ ショウゾウ</p>
+
+                    <div class="mb-6 inline-block bg-white/10 px-4 py-2 border border-white/20 text-sm">
+                        <p>代表・トレーナー</p>
+                        <p class="text-gold">元 加圧インストラクター / <br class="md:hidden">トレーニング全般・ボクササイズ担当</p>
+                    </div>
+
+                    <div class="space-y-4 text-gray-300 leading-relaxed text-sm md:text-base">
+                        <p>初めまして。LIFEisROSE岸和田パーソナルジム代表の杉田将三です。</p>
+                        <p>16歳からパーソナルトレーナーとして活動を始め、現在はトレーニング全般とボクササイズを担当しています。</p>
+                        <p>ボディメイクを通して得た経験を活かし、お客様一人ひとりの目標に合わせてしっかりサポートいたします。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 60% -->
+            <div class="w-full md:w-[60%] h-[350px] sm:h-[400px] md:h-[600px] lg:h-auto img-wrap">
+                <img src="img/ser.jpg" alt="トレーナー 杉田将三"
+                    class="w-full h-full object-cover object-[80%_15%] md:object-[80%_15%] transition duration-700">
+            </div>
+        </section>
+
+        <!-- CONTACT Section -->
+        <section id="contact" class="py-24 moving-gradient-light">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 fade-in">
+                <div class="text-center mb-16">
+                    <span class="text-gold font-serif text-sm tracking-widest block mb-2">CONTACT & ACCESS</span>
+                    <h2 class="text-3xl font-bold text-black">店舗情報</h2>
+                </div>
+
+                <div class="bg-white shadow-xl p-8 md:p-12 border-t-4 border-black">
+                    <div class="grid grid-cols-1 md:grid-cols-1 gap-8">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-black mb-6 border-b border-gray-200 pb-4">
+                                LIFE is ROSE <span class="text-sm font-sans text-gray-dark ml-2">ライフイズローズ</span>
+                            </h3>
+
+                            <dl class="space-y-6">
+                                <div class="flex flex-col md:flex-row border-b border-gray-100 pb-4">
+                                    <dt class="w-32 font-bold text-gold mb-1 md:mb-0">住所</dt>
+                                    <dd class="flex-1 text-gray-dark">
+                                        〒596-0825<br>大阪府岸和田市土生町７丁目8-26
+                                    </dd>
+                                </div>
+                                <div class="flex flex-col md:flex-row border-b border-gray-100 pb-4">
+                                    <dt class="w-32 font-bold text-gold mb-1 md:mb-0">電話番号</dt>
+                                    <dd class="flex-1 text-gray-dark">
+                                        <a href="tel:05054485048"
+                                            class="hover:text-gold transition font-semibold">050-5448-5048</a>
+                                    </dd>
+                                </div>
+                                <div class="flex flex-col md:flex-row border-b border-gray-100 pb-4">
+                                    <dt class="w-32 font-bold text-gold mb-1 md:mb-0">営業時間</dt>
+                                    <dd class="flex-1 text-gray-dark">
+                                        平日 14:00〜22:00<br>
+                                        土日 9:00〜22:00<br>
+                                        祝日 14:00〜22:00
+                                    </dd>
+                                </div>
+                                <div class="flex flex-col md:flex-row border-b border-gray-100 pb-4">
+                                    <dt class="w-32 font-bold text-gold mb-1 md:mb-0">定休日</dt>
+                                    <dd class="flex-1 text-gray-dark">不定休</dd>
+                                </div>
+                                <div class="flex flex-col md:flex-row">
+                                    <dt class="w-32 font-bold text-gold mb-1 md:mb-0">SNS</dt>
+                                    <dd class="flex-1">
+                                        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+                                            class="inline-flex items-center text-black hover:text-gold transition font-bold">
+                                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                            </svg>
+                                            Instagram公式アカウント
+                                        </a>
+                                    </dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black pt-8 pb-28 md:py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <a href="#" class="font-serif text-xl tracking-widest text-white mb-4 block">LIFE is ROSE</a>
+            <p class="text-gray-500 text-sm">&copy; LIFE is ROSE All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed CTA Button (Mobile only for better UX) -->
+    <div
+        class="md:hidden fixed bottom-0 left-0 w-full z-40 p-3 bg-white/95 backdrop-blur-sm border-t border-gray-200 flex space-x-2">
+        <a href="jump01.html" target="_blank" rel="noopener noreferrer"
+            class="flex-1 flex items-center justify-center py-3 bg-gold text-white text-sm font-bold rounded shadow-md">
+            Instagram予約
+        </a>
+        <a href="tel:05054485048"
+            class="flex-1 flex items-center justify-center py-3 bg-black text-gold border border-gold text-sm font-bold rounded shadow-md">
+            電話で予約・問合せ
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed bottom-24 md:bottom-8 right-6 z-40 w-12 h-12 bg-gold hover:bg-black text-white hover:text-gold border border-transparent hover:border-gold rounded-full flex items-center justify-center shadow-lg transform translate-y-10 scale-90 opacity-0 pointer-events-none transition-all duration-300"
+        aria-label="ページトップへ戻る">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Scripts -->
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

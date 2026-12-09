@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>キズケアクリニック | 形成外科・皮膚科・美容外科</title>
+    <meta name="description" content="日常的なケガから傷跡の悩みまで、傷の事なら迷わずご相談下さい。<br>大阪府堺市なかもず駅徒歩2分のキズケアクリニック。<br>">
+    <!-- OGP Settings -->
+    <meta property="og:title" content="キズケアクリニック | 形成外科・皮膚科・美容外科">
+    <meta property="og:description" content="日常的なケガから傷跡の悩みまで、傷の事なら迷わずご相談下さい。<br>大阪府堺市なかもず駅徒歩2分のキズケアクリニック。<br>">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kizucare-cl.com">
+    <meta property="og:image" content="https://kizucare-cl.happytry.org/img/eyecatch.png">
+    <!-- Favicon -->
+    <link rel="icon" href="https://kizucare-cl.happytry.org//img/favicon.jpg" type="image/x-icon">
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#002B5B',
+                        accent: '#0ABAB5',
+                        textMain: '#333333'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Google Fonts: Noto Serif JP for Mincho -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./CSS/style.css?v=1.1">
+    <style>
+        @media (max-width: 767px) {
+            .text-2xl {
+                font-size: 1.3rem !important;
+            }
+
+            .p-6 {
+                padding: 30px 10px !important;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .md\:text-5xl {
+                font-size: 3rem !important;
+                line-height: 1.3 !important;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .lg\:px-12 {
+                padding-left: 2rem !important;
+                padding-right: 2rem !important;
+            }
+
+            .lg\:p-10 {
+                padding: 2rem !important;
+            }
+
+            #message .lg\:gap-20 {
+                gap: 1rem !important;
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .xl\:pr-32 {
+                padding-right: 2rem !important;
+            }
+
+            .xl\:pl-20 {
+                padding-left: 2rem !important;
+            }
+
+            .xl\:p-32 {
+                padding: 3rem !important;
+            }
+        }
+
+        /* Case slider navigation button styles */
+        .case-slider-1,
+        .case-slider-2,
+        .case-slider-3,
+        .case-slider-4,
+        .case-slider-5 {
+            --swiper-navigation-color: #ffffff;
+            --swiper-theme-color: #b58e06;
+            --swiper-navigation-sides-offset: 12px;
+            overflow: hidden;
+        }
+
+        .case-slider-1 .swiper-button-prev::after,
+        .case-slider-1 .swiper-button-next::after,
+        .case-slider-2 .swiper-button-prev::after,
+        .case-slider-2 .swiper-button-next::after,
+        .case-slider-3 .swiper-button-prev::after,
+        .case-slider-3 .swiper-button-next::after,
+        .case-slider-4 .swiper-button-prev::after,
+        .case-slider-4 .swiper-button-next::after,
+        .case-slider-5 .swiper-button-prev::after,
+        .case-slider-5 .swiper-button-next::after {
+            font-size: 20px;
+            font-weight: bold;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+</head>
+
+<body class="bg-gray-50 text-textMain antialiased" oncontextmenu="return false;" oncopy="return false;"
+    onselectstart="return false;">
+
+    <!-- Header -->
+    <header class="header fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4">
+        <h1 class="flex items-center">
+            <a href="./jump02.html" target="_blank">
+                <img src="./img/logo.png" alt="キズケアクリニック" class="h-8 md:h-10 object-contain"
+                    onerror="this.src='https://placehold.co/240x40/f4ebe1/5a4a42?text=Kizucare+Clinic'">
+            </a>
+        </h1>
+
+        <!-- PC Nav -->
+        <nav class="hidden lg:flex items-center gap-5 xl:gap-8">
+            <a href="#about" class="nav-link font-medium text-sm xl:text-base">当院について</a>
+            <a href="#service" class="nav-link font-medium text-sm xl:text-base">診療案内</a>
+            <a href="#menu" class="nav-link font-medium text-sm xl:text-base">料金</a>
+            <a href="#voice" class="nav-link font-medium text-sm xl:text-base">FAQ</a>
+            <a href="#access" class="nav-link font-medium text-sm xl:text-base">アクセス</a>
+            <div class="flex items-center gap-3">
+                <a href="./jump03.html" target="_blank"
+                    class="flex items-center justify-center font-bold tracking-widest text-[#0ABAB5] border border-[#0ABAB5] hover:bg-[#0ABAB5] hover:text-white rounded-full text-xs xl:text-sm w-[130px] xl:w-[150px] py-2.5 transition-colors">Instagram</a>
+                <a href="./jump01.html" target="_blank"
+                    class="flex items-center justify-center font-bold tracking-widest text-white bg-[#0ABAB5] hover:opacity-80 rounded-full text-xs xl:text-sm w-[130px] xl:w-[150px] py-2.5 transition-opacity">WEB予約</a>
+            </div>
+        </nav>
+
+        <!-- SP Hamburger -->
+        <button id="hamburger-btn" class="lg:hidden focus:outline-none" aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- SP Mobile Menu (Outside Header) -->
+    <div id="mobile-menu" class="mobile-menu-overlay">
+        <div id="close-menu-btn" class="mobile-menu-close">× </div>
+        <nav class="flex flex-col items-center gap-2 text-xl text-primary font-bold">
+            <a href="#about" class="mobile-link">当院について</a>
+            <a href="#service" class="mobile-link">診療案内</a>
+            <a href="#menu" class="mobile-link">料金</a>
+            <a href="#voice" class="mobile-link">FAQ</a>
+            <a href="#access" class="mobile-link">アクセス</a>
+            <div class="flex flex-col gap-4 mt-4 w-[80%] max-w-[300px]">
+                <a href="./jump03.html" target="_blank"
+                    class="flex items-center justify-center font-bold tracking-widest text-[#0ABAB5] border-2 border-[#0ABAB5] hover:bg-[#0ABAB5] hover:text-white rounded-full text-base px-6 py-3 transition-colors">Instagram</a>
+                <a href="./jump01.html" target="_blank"
+                    class="flex items-center justify-center font-bold tracking-widest text-white bg-[#0ABAB5] hover:opacity-90 rounded-full text-base px-6 py-3 transition-opacity">WEB予約</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- FV (First View) Elegant Dental Version -->
+    <section
+        class="w-full h-auto md:h-screen min-h-screen pt-[64px] md:pt-[72px] flex flex-col-reverse md:flex-row bg-[#fdfcfa] relative overflow-hidden"
+        style="font-family: 'Noto Sans JP', sans-serif;">
+
+        <!-- Left Column: Messaging & Branding -->
+        <div
+            class="w-full md:w-[50%] lg:w-[48%] xl:w-[45%] py-12 md:py-0 h-auto md:h-full relative flex flex-col justify-center px-4 md:px-0 md:pl-12 lg:pl-16 xl:pl-20 z-10 shadow-xl md:shadow-none bg-gradient-to-br from-[#ffffff] via-[#fcfaf7] to-[#f4ebe1]">
+
+            <!-- Content Group (Vertically centered by the parent flex container) -->
+            <div class="z-10 flex flex-col justify-center relative items-center md:items-start">
+                <!-- Logo -->
+                <img src="./img/logo.png" alt="キズケアクリニック"
+                    class="h-16 md:h-20 lg:h-[80px] mb-6 md:mb-8 xl:mb-10 object-contain anim-fade-up"
+                    onerror="this.src='https://placehold.co/280x60/f4ebe1/5a4a42?text=Kizucare+Clinic'">
+
+                <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-[32px] font-bold tracking-widest text-[#0ABAB5] leading-[1.5] whitespace-nowrap anim-fade-up anim-delay-1 drop-shadow-[0_2px_15px_rgba(255,255,255,0.9)] text-center md:text-left"
+                    style="font-family: 'Noto Serif JP', serif;">
+                    日常的なケガから傷跡の悩みまで<br>
+                    <span class="font-extrabold">傷の事なら迷わず</span>ご相談下さい
+                </h2>
+
+                <!-- Separator (Underline just below the text) -->
+                <div
+                    class="h-[3px] md:h-[4px] w-full max-w-[280px] md:max-w-[340px] xl:max-w-[200px] mt-2 mb-3 lg:mb-4 bg-[#0ABAB5] anim-fade-up anim-delay-2 shadow-[0_2px_10px_rgba(255,255,255,0.9)]">
+                </div>
+
+                <p class="mt-3 lg:mt-4 text-[14px] md:text-[15px] xl:text-[15px] text-[#333333] tracking-[0.1em] font-extrabold leading-loose text-center md:text-left anim-fade-up anim-delay-3 drop-shadow-[0_2px_10px_rgba(255,255,255,0.9)]"
+                    style="font-family: 'Noto Serif JP', serif;">
+                    駅徒歩二分の好立地<br>
+                    日帰り手術にも対応・女性医師の安心診療
+                </p>
+
+                <!-- Table Container moved here and made smaller -->
+                <div
+                    class="w-full max-w-[420px] bg-[#fdfcfa]/95 border border-[#d2b48c] p-3 md:p-4 shadow-sm text-[#4a4a4a] z-10 rounded-xl mt-6 md:mt-8 anim-fade-up anim-delay-4">
+                    <table
+                        class="w-full text-center text-[10px] md:text-xs xl:text-[13px] border-collapse font-serif tracking-widest font-bold"
+                        style="font-family: 'Noto Serif JP', serif;">
+                        <thead>
+                            <tr class="border-b border-[#cdb79a]">
+                                <th
+                                    class="py-2 text-left font-bold pl-1 lg:pl-2 text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm whitespace-nowrap">
+                                    診療時間</th>
+                                <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">月</th>
+                                <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">火</th>
+                                <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">水</th>
+                                <th class="py-2 font-bold text-gray-500 text-[11px] md:text-xs xl:text-sm">木</th>
+                                <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">金</th>
+                                <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">土</th>
+                                <th
+                                    class="py-2 font-bold text-gray-500 text-[11px] md:text-xs xl:text-sm whitespace-nowrap">
+                                    日･祝</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-[#e6dac3]">
+                                <td
+                                    class="py-2 text-left tracking-widest pl-1 lg:pl-2 text-[9px] md:text-[10px] text-[#333] font-sans font-bold whitespace-nowrap">
+                                    09:00～12:30</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                            </tr>
+                            <tr>
+                                <td
+                                    class="py-2 text-left tracking-widest pl-1 lg:pl-2 text-[9px] md:text-[10px] text-[#333] font-sans font-bold whitespace-nowrap">
+                                    12:30～16:30</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="mt-2 md:mt-3 pt-1 text-[10px] md:text-xs xl:text-[13px] text-[#333333] tracking-widest text-left font-serif font-bold lg:pl-1"
+                        style="font-family: 'Noto Serif JP', serif;">
+                        【休診日】 水曜日・日曜日・祝祭日
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Hero Visual & Schedule Table -->
+        <div class="w-full md:flex-1 h-[45vh] md:h-full relative flex flex-col min-w-0 overflow-hidden z-0">
+            <!-- FV Image Slider -->
+            <div id="fv-slider" class="w-full h-full relative z-0 flex-shrink-0">
+                <div class="fv-slide active">
+                    <img src="./img/fv1.jpg" alt="Hiro Dental Clinic" class="w-full h-full object-cover">
+                </div>
+                <div class="fv-slide">
+                    <img src="./img/fv2.jpg" alt="Hiro Dental Clinic" class="w-full h-full object-cover">
+                </div>
+                <div class="fv-slide">
+                    <img src="./img/fv3.jpg" alt="Hiro Dental Clinic" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FV Feature Cards (C.png, D.png, E.png) -->
+    <section class="w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 md:py-8 anim-fade-up">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6">
+            <div
+                class="bg-white rounded-2xl border border-[#f4ebe1] shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 group cursor-pointer">
+                <img src="./img/C.png" alt="キズケアクリニック 特徴 1"
+                    class="w-full h-auto object-contain block group-hover:scale-[1.02] transition-transform duration-300 gallery-img-trigger">
+            </div>
+            <div
+                class="bg-white rounded-2xl border border-[#f4ebe1] shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 group cursor-pointer">
+                <img src="./img/D.png" alt="キズケアクリニック 特徴 2"
+                    class="w-full h-auto object-contain block group-hover:scale-[1.02] transition-transform duration-300 gallery-img-trigger">
+            </div>
+            <div
+                class="bg-white rounded-2xl border border-[#f4ebe1] shadow-sm hover:shadow-md overflow-hidden transition-all duration-300 group cursor-pointer">
+                <img src="./img/E.png" alt="キズケアクリニック 特徴 3"
+                    class="w-full h-auto object-contain block group-hover:scale-[1.02] transition-transform duration-300 gallery-img-trigger">
+            </div>
+        </div>
+    </section>
+
+    <section class="section hidden md:block w-full max-w-6xl mx-auto px-4 py-4 md:py-8 anim-fade-up">
+        <div
+            class="bg-gradient-to-br from-[#ffffff] via-[#fdfcfa] to-[#f4ebe1] border border-[#e6dac3] shadow-[0_10px_30px_rgba(0,0,0,0.05)] rounded-2xl p-8 md:p-12 relative overflow-hidden before:content-[''] before:absolute before:top-0 before:left-0 before:w-full before:h-1.5 before:bg-[#b58e06]">
+            <div class="text-center mb-8 md:mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-widest text-[#0ABAB5] mb-3"
+                    style="font-family: 'Noto Serif JP', serif;">ご予約・お問い合わせ</h2>
+                <p class="text-[#002B5B] text-sm md:text-base tracking-widest font-medium">小さなご不安も、<br
+                        class="inline md:hidden">まずはお気軽にご相談ください</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-stretch justify-center gap-4 lg:gap-6">
+                <!-- Telephone Button -->
+                <a href="tel:05054488030"
+                    class="group relative flex-1 flex flex-col items-center justify-center bg-white border-2 border-[#0ABAB5] text-[#0ABAB5] hover:bg-[#0ABAB5] hover:text-white transition-all duration-400 rounded-xl px-4 py-6 shadow-sm hover:shadow-xl hover:-translate-y-1 anim-fade-up anim-delay-1">
+                    <span class="text-xl lg:text-3xl font-bold tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">050-5448-8030<span
+                            class="ml-1 text-sm">➔</span></span>
+                </a>
+
+                <!-- WEB Button -->
+                <a href="./jump01.html" target="_blank"
+                    class="group relative flex-1 flex flex-col items-center justify-center bg-[#0ABAB5] text-white hover:opacity-95 transition-all duration-400 rounded-xl px-4 py-6 shadow-[0_4px_15px_rgba(10,186,181,0.3)] hover:shadow-[0_10px_25px_rgba(10,186,181,0.5)] hover:-translate-y-1 overflow-hidden anim-fade-up anim-delay-2">
+                    <div
+                        class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out">
+                    </div>
+                    <span class="relative text-xl lg:text-3xl font-bold tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">WEB予約 <span class="ml-1 text-sm">➔</span></span>
+                </a>
+
+                <!-- Contact Button -->
+                <a href="#access"
+                    class="group relative flex-1 flex flex-col items-center justify-center bg-[#002B5B] text-white hover:bg-[#0a192f] transition-all duration-400 rounded-xl px-4 py-6 shadow-sm hover:shadow-xl hover:-translate-y-1 anim-fade-up anim-delay-3">
+                    <span class="text-xl lg:text-2xl font-bold tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">アクセス <span class="ml-1 text-sm">➔</span></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main class="w-full overflow-hidden pt-0">
+        <!-- Concerns Section (Restored Overlap Style with Right Extension) -->
+        <section id="concerns" class="section pt-0 pb-10 md:pb-16 lg:pb-20 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 relative">
+                <!-- White Content Block (Box) with Right Extension -->
+                <div class="relative w-full p-8 md:p-14 lg:p-20 mt-0 md:mt-4 lg:mt-8">
+                    <!-- Right-Extending Background -->
+                    <div
+                        class="absolute inset-y-0 left-0 right-[-1000px] bg-white border-l border-t border-b border-[#f4ebe1] shadow-[0_5px_25px_rgba(0,0,0,0.03)] -z-10">
+                    </div>
+
+                    <div class="flex flex-col md:flex-row items-center max-w-full">
+                        <!-- Mobile Image (Enhanced Design) -->
+                        <div class="block md:hidden w-full mb-10 relative px-4 anim-fade-up">
+                            <div
+                                class="absolute -inset-2 bg-[#b58e06]/10 -z-10 translate-x-3 translate-y-3 rounded-2xl">
+                            </div>
+                            <div class="rounded-2xl overflow-hidden border-[8px] border-white shadow-2xl">
+                                <img src="./img/concenr.jpg" alt="お悩みのイメージ" class="w-full h-auto">
+                            </div>
+                        </div>
+
+                        <!-- Left Side: Text Content (Wider to support single-line list) -->
+                        <div class="w-full md:w-[70%] lg:w-[65%] relative z-10">
+                            <div class="mb-10 text-center md:text-left">
+                                <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold tracking-[0.15em] text-[#181817] mb-4"
+                                    style="font-family: 'Noto Serif JP', serif;">こんなお悩み、<br class="md:hidden">ありませんか？
+                                </h2>
+                                <div class="flex items-center justify-center md:justify-start gap-3 text-[#0ABAB5]">
+                                    <span class="h-[1px] w-8 bg-[#0ABAB5]"></span>
+                                    <span
+                                        class="text-[10px] md:text-xs font-bold tracking-[0.3em] uppercase opacity-60">Trouble
+                                        & Concerns</span>
+                                </div>
+                            </div>
+
+                            <ul class="space-y-6 lg:space-y-8 mb-10">
+                                <li class="flex items-start gap-4">
+                                    <span class="text-[#0ABAB5] font-bold text-lg leading-none mt-1">―</span>
+                                    <span
+                                        class="text-[15px] lg:text-[16px] xl:text-[17px] font-bold text-[#444] leading-relaxed tracking-widest text-justify lg:whitespace-nowrap">
+                                        日常的な切り傷やすり傷、<br class="inline md:hidden">やけど等がある方
+                                    </span>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <span class="text-[#0ABAB5] font-bold text-lg leading-none mt-1">―</span>
+                                    <span
+                                        class="text-[15px] lg:text-[16px] xl:text-[17px] font-bold text-[#444] leading-relaxed tracking-widest text-justify lg:whitespace-nowrap">
+                                        「この程度でも大丈夫？」と<br class="inline md:hidden">受診を迷っている方
+                                    </span>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <span class="text-[#0ABAB5] font-bold text-lg leading-none mt-1">―</span>
+                                    <span
+                                        class="text-[15px] lg:text-[16px] xl:text-[17px] font-bold text-[#444] leading-relaxed tracking-widest text-justify lg:whitespace-nowrap">
+                                        以前からの傷跡が気になっている方
+                                    </span>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <span class="text-[#0ABAB5] font-bold text-lg leading-none mt-1">―</span>
+                                    <span
+                                        class="text-[15px] lg:text-[16px] xl:text-[17px] font-bold text-[#444] leading-relaxed tracking-widest text-justify lg:whitespace-nowrap">
+                                        ニキビやニキビ跡のケアをご希望の方
+                                    </span>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <span class="text-[#0ABAB5] font-bold text-lg leading-none mt-1">―</span>
+                                    <span
+                                        class="text-[15px] lg:text-[16px] xl:text-[17px] font-bold text-[#444] leading-relaxed tracking-widest text-justify lg:whitespace-nowrap">
+                                        傷跡が残りやすいので<br class="inline md:hidden">はないかとご不安な方
+                                    </span>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <span class="text-[#0ABAB5] font-bold text-lg leading-none mt-1">―</span>
+                                    <span
+                                        class="text-[15px] lg:text-[16px] xl:text-[17px] font-bold text-[#444] leading-relaxed tracking-widest text-justify lg:whitespace-nowrap">
+                                        美容医療についてのご相談も<br class="inline md:hidden">検討されている方
+                                    </span>
+                                </li>
+                            </ul>
+
+                            <div class="pt-8 border-t border-[#f4ebe1] text-center md:text-left">
+                                <p class="font-bold text-[#0ABAB5] text-lg lg:text-xl tracking-[0.1em] leading-relaxed"
+                                    style="font-family: 'Noto Serif JP', serif;">
+                                    小さなご不安も、<br class="md:hidden">まずは当クリニックへお気軽に<br class="inline md:hidden">ご相談ください。
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Image Overlap (Pops up from the top edge, kept far right) -->
+                        <div
+                            class="hidden md:block absolute -top-4 md:-top-6 lg:-top-8 -right-4 md:-right-8 lg:-right-12 xl:-right-16 w-[45%] lg:w-[43%] z-20 anim-fade-up">
+                            <div class="relative group">
+                                <!-- Creative Backdrop Decor -->
+                                <div
+                                    class="absolute -inset-6 bg-[#b58e06]/5 -z-10 translate-x-6 translate-y-6 rounded-[2rem] group-hover:translate-x-8 group-hover:translate-y-8 transition-transform duration-700">
+                                </div>
+                                <div
+                                    class="absolute -inset-3 border border-[#b58e06]/20 -z-10 rounded-[2rem] group-hover:scale-105 transition-transform duration-700">
+                                </div>
+
+                                <div
+                                    class="relative overflow-hidden rounded-[2rem] border-[12px] border-white shadow-[30px_50px_100px_rgba(0,0,0,0.18)] bg-white group">
+                                    <img src="./img/concenr.jpg" alt="お悩みのイメージ"
+                                        class="w-full h-auto transition-transform duration-1000 group-hover:scale-110">
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about"
+            class="section py-8 md:py-14 lg:py-16 relative overflow-hidden border-t border-[#f4ebe1] bg-[#fdfcfa]">
+            <div class="text-center mb-12 md:mb-16 relative z-50 anim-fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#b58e06] mb-4"
+                    style="font-family: 'Noto Serif JP', serif;">About Us</h2>
+                <div class="h-[2px] w-16 bg-[#b58e06] mx-auto mb-3"></div>
+                <span class="text-sm font-bold text-[#b58e06] tracking-widest">当院について</span>
+            </div>
+
+            <div class="w-full relative px-0 max-w-7xl mx-auto lg:px-6">
+
+                <!-- Content Flexbox (2 Columns) -->
+                <div
+                    class="relative flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-10 mt-10 lg:mt-16">
+
+                    <!-- Left: Two Images (Large) -->
+                    <div
+                        class="w-full lg:w-[50%] relative group z-40 px-4 lg:px-0 order-1 lg:order-1 anim-fade-up anim-delay-1">
+                        <!-- Top Image -->
+                        <div class="relative w-[90%] lg:w-[95%] mr-auto">
+                            <img src="./img/g1.jpg" alt="クリニックロゴ"
+                                class="w-full h-auto shadow-2xl transition-transform duration-700 group-hover:scale-[1.02] object-cover rounded-lg">
+                        </div>
+                        <!-- Bottom Image (Overlapping) -->
+                        <div
+                            class="relative w-[85%] lg:w-[80%] border-[8px] lg:border-[12px] border-white shadow-2xl transition-transform duration-700 group-hover:scale-[1.05] group-hover:-translate-x-2 -mt-8 lg:-mt-8 z-10 rounded-xl overflow-hidden bg-white ml-auto lg:ml-10">
+                            <img src="./img/g2.jpg" alt="院内イメージ" class="w-full h-auto">
+                        </div>
+                    </div>
+
+                    <!-- Right: Central Enriched Text Box -->
+                    <div class="w-full lg:w-[48%] relative z-30 px-4 lg:px-0 order-2 lg:order-2 anim-fade-up">
+                        <!-- Main White Content Box -->
+                        <div
+                            class="bg-white p-8 md:p-14 lg:p-16 shadow-[0_20px_60px_rgba(0,0,0,0.08)] border border-[#f4ebe1] rounded-xl relative">
+                            <h3 class="text-xl md:text-2xl lg:text-[26px] font-bold mb-10 text-[#002B5B] leading-[1.8] tracking-widest text-center md:text-left"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                なかもずの地で<br>皆様に寄り添う医療を
+                            </h3>
+
+                            <div
+                                class="space-y-8 text-[#5a4a42] leading-[2.4] tracking-widest text-[15px] lg:text-[16px] text-justify">
+                                <p>
+                                    なかもず駅周辺で外傷全般と傷跡のケアを中心としたクリニックです。
+                                </p>
+                                <p>
+                                    受傷初期からの適切な処置が、その後の状態を大きく左右します。<br>当院では通院が難しくてもご自宅でケアが継続できるよう、丁寧に指導いたします。<br>
+                                    傷の処置が終わった後も傷跡が気になる方へは、保険診療のみならず、<span
+                                        class="font-bold underline decoration-[#0ABAB5] decoration-2 underline-offset-4">少しでも目立たなくするための選択肢</span>をご用意しております。
+                                </p>
+                                <p class="font-bold text-[#0ABAB5] mt-10 text-[16px] lg:text-[18px]">
+                                    皆様が前向きになれるよう、<br class="inline md:hidden">しっかりと伴走いたします。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+        </section>
+
+        <!-- Points Section -->
+        <section id="features"
+            class="section py-16 lg:py-24 relative overflow-hidden border-t border-[#f4ebe1] bg-[url('./img/2.jpg')] bg-fixed bg-cover bg-center">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-[#fdfcfa]/85 backdrop-blur-[2px]"></div>
+
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="text-center mb-16 relative anim-fade-up">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#0ABAB5] mb-4"
+                        style="font-family: 'Noto Serif JP', serif;">Points</h2>
+                    <div class="h-[2px] w-16 bg-[#0ABAB5] mx-auto mb-3"></div>
+                    <span class="text-sm font-bold text-[#0ABAB5] tracking-widest">当院の4つの特徴</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                    <!-- Point 1 -->
+                    <div
+                        class="bg-white rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-[#f4ebe1] relative group overflow-hidden anim-fade-up flex flex-col">
+                        <div class="w-full h-[220px] overflow-hidden relative">
+                            <img src="./img/Recommend.jpg" alt="女性医師による丁寧なカウンセリング"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute -bottom-4 -right-2 text-[100px] font-black text-white/80 leading-none z-10 font-serif mix-blend-overlay drop-shadow-md">
+                                1</div>
+                        </div>
+                        <div class="p-8 lg:p-10 relative z-10 flex-1 bg-white">
+                            <span
+                                class="inline-block py-1.5 px-4 bg-[#0ABAB5]/10 text-[#0ABAB5] font-bold text-sm tracking-widest rounded-full mb-5">POINT
+                                01</span>
+                            <h3 class="text-xl md:text-2xl font-bold text-[#002B5B] mb-6 leading-relaxed tracking-widest"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                女性医師による<br>丁寧なカウンセリング
+                            </h3>
+                            <p
+                                class="text-[#5a4a42] leading-[2.2] tracking-widest text-[15px] lg:text-[16px] text-justify">
+                                デリケートなお悩みも、女性医師がしっかりと耳を傾けます。<br>
+                                安心してご相談いただける診療環境を大切にしております。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 2 -->
+                    <div
+                        class="bg-white rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-[#f4ebe1] relative group overflow-hidden anim-fade-up anim-delay-1 flex flex-col">
+                        <div class="w-full h-[220px] overflow-hidden relative">
+                            <img src="./img/point2.jpg" alt="プライバシーに配慮した落ち着いた空間"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute -bottom-4 -right-2 text-[100px] font-black text-white/80 leading-none z-10 font-serif mix-blend-overlay drop-shadow-md">
+                                2</div>
+                        </div>
+                        <div class="p-8 lg:p-10 relative z-10 flex-1 bg-white">
+                            <span
+                                class="inline-block py-1.5 px-4 bg-[#0ABAB5]/10 text-[#0ABAB5] font-bold text-sm tracking-widest rounded-full mb-5">POINT
+                                02</span>
+                            <h3 class="text-xl md:text-2xl font-bold text-[#002B5B] mb-6 leading-relaxed tracking-widest"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                プライバシーに配慮した<br>落ち着いた空間
+                            </h3>
+                            <p
+                                class="text-[#5a4a42] leading-[2.2] tracking-widest text-[15px] lg:text-[16px] text-justify">
+                                患者様のプライバシーを尊重し、周囲を気にすることなく落ち着いてご相談や診療を受けていただける空間を整えております。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 3 -->
+                    <div
+                        class="bg-white rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-[#f4ebe1] relative group overflow-hidden anim-fade-up flex flex-col">
+                        <div class="w-full h-[220px] overflow-hidden relative">
+                            <img src="./img/D.jpg" alt="院内オペ室完備で日帰り手術にも対応"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute -bottom-4 -right-2 text-[100px] font-black text-white/80 leading-none z-10 font-serif mix-blend-overlay drop-shadow-md">
+                                3</div>
+                        </div>
+                        <div class="p-8 lg:p-10 relative z-10 flex-1 bg-white">
+                            <span
+                                class="inline-block py-1.5 px-4 bg-[#0ABAB5]/10 text-[#0ABAB5] font-bold text-sm tracking-widest rounded-full mb-5">POINT
+                                03</span>
+                            <h3 class="text-xl md:text-2xl font-bold text-[#002B5B] mb-6 leading-relaxed tracking-widest"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                院内オペ室完備で<br>日帰り手術にも対応
+                            </h3>
+                            <p
+                                class="text-[#5a4a42] leading-[2.2] tracking-widest text-[15px] lg:text-[16px] text-justify">
+                                形成外科や美容外科の手術に対応したオペ室を院内に備えております。<br>
+                                万全の体制を整え、日帰りでの手術も可能です。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Point 4 -->
+                    <div
+                        class="bg-white rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-[#f4ebe1] relative group overflow-hidden anim-fade-up anim-delay-1 flex flex-col">
+                        <div class="w-full h-[220px] overflow-hidden relative">
+                            <img src="./img/E.jpg" alt="なかもず駅1番出口より徒歩2分の立地"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div
+                                class="absolute -bottom-4 -right-2 text-[100px] font-black text-white/80 leading-none z-10 font-serif mix-blend-overlay drop-shadow-md">
+                                4</div>
+                        </div>
+                        <div class="p-8 lg:p-10 relative z-10 flex-1 bg-white">
+                            <span
+                                class="inline-block py-1.5 px-4 bg-[#0ABAB5]/10 text-[#0ABAB5] font-bold text-sm tracking-widest rounded-full mb-5">POINT
+                                04</span>
+                            <h3 class="text-xl md:text-2xl font-bold text-[#002B5B] mb-6 leading-relaxed tracking-widest"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                なかもず駅1番出口より<br>徒歩2分の立地
+                            </h3>
+                            <p
+                                class="text-[#5a4a42] leading-[2.2] tracking-widest text-[15px] lg:text-[16px] text-justify">
+                                大阪メトロ御堂筋線「なかもず駅」から徒歩2分と、大変通いやすい環境です。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- Service Section (Full-Width 50/50 Design) -->
+    <section id="service" class="w-full pb-0 bg-white">
+        <div class="text-center py-10 md:py-16 relative anim-fade-up">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#b58e06] mb-4"
+                style="font-family: 'Noto Serif JP', serif;">Service</h2>
+            <div class="h-[2px] w-16 bg-[#b58e06] mx-auto mb-3"></div>
+            <span class="text-sm font-bold text-[#b58e06] tracking-widest uppercase">診療案内</span>
+        </div>
+
+        <!-- Service 1 (Text Left, Image Right) -->
+        <div class="w-full border-t border-[#f4ebe1] anim-fade-up">
+            <div class="flex flex-col md:flex-row items-stretch min-h-[500px] lg:min-h-[70vh]">
+                <!-- Text Side -->
+                <div
+                    class="w-full md:w-1/2 flex items-center justify-center p-8 md:p-16 lg:p-24 xl:p-32 bg-white order-2 md:order-1">
+                    <div class="max-w-xl">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span
+                                class="text-5xl md:text-6xl font-black text-[#f4ebe1] font-serif leading-none">01</span>
+                            <div class="h-[1px] flex-1 bg-[#b58e06]/30"></div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl lg:text-4xl mb-8 text-[#0ABAB5] font-bold tracking-widest leading-[1.4]"
+                            style="font-family: 'Noto Serif JP', serif;">
+                            既存と最新を掛け合わせた<br>トータルケア
+                        </h3>
+                        <p class="leading-[2.2] tracking-widest text-[#181817] text-[15px] lg:text-[16px] text-justify">
+                            保険診療から美容医療までを組み合わせた総合的なケアを提供いたします。<br>
+                            機能面と美しさの両立を目指し、患者様お一人おひとりの状態に合わせたカスタムメニューをご提案し、しっかりとサポートいたします。
+                        </p>
+                    </div>
+                </div>
+                <!-- Image Side -->
+                <div class="w-full md:w-1/2 relative h-[400px] md:h-auto order-1 md:order-2 overflow-hidden group">
+                    <img src="./img/J.jpg" alt="トータルケア"
+                        class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-black/5"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service 2 (Text Right, Image Left) -->
+        <div class="w-full border-t border-[#f4ebe1] anim-fade-up">
+            <div class="flex flex-col md:flex-row items-stretch min-h-[500px] lg:min-h-[70vh]">
+                <!-- Image Side -->
+                <div class="w-full md:w-1/2 relative h-[400px] md:h-auto order-1 md:order-1 overflow-hidden group">
+                    <img src="./img/K.jpg" alt="栄養サポート"
+                        class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-black/5"></div>
+                </div>
+                <!-- Text Side -->
+                <div
+                    class="w-full md:w-1/2 flex items-center justify-center p-8 md:p-16 lg:p-24 xl:p-32 bg-[#faf9f6] order-2 md:order-2">
+                    <div class="max-w-xl">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span
+                                class="text-5xl md:text-6xl font-black text-[#f4ebe1] font-serif leading-none">02</span>
+                            <div class="h-[1px] flex-1 bg-[#b58e06]/30"></div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl lg:text-4xl mb-8 text-[#0ABAB5] font-bold tracking-widest leading-[1.4]"
+                            style="font-family: 'Noto Serif JP', serif;">
+                            栄養面から体の内側を<br>整えるサポート
+                        </h3>
+                        <p
+                            class="leading-[2.2] tracking-widest text-[#181817] text-[15px] lg:text-[16px] text-justify mb-8">
+                            分子栄養学に基づき、血液データや生活習慣を多角的に分析いたします。<br>
+                            不足しがちな栄養素を把握し、食事やサプリメント、生活指導を通じて、体の内側から根本的な基盤を整えるサポートを行います。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service 3 (Text Left, Image Right) -->
+        <div class="w-full border-t border-b border-[#f4ebe1] anim-fade-up">
+            <div class="flex flex-col md:flex-row items-stretch min-h-[500px] lg:min-h-[70vh]">
+                <!-- Text Side -->
+                <div
+                    class="w-full md:w-1/2 flex items-center justify-center p-8 md:p-16 lg:p-24 xl:p-32 bg-white order-2 md:order-1">
+                    <div class="max-w-xl">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span
+                                class="text-5xl md:text-6xl font-black text-[#f4ebe1] font-serif leading-none">03</span>
+                            <div class="h-[1px] flex-1 bg-[#b58e06]/30"></div>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl lg:text-4xl mb-8 text-[#0ABAB5] font-bold tracking-widest leading-[1.4]"
+                            style="font-family: 'Noto Serif JP', serif;">
+                            傷跡を目立たなくする<br>アートメイク導入
+                        </h3>
+                        <p
+                            class="leading-[2.2] tracking-widest text-[#181817] text-[15px] lg:text-[16px] text-justify mb-8">
+                            傷跡のカモフラージュとして、傷跡アートメイクを導入しております。<br>
+                            専用のアートメイク技術を用いることで、気になる部分を自然にカバーし、患者様がより前向きな気持ちで過ごせるようお手伝いいたします。
+
+                        </p>
+                    </div>
+                </div>
+                <!-- Image Side -->
+                <div class="w-full md:w-1/2 relative h-[400px] md:h-auto order-1 md:order-2 overflow-hidden group">
+                    <img src="./img/service3.jpg" alt="アートメイク"
+                        class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-black/5"></div>
+
+
+                </div>
+            </div>
+    </section>
+
+
+
+    <!-- CTA 2 -->
+    <section class="section hidden md:block w-full max-w-6xl mx-auto px-4 py-8 mb-0 anim-fade-up">
+        <div
+            class="bg-gradient-to-br from-[#ffffff] via-[#fdfcfa] to-[#f4ebe1] border border-[#e6dac3] shadow-[0_10px_30px_rgba(0,0,0,0.05)] rounded-2xl p-8 md:p-12 relative overflow-hidden before:content-[''] before:absolute before:top-0 before:left-0 before:w-full before:h-1.5 before:bg-[#0ABAB5]">
+            <div class="text-center mb-8 md:mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-widest text-[#0ABAB5] mb-3"
+                    style="font-family: 'Noto Serif JP', serif;">ご予約・お問い合わせ</h2>
+                <p class="text-[#002B5B] text-sm md:text-base tracking-widest font-medium">小さなご不安も、<br
+                        class="inline md:hidden">まずはお気軽にご相談ください</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-stretch justify-center gap-4 lg:gap-6">
+                <!-- Telephone Button -->
+                <a href="tel:05054488030"
+                    class="group relative flex-1 flex flex-col items-center justify-center bg-white border-2 border-[#0ABAB5] text-[#0ABAB5] hover:bg-[#0ABAB5] hover:text-white transition-all duration-400 rounded-xl px-4 py-6 shadow-sm hover:shadow-xl hover:-translate-y-1 anim-fade-up anim-delay-1">
+                    <span class="text-xl lg:text-3xl font-bold tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">050-5448-8030<span
+                            class="ml-1 text-sm">➔</span></span>
+                </a>
+
+                <!-- WEB Button -->
+                <a href="./jump01.html" target="_blank"
+                    class="group relative flex-1 flex flex-col items-center justify-center bg-[#0ABAB5] text-white hover:opacity-95 transition-all duration-400 rounded-xl px-4 py-6 shadow-[0_4px_15px_rgba(10,186,181,0.3)] hover:shadow-[0_10px_25px_rgba(10,186,181,0.5)] hover:-translate-y-1 overflow-hidden anim-fade-up anim-delay-2">
+                    <div
+                        class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out">
+                    </div>
+                    <span class="relative text-xl lg:text-3xl font-bold tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">WEB予約 <span class="ml-1 text-sm">➔</span></span>
+                </a>
+
+                <!-- Contact Button -->
+                <a href="#access"
+                    class="group relative flex-1 flex flex-col items-center justify-center bg-[#002B5B] text-white hover:bg-[#0a192f] transition-all duration-400 rounded-xl px-4 py-6 shadow-sm hover:shadow-xl hover:-translate-y-1 anim-fade-up anim-delay-3">
+                    <span class="text-xl lg:text-2xl font-bold tracking-widest"
+                        style="font-family: 'Noto Serif JP', serif;">アクセス <span class="ml-1 text-sm">➔</span></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Menu/Recommend Section -->
+    <section id="menu" class="section w-full relative py-20 lg:py-32 bg-fixed bg-cover bg-center overflow-hidden"
+        style="background-image: url('./img/fv2.jpg');">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-12 md:mb-16 anim-fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-white mb-4 drop-shadow-md"
+                    style="font-family: 'Noto Serif JP', serif;">Recommend</h2>
+                <div class="h-[2px] w-16 bg-[#0ABAB5] mx-auto mb-3"></div>
+                <span class="text-sm font-bold text-white tracking-widest drop-shadow-md">おすすめメニュー</span>
+            </div>
+
+            <div
+                class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16 bg-white/95 rounded-3xl p-8 lg:p-12 shadow-2xl backdrop-blur-sm border border-white/20 anim-fade-up anim-delay-1">
+                <!-- Left: Image (Square) -->
+                <div class="w-full lg:w-1/2 flex justify-center">
+                    <div
+                        class="w-full max-w-[500px] aspect-square rounded-2xl overflow-hidden shadow-lg border-4 border-white">
+                        <img src="./img/Recommend.jpg" alt="おすすめメニュー"
+                            class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                            onerror="this.src='./img/1.jpg'">
+                    </div>
+                </div>
+
+                <!-- Right: Text Content -->
+                <div class="w-full lg:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#0ABAB5] mb-8 tracking-wider leading-[1.6]"
+                        style="font-family: 'Noto Serif JP', serif;">
+                        お一人おひとりに合わせた<br>カスタム提案
+                    </h3>
+
+                    <p
+                        class="text-[#5a4a42] leading-[2.2] tracking-widest text-[15px] lg:text-[16px] text-justify mb-10 border-l-4 border-[#0ABAB5]/30 pl-4">
+                        傷や傷跡の状態には個人差が大きいため、あえて決まったコースは設定しておりません。<br>
+                        一緒に経過を確認しながら、最適なケアをご提案いたします。<br>
+                        まずはお気軽にカウンセリングへお越しください。
+                    </p>
+
+                    <!-- Price Button (Right Aligned) -->
+                    <div class="text-right">
+                        <a href="https://kizucare-cl.com/price/"
+                            class="inline-flex items-center justify-center font-bold tracking-widest text-white bg-[#0ABAB5] hover:opacity-90 rounded-full text-base lg:text-lg px-8 py-4 lg:px-10 lg:py-5 shadow-[0_4px_15px_rgba(10,186,181,0.4)] transition-all hover:shadow-[0_10px_25px_rgba(10,186,181,0.6)] hover:-translate-y-1">
+                            料金表はこちら <span class="ml-2">➔</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical Departments Section -->
+    <section id="departments" class="section py-16 lg:py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 relative anim-fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#0ABAB5] mb-4"
+                    style="font-family: 'Noto Serif JP', serif;">Medical</h2>
+                <div class="h-[2px] w-16 bg-[#0ABAB5] mx-auto mb-3"></div>
+                <span class="text-sm font-bold text-[#0ABAB5] tracking-widest">診療案内</span>
+            </div>
+
+            <!-- 2x2 Grid Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-16 max-w-6xl mx-auto">
+                <!-- 1: 形成外科 -->
+                <div
+                    class="bg-white border border-[#f4ebe1] rounded-3xl shadow-[0_5px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-500 flex flex-col h-full overflow-hidden group anim-fade-up relative">
+                    <div
+                        class="absolute -right-10 -top-10 text-[180px] font-black text-[#f4ebe1] opacity-30 group-hover:scale-110 group-hover:text-[#0ABAB5]/10 transition-all duration-500 font-serif leading-none z-0">
+                        1</div>
+                    <div class="w-full h-48 md:h-56 overflow-hidden relative z-10">
+                        <img src="./img/F.jpg" alt="形成外科"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002B5B]/90 via-[#002B5B]/30 to-transparent">
+                        </div>
+                        <h3 class="absolute bottom-5 left-6 text-2xl md:text-3xl font-bold text-white tracking-widest"
+                            style="font-family: 'Noto Serif JP', serif;">形成外科</h3>
+                    </div>
+                    <div class="p-6 md:p-8 flex-1 flex flex-col relative z-10 bg-white/80 backdrop-blur-sm">
+                        <ul
+                            class="grid grid-cols-1 xl:grid-cols-2 gap-x-4 gap-y-3 mb-8 text-[#5a4a42] text-[14px] font-medium tracking-wide flex-1">
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">切り傷</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">擦り傷（すり傷）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">挫創・挫滅創</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">咬傷（咬み傷）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">熱傷（やけど）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">傷あと（肥厚性瘢痕、ケロイド）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">粉瘤</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">脂肪腫</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">石灰性上皮腫</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">難治性潰瘍（下腿潰瘍）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">褥瘡（床ずれ）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">腋臭症（わきが）</span>
+                            </li>
+                        </ul>
+                        <a href="https://kizucare-cl.com/medical/plastic-surgery/" target="_blank"
+                            class="w-full text-center py-3.5 px-4 bg-[#fcfaf7] border border-[#0ABAB5]/30 text-[#0ABAB5] font-bold text-sm md:text-base rounded-full hover:bg-[#0ABAB5] hover:text-white transition-all duration-300 tracking-widest mt-auto shadow-sm">
+                            詳しく見る <span class="ml-1">➔</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2: 皮膚科 -->
+                <div
+                    class="bg-white border border-[#f4ebe1] rounded-3xl shadow-[0_5px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-500 flex flex-col h-full overflow-hidden group anim-fade-up anim-delay-1 relative">
+                    <div
+                        class="absolute -right-10 -top-10 text-[180px] font-black text-[#f4ebe1] opacity-30 group-hover:scale-110 group-hover:text-[#0ABAB5]/10 transition-all duration-500 font-serif leading-none z-0">
+                        2</div>
+                    <div class="w-full h-48 md:h-56 overflow-hidden relative z-10">
+                        <img src="./img/G.jpg" alt="皮膚科"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002B5B]/90 via-[#002B5B]/30 to-transparent">
+                        </div>
+                        <h3 class="absolute bottom-5 left-6 text-2xl md:text-3xl font-bold text-white tracking-widest"
+                            style="font-family: 'Noto Serif JP', serif;">皮膚科</h3>
+                    </div>
+                    <div class="p-6 md:p-8 flex-1 flex flex-col relative z-10 bg-white/80 backdrop-blur-sm">
+                        <ul
+                            class="grid grid-cols-1 xl:grid-cols-2 gap-x-4 gap-y-3 mb-8 text-[#5a4a42] text-[14px] font-medium tracking-wide flex-1">
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">ニキビ・ニキビ跡</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">皮膚のできもの（ほくろ・いぼ）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">たこ・うおのめ</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">巻き爪・陥入爪</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">水虫（足白癬）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">薄毛治療</span>
+                            </li>
+                        </ul>
+                        <a href="https://kizucare-cl.com/medical/dermatology/" target="_blank"
+                            class="w-full text-center py-3.5 px-4 bg-[#fcfaf7] border border-[#0ABAB5]/30 text-[#0ABAB5] font-bold text-sm md:text-base rounded-full hover:bg-[#0ABAB5] hover:text-white transition-all duration-300 tracking-widest mt-auto shadow-sm">
+                            詳しく見る <span class="ml-1">➔</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3: 美容外科 -->
+                <div
+                    class="bg-white border border-[#f4ebe1] rounded-3xl shadow-[0_5px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-500 flex flex-col h-full overflow-hidden group anim-fade-up anim-delay-2 relative">
+                    <div
+                        class="absolute -right-10 -top-10 text-[180px] font-black text-[#f4ebe1] opacity-30 group-hover:scale-110 group-hover:text-[#0ABAB5]/10 transition-all duration-500 font-serif leading-none z-0">
+                        3</div>
+                    <div class="w-full h-48 md:h-56 overflow-hidden relative z-10">
+                        <img src="./img/H.jpg" alt="美容外科"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002B5B]/90 via-[#002B5B]/30 to-transparent">
+                        </div>
+                        <h3 class="absolute bottom-5 left-6 text-2xl md:text-3xl font-bold text-white tracking-widest"
+                            style="font-family: 'Noto Serif JP', serif;">美容外科</h3>
+                    </div>
+                    <div class="p-6 md:p-8 flex-1 flex flex-col relative z-10 bg-white/80 backdrop-blur-sm">
+                        <ul
+                            class="grid grid-cols-1 xl:grid-cols-2 gap-x-4 gap-y-3 mb-8 text-[#5a4a42] text-[14px] font-medium tracking-wide flex-1">
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">二重手術（埋没二重）</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">目の下のたるみ・くま治療</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">糸リフト</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">ボトックス・ヒアルロン酸注射治療</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">婦人科形成</span>
+                            </li>
+                        </ul>
+                        <a href="https://kizucare-cl.com/medical/cosmetic-surgery/" target="_blank"
+                            class="w-full text-center py-3.5 px-4 bg-[#fcfaf7] border border-[#0ABAB5]/30 text-[#0ABAB5] font-bold text-sm md:text-base rounded-full hover:bg-[#0ABAB5] hover:text-white transition-all duration-300 tracking-widest mt-auto shadow-sm">
+                            詳しく見る <span class="ml-1">➔</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4: 自費診療 -->
+                <div
+                    class="bg-white border border-[#f4ebe1] rounded-3xl shadow-[0_5px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(0,0,0,0.08)] transition-all duration-500 flex flex-col h-full overflow-hidden group anim-fade-up anim-delay-3 relative">
+                    <div
+                        class="absolute -right-10 -top-10 text-[180px] font-black text-[#f4ebe1] opacity-30 group-hover:scale-110 group-hover:text-[#0ABAB5]/10 transition-all duration-500 font-serif leading-none z-0">
+                        4</div>
+                    <div class="w-full h-48 md:h-56 overflow-hidden relative z-10">
+                        <img src="./img/I.jpg" alt="自費診療"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002B5B]/90 via-[#002B5B]/30 to-transparent">
+                        </div>
+                        <h3 class="absolute bottom-5 left-6 text-2xl md:text-3xl font-bold text-white tracking-widest"
+                            style="font-family: 'Noto Serif JP', serif;">自費診療</h3>
+                    </div>
+                    <div class="p-6 md:p-8 flex-1 flex flex-col relative z-10 bg-white/80 backdrop-blur-sm">
+                        <ul
+                            class="grid grid-cols-1 xl:grid-cols-2 gap-x-4 gap-y-3 mb-8 text-[#5a4a42] text-[14px] font-medium tracking-wide flex-1">
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">傷跡</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">にきび・にきび跡</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">いぼ・ほくろ</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">薄毛・抜け毛</span>
+                            </li>
+                            <li class="flex items-start gap-2"><span class="text-[#0ABAB5] font-bold mt-0.5">•</span>
+                                <span class="flex-1">肉割れ</span>
+                            </li>
+                        </ul>
+                        <a href="https://kizucare-cl.com/medical/private-treatment/" target="_blank"
+                            class="w-full text-center py-3.5 px-4 bg-[#fcfaf7] border border-[#0ABAB5]/30 text-[#0ABAB5] font-bold text-sm md:text-base rounded-full hover:bg-[#0ABAB5] hover:text-white transition-all duration-300 tracking-widest mt-auto shadow-sm">
+                            詳しく見る <span class="ml-1">➔</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Action Menu -->
+            <div class="text-center mt-6 anim-fade-up">
+                <a href="https://kizucare-cl.com/menu/" target="_blank"
+                    class="inline-flex items-center justify-center font-bold tracking-widest text-white bg-[#002B5B] hover:bg-[#0ABAB5] rounded-full text-base lg:text-xl px-10 py-5 lg:px-14 lg:py-6 shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    施術メニュー一覧 <span class="ml-3">➔</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery"
+        class="section py-16 lg:py-24 bg-[#0ABAB5]/5 relative overflow-hidden border-t border-[#0ABAB5]/10">
+        <div class="max-w-7xl mx-auto px-6 relative z-10 mb-10 md:mb-16">
+            <div class="text-center anim-fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#0ABAB5] mb-4"
+                    style="font-family: 'Noto Serif JP', serif;">Gallery</h2>
+                <div class="h-[2px] w-16 bg-[#0ABAB5] mx-auto mb-3"></div>
+                <span class="text-sm font-bold text-[#0ABAB5] tracking-widest">院内・症例ギャラリー</span>
+            </div>
+        </div>
+
+        <!-- Marquee Wrapper -->
+        <div class="gallery-marquee-wrap anim-fade-up anim-delay-1 pb-4">
+            <div class="gallery-marquee-track">
+                <!-- Set 1 -->
+                <div class="gallery-marquee-item"><img src="./img/g1.jpg" alt="Gallery Image 1" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g2.jpg" alt="Gallery Image 2" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g3.jpg" alt="Gallery Image 3" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g4.jpg" alt="Gallery Image 4" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g5.jpg" alt="Gallery Image 5" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g6.jpg" alt="Gallery Image 6" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g7.jpg" alt="Gallery Image 7" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g8.jpg" alt="Gallery Image 8" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <!-- Set 2 (for infinite scroll) -->
+                <div class="gallery-marquee-item"><img src="./img/g1.jpg" alt="Gallery Image 1" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g2.jpg" alt="Gallery Image 2" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g3.jpg" alt="Gallery Image 3" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g4.jpg" alt="Gallery Image 4" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g5.jpg" alt="Gallery Image 5" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g6.jpg" alt="Gallery Image 6" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g7.jpg" alt="Gallery Image 7" loading="lazy"
+                        class="gallery-img-trigger"></div>
+                <div class="gallery-marquee-item"><img src="./img/g8.jpg" alt="Gallery Image 8" loading="lazy"
+                        class="gallery-img-trigger"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="voice"
+        class="section w-full py-20 lg:py-28 relative overflow-hidden bg-[url('./img/7.jpg')] bg-fixed bg-cover bg-center">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-[#fdfcfa]/85 backdrop-blur-[2px]"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-12 md:mb-16 relative anim-fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#0ABAB5] mb-4"
+                    style="font-family: 'Noto Serif JP', serif;">FAQ</h2>
+                <div class="h-[2px] w-16 bg-[#0ABAB5] mx-auto mb-3"></div>
+                <span class="text-sm font-bold text-[#0ABAB5] tracking-widest">よくある質問</span>
+            </div>
+
+            <div class="space-y-6 max-w-4xl mx-auto anim-fade-up anim-delay-1">
+                <!-- FAQ Item 1 -->
+                <div
+                    class="bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border border-[#f4ebe1] p-6 md:p-8">
+                    <h3
+                        class="flex gap-4 items-start font-bold text-lg md:text-xl text-[#002B5B] mb-4 border-b border-[#f4ebe1] pb-4">
+                        <span class="text-[#0ABAB5] font-serif text-2xl">Q.</span>
+                        <span class="pt-1">診療時間、受付時間について</span>
+                    </h3>
+                    <div class="flex gap-4 items-start text-[#5a4a42] text-[15px] leading-relaxed">
+                        <span class="text-[#f4b400] font-serif text-2xl font-bold">A.</span>
+                        <p class="pt-1">
+                            月、火、木、金：9時～16時30分<br>
+                            土：9時から12時30分<br>
+                            休診日：水、日、祝日
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div
+                    class="bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border border-[#f4ebe1] p-6 md:p-8">
+                    <h3
+                        class="flex gap-4 items-start font-bold text-lg md:text-xl text-[#002B5B] mb-4 border-b border-[#f4ebe1] pb-4">
+                        <span class="text-[#0ABAB5] font-serif text-2xl">Q.</span>
+                        <span class="pt-1">事前の予約は必要でしょうか？</span>
+                    </h3>
+                    <div class="flex gap-4 items-start text-[#5a4a42] text-[15px] leading-relaxed">
+                        <span class="text-[#f4b400] font-serif text-2xl font-bold">A.</span>
+                        <p class="pt-1">
+                            基本的には完全予約制ですので事前にご予約をお願いいたします。<br>
+                            ただし、緊急を要する怪我、やけどの方は診察可能ですのでお電話ください。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div
+                    class="bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border border-[#f4ebe1] p-6 md:p-8">
+                    <h3
+                        class="flex gap-4 items-start font-bold text-lg md:text-xl text-[#002B5B] mb-4 border-b border-[#f4ebe1] pb-4">
+                        <span class="text-[#0ABAB5] font-serif text-2xl">Q.</span>
+                        <span class="pt-1">受診の際に必要なものや書類はありますか？</span>
+                    </h3>
+                    <div class="flex gap-4 items-start text-[#5a4a42] text-[15px] leading-relaxed">
+                        <span class="text-[#f4b400] font-serif text-2xl font-bold">A.</span>
+                        <p class="pt-1">
+                            初診時はマイナ保険証、もしくは保険証、医療証をお持ちください。<br>
+                            お薬手帳や紹介状をお持ちの方は受付にご提出ください。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div
+                    class="bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border border-[#f4ebe1] p-6 md:p-8">
+                    <h3
+                        class="flex gap-4 items-start font-bold text-lg md:text-xl text-[#002B5B] mb-4 border-b border-[#f4ebe1] pb-4">
+                        <span class="text-[#0ABAB5] font-serif text-2xl">Q.</span>
+                        <span class="pt-1">診察は来院しないと受けられませんか？</span>
+                    </h3>
+                    <div class="flex gap-4 items-start text-[#5a4a42] text-[15px] leading-relaxed">
+                        <span class="text-[#f4b400] font-serif text-2xl font-bold">A.</span>
+                        <p class="pt-1">
+                            初診の方は必ずご来院ください。<br>
+                            再診の方で遠方にお住まいの方や通院が困難な方はオンライン診療をご活用ください。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div
+                    class="bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border border-[#f4ebe1] p-6 md:p-8">
+                    <h3
+                        class="flex gap-4 items-start font-bold text-lg md:text-xl text-[#002B5B] mb-4 border-b border-[#f4ebe1] pb-4">
+                        <span class="text-[#0ABAB5] font-serif text-2xl">Q.</span>
+                        <span class="pt-1">駐車場はありますか？</span>
+                    </h3>
+                    <div class="flex gap-4 items-start text-[#5a4a42] text-[15px] leading-relaxed">
+                        <span class="text-[#f4b400] font-serif text-2xl font-bold">A.</span>
+                        <p class="pt-1">
+                            クリニックステーション内に駐車場はございます。<br>
+                            満車の場合は近隣のコインパーキングをご利用ください。<br>
+                            <a href="#"
+                                class="text-[#0ABAB5] underline hover:no-underline font-bold">近隣のコインパーキングMAP</a><br>
+                            路上駐車はお控えください。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div
+                    class="bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border border-[#f4ebe1] p-6 md:p-8">
+                    <h3
+                        class="flex gap-4 items-start font-bold text-lg md:text-xl text-[#002B5B] mb-4 border-b border-[#f4ebe1] pb-4">
+                        <span class="text-[#0ABAB5] font-serif text-2xl">Q.</span>
+                        <span class="pt-1">クレジットカード、電子マネーの取り扱いはありますか？</span>
+                    </h3>
+                    <div class="flex gap-4 items-start text-[#5a4a42] text-[15px] leading-relaxed">
+                        <span class="text-[#f4b400] font-serif text-2xl font-bold">A.</span>
+                        <p class="pt-1">
+                            クレジットカード、電子マネーもご利用いただけます。<br>
+                            クレジットカードは分割も可能です。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bottom Action Button -->
+                <div class="text-center mt-10">
+                    <a href="https://kizucare-cl.com/faq/"
+                        class="inline-flex items-center justify-center font-bold tracking-widest text-white bg-[#0ABAB5] hover:bg-[#002B5B] rounded-full text-base px-10 py-4 shadow-[0_4px_15px_rgba(10,186,181,0.4)] transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        よくある質問をもっと見る <span class="ml-2">➔</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- First Time Patients Section -->
+    <section id="first-time"
+        class="section py-16 lg:py-24 bg-[#0ABAB5]/5 relative overflow-hidden border-y border-[#0ABAB5]/10">
+        <div class="max-w-4xl mx-auto px-6 relative z-10 text-center anim-fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold tracking-widest text-[#002B5B] mb-8"
+                style="font-family: 'Noto Serif JP', serif;">
+                初診の方へ
+            </h2>
+            <div
+                class="bg-white rounded-3xl p-8 md:p-12 shadow-[0_10px_40px_rgba(0,0,0,0.03)] border border-[#0ABAB5]/20">
+                <div class="mb-6 flex justify-center">
+                    <span
+                        class="w-16 h-16 bg-[#0ABAB5]/10 rounded-full flex items-center justify-center text-[#0ABAB5]">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2" />
+                        </svg>
+                    </span>
+                </div>
+                <p class="text-[#5a4a42] text-[15px] md:text-[16px] leading-[2.2] tracking-widest mb-10">
+                    初めて受診される際は、保険診療に必要な<br class="hidden md:block">
+                    <span class="text-[#0ABAB5] font-bold text-lg">「マイナ保険証」</span> または <span
+                        class="text-[#0ABAB5] font-bold text-lg">「資格確認書」</span> をご持参ください。
+                </p>
+                <a href="https://kizucare-cl.com/first/" target="_blank"
+                    class="inline-flex items-center justify-center font-bold tracking-widest text-[#0ABAB5] bg-white border-2 border-[#0ABAB5] hover:bg-[#0ABAB5] hover:text-white rounded-full text-base px-10 py-4 transition-all duration-300 shadow-sm hover:shadow-md">
+                    初診の方へ詳しく見る <span class="ml-2">➔</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="section py-20 lg:py-32 bg-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="w-full lg:w-1/2 anim-fade-up">
+                    <div
+                        class="relative rounded-t-[100px] rounded-bl-[100px] overflow-hidden shadow-[0_15px_40px_rgba(0,0,0,0.08)] border-[12px] border-white bg-white">
+                        <img src="./img/message.jpg" alt="ご不安を受け止め、共に歩むパートナー"
+                            class="w-full h-auto object-cover aspect-[4/5] hover:scale-105 transition-transform duration-1000"
+                            onerror="this.src='./img/1.jpg'">
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 flex flex-col justify-center anim-fade-up anim-delay-1">
+                    <div class="mb-10 relative">
+                        <span
+                            class="text-sm font-bold text-[#0ABAB5] tracking-[0.2em] uppercase mb-4 block">Message</span>
+                        <h2 class="text-3xl md:text-4xl lg:text-4xl font-bold text-[#002B5B] leading-[1.6] tracking-widest"
+                            style="font-family: 'Noto Serif JP', serif;">
+                            ご不安を受け止め<br>
+                            共に歩むパートナー
+                        </h2>
+                    </div>
+                    <div class="w-12 h-[2px] bg-[#0ABAB5] mb-10"></div>
+                    <p
+                        class="text-[#5a4a42] leading-[2.5] tracking-[0.1em] text-[15px] lg:text-[16px] text-justify mb-8">
+                        傷は受傷初期からの対応が、その後の状態を大きく左右します。<br>
+                        また、傷跡のケアには時間はかかりますが、選択肢は増えています。<br>
+                        患者様のご不安をしっかり受け止め、寄り添い伴走するクリニックでありたいと願っております。
+                    </p>
+
+                    <!-- Director Profile Block (Text C) -->
+                    <div class="pt-8 border-t border-[#0ABAB5]/20">
+                        <p class="text-lg md:text-xl font-bold text-[#002B5B] tracking-widest mb-2"
+                            style="font-family: 'Noto Serif JP', serif;">
+                            目谷 雅恵 <span class="text-sm">院長：医師・医学博士<br>
+                                オーソモレキュラーニュートリションドクター
+                            </span>
+                        </p>
+
+                        <p class="text-[#5a4a42] leading-[2.2] tracking-widest text-[15px] lg:text-[16px] text-justify">
+                            きりきず・すりきず・うちきず・やけどなど<br>
+                            日常的な外傷は迷わずご相談ください。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Staff Cards (D, E) -->
+            <div class="max-w-5xl mx-auto px-6 mt-20 md:mt-24 relative z-10 space-y-8 lg:space-y-10">
+                <!-- Card D (Nakamori) -->
+                <div
+                    class="bg-[#fdfcfa] rounded-3xl shadow-[0_5px_20px_rgba(0,0,0,0.03)] border border-[#f4ebe1] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-center gap-8 lg:gap-12 anim-fade-up">
+
+                    <!-- Left Text -->
+                    <div
+                        class="w-full md:w-3/5 text-center md:text-left order-2 md:order-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl md:text-3xl font-bold text-[#002B5B] tracking-widest mb-2"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                中森千種
+                            </h3>
+                            <p class="text-sm md:text-base font-bold text-[#0ABAB5] tracking-widest mb-6">
+                                (看護師:傷跡アートメイク専任)
+                            </p>
+                            <p
+                                class="text-[#5a4a42] text-[15px] lg:text-[16px] leading-[2.2] tracking-widest text-left">
+                                これまでは諦めるしかなかった傷跡に対しても、クリニックの高度な医療アプローチと傷跡アートメイクを組み合わせることで、治療の選択肢を最大限に広げることができます。<br>
+                                お一人おひとりに最適な施術をお届けすることに、私は全力を注いでいます。<br><br>
+
+                                中森千種
+                            </p>
+                        </div>
+                        <!-- Social & Contact Buttons -->
+                        <div class="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-3">
+                            <a href="./jump04.html" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 px-4 py-2.5 w-[200px] bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-xs md:text-sm rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5">
+                                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+                                    <path
+                                        d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.416-.105-.536-.282l-2.073-3.057v2.683c0 .345-.282.63-.627.63-.346 0-.628-.285-.628-.63V8.108c0-.27.174-.51.432-.596.064-.021.133-.031.199-.031.211 0 .416.105.536.282l2.074 3.057V8.108c0-.345.282-.63.627-.63.346 0 .628.285.628.63v4.771zm-5.741.63h-1.256V8.108c0-.345-.282-.63-.627-.63-.345 0-.628.285-.628.63v5.399c0 .345.283.63.628.63h1.883c.349 0 .63-.285.63-.63 0-.346-.281-.63-.63-.63zM6.63 8.108c0-.345-.282-.63-.627-.63-.345 0-.628.285-.628.63v5.399c0 .345.283.63.628.63.345 0 .627-.285.627-.63V8.108zM24 10.314C24 4.943 18.616.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08-.085.643-.388 2.527-.428 2.825-.054.401.246.395.409.263.163-.131 4.398-2.607 6.002-4.457 1.83-2.073 2.886-4.526 2.886-7.209z" />
+                                </svg>
+                                <span>LINE</span>
+                            </a>
+                            <a href="./jump05.html" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 px-4 py-2.5 w-[200px] bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:opacity-90 text-white font-bold text-xs md:text-sm rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5">
+                                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="w-full md:w-2/5 shrink-0 group order-1 md:order-2">
+                        <div class="w-full rounded-2xl overflow-hidden shadow-md bg-gray-100 border-4 border-white">
+                            <img src="./img/B2.jpg" alt="中森千種"
+                                class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card E (Yamamoto) -->
+                <div
+                    class="bg-[#fdfcfa] rounded-3xl shadow-[0_5px_20px_rgba(0,0,0,0.03)] border border-[#f4ebe1] p-6 md:p-8 lg:p-10 flex flex-col md:flex-row items-center gap-8 lg:gap-12 anim-fade-up">
+                    <!-- Left Image -->
+                    <div class="w-full md:w-2/5 shrink-0 group">
+                        <div
+                            class="w-full rounded-2xl overflow-hidden shadow-md bg-gray-100 border-4 border-white flex items-center justify-center min-h-[200px]">
+                            <img src="./img/staff2.jpg" alt="山本志保"
+                                class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                    </div>
+                    <!-- Right Text -->
+                    <div class="w-full md:w-3/5 text-center md:text-left flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl md:text-3xl font-bold text-[#002B5B] tracking-widest mb-2"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                山本志保
+                            </h3>
+                            <p class="text-sm md:text-base font-bold text-[#0ABAB5] tracking-widest mb-6">（アートメイク看護師）
+                            </p>
+                            <p
+                                class="text-[#5a4a42] text-[15px] lg:text-[16px] leading-[2.2] tracking-widest text-left">
+                                医療機関ならではの安全な環境のもと、
+                                お一人おひとりのお顔立ちやご希望に合わせた、
+                                自然な眉・リップをご提案いたします。<br>
+
+                                流行に左右されない、
+                                長く愛していただけるアートメイクを心掛けています。<br><br>
+
+                                山本志保
+                            </p>
+                        </div>
+                        <!-- Social & Contact Buttons -->
+                        <div class="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-3">
+                            <a href="./jump06.html" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 px-4 py-2.5 w-[200px] bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-xs md:text-sm rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5">
+                                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+                                    <path
+                                        d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.416-.105-.536-.282l-2.073-3.057v2.683c0 .345-.282.63-.627.63-.346 0-.628-.285-.628-.63V8.108c0-.27.174-.51.432-.596.064-.021.133-.031.199-.031.211 0 .416.105.536.282l2.074 3.057V8.108c0-.345.282-.63.627-.63.346 0 .628.285.628.63v4.771zm-5.741.63h-1.256V8.108c0-.345-.282-.63-.627-.63-.345 0-.628.285-.628.63v5.399c0 .345.283.63.628.63h1.883c.349 0 .63-.285.63-.63 0-.346-.281-.63-.63-.63zM6.63 8.108c0-.345-.282-.63-.627-.63-.345 0-.628.285-.628.63v5.399c0 .345.283.63.628.63.345 0 .627-.285.627-.63V8.108zM24 10.314C24 4.943 18.616.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08-.085.643-.388 2.527-.428 2.825-.054.401.246.395.409.263.163-.131 4.398-2.607 6.002-4.457 1.83-2.073 2.886-4.526 2.886-7.209z" />
+                                </svg>
+                                <span>LINE</span>
+                            </a>
+                            <a href="./jump07.html" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 px-4 py-2.5 w-[200px] bg-gradient-to-r from-[#f09433] via-[#dc2743] to-[#bc1888] hover:opacity-90 text-white font-bold text-xs md:text-sm rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5">
+                                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+
+
+
+    <!-- Contact & Access Section -->
+    <section id="access"
+        class="section py-20 lg:py-28 bg-[#fdfcfa] relative overflow-hidden before:content-[''] before:absolute before:top-0 before:left-0 before:w-full before:h-1 before:bg-[#b58e06]">
+
+        <!-- Decorative Background Elements -->
+        <div
+            class="absolute top-0 right-0 w-[60%] h-full bg-gradient-to-bl from-[#f4ebe1]/30 to-transparent pointer-events-none -z-10">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-[40%] h-[60%] bg-gradient-to-tr from-[#f4ebe1]/30 to-transparent pointer-events-none -z-10">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 lg:px-6 relative z-10">
+            <div class="text-center mb-16 relative anim-fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold tracking-widest text-[#b58e06] mb-4"
+                    style="font-family: 'Noto Serif JP', serif;">Contact</h2>
+                <div class="h-[2px] w-16 bg-[#b58e06] mx-auto mb-3"></div>
+                <span class="text-sm font-bold text-[#b58e06] tracking-widest">アクセス・お問い合わせ</span>
+            </div>
+
+            <!-- Main Contact Card -->
+            <div
+                class="bg-white rounded-[2rem] shadow-[0_20px_60px_rgba(0,0,0,0.06)] border border-[#f4ebe1] overflow-hidden flex flex-col lg:flex-row">
+
+                <!-- Left: Clinic Info -->
+                <div
+                    class="w-full lg:w-[55%] p-8 md:p-12 lg:p-16 relative flex flex-col justify-between anim-fade-left">
+                    <div>
+                        <div class="mb-10 pb-6 border-b border-[#f4ebe1]">
+                            <img src="./img/logo.png" alt="キズケアクリニック" class="h-10 md:h-12 object-contain"
+                                onerror="this.src='https://placehold.co/280x60/f4ebe1/5a4a42?text=Kizucare+Clinic'">
+                        </div>
+
+                        <!-- Address & Tel Info Grid -->
+                        <div class="flex flex-col gap-6 mb-10">
+                            <!-- Address -->
+                            <div class="anim-fade-up">
+                                <span class="flex items-center text-[#0ABAB5] font-bold text-sm tracking-widest mb-3">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                        </path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                    ご住所
+                                </span>
+                                <p class="text-[#5a4a42] text-[15px] leading-loose tracking-widest font-medium">
+                                    〒591-8025<br>
+                                    大阪府堺市北区長曽根町3082-21　<br>なかもずクリニックステーションⅡ ３階 </p>
+                            </div>
+
+                            <!-- Tel & Close -->
+                            <div class="anim-fade-up anim-delay-1">
+                                <div class="mb-4">
+                                    <span
+                                        class="flex items-center text-[#0ABAB5] font-bold text-sm tracking-widest mb-2">
+                                        <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                            </path>
+                                        </svg>
+                                        お電話
+                                    </span>
+                                    <a href="tel:05054488030"
+                                        class="text-[#0ABAB5] hover:opacity-70 font-bold text-2xl lg:text-[26px] tracking-widest transition-opacity block"
+                                        style="font-family: 'Noto Serif JP', serif;">
+                                        050-5448-8030
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Schedule Table -->
+                        <div
+                            class="bg-[#fdfcfa] rounded-xl border border-[#f4ebe1] p-5 shadow-[0_5px_15px_rgba(0,0,0,0.02)] mb-10">
+                            <span class="font-bold text-[#0ABAB5] block mb-3 text-sm tracking-widest"
+                                style="font-family: 'Noto Serif JP', serif;">■ 診療時間</span>
+                            <table
+                                class="w-full text-center text-[11px] md:text-[13px] border-collapse font-bold tracking-widest text-[#4a4a4a]"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                <thead>
+                                    <tr class="border-b border-[#cdb79a]">
+                                        <th
+                                            class="py-2 text-left font-bold pl-1 lg:pl-2 text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm whitespace-nowrap">
+                                            診療時間</th>
+                                        <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">月
+                                        </th>
+                                        <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">火
+                                        </th>
+                                        <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">水
+                                        </th>
+                                        <th class="py-2 font-bold text-gray-500 text-[11px] md:text-xs xl:text-sm">木
+                                        </th>
+                                        <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">金
+                                        </th>
+                                        <th class="py-2 font-bold text-[#4a4a4a] text-[11px] md:text-xs xl:text-sm">土
+                                        </th>
+                                        <th
+                                            class="py-2 font-bold text-gray-500 text-[11px] md:text-xs xl:text-sm whitespace-nowrap">
+                                            日･祝</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-[#e6dac3]">
+                                        <td
+                                            class="py-2 text-left tracking-widest pl-1 lg:pl-2 text-[9px] md:text-[10px] text-[#333] font-sans font-bold whitespace-nowrap">
+                                            09:00～12:30</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                    </tr>
+                                    <tr>
+                                        <td
+                                            class="py-2 text-left tracking-widest pl-1 lg:pl-2 text-[9px] md:text-[10px] text-[#333] font-sans font-bold whitespace-nowrap">
+                                            12:30～16:30</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] text-xs md:text-sm">●</td>
+                                        <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                        <td class="text-[#0ABAB5] font-extrabold text-sm md:text-base">－</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div class="mt-2 md:mt-3 pt-1 text-[11px] md:text-xs text-[#333333] tracking-widest text-left font-serif font-bold lg:pl-1"
+                                style="font-family: 'Noto Serif JP', serif;">
+                                【休診日】 水曜日・日曜日・祝祭日
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- SNS Links -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-6 border-t border-[#f4ebe1]">
+                        <a href="./jump01.html" target="_blank"
+                            class="flex-1 flex items-center justify-center border border-[#0ABAB5] text-[#0ABAB5] px-4 py-3 hover:bg-[#0ABAB5] hover:text-white transition-all duration-300 font-bold tracking-widest text-[13px] rounded-lg group">
+                            <span class="group-hover:translate-x-1 transition-transform">WEB予約 ➔</span>
+                        </a>
+                        <a href="./jump03.html" target="_blank"
+                            class="flex-1 flex items-center justify-center border border-[#E1306C]/50 text-[#E1306C] px-4 py-3 hover:bg-[#E1306C] hover:text-white hover:border-[#E1306C] transition-all duration-300 font-bold tracking-widest text-[13px] rounded-lg group">
+                            <span class="group-hover:translate-x-1 transition-transform">Instagram ➔</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Google Map -->
+                <div
+                    class="w-full lg:w-[45%] relative bg-[#fdfcfa] anim-fade-right flex items-center justify-center p-2 rounded-2xl">
+                    <!-- Overlay shadow to blend map edges softly -->
+                    <div class="absolute inset-0 ring-1 ring-inset ring-black/5 z-10 pointer-events-none"></div>
+                    <a href="https://maps.google.com/?q=キズケアクリニック" target="_blank" rel="noopener noreferrer"
+                        class="w-full block group relative overflow-hidden rounded-xl border border-[#f4ebe1] shadow-sm">
+                        <img src="./img/map.png" alt="アクセスマップ"
+                            class="w-full h-auto object-contain block group-hover:scale-[1.02] transition-transform duration-300">
+                        <div
+                            class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm text-[#0ABAB5] text-xs font-bold px-3 py-1.5 rounded-full shadow-md group-hover:bg-[#0ABAB5] group-hover:text-white transition-colors z-10">
+                            Google Mapで見る ➔
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Footer Banners (Removed) -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a252f] text-gray-400 py-12 pb-28 md:pb-12 text-sm border-t-4 border-[#0ABAB5]">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start gap-6">
+                <a href="./jump02.html" target="_blank">
+                    <img src="./img/logo.png" alt="キズケアクリニック" class="h-10 object-contain"
+                        style="filter: brightness(0) invert(1);"
+                        onerror="this.src='https://placehold.co/240x40/1a252f/ffffff?text=Kizucare+Clinic'">
+                </a>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 md:gap-6 font-medium">
+                    <a href="#about" class="hover:text-white transition">当院について</a>
+                    <a href="#service" class="hover:text-white transition">診療案内</a>
+                    <a href="#voice" class="hover:text-white transition">よくある質問</a>
+                    <a href="#access" class="hover:text-white transition">アクセス</a>
+                </div>
+            </div>
+            <div class="text-xs md:text-sm tracking-wider">
+                &copy;2026 キズケアクリニック All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- UI Overlays -->
+    <!-- SP Bottom Fixed Navigation CTA -->
+    <div class="sp-fixed-cta h-[70px] shadow-[0_-5px_20px_rgba(0,0,0,0.15)] z-[1000]">
+        <a href="tel:05054488030"
+            class="cta-tel flex flex-col items-center justify-center font-bold text-[#0ABAB5] tracking-widest bg-[#fdfcfa] border-t-4 border-[#0ABAB5] relative overflow-hidden group">
+            <span class="text-[15px] font-serif" style="font-family: 'Noto Serif JP', serif;">050-5448-8030<span
+                    class="ml-1 text-sm">➔</span></span>
+        </a>
+        <a href="./jump01.html" target="_blank"
+            class="cta-web flex flex-col items-center justify-center font-bold text-white tracking-widest bg-[#0ABAB5] border-t-4 border-[#0ABAB5] relative overflow-hidden group">
+            <span class="text-[16px]">WEB予約 ➔</span>
+        </a>
+    </div>
+
+    <!-- Scroll Top Button -->
+    <div id="scroll-top" class="scroll-top shadow-lg">
+        ↑
+    </div>
+
+    <!-- Lightbox Modal (with slider navigation) -->
+    <div id="lightbox-overlay" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="画像ポップアップ">
+        <!-- Close Button -->
+        <button id="lightbox-close" class="lightbox-close" aria-label="閉じる">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+        </button>
+        <!-- Prev Button -->
+        <button id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="前の画像">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+            </svg>
+        </button>
+        <!-- Image -->
+        <div class="lightbox-img-wrap">
+            <img id="lightbox-img" class="lightbox-img" src="" alt="拡大画像">
+        </div>
+        <!-- Next Button -->
+        <button id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="次の画像">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+            </svg>
+        </button>
+        <!-- Counter -->
+        <div id="lightbox-counter" class="lightbox-counter"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./Js/script.js"></script>
+
+    <!-- Scroll-triggered animations via IntersectionObserver -->
+    <script>
+        (function () {
+            // Selectors to animate
+            var selectors = [
+                '.anim-fade-up',
+                '.anim-fade-left',
+                '.anim-fade-right',
+                '.anim-fade',
+                '.anim-fade-down',
+                '.anim-zoom-hero'
+            ];
+
+            var elements = document.querySelectorAll(selectors.join(','));
+
+            if (!elements.length) return;
+
+            // Use IntersectionObserver for performance
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        // Unobserve after reveal - animate once only
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,       // Trigger when 12% of the element is in view
+                rootMargin: '0px 0px -40px 0px'   // Slightly before element fully enters
+            });
+
+            elements.forEach(function (el) {
+                observer.observe(el);
+            });
+        })();
+    </script>
+</body>
+
+</html>

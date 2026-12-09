@@ -1,0 +1,3199 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>女髪の時間 — Beauty Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Shippori+Mincho:wght@300;400;500&family=Jost:wght@200;300;400&display=swap"
+    rel="stylesheet">
+  <meta property="og:site_name" content="女髪の時間">
+  <meta property="og:title" content="女髪の時間 — Beauty Salon">
+  <meta property="og:description" content="静岡県焼津市にある大人女性のための美容サロン「女髪の時間」。ヘア、ボディケア、着付けなど、日常を忘れて自分を整えるひとときをご提供します。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://keppatsu.happytry.org/">
+  <meta property="og:image" content="https://keppatsu.happytry.org/img/eyecatch.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://keppatsu.happytry.org/img/eyecatch.png">
+  <meta itemprop="image" content="https://keppatsu.happytry.org/img/eyecatch.png">
+  <link rel="image_src" href="https://keppatsu.happytry.org/img/eyecatch.png">
+  <style>
+    :root {
+      --ivory: #f7f3ee;
+      --sand: #e8dfd4;
+      --warm-taupe: #a4b09d;
+      --deep-brown: #3a2d24;
+      --muted-sage: #8a9b88;
+      --dusty-rose: #c9908a;
+      --charcoal: #2a2420;
+      --gold: #6b7a63;
+      --light-gold: #8a9b88;
+      --botanical-green: #4a5d4e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--ivory);
+      color: var(--deep-brown);
+      font-family: 'Shippori Mincho', serif;
+      overflow-x: hidden;
+      user-select: none;
+      /* Disable text selection */
+      -webkit-user-select: none;
+      -ms-user-select: none;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 4rem;
+      background: rgba(247, 243, 238, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(196, 168, 130, 0.2);
+    }
+
+    /* ── Hamburger ── */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      z-index: 2000;
+      /* Ensure it's above the mobile menu (1050) */
+      width: 30px;
+      padding: 5px;
+      /* Increase hit area */
+    }
+
+    .hamburger span {
+      width: 100%;
+      height: 2px;
+      /* Thicker for better visibility */
+      background: var(--deep-brown);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* ── Mobile Menu ── */
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: var(--ivory);
+      z-index: 1050;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    .mobile-menu.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .mobile-menu-links {
+      list-style: none;
+      text-align: center;
+    }
+
+    .mobile-menu-links li {
+      margin: 2.5rem 0;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.4s ease;
+    }
+
+    .mobile-menu.active .mobile-menu-links li {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .mobile-menu.active .mobile-menu-links li:nth-child(1) {
+      transition-delay: 0.1s;
+    }
+
+    .mobile-menu.active .mobile-menu-links li:nth-child(2) {
+      transition-delay: 0.2s;
+    }
+
+    .mobile-menu.active .mobile-menu-links li:nth-child(3) {
+      transition-delay: 0.3s;
+    }
+
+    .mobile-menu.active .mobile-menu-links li:nth-child(4) {
+      transition-delay: 0.4s;
+    }
+
+    .mobile-menu.active .mobile-menu-links li:nth-child(5) {
+      transition-delay: 0.5s;
+    }
+
+    .mobile-menu-links a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      letter-spacing: 0.1em;
+      color: var(--deep-brown);
+      text-decoration: none;
+    }
+
+    .mobile-menu-close {
+      position: absolute;
+      top: 25px;
+      right: 25px;
+      font-size: 2.5rem;
+      color: var(--deep-brown);
+      cursor: pointer;
+      line-height: 1;
+      padding: 10px;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 300;
+      letter-spacing: 0.3em;
+      color: var(--deep-brown);
+      text-decoration: none;
+    }
+
+    .nav-logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.78rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--deep-brown);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-reserve {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: var(--deep-brown);
+      padding: 0.65rem 1.6rem;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .nav-reserve:hover {
+      background: var(--gold);
+    }
+
+    /* ══════════════════════════════════════
+     FV — Blumenstrauss Exact Recreation
+  ══════════════════════════════════════ */
+
+    .fv {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 640px;
+      background: #f5f4f2;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* ── Giant background ticker (infinite loop scroll) ── */
+    .fv-bg-ticker {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      width: 100%;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 1;
+      user-select: none;
+      line-height: 1;
+    }
+
+    .fv-bg-ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 22s linear infinite;
+    }
+
+    .fv-bg-ticker-item {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(110px, 16vw, 200px);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--deep-brown);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding-right: clamp(50px, 7vw, 100px);
+      line-height: 1;
+    }
+
+    @keyframes tickerScroll {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* ── Main image panel — centered, floating over text ── */
+    .fv-panel {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(62vw, 920px);
+      height: 100%;
+      z-index: 5;
+      overflow: hidden;
+      background: #222;
+    }
+
+    /* Each scene slide */
+    .fv-scene {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .fv-scene.active {
+      opacity: 1;
+    }
+
+    .fv-scene-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .fv-scene.active .fv-scene-bg {
+      transform: scale(1);
+    }
+
+    /* Gradient "photos" per scene */
+    .fv-scene-1 .fv-scene-bg {
+      background: linear-gradient(160deg, #3a2f28 0%, #6b4e38 30%, #9c7858 60%, #c8aa84 100%);
+    }
+
+    .fv-scene-2 .fv-scene-bg {
+      background: linear-gradient(160deg, #283430 0%, #446252 30%, #6e9278 60%, #a8c4b0 100%);
+    }
+
+    .fv-scene-3 .fv-scene-bg {
+      background: linear-gradient(160deg, #252438 0%, #424268 30%, #706ea8 60%, #aaa8d8 100%);
+    }
+
+    .fv-scene-4 .fv-scene-bg {
+      background: linear-gradient(160deg, #382028 0%, #684050 30%, #9a6878 60%, #c8a0b0 100%);
+    }
+
+    .fv-scene-5 .fv-scene-bg {
+      background: linear-gradient(160deg, #342418 0%, #604838 30%, #907058 60%, #c0a080 100%);
+    }
+
+    /* Subtle vignette overlay */
+    .fv-scene::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, transparent 40%, rgba(20, 16, 12, 0.35) 100%);
+      pointer-events: none;
+    }
+
+    /* Decorative SVG inside each scene */
+    .fv-scene-deco {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* Vertical category label inside panel */
+    .fv-cat-label {
+      position: absolute;
+      top: 50%;
+      left: 2.5rem;
+      transform: translateY(-50%);
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.6s forwards;
+    }
+
+    .fv-cat-label-line {
+      width: 1px;
+      height: 28px;
+      background: rgba(247, 243, 238, 0.45);
+    }
+
+    .fv-cat-label-text {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.58rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: rgba(247, 243, 238, 0.7);
+      writing-mode: vertical-rl;
+    }
+
+    /* ── Copytext — sits below panel left edge ── */
+    .fv-copy {
+      position: absolute;
+      bottom: clamp(1.5rem, 5vh, 4rem);
+      left: calc(50% - min(31vw, 460px) - 20px);
+      z-index: 8;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 1s forwards;
+      max-width: 280px;
+    }
+
+    .fv-copy-text {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+      font-weight: 400;
+      line-height: 2;
+      letter-spacing: 0.08em;
+      color: var(--deep-brown);
+    }
+
+    /* ── Dot navigator — right of panel ── */
+    .fv-dots {
+      position: absolute;
+      right: calc(50% - min(31vw, 460px) - 3.5rem);
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 8;
+      display: flex;
+      flex-direction: row;
+      gap: 0.55rem;
+      align-items: center;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.7s forwards;
+    }
+
+    .fv-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(58, 45, 36, 0.25);
+      cursor: pointer;
+      transition: background 0.35s, transform 0.35s;
+      flex-shrink: 0;
+    }
+
+    .fv-dot.active {
+      background: var(--gold);
+      transform: scale(1.25);
+    }
+
+    /* ── Index card — right side lower corner ── */
+    .fv-card {
+      position: absolute;
+      bottom: clamp(1.5rem, 5vh, 3.5rem);
+      right: calc(50% - min(31vw, 460px) - 20px);
+      z-index: 8;
+      background: var(--deep-brown);
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 1.2rem 2rem 1.2rem 0;
+      min-width: 220px;
+      cursor: pointer;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 1.2s forwards;
+      transition: background 0.3s;
+    }
+
+    .fv-card:hover {
+      background: var(--charcoal);
+    }
+
+    .fv-card-num {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(196, 168, 130, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--light-gold);
+      flex-shrink: 0;
+      margin-left: 1.2rem;
+      transition: border-color 0.3s;
+    }
+
+    .fv-card:hover .fv-card-num {
+      border-color: var(--gold);
+    }
+
+    .fv-card-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.88rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      color: var(--ivory);
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .fv-card-sub {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.58rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(196, 168, 130, 0.55);
+      display: block;
+    }
+
+    /* Index card items — hidden, swapped by JS */
+    .fv-card-item {
+      display: none;
+    }
+
+    .fv-card-item.active {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      width: 100%;
+    }
+
+    /* ── Nav badge (top left of panel) ── */
+    .fv-nav-logo {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      padding: 0 2rem;
+      width: min(62vw, 920px);
+      pointer-events: none;
+    }
+
+    /* ── Scroll hint ── */
+    .fv-scroll {
+      position: absolute;
+      bottom: clamp(1.5rem, 4vh, 3rem);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 2s forwards;
+    }
+
+    .fv-scroll span {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.55rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: rgba(58, 45, 36, 0.4);
+    }
+
+    .fv-scroll::after {
+      content: '';
+      width: 1px;
+      height: 36px;
+      background: linear-gradient(to bottom, rgba(58, 45, 36, 0.3), transparent);
+      animation: scrollPulse 2.2s ease-in-out infinite;
+    }
+
+    /* Reused btns */
+    .btn-primary {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: var(--gold);
+      padding: 1rem 2.2rem;
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      transition: all 0.3s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--gold);
+    }
+
+    .btn-secondary {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: transparent;
+      padding: 1rem 2.2rem;
+      text-decoration: none;
+      border: 1px solid rgba(247, 243, 238, 0.35);
+      transition: all 0.3s;
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ivory);
+    }
+
+    /* ─── TROUBLES ─── */
+    .troubles {
+      padding: 10rem 4rem;
+      background: #fdfcfb;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .troubles-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Optional decorative background text */
+    .troubles-bg-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20vw;
+      font-weight: 300;
+      color: rgba(184, 149, 90, 0.04);
+      white-space: nowrap;
+      letter-spacing: 0.1em;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .troubles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem 4rem;
+      margin-top: 5rem;
+    }
+
+    .troubles-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+      padding: 2.2rem;
+      background: white;
+      border: 1px solid rgba(232, 223, 212, 0.5);
+      box-shadow: 0 10px 30px rgba(58, 45, 36, 0.03);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .troubles-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 50px rgba(58, 45, 36, 0.08);
+      border-color: var(--gold);
+    }
+
+    .troubles-icon {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: var(--gold);
+      font-weight: 300;
+      line-height: 1;
+      opacity: 0.8;
+    }
+
+    .troubles-text {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.95rem;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--deep-brown);
+      letter-spacing: 0.05em;
+    }
+
+    /* ─── BACK TO TOP ─── */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: var(--deep-brown);
+      color: var(--ivory);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      z-index: 99;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.4s;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--gold);
+      transform: translateY(-5px);
+    }
+
+    /* Hide FV elements as per request */
+    .fv-dots,
+    .fv-card {
+      display: none !important;
+    }
+
+    /* Adjust FV for single scene */
+    .fv-scene {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    .fv-scene.fv-scene-1 .fv-scene-bg {
+      background: url("img/FV.jpg") center/cover no-repeat !important;
+      transform: scale(1) !important;
+    }
+
+    /* Hide FV elements as per request */
+    .fv-scene-deco {
+      filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
+    }
+
+    .fv-cat-label {
+      animation: fadeUp 1s ease 1s forwards !important;
+    }
+
+    /* Adjust copy placement for better visibility on single image */
+    .fv-copy {
+      bottom: clamp(2rem, 8vh, 6rem);
+      max-width: 400px;
+      background: rgba(247, 243, 238, 0.85);
+      backdrop-filter: blur(8px);
+      padding: 2.5rem;
+      border-left: 4px solid var(--gold);
+    }
+
+    .fv-copy-text {
+      font-size: clamp(1rem, 1.8vw, 1.4rem);
+      line-height: 2.2;
+      font-weight: 500;
+    }
+
+    @media (max-width: 900px) {
+      .troubles {
+        padding: 6rem 2rem;
+      }
+
+      .troubles-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .troubles-item {
+        padding: 1.8rem;
+      }
+
+      .fv-copy {
+        left: 1rem;
+        right: 1rem;
+        max-width: none;
+        padding: 1.5rem;
+        bottom: 2rem;
+      }
+    }
+
+    @keyframes expandLine {
+      from {
+        width: 0;
+        opacity: 0;
+      }
+
+      to {
+        width: 32px;
+        opacity: 1;
+      }
+    }
+
+    /* FV Responsive */
+    @media (max-width: 900px) {
+      .fv-panel {
+        width: 88vw;
+      }
+
+      .fv-bg-text {
+        font-size: clamp(80px, 14vw, 140px);
+      }
+
+      .fv-copy {
+        left: 1.5rem;
+      }
+
+      .fv-card {
+        right: 1rem;
+        min-width: 180px;
+        padding: 1rem 1.2rem 1rem 0;
+      }
+
+      .fv-card-num {
+        width: 42px;
+        height: 42px;
+        margin-left: 0.8rem;
+      }
+
+      .fv-dots {
+        right: 1rem;
+        flex-direction: row;
+        top: auto;
+        bottom: 6.5rem;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .fv-panel {
+        width: 100vw;
+      }
+
+      .fv-bg-text {
+        display: none;
+      }
+
+      .fv-copy {
+        left: 1rem;
+        bottom: 8.5rem;
+      }
+
+      .fv-card {
+        right: 0.5rem;
+        bottom: 1rem;
+      }
+
+      .fv-dots {
+        bottom: 5.5rem;
+        right: 1rem;
+      }
+    }
+
+    /* ── A. Left edge bar ── */
+    .fv-bar {
+      grid-column: 1;
+      grid-row: 1;
+      background: var(--gold);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 3rem;
+      z-index: 10;
+    }
+
+    .fv-bar-text {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.6rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      opacity: 0;
+      animation: fadeUp 1s ease 1.8s forwards;
+    }
+
+    /* ── B. Brand / copy column ── */
+    .fv-brand {
+      grid-column: 2;
+      grid-row: 1;
+      background: var(--ivory);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      z-index: 5;
+    }
+
+    .fv-brand-top {
+      padding: 3.5rem 3rem 0;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 0.4s forwards;
+    }
+
+    .fv-brand-location {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.6rem;
+      letter-spacing: 0.45em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+      margin-bottom: 2.2rem;
+      display: block;
+    }
+
+    .fv-brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.2rem, 4.5vw, 5.2rem);
+      font-weight: 300;
+      line-height: 0.95;
+      letter-spacing: 0.05em;
+      color: var(--deep-brown);
+    }
+
+    .fv-brand-logo-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.95rem;
+      font-weight: 300;
+      font-style: italic;
+      letter-spacing: 0.18em;
+      color: var(--warm-taupe);
+      margin-top: 0.8rem;
+      display: block;
+    }
+
+    .fv-brand-mid {
+      padding: 0 3rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .fv-brand-divider {
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+      margin-bottom: 2rem;
+      opacity: 0;
+      animation: expandLine 0.8s ease 1s forwards;
+    }
+
+    .fv-brand-copy {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.88rem;
+      font-weight: 300;
+      line-height: 2.5;
+      letter-spacing: 0.08em;
+      color: #6a5848;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 1.1s forwards;
+    }
+
+    .fv-brand-bottom {
+      padding: 0 3rem 3.5rem;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 1.3s forwards;
+    }
+
+    .fv-brand-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem;
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--deep-brown);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(58, 45, 36, 0.25);
+      padding-bottom: 0.4rem;
+      transition: color 0.3s, border-color 0.3s;
+    }
+
+    .fv-brand-cta:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .fv-brand-cta svg {
+      transition: transform 0.3s;
+    }
+
+    .fv-brand-cta:hover svg {
+      transform: translateX(4px);
+    }
+
+    .fv-brand-reserve {
+      display: block;
+      margin-top: 1.2rem;
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: var(--deep-brown);
+      padding: 0.9rem 1.8rem;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.3s;
+    }
+
+    .fv-brand-reserve:hover {
+      background: var(--gold);
+    }
+
+    /* ── C. Visual panel ── */
+    .fv-visual {
+      grid-column: 3;
+      grid-row: 1;
+      position: relative;
+      overflow: hidden;
+      background: #2a2420;
+    }
+
+    .fv-scene {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: opacity;
+    }
+
+    .fv-scene.active {
+      opacity: 1;
+    }
+
+    .fv-scene-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      transition: transform 1.1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .fv-scene.active .fv-scene-bg {
+      transform: scale(1);
+    }
+
+    /* Gradient "photos" for each scene */
+    .fv-scene-1 .fv-scene-bg {
+      background: linear-gradient(145deg, #3d2f26 0%, #6b4e38 35%, #a07a58 65%, #c8a882 100%);
+    }
+
+    .fv-scene-2 .fv-scene-bg {
+      background: linear-gradient(145deg, #2a3428 0%, #4a6245 35%, #7a9a72 65%, #b0c8a8 100%);
+    }
+
+    .fv-scene-3 .fv-scene-bg {
+      background: linear-gradient(145deg, #2a2840 0%, #4a4868 35%, #7a78a0 65%, #b0aed0 100%);
+    }
+
+    .fv-scene-4 .fv-scene-bg {
+      background: linear-gradient(145deg, #3a2830 0%, #6a4850 35%, #9a7880 65%, #c8a8b0 100%);
+    }
+
+    .fv-scene-5 .fv-scene-bg {
+      background: linear-gradient(145deg, #382c20 0%, #685040 35%, #987868 65%, #c8a890 100%);
+    }
+
+    .fv-scene-deco {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .fv-scene-label {
+      position: absolute;
+      bottom: 3rem;
+      left: 3rem;
+      right: 3rem;
+      z-index: 5;
+    }
+
+    .fv-scene-label-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 300;
+      font-style: italic;
+      color: rgba(247, 243, 238, 0.92);
+      letter-spacing: 0.04em;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .fv-scene-label-jp {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.75rem;
+      font-weight: 300;
+      letter-spacing: 0.22em;
+      color: rgba(247, 243, 238, 0.5);
+      display: block;
+    }
+
+    /* gradient bottom overlay for label readability */
+    .fv-scene-label::before {
+      content: '';
+      position: absolute;
+      bottom: -3rem;
+      left: -3rem;
+      right: -3rem;
+      height: 200px;
+      background: linear-gradient(to top, rgba(30, 22, 18, 0.65), transparent);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .fv-visual-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+      background-image:
+        linear-gradient(to right, rgba(247, 243, 238, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(247, 243, 238, 0.035) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .fv-progress {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 2px;
+      background: var(--gold);
+      width: 20%;
+      z-index: 10;
+      transition: width 0.4s ease;
+    }
+
+    /* ── D. Index column ── */
+    .fv-index {
+      grid-column: 4;
+      grid-row: 1;
+      background: var(--deep-brown);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .fv-index-label {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.58rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: rgba(196, 168, 130, 0.45);
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 1.4s forwards;
+    }
+
+    .fv-index-list {
+      list-style: none;
+    }
+
+    .fv-index-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      padding: 1.1rem 0;
+      border-top: 1px solid rgba(196, 168, 130, 0.1);
+      cursor: pointer;
+      position: relative;
+      opacity: 0;
+    }
+
+    .fv-index-item:last-child {
+      border-bottom: 1px solid rgba(196, 168, 130, 0.1);
+    }
+
+    .fv-index-item:nth-child(1) {
+      animation: fadeUp 0.7s ease 1.5s forwards;
+    }
+
+    .fv-index-item:nth-child(2) {
+      animation: fadeUp 0.7s ease 1.62s forwards;
+    }
+
+    .fv-index-item:nth-child(3) {
+      animation: fadeUp 0.7s ease 1.74s forwards;
+    }
+
+    .fv-index-item:nth-child(4) {
+      animation: fadeUp 0.7s ease 1.86s forwards;
+    }
+
+    .fv-index-item:nth-child(5) {
+      animation: fadeUp 0.7s ease 1.98s forwards;
+    }
+
+    .fv-index-item::before {
+      content: '';
+      position: absolute;
+      left: -2rem;
+      top: 0;
+      bottom: 0;
+      width: 0;
+      background: rgba(184, 149, 90, 0.08);
+      transition: width 0.35s ease;
+      pointer-events: none;
+    }
+
+    .fv-index-item.active::before,
+    .fv-index-item:hover::before {
+      width: calc(100% + 4rem);
+    }
+
+    .fv-index-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.75rem;
+      font-weight: 300;
+      color: rgba(196, 168, 130, 0.4);
+      flex-shrink: 0;
+      padding-top: 0.1rem;
+      transition: color 0.3s;
+      min-width: 22px;
+    }
+
+    .fv-index-item.active .fv-index-num,
+    .fv-index-item:hover .fv-index-num {
+      color: var(--gold);
+    }
+
+    .fv-index-texts {
+      flex: 1;
+    }
+
+    .fv-index-name {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      color: rgba(247, 243, 238, 0.55);
+      display: block;
+      line-height: 1.4;
+      transition: color 0.3s;
+    }
+
+    .fv-index-item.active .fv-index-name,
+    .fv-index-item:hover .fv-index-name {
+      color: var(--ivory);
+    }
+
+    .fv-index-en {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.56rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(196, 168, 130, 0.3);
+      display: block;
+      margin-top: 0.2rem;
+      transition: color 0.3s;
+    }
+
+    .fv-index-item.active .fv-index-en,
+    .fv-index-item:hover .fv-index-en {
+      color: rgba(196, 168, 130, 0.65);
+    }
+
+    .fv-index-arrow {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+      opacity: 0;
+      transform: translateX(-4px);
+      transition: opacity 0.3s, transform 0.3s;
+      color: var(--gold);
+    }
+
+    .fv-index-item.active .fv-index-arrow,
+    .fv-index-item:hover .fv-index-arrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* Scroll indicator */
+    .fv-scroll {
+      position: absolute;
+      bottom: 2.5rem;
+      right: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      z-index: 10;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 2.1s forwards;
+    }
+
+    .fv-scroll span {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.55rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: rgba(247, 243, 238, 0.35);
+      writing-mode: vertical-rl;
+    }
+
+    .fv-scroll::after {
+      content: '';
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, rgba(247, 243, 238, 0.25), transparent);
+      animation: scrollPulse 2.2s ease-in-out infinite;
+    }
+
+    /* ─── SECTION COMMON ─── */
+    section {
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 5rem;
+    }
+
+    .section-eyebrow {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.68rem;
+      letter-spacing: 0.45em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+      font-weight: 300;
+      line-height: 1.2;
+      color: var(--deep-brown);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-title-jp {
+      font-size: 0.85rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      color: var(--warm-taupe);
+    }
+
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+      margin: 1.5rem auto;
+    }
+
+    /* ─── ABOUT ─── */
+    .about {
+      padding: 10rem 4rem;
+      background: var(--ivory);
+    }
+
+    .about-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 6rem;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-img-frame {
+      aspect-ratio: 3/4;
+      background: linear-gradient(150deg, #c8b8a4 0%, #a89480 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-img-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='1' height='1' fill='%23f7f3ee' opacity='0.15'/%3E%3C/svg%3E");
+    }
+
+    .about-img-overlay {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      width: 60%;
+      aspect-ratio: 1;
+      border: 20px solid var(--ivory);
+      background: linear-gradient(135deg, #e0d0bc 0%, #c8b09a 100%);
+    }
+
+    .about-accent {
+      position: absolute;
+      top: -15px;
+      left: -15px;
+      width: 80px;
+      height: 80px;
+      border: 1px solid var(--gold);
+      opacity: 0.4;
+    }
+
+
+    .about-lead {
+      font-size: 1.05rem;
+      font-weight: 400;
+      line-height: 2.4;
+      letter-spacing: 0.08em;
+      color: var(--deep-brown);
+      margin-bottom: 2rem;
+    }
+
+    .about-body {
+      font-size: 0.88rem;
+      font-weight: 300;
+      line-height: 2.5;
+      letter-spacing: 0.05em;
+      color: #5a4840;
+      margin-bottom: 2.5rem;
+    }
+
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .about-feature {
+      padding: 1.5rem;
+      border: 1px solid var(--sand);
+      background: rgba(232, 223, 212, 0.3);
+    }
+
+    .about-feature-icon {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-feature-title {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .about-feature-text {
+      font-size: 0.8rem;
+      font-weight: 300;
+      line-height: 1.9;
+      color: #5a4840;
+    }
+
+    /* ─── CONCEPT BAND ─── */
+    .concept-band {
+      background: var(--deep-brown);
+      padding: 6rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .concept-band::before {
+      content: 'YURANA';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18vw;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.03);
+      white-space: nowrap;
+      pointer-events: none;
+      letter-spacing: 0.2em;
+    }
+
+    .concept-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.6rem, 3vw, 2.6rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--ivory);
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+      letter-spacing: 0.05em;
+    }
+
+    .concept-sub {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.9rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      color: var(--warm-taupe);
+    }
+
+    /* ─── SERVICE POINTS ─── */
+    .service-point {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      background: var(--ivory);
+      margin-bottom: 4px;
+      /* subtle separation */
+      min-height: 500px;
+    }
+
+    .service-point:nth-child(even) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .service-point:nth-child(even) .service-point-img {
+      order: 2;
+    }
+
+    .service-point:nth-child(even) .service-point-content {
+      order: 1;
+    }
+
+    .service-point-img {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-point-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(58, 45, 36, 0.05);
+      /* very light overlay */
+    }
+
+    .service-point-content {
+      padding: 6rem 5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: #fdfcfb;
+    }
+
+    .service-point-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      font-weight: 300;
+      color: var(--sand);
+      line-height: 1;
+      margin-bottom: 2rem;
+      display: block;
+    }
+
+    .service-point-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.6rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--deep-brown);
+      margin-bottom: 2rem;
+      line-height: 1.4;
+    }
+
+    .service-point-text {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 2.2;
+      color: #5a4840;
+      letter-spacing: 0.05em;
+    }
+
+    /* Removed old 1000px media query to consolidate in 900px block below */
+
+    /* ─── MENU ─── */
+    .menu {
+      padding: 10rem 4rem;
+      background: #f0ebe4;
+    }
+
+    .menu-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .menu-recommended-label {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.68rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .menu-featured {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 5rem;
+    }
+
+    .menu-card {
+      background: var(--deep-brown);
+      padding: 3rem;
+      position: relative;
+      overflow: hidden;
+      color: var(--ivory);
+    }
+
+    .menu-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle at 100% 0%, rgba(184, 149, 90, 0.2), transparent 60%);
+    }
+
+    .menu-card-badge {
+      display: inline-block;
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: white;
+      background: var(--botanical-green);
+      padding: 0.4rem 1.2rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--botanical-green);
+    }
+
+    .menu-card-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      color: var(--ivory);
+      margin-bottom: 0.8rem;
+      line-height: 1.6;
+    }
+
+    .menu-card-desc {
+      font-size: 0.82rem;
+      font-weight: 300;
+      line-height: 2.2;
+      color: rgba(247, 243, 238, 0.7);
+      margin-bottom: 2rem;
+    }
+
+    .menu-card-price {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .menu-price-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 300;
+      color: var(--light-gold);
+    }
+
+    .menu-price-unit {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      color: var(--warm-taupe);
+    }
+
+    .menu-price-time {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.75rem;
+      color: var(--warm-taupe);
+      margin-left: auto;
+    }
+
+    /* Other menus */
+    .menu-other-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      color: var(--deep-brown);
+      margin-bottom: 3rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--sand);
+    }
+
+    .menu-cat-name {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .menu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-bottom: 3rem;
+    }
+
+    .menu-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid rgba(196, 168, 130, 0.2);
+      transition: background 0.3s;
+    }
+
+    .menu-item:hover {
+      padding-left: 0.8rem;
+      padding-right: 0.8rem;
+      margin: 0 -0.8rem;
+      background: rgba(196, 168, 130, 0.06);
+    }
+
+    .menu-item-name {
+      font-size: 0.9rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      color: var(--deep-brown);
+    }
+
+    .menu-item-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: var(--deep-brown);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .menu-note {
+      font-size: 0.8rem;
+      color: var(--warm-taupe);
+      margin-top: -2rem;
+      margin-bottom: 3rem;
+    }
+
+    /* ─── OWNER ─── */
+    .owner {
+      padding: 10rem 4rem;
+      background: var(--ivory);
+    }
+
+    .owner-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .owner-photo-wrap {
+      position: relative;
+    }
+
+    .owner-photo {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: linear-gradient(150deg, #c8b8a4 0%, #a08060 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .owner-photo-inner {
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='1' height='1' fill='%23f7f3ee' opacity='0.1'/%3E%3C/svg%3E");
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .owner-photo-inner svg {
+      width: 60%;
+      opacity: 0.3;
+    }
+
+    .owner-photo-border {
+      position: absolute;
+      bottom: -10px;
+      right: -10px;
+      width: 40px;
+      height: 40px;
+      border-right: 2px solid var(--gold);
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .owner-photo-border-tl {
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      width: 40px;
+      height: 40px;
+      border-left: 2px solid var(--gold);
+      border-top: 2px solid var(--gold);
+    }
+
+    .owner-name-block {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    .owner-name {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.1rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      color: var(--deep-brown);
+    }
+
+    .owner-role {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 0.3rem;
+    }
+
+    .owner-message p+p {
+      margin-top: 1.5rem;
+    }
+
+    .owner-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--deep-brown);
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .owner-heading-jp {
+      font-size: 0.8rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      color: var(--warm-taupe);
+      margin-bottom: 2.5rem;
+    }
+
+    .owner-message {
+      font-size: 0.9rem;
+      font-weight: 300;
+      line-height: 2.6;
+      letter-spacing: 0.06em;
+      color: #5a4840;
+    }
+
+    .owner-message p+p {
+      margin-top: 1.5rem;
+    }
+
+    .owner-sign {
+      margin-top: 3rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .owner-sign-line {
+      flex: 1;
+      height: 1px;
+      background: var(--sand);
+    }
+
+    .owner-sign-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--gold);
+      letter-spacing: 0.1em;
+    }
+
+    /* ─── INFO ─── */
+    .info {
+      padding: 8rem 4rem;
+      background: var(--deep-brown);
+      color: var(--ivory);
+    }
+
+    .info-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .info-table tr {
+      border-bottom: 1px solid rgba(196, 168, 130, 0.15);
+    }
+
+    .info-table td {
+      padding: 1.1rem 0;
+      font-size: 0.85rem;
+      font-weight: 300;
+      line-height: 2;
+      vertical-align: top;
+    }
+
+    .info-table td:first-child {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      width: 100px;
+      padding-right: 1rem;
+    }
+
+    .info-table td:last-child {
+      color: rgba(247, 243, 238, 0.8);
+      letter-spacing: 0.05em;
+    }
+
+    .map-placeholder {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(196, 168, 130, 0.2);
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .map-placeholder svg {
+      opacity: 0.4;
+    }
+
+    .map-placeholder span {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+    }
+
+    /* ─── CTA BAND ─── */
+    .cta-band {
+      padding: 8rem 4rem;
+      background: var(--gold);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-band::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='30' r='20' fill='none' stroke='%23f7f3ee' stroke-width='0.5' opacity='0.15'/%3E%3C/svg%3E");
+    }
+
+    .cta-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 300;
+      color: var(--ivory);
+      margin-bottom: 0.5rem;
+      position: relative;
+    }
+
+    .cta-sub {
+      font-size: 0.85rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      color: rgba(247, 243, 238, 0.85);
+      margin-bottom: 3rem;
+      position: relative;
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      position: relative;
+    }
+
+    .cta-btn-white {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--deep-brown);
+      background: var(--ivory);
+      padding: 1rem 2.5rem;
+      text-decoration: none;
+      border: 1px solid var(--ivory);
+      transition: all 0.3s;
+    }
+
+    .cta-btn-white:hover {
+      background: transparent;
+      color: var(--ivory);
+    }
+
+    .cta-btn-outline {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: transparent;
+      padding: 1rem 2.5rem;
+      text-decoration: none;
+      border: 1px solid rgba(247, 243, 238, 0.5);
+      transition: all 0.3s;
+    }
+
+    .cta-btn-outline:hover {
+      border-color: var(--ivory);
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--charcoal);
+      padding: 4rem 4rem 2rem;
+      color: var(--ivory);
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(196, 168, 130, 0.15);
+      margin-bottom: 2rem;
+    }
+
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 300;
+      letter-spacing: 0.3em;
+      color: var(--ivory);
+    }
+
+    .footer-logo span {
+      color: var(--gold);
+    }
+
+    .footer-tagline {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 0.75rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      color: var(--warm-taupe);
+      margin-top: 0.4rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(247, 243, 238, 0.6);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-copy {
+      font-family: 'Jost', sans-serif;
+      font-weight: 200;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      color: rgba(247, 243, 238, 0.35);
+    }
+
+    .footer-sns {
+      display: flex;
+      gap: 1.2rem;
+    }
+
+    .footer-sns a {
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(196, 168, 130, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--warm-taupe);
+      font-size: 0.8rem;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .footer-sns a:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes scrollPulse {
+
+      0%,
+      100% {
+        opacity: 0.6;
+      }
+
+      50% {
+        opacity: 0.2;
+      }
+    }
+
+    /* Reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.15s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.45s;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      nav {
+        padding: 1rem 1.5rem;
+      }
+
+      .nav-links,
+      .nav-reserve {
+        display: none !important;
+      }
+
+      .hamburger {
+        display: flex !important;
+      }
+
+      .troubles-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.2rem;
+      }
+
+      .troubles-item {
+        padding: 1.5rem;
+      }
+
+      .about {
+        padding: 4rem 1.5rem;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2.5rem;
+        max-width: 100% !important;
+      }
+
+      .about-img-frame {
+        border: 10px solid white !important;
+      }
+
+      .service-point {
+        grid-template-columns: 1fr !important;
+        min-height: auto !important;
+      }
+
+      .service-point:nth-child(even) .service-point-img {
+        order: 1 !important;
+      }
+
+      .service-point:nth-child(even) .service-point-content {
+        order: 2 !important;
+      }
+
+      .service-point-img {
+        height: 300px !important;
+      }
+
+      .service-point-content {
+        padding: 3rem 1.5rem !important;
+      }
+
+      .menu {
+        padding: 4rem 1.5rem;
+      }
+
+      .menu-featured {
+        grid-template-columns: 1fr !important;
+      }
+
+      .testimonials {
+        padding: 5rem 0;
+        /* Remove side padding to let inner handle it */
+      }
+
+      .testimonials-inner {
+        width: 98% !important;
+        /* Maximized width to 98% of screen (minimal gaps) */
+        margin: 0 auto;
+        max-width: none !important;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem;
+      }
+
+      .testimonial-card {
+        padding: 3rem 1.2rem !important;
+        /* Reduced internal padding to widen content area further */
+      }
+
+      .cta-band {
+        padding: 5rem 1.5rem;
+      }
+
+      .cta-buttons {
+        flex-direction: column !important;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .cta-buttons a {
+        width: 100%;
+        max-width: 320px;
+      }
+
+      .owner {
+        padding: 4rem 1.5rem;
+      }
+
+      .owner-inner {
+        grid-template-columns: 1fr !important;
+        gap: 3rem;
+      }
+
+      .info {
+        padding: 4rem 1.5rem;
+      }
+
+      .info-inner {
+        grid-template-columns: 1fr !important;
+        gap: 3rem;
+      }
+
+      footer {
+        padding: 3rem 1.5rem 80px;
+        /* Space for fixed footer */
+      }
+
+      .footer-top {
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .back-to-top {
+        bottom: 90px;
+      }
+
+      .sp-br {
+        display: block !important;
+      }
+    }
+
+    /* ── Utilities ── */
+    .sp-br {
+      display: none;
+    }
+
+    /* ── Mobile Fixed Footer ── */
+    .mobile-footer-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 900;
+      background: var(--ivory);
+      border-top: 1px solid rgba(196, 168, 130, 0.2);
+    }
+
+    @media (max-width: 900px) {
+      .mobile-footer-cta {
+        display: flex;
+      }
+    }
+
+    .mobile-footer-btn {
+      flex: 1 1 50%;
+      width: 50%;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      transition: background 0.3s;
+    }
+
+    .mobile-footer-link-line {
+      background: #06C755;
+      color: white;
+    }
+
+    .mobile-footer-link-tel {
+      background: var(--deep-brown);
+      color: white;
+      border-left: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* ─── MENU PHOTO SLIDER ─── */
+    .menu-slider {
+      margin-top: 5rem;
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      padding: 0 0 2rem;
+    }
+
+    .menu-slider-track {
+      display: flex;
+      gap: 1.2rem;
+      padding: 0;
+      width: max-content;
+      animation: menu-loop 30s linear infinite;
+    }
+
+    @keyframes menu-loop {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .menu-slider-track:hover {
+      animation-play-state: paused;
+    }
+
+    .menu-slider-item {
+      flex: 0 0 320px;
+      aspect-ratio: 1/1;
+      overflow: hidden;
+      border: 1px solid var(--sand);
+      background: var(--sand);
+    }
+
+    .menu-slider-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .menu-slider-item:hover img {
+      transform: scale(1.08);
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials {
+      padding: 10rem 4rem;
+      background: #fdfcfb;
+      border-top: 1px solid rgba(196, 168, 130, 0.1);
+    }
+
+    .testimonials-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+    }
+
+    .testimonial-card {
+      background: white;
+      padding: 3.5rem 2.8rem;
+      border: 1px solid rgba(196, 168, 130, 0.12);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      box-shadow: 0 15px 40px rgba(58, 45, 36, 0.03);
+    }
+
+    .testimonial-card::before {
+      content: '“';
+      position: absolute;
+      top: 1.2rem;
+      left: 2rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5rem;
+      color: rgba(184, 149, 90, 0.08);
+      line-height: 1;
+    }
+
+    .testimonial-meta {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 2rem;
+    }
+
+    .testimonial-text {
+      font-size: 0.88rem;
+      line-height: 2.2;
+      color: var(--deep-brown);
+      letter-spacing: 0.05em;
+      font-weight: 300;
+    }
+
+    .testimonial-stars {
+      color: var(--gold);
+      font-size: 0.9rem;
+      margin-bottom: 0.8rem;
+      letter-spacing: 2px;
+    }
+
+    /* ─── RE-STYLE CTA ─── */
+    .cta-btn-line {
+      font-family: 'Jost', sans-serif;
+      font-weight: 400;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #FFFFFF !important;
+      background: #06C755;
+      padding: 1.1rem 2.8rem;
+      text-decoration: none;
+      border: none;
+      transition: all 0.3s;
+      display: inline-block;
+      box-shadow: 0 4px 15px rgba(6, 199, 85, 0.3);
+    }
+
+    .cta-btn-line:hover {
+      background: #05b34c;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(6, 199, 85, 0.4);
+    }
+
+    /* ─── LIGHTBOX ─── */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(42, 36, 32, 0.95);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.4s;
+      cursor: zoom-out;
+    }
+
+    .lightbox.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-img {
+      max-width: 90%;
+      max-height: 85%;
+      object-fit: contain;
+      transform: scale(0.9);
+      transition: transform 0.4s;
+    }
+
+    .lightbox.active .lightbox-img {
+      transform: scale(1);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      color: white;
+      font-size: 2rem;
+      cursor: pointer;
+    }
+
+    .menu-slider-item {
+      flex: 0 0 320px;
+      aspect-ratio: 1/1;
+      overflow: hidden;
+      border: 1px solid var(--sand);
+      background: var(--sand);
+      cursor: zoom-in;
+    }
+
+    /* ─── INFO PANEL ─── */
+    .info-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .info .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .info-table {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">女髪の時間<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#testimonials">Voice</a></li>
+      <li><a href="#info">Access</a></li>
+    </ul>
+    <a href="https://line.me/R/ti/p/@dfb9820i" class="nav-reserve" target="_blank">ご予約</a>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-close" id="mobileMenuClose">&times;</div>
+    <ul class="mobile-menu-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#testimonials">Voice</a></li>
+      <li><a href="#info">Access</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════ FV — Blumenstrauss Style ══════ -->
+  <section class="fv" id="fv">
+
+    <!-- Infinite loop ticker background text -->
+    <div class="fv-bg-ticker">
+      <div class="fv-bg-ticker-track">
+        <!-- 1st set -->
+        <span class="fv-bg-ticker-item">Relaxation Salon</span>
+        <span class="fv-bg-ticker-item">—</span>
+        <span class="fv-bg-ticker-item">Relaxation Salon</span>
+        <span class="fv-bg-ticker-item">—</span>
+        <span class="fv-bg-ticker-item">Relaxation Salon</span>
+        <span class="fv-bg-ticker-item">—</span>
+        <!-- 2nd set (exact copy for seamless loop) -->
+        <span class="fv-bg-ticker-item">Relaxation Salon</span>
+        <span class="fv-bg-ticker-item">—</span>
+        <span class="fv-bg-ticker-item">Relaxation Salon</span>
+        <span class="fv-bg-ticker-item">—</span>
+        <span class="fv-bg-ticker-item">Relaxation Salon</span>
+        <span class="fv-bg-ticker-item">—</span>
+      </div>
+    </div>
+
+    <!-- Center floating image panel -->
+    <div class="fv-panel">
+
+      <!-- Single Scene -->
+      <div class="fv-scene fv-scene-1 active">
+        <div class="fv-scene-bg"></div>
+        <div class="fv-scene-deco">
+          <svg width="420" height="420" viewBox="0 0 420 420" fill="none" opacity="0.12">
+            <circle cx="210" cy="210" r="180" stroke="#f7f3ee" stroke-width="0.5" />
+            <circle cx="210" cy="210" r="110" stroke="#f7f3ee" stroke-width="0.5" />
+            <path d="M210 30 Q240 120 210 210 Q180 120 210 30Z" fill="#f7f3ee" />
+            <path d="M390 210 Q300 240 210 210 Q300 180 390 210Z" fill="#f7f3ee" />
+            <path d="M210 390 Q180 300 210 210 Q240 300 210 390Z" fill="#f7f3ee" />
+            <path d="M30 210 Q120 180 210 210 Q120 240 30 210Z" fill="#f7f3ee" />
+            <circle cx="210" cy="210" r="14" fill="#f7f3ee" />
+          </svg>
+        </div>
+        <!-- vertical category label -->
+        <div class="fv-cat-label">
+          <div class="fv-cat-label-line"></div>
+          <span class="fv-cat-label-text">Beautiful Aging</span>
+          <div class="fv-cat-label-line"></div>
+        </div>
+      </div>
+
+    </div><!-- /fv-panel -->
+
+    <!-- Left copy: sits outside panel bottom-left -->
+    <div class="fv-copy">
+      <p class="fv-copy-text" id="fvCopyText">
+        年齢を重ねても美しく<br>
+        自分と向き合う美容サロン
+      </p>
+    </div>
+
+    <!-- Dot navigator — right of panel -->
+    <div class="fv-dots" id="fvDots">
+      <span class="fv-dot active" data-target="0"></span>
+      <span class="fv-dot" data-target="1"></span>
+      <span class="fv-dot" data-target="2"></span>
+      <span class="fv-dot" data-target="3"></span>
+      <span class="fv-dot" data-target="4"></span>
+    </div>
+
+    <!-- Index card — right side -->
+    <div class="fv-card" id="fvCard">
+      <div class="fv-card-item active">
+        <div class="fv-card-num">01</div>
+        <div class="fv-card-body">
+          <span class="fv-card-title">経絡リンパトリートメント</span>
+          <span class="fv-card-sub">View More</span>
+        </div>
+      </div>
+      <div class="fv-card-item">
+        <div class="fv-card-num">02</div>
+        <div class="fv-card-body">
+          <span class="fv-card-title">ヘッドファシアリリース</span>
+          <span class="fv-card-sub">View More</span>
+        </div>
+      </div>
+      <div class="fv-card-item">
+        <div class="fv-card-num">03</div>
+        <div class="fv-card-body">
+          <span class="fv-card-title">リフショック（中四国初）</span>
+          <span class="fv-card-sub">View More</span>
+        </div>
+      </div>
+      <div class="fv-card-item">
+        <div class="fv-card-num">04</div>
+        <div class="fv-card-body">
+          <span class="fv-card-title">下半身デトックスケア</span>
+          <span class="fv-card-sub">View More</span>
+        </div>
+      </div>
+      <div class="fv-card-item">
+        <div class="fv-card-num">05</div>
+        <div class="fv-card-body">
+          <span class="fv-card-title">オーダーメイド施術</span>
+          <span class="fv-card-sub">View More</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll -->
+    <div class="fv-scroll"><span>scroll</span></div>
+
+  </section>
+
+
+
+  <!-- TROUBLES -->
+  <section class="troubles" id="troubles">
+    <div class="troubles-bg-text">ANXIETY</div>
+    <div class="troubles-inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Solutions</span>
+        <h2 class="section-title">こんなお悩み<br class="sp-br">ありませんか</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="troubles-grid">
+        <div class="troubles-item reveal">
+          <span class="troubles-icon">01</span>
+          <p class="troubles-text">年齢とともに髪質の変化が<br class="sp-br">気になってきた</p>
+        </div>
+        <div class="troubles-item reveal reveal-delay-1">
+          <span class="troubles-icon">02</span>
+          <p class="troubles-text">白髪を自然に整えたい</p>
+        </div>
+        <div class="troubles-item reveal reveal-delay-2">
+          <span class="troubles-icon">03</span>
+          <p class="troubles-text">自分に似合うヘアスタイルが<br class="sp-br">分からない</p>
+        </div>
+        <div class="troubles-item reveal">
+          <span class="troubles-icon">04</span>
+          <p class="troubles-text">忙しい日常の中でリラックス<br class="sp-br">できる時間が欲しい</p>
+        </div>
+        <div class="troubles-item reveal reveal-delay-1">
+          <span class="troubles-icon">05</span>
+          <p class="troubles-text">着付けやヘアセットを<br class="sp-br">まとめてお願いしたい</p>
+        </div>
+        <div class="troubles-item reveal reveal-delay-2">
+          <span class="troubles-icon">06</span>
+          <p class="troubles-text">美容室だけでなく<br class="sp-br">身体も整えたい</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="about-grid" style="grid-template-columns: 1fr; max-width: 800px;">
+      <div class="about-visual reveal">
+        <div class="about-img-frame"
+          style="border: 20px solid white; box-shadow: 0 30px 60px rgba(0,0,0,0.1); aspect-ratio: 16/9;">
+          <img src="img/about.jpg" alt="About 女髪の時間"
+            style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="section-header" style="text-align:left;margin-bottom:3rem;">
+          <span class="section-eyebrow">About 女髪の時間</span>
+          <h2 class="section-title">大人女性のための<br>美容時間</h2>
+          <div class="divider" style="margin:1.5rem 0;"></div>
+        </div>
+
+        <p class="about-lead reveal">
+          静岡県焼津市石津2丁目にある「女髪の時間」は、ヘアを中心にボディトリートメントやボディケア、着付けなど幅広い美容サービスをご提供しているサロンです。
+        </p>
+        <p class="about-body reveal reveal-delay-1">
+          落ち着いた住宅エリアに位置し、日常の中でゆったりと自分を整える時間をお過ごしいただけます。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="service" id="service" style="padding:0;">
+    <div class="service-points">
+
+      <!-- Service 01 -->
+      <div class="service-point reveal">
+        <div class="service-point-img" style="background-image: url('img/service1.png')"></div>
+        <div class="service-point-content">
+          <span class="service-point-num">01</span>
+          <h3 class="service-point-title">似合わせを大切にした<br class="sp-br">ヘアデザイン</h3>
+          <p class="service-point-text">
+            女髪の時間では、お客様の髪質や骨格、ライフスタイルに合わせたヘアスタイルをご提案しています。<br>
+            髪へのダメージにも配慮しながら、艶やかな手触りを大切にした施術を行っています。
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 02 -->
+      <div class="service-point reveal">
+        <div class="service-point-img" style="background-image: url('img/service2.jpg')"></div>
+        <div class="service-point-content">
+          <span class="service-point-num">02</span>
+          <h3 class="service-point-title">心身を整える<br class="sp-br">ボディケア</h3>
+          <p class="service-point-text">
+            ボディトリートメントやボディケアのメニューもご用意しており、日々の疲れをリフレッシュしたい方にもご利用いただけます。<br>
+            忙しい日常の中で、自分を整えるひとときをお過ごしいただけます。
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 03 -->
+      <div class="service-point reveal">
+        <div class="service-point-img" style="background-image: url('img/service3.jpg')"></div>
+        <div class="service-point-content">
+          <span class="service-point-num">03</span>
+          <h3 class="service-point-title">特別な日を彩る<br class="sp-br">着付け</h3>
+          <p class="service-point-text">
+            成人式や卒業式、結婚式などの特別な日には、着付けにも対応しています。<br>
+            また、状況に応じて出張での着付けにも対応可能です。<br>
+            特別な一日を安心して迎えられるよう、丁寧なお支度を心がけています。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="menu-inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Price Menu</span>
+        <h2 class="section-title">料金メニュー</h2>
+        <div class="divider"></div>
+      </div>
+
+      <p class="menu-recommended-label">
+
+      <div class="menu-featured">
+        <div class="menu-card reveal" style="grid-column: 1 / -1; max-width: 800px; margin: 0 auto; width: 100%;">
+          <span class="menu-card-badge">おすすめメニュー</span>
+          <h3 class="menu-card-title">似合わせカット＆<br class="sp-br">白髪染めカラー</h3>
+          <p class="menu-card-desc">大人女性の髪質や骨格に合わせた似合わせカットと、根元の白髪を自然に整えるリタッチカラーの人気メニュー。</p>
+          <div class="menu-card-price">
+            <span class="menu-price-num">¥9,300</span>
+            <span class="menu-price-unit">〜（税込）</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other menus -->
+      <h3 class="menu-other-title reveal">その他メニュー</h3>
+
+      <div class="reveal">
+        <h4 class="menu-cat-name">ヘア</h4>
+        <div class="menu-list">
+          <div class="menu-item">
+            <span class="menu-item-name">カット</span>
+            <span class="menu-item-price">¥4,300〜</span>
+          </div>
+          <div class="menu-item">
+            <span class="menu-item-name">全体カラー<br class="sp-br">(白髪染め）</span>
+            <span class="menu-item-price">¥5,900〜＋長さ料金</span>
+          </div>
+          <div class="menu-item">
+            <span class="menu-item-name">ラ・カスタ システムトリートメント</span>
+            <span class="menu-item-price">¥2,200</span>
+          </div>
+          <div class="menu-item">
+            <span class="menu-item-name">カット＋トリートメントセット</span>
+            <span class="menu-item-price">¥6,500〜</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h4 class="menu-cat-name">着付け</h4>
+        <div class="menu-list">
+          <div class="menu-item">
+            <span class="menu-item-name">振袖着付け</span>
+            <span class="menu-item-price">¥8,800〜</span>
+          </div>
+          <div class="menu-item">
+            <span class="menu-item-name">訪問着・留袖</span>
+            <span class="menu-item-price">¥6,600〜</span>
+          </div>
+          <div class="menu-item">
+            <span class="menu-item-name">浴衣着付け</span>
+            <span class="menu-item-price">¥3,300〜</span>
+          </div>
+        </div>
+        <p class="menu-note">※出張着付けについては別途ご相談ください。</p>
+      </div>
+
+      <div class="reveal">
+        <h4 class="menu-cat-name">ボディケア・トリートメント</h4>
+        <div class="menu-list">
+          <div class="menu-item">
+            <span class="menu-item-name">ボディケア</span>
+            <span class="menu-item-price">¥3,300〜</span>
+          </div>
+          <div class="menu-item">
+            <span class="menu-item-name">ボディトリートメント</span>
+            <span class="menu-item-price">¥5,500〜</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 4rem;" class="reveal">
+        <a href="https://salonkeppatsu.com/menu/" class="btn-primary" style="padding: 1.2rem 3.5rem; font-size: 0.9rem;"
+          target="_blank">メニュー一覧</a>
+      </div>
+
+      <!-- Menu Photo Slide — Cloned for infinite loop -->
+      <div class="menu-slider reveal">
+        <div class="menu-slider-track">
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu1.png" alt="menu photo 1"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu2.png" alt="menu photo 2"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu3.png" alt="menu photo 3"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu4.png" alt="menu photo 4"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu5.png" alt="menu photo 5"></div>
+          <!-- Cloned items -->
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu1.png" alt="menu photo 1"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu2.png" alt="menu photo 2"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu3.png" alt="menu photo 3"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu4.png" alt="menu photo 4"></div>
+          <div class="menu-slider-item" onclick="openLightbox(this)"><img src="img/menu5.png" alt="menu photo 5"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-inner">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Customer Voice</span>
+        <h2 class="section-title">お客様の声</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Voice 01 -->
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-meta">40代 / 女性</div>
+          <p class="testimonial-text">
+            とても良いセラピストさんで安心できました。<br>
+            辛かった、肩首や腰が軽くなりスッキリしました。<br>
+            定期的に通う事で、良い体の状態を維持します！<br>
+            ありがとうございます！
+          </p>
+        </div>
+
+        <!-- Voice 02 -->
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-meta">20代 / 男性</div>
+          <p class="testimonial-text">
+            けっぱつさんは、丁寧なヒアリングと的確な修正ポイントを把握した上で始めていただき、その上金額も安く、正直コスパが良すぎる位と感じております。<br>
+            どこに行こうか悩んでいたりする人は是非一度、体験してほしいです。
+          </p>
+        </div>
+
+        <!-- Voice 03 -->
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-meta">50代 / 女性</div>
+          <p class="testimonial-text">
+            仕事と家庭の両立と加齢からくる疲れ、季節の変わり目の自律神経の乱れ、心も体もスッキリさせたくてお願いしました。<br>全身のコリをほぐしていただき体が楽になりました(*^_^*)<br>
+            セラピストさんは、骨格や健康、美容について学んでいらっしゃるようでお話も楽しかったです。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <h2 class="cta-title">まずは一度<br class="sp-br">体験してみませんか</h2>
+    <p class="cta-sub">
+    <div class="cta-buttons">
+      <a href="https://line.me/R/ti/p/@dfb9820i" class="cta-btn-line" target="_blank">LINEで予約・相談</a>
+      <a href="tel:05054484857" class="cta-btn-outline">お電話でのご予約</a>
+    </div>
+  </div>
+
+  <!-- INFO -->
+  <section class="info" id="info">
+    <div class="info-inner">
+      <div class="reveal">
+        <div class="section-header">
+          <span class="section-eyebrow" style="color:var(--gold)">Salon Info</span>
+          <h2 class="section-title" style="color:var(--ivory)">サロン情報</h2>
+          <div class="divider"></div>
+        </div>
+
+        <table class="info-table">
+          <tr>
+            <td>サロン名</td>
+            <td>女髪の時間</td>
+          </tr>
+          <tr>
+            <td>住所</td>
+            <td>〒425-0041 静岡県焼津市石津2-5-9</td>
+          </tr>
+          <tr>
+            <td>営業時間</td>
+            <td>(月)～(金) 10:00～21:00<br>(土) 10:00～19:00<br>(日)(祝) 10:00～18:00</td>
+          </tr>
+          <tr>
+            <td>定休日</td>
+            <td>不定休</td>
+          </tr>
+          <tr>
+            <td>電話</td>
+            <td>050-5448-4857</td>
+          </tr>
+          <tr>
+            <td>SNS</td>
+            <td>@salon.keppatsu（Instagram）</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back to top button -->
+  <a href="#" class="back-to-top" id="backToTop">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6" />
+    </svg>
+  </a>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <p class="footer-logo">女髪の時間<span>.</span></p>
+        <p class="footer-tagline">— Beauty Salon · Yaizu, Shizuoka —</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimonials">Voice</a></li>
+        <li><a href="#info">Access</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 女髪の時間 All Rights Reserved.</p>
+      <div class="footer-sns">
+        <a href="https://www.instagram.com/salon.keppatsu/" target="_blank" title="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="5" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SP Fixed Footer -->
+  <div class="mobile-footer-cta">
+    <a href="https://line.me/R/ti/p/@dfb9820i" class="mobile-footer-btn mobile-footer-link-line" target="_blank">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.814 4.269 8.846 10.036 9.608.391.084.922.258 1.057.592.121.303.079.778.039 1.085l-.171 1.047c-.052.303-.242 1.185 1.039.646 1.281-.538 6.913-4.069 9.428-6.967 1.739-1.907 2.571-3.951 2.571-6.023zm-15.584 4.156c-1.217 0-2.203-.988-2.203-2.203 0-1.217.986-2.203 2.203-2.203 1.217 0 2.203.986 2.203 2.203 0 1.215-.986 2.203-2.203 2.203zm6.784 0c-1.217 0-2.203-.988-2.203-2.203 0-1.217.986-2.203 2.203-2.203 1.217 0 2.203.986 2.203 2.203 0 1.215-.986 2.203-2.203 2.203z" />
+      </svg>
+      LINE予約
+    </a>
+    <a href="tel:05054484857" class="mobile-footer-btn mobile-footer-link-tel">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      電話予約
+    </a>
+  </div>
+
+  <script>
+    /* ── Slider logic disabled (Single scene used) ── */
+    /*
+    const scenes   = document.querySelectorAll('.fv-scene');
+    const dots     = document.querySelectorAll('.fv-dot');
+    ...
+    */
+
+    /* ── Scroll reveal ── */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* ── Back to Top ── */
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+
+    /* ── Lightbox ── */
+    function createLightbox() {
+      const lb = document.createElement('div');
+      lb.id = 'lightbox';
+      lb.className = 'lightbox';
+      lb.innerHTML = '<span class="lightbox-close">&times;</span><img class="lightbox-img" src="" alt="Enlarged view">';
+      document.body.appendChild(lb);
+
+      lb.addEventListener('click', () => {
+        lb.classList.remove('active');
+      });
+    }
+    createLightbox();
+
+    function openLightbox(el) {
+      const img = el.querySelector('img');
+      const lb = document.getElementById('lightbox');
+      const lbImg = lb.querySelector('.lightbox-img');
+      lbImg.src = img.src;
+      lb.classList.add('active');
+    }
+
+    /* ── Hamburger Toggle ── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuClose = document.getElementById('mobileMenuClose');
+    const mobileLinks = document.querySelectorAll('.mobile-menu-links a');
+
+    const toggleMenu = () => {
+      hamburger.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+      document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+    };
+
+    hamburger.addEventListener('click', toggleMenu);
+    mobileMenuClose.addEventListener('click', toggleMenu);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        mobileMenu.classList.remove('active');
+        document.body.style.overflow = '';
+      });
+    });
+
+    /* ── Prohibition of Right Click & Copy ── */
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('copy', e => e.preventDefault());
+    document.addEventListener('keydown', e => {
+      if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's')) e.preventDefault();
+    });
+  </script>
+</body>
+
+</html>

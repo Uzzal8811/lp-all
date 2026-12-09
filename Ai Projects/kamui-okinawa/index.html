@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>沖縄あぐーしゃぶしゃぶとおばんざいのお店 神威 カムイ | エスアールエヌ株式会社</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+  <meta name="description" content="沖縄名護市の海を眺めるロケーション。あぐー豚のしゃぶしゃぶと京都の家庭料理の考え方を大切にしたおばんざいを楽しめる「神威 カムイ」。">
+
+  <!-- Favicon / Apple Touch Icon (デモ) -->
+  <link rel="icon" href="https://kamui-okinawa.happytry.org/img/logo.jpg">
+  <link rel="apple-touch-icon" href="https://kamui-okinawa.happytry.org/img/logo.jpg">
+
+  <!-- OGP Meta Tags -->
+  <meta property="og:site_name" content="神威 カムイ">
+  <meta property="og:title" content="沖縄あぐーしゃぶしゃぶとおばんざいのお店 神威 カムイ | エスアールエヌ株式会社">
+  <meta property="og:description" content="沖縄名護市の海を眺めるロケーション。あぐー豚のしゃぶしゃぶと京都の家庭料理の考え方を大切にしたおばんざいを楽しめる「神威 カムイ」。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/"><!-- 差し替え用 ダミー -->
+  <meta property="og:image" content="https://kamui-okinawa.happytry.org/img/eyecatch.png"><!-- 差し替え用 ダミー -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://kamui-okinawa.happytry.org/img/eyecatch.png">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="flex flex-col min-h-screen relative">
+
+  <!-- Header -->
+  <header
+    class="fixed top-0 left-0 w-full z-[10000] bg-white shadow-sm flex items-center justify-between px-[10px] md:px-8">
+    <!-- ロゴ (Left) -->
+    <div class="flex items-center md:flex-1 justify-start">
+      <a href="#" class="block py-2">
+        <img src="img/logo.jpg" alt="神威 カムイ" class="h-12 md:h-16 w-auto object-contain">
+      </a>
+    </div>
+
+    <!-- PC Nav Links (Center) -->
+    <nav class="hidden md:flex justify-center flex-shrink-0">
+      <ul class="flex space-x-6 text-sm font-medium tracking-wider">
+        <li><a href="#about" class="hover:text-[#006699] transition">About</a></li>
+        <li><a href="#service" class="hover:text-[#006699] transition">Service</a></li>
+        <li><a href="#menu" class="hover:text-[#006699] transition">Menu</a></li>
+        <li><a href="#gallery" class="hover:text-[#006699] transition">Gallery</a></li>
+        <li><a href="#access" class="hover:text-[#006699] transition">Access</a></li>
+      </ul>
+    </nav>
+
+    <!-- PC Buttons (Right) -->
+    <div class="hidden md:flex flex-1 justify-end space-x-3 pr-4">
+      <a href="https://kamui-okinawa.happytry.org/jumpo2.html" target="_blank"
+        class="bg-[#1A1A1A] text-white flex items-center justify-center w-36 h-11 text-sm font-bold tracking-wider hover:opacity-80 transition">
+        <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24">
+          <path
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069v-2.162zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg>
+        Instagram
+      </a>
+      <a href="https://kamui-okinawa.happytry.org/jumpo.html" target="_blank"
+        class="bg-[#006699] text-white flex items-center justify-center w-36 h-11 text-sm font-bold tracking-wider hover:opacity-80 transition">Web予約</a>
+    </div>
+
+    <!-- SP Hamburger -->
+    <div class="md:hidden hamburger-btn">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- SP Full Screen Menu -->
+  <div class="sp-menu">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#access">Access</a></li>
+    </ul>
+    <div class="flex flex-col gap-4 mt-8 w-4/5 mx-auto max-w-sm">
+      <a href="tel:050-5385-5203"
+        class="bg-[#F2A900] text-white py-3 text-center rounded-none font-bold tracking-wider">050-5385-5203</a>
+      <a href="https://kamui-okinawa.happytry.org/jumpo.html" target="_blank"
+        class="bg-[#006699] text-white py-3 text-center rounded-none font-bold tracking-wider">Web予約</a>
+      <a href="https://kamui-okinawa.happytry.org/jumpo2.html" target="_blank"
+        class="border border-white text-white py-3 text-center rounded-none font-bold tracking-wider">Instagram</a>
+    </div>
+  </div>
+
+  <main class="flex-grow">
+
+    <!-- FV (First View) - アニメーション除外 -->
+    <section id="fv"
+      class="relative h-[calc(100vh-var(--header-height-sp))] md:h-[calc(100vh-var(--header-height-pc))] overflow-hidden bg-[#111]">
+
+      <!-- 装飾用シェイプ -->
+      <div class="fv-shape fv-shape-1"></div>
+      <div class="fv-shape fv-shape-2"></div>
+
+      <!-- 加えたメインシェイプオーバーレイ (スケッチに基づく) -->
+      <div class="fv-main-shape-overlay"></div>
+
+      <!-- 縦書きブランドタイトル (Lager screen) -->
+      <div class="fv-vertical-brand">
+        神威 -KAMUI- OKINAWA NAGO
+      </div>
+
+      <!-- FV スライダー群 -->
+      <div class="swiper fv-swiper h-full w-full absolute top-0 left-0">
+        <div class="swiper-wrapper h-full">
+          <div class="swiper-slide h-full">
+            <img src="img/10.webp" alt="FV Image 1" class="w-full h-full object-cover">
+          </div>
+          <div class="swiper-slide h-full">
+            <img src="img/fv2.jpg" alt="FV Image 2" class="w-full h-full object-cover">
+          </div>
+          <div class="swiper-slide h-full">
+            <img src="img/fv3.jpg" alt="FV Image 3" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- FV Text Overlay (Advanced Glassmorphism Style) -->
+      <div
+        class="absolute inset-0 z-10 flex flex-col justify-center items-start px-[10px] md:px-20 lg:px-32 bg-black/20 pointer-events-none">
+
+        <div class="fv-glass-card max-w-4xl is-visible">
+          <!-- 上部テキスト -->
+          <div
+            class="text-sm md:text-lg tracking-[0.3em] font-light mb-6 leading-relaxed text-white/90 fv-reveal delay-1">
+            海近、絶景。<br>
+          </div>
+
+          <!-- メインコピー -->
+          <h2
+            class="text-2xl sm:text-3xl md:text-5xl lg:text-7xl font-bold tracking-[0.05em] leading-[1.4] text-white mb-10 fv-reveal delay-2 break-keep"
+            style="text-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            あぐーしゃぶしゃぶと、<br>
+            <span class="text-[#F2A900]">心尽くしのおばんざい。<br></span>
+          </h2>
+
+          <!-- 下部コピー -->
+          <div class="flex items-center gap-4 fv-reveal delay-3">
+            <div class="w-12 h-[1px] bg-[#F2A900]"></div>
+            <p class="text-sm md:text-xl tracking-[0.15em] font-medium text-white/90 break-keep whitespace-nowrap">
+              沖縄 名護市 &nbsp;|&nbsp; 神威 カムイ
+            </p>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- PC専用 CTAバナー (FV下) - カバー色 -->
+    <div class="w-full hidden md:block w-full" style="background-color: var(--color-primary);">
+      <div class="cta-banner max-w-7xl mx-auto">
+        <a href="tel:050-5385-5203" class="cta-item-call">
+          <span class="text-sm block mb-1">お電話でのご予約・お問い合わせ</span>
+          <span class="text-xl font-bold">050-5385-5203</span>
+        </a>
+        <a href="https://kamui-okinawa.happytry.org/jumpo.html" target="_blank" class="cta-item-reserve">
+          <span class="text-sm block mb-1">24時間受付</span>
+          <span class="text-xl font-bold">Web予約はこちら</span>
+        </a>
+        <a href="https://kamui-okinawa.happytry.org/jumpo2.html" target="_blank"
+          class="cta-item-insta flex items-center justify-center text-white">
+          <span class="text-xl font-bold">Instagram 公式アカウント</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Recommended For (Features) -->
+    <section id="features" class="section-full fade-in features-bg" style="background-image: url('img/10.webp');">
+      <div class="max-w-4xl mx-auto px-[10px] md:px-0 relative z-10">
+        <div
+          class="bg-white/90 backdrop-blur-md p-8 md:p-16 shadow-2xl border border-white/20 relative overflow-hidden">
+          <!-- Decoration -->
+          <div class="absolute top-0 right-0 w-32 h-32 bg-[#F2A900]/5 rounded-bl-full"></div>
+
+          <h2 class="text-2xl md:text-3xl font-bold mb-10 text-center tracking-widest text-[#111]">
+            こんな方におすすめ
+          </h2>
+
+          <ul class="space-y-6 mb-12">
+            <li class="flex items-start gap-4">
+              <span
+                class="w-6 h-6 bg-[#F2A900] text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                </svg>
+              </span>
+              <p class="text-base md:text-lg font-medium text-gray-800">絶景の中でゆったり癒やされたい方</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <span
+                class="w-6 h-6 bg-[#F2A900] text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                </svg>
+              </span>
+              <p class="text-base md:text-lg font-medium text-gray-800">肉と野菜、手作り料理をバランス良く楽しみたい方</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <span
+                class="w-6 h-6 bg-[#F2A900] text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                </svg>
+              </span>
+              <p class="text-base md:text-lg font-medium text-gray-800">脂っこくない上質なブランド豚を堪能したい方</p>
+            </li>
+            <li class="flex items-start gap-4">
+              <span
+                class="w-6 h-6 bg-[#F2A900] text-white rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
+                </svg>
+              </span>
+              <p class="text-base md:text-lg font-medium text-gray-800">観光客向けではない、素材にこだわった本物の味を求める方</p>
+            </li>
+          </ul>
+
+          <div class="text-center pt-8 border-t border-gray-100">
+            <p class="text-lg md:text-xl leading-relaxed font-bold text-[#006699]">
+              こだわりの美食と心地よい空間で、<br>
+              心身ともに満たされる極上のひとときをお過ごしください。<br>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- About Kamui -->
+    <section id="about-intro" class="section-full fade-in" style="background-color: #ffffff; color: #1a1a1a;">
+      <h2 class="section-text-title text-[#006699]">
+        <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+          style="text-transform: none;">神威について</span>
+        <span>About Kamui</span>
+      </h2>
+      <div class="max-w-6xl mx-auto px-[10px] md:px-0">
+        <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+          <!-- Image (Left) -->
+          <div class="w-full md:w-1/2 order-1 relative">
+            <div class="absolute -top-6 -left-6 w-full h-full bg-[#006699]/5 -z-10 hidden md:block"></div>
+            <img src="img/1.webp" alt="神威の店内と眺望" class="w-full object-cover shadow-2xl rounded-sm"
+              style="height:450px;">
+          </div>
+          <!-- Text Content (Right) -->
+          <div class="w-full md:w-1/2 order-2">
+            <h3 class="text-xl md:text-2xl font-bold mb-6 leading-relaxed text-[#111] text-left">
+              海を眺め、旬を味わう。<br>五感で愉しむ沖縄の洗練。<br>
+            </h3>
+            <div class="space-y-6 text-sm md:text-base leading-loose text-gray-700 text-justify">
+              <p>
+                沖縄県名護市東江の海を一望できる絶好のロケーションに構える「沖縄あぐーしゃぶしゃぶとおばんざいのお店 神威 カムイ」は、沖縄の至宝「あぐー豚」と心温まるおばんざいを楽しめるしゃぶしゃぶ専門店です。<br>
+              </p>
+              <p>
+                店内は波音を感じるようなゆったりと落ち着いた雰囲気で、ご家族での団らんはもちろん、大切な方との記念日や観光の思い出作りにも最適です。<br>美しい海を眺めながら、贅沢なひとときをお過ごしください。<br>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="section-full fade-in" style="background-color: #eae6df; color: #1a1a1a;">
+      <h2 class="section-text-title text-[#F2A900]">
+        <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+          style="text-transform: none;">こだわり</span>
+        <span>Service</span>
+      </h2>
+      <div class="max-w-6xl mx-auto overflow-hidden">
+
+        <div class="broken-grid-container right-align mb-16 md:mb-32">
+          <div class="broken-text md:pr-12 md:pl-0">
+            <h3 class="text-xl md:text-2xl font-medium mb-4 text-[#F2A900]"><span class="text-[#F2A900]">①</span>
+              旬菜おばんざいと極上あぐー豚
+            </h3>
+            <p>
+              お肉を待つ間も愉しめる丁寧な手作りおばんざいは、箸休めや待てないお子様にも最適。<br>
+              主役は独自ルートで仕入れた高品質なあぐー豚で、きめ細かな肉質ととろける脂の甘みを熟練の技で引いた二種の出汁が引き立てます。<br>
+              おばんざい・肉・海の絶景が、五感すべてを満たす食体験をお届けします。<br>
+            </p>
+          </div>
+          <img src="img/2-1.jpg" alt="あぐー豚のしゃぶしゃぶ" class="broken-img mt-8 md:mt-0">
+        </div>
+
+        <div class="broken-grid-container left-align mb-16 md:mb-32">
+          <div class="broken-text md:pl-12 md:pr-0">
+            <h3 class="text-xl md:text-2xl font-medium mb-4 text-[#F2A900]"><span class="text-[#F2A900]">②</span>
+              憩いの手作り料理と海辺の別邸
+            </h3>
+            <p>「肉が煮えるまでの一息」を彩る滋味深いおばんざいは、全世代がお席で即座に愉しめる味わいで、待ち時間さえ豊かな時に変えます。<br>
+              波音響くアットホームな店内は、広々とした席で海を望み酒や会話を愉しめる「海辺の別邸」のように、羽を伸ばして心ゆくまで寛げる空間作りを徹底しています。<br></p>
+          </div>
+          <img src="img/2-2.jpg" alt="旬のおばんざい" class="broken-img mt-8 md:mt-0">
+        </div>
+
+        <div class="broken-grid-container right-align mb-16 md:mb-32">
+          <div class="broken-text md:pr-12 md:pl-0">
+            <h3 class="text-xl md:text-2xl font-medium mb-4 text-[#F2A900]"><span class="text-[#F2A900]">③</span>
+              旨みの黄金出汁と選べるシメ
+            </h3>
+            <p>
+              豚や野菜の旨みが溶け出した「宝物」の二種の出汁を堪能できるよう、シメに沖縄そばと雑炊を用意。<br>
+              出汁で表情を変える最後の一口まで贅沢な味わいで、お腹も心も満たされる当店ならではの締めくくりをご堪能ください。<br>
+            </p>
+          </div>
+          <img src="img/1-1.jpg" alt="黄金出汁と選べるシメ" class="broken-img mt-8 md:mt-0">
+        </div>
+
+        <div class="broken-grid-container left-align mb-16 md:mb-32">
+          <div class="broken-text md:pl-12 md:pr-0">
+            <h3 class="text-xl md:text-2xl font-medium mb-4 text-[#F2A900]"><span class="text-[#F2A900]">④</span>
+              都会を忘れる真心のおもてなし
+            </h3>
+            <p>各お客様に寄り添い、都会の喧騒を忘れて寛げる丁寧な接客を徹底。<br>
+              料理の説明から肉を最適に味わうための細やかな目配りまで、大切な方との特別な時間がより輝くよう、真心込めてお手伝いいたします。<br></p>
+          </div>
+          <img src="img/4.webp" alt="真心のおもてなし" class="broken-img mt-8 md:mt-0">
+        </div>
+
+        <div class="broken-grid-container right-align">
+          <div class="broken-text md:pr-12 md:pl-0">
+            <h3 class="text-xl md:text-2xl font-medium mb-4 text-[#F2A900]"><span class="text-[#F2A900]">⑤</span>
+              朝から夜まで旅を彩る絶景ロケーション
+            </h3>
+            <p>
+              夜だけでなく朝7時からの「朝定食」も自慢。<br class="md:hidden">海の輝きを眺めつつ味わう炊きたてご飯と温かな汁物が旅の朝を豊かに彩ります。<br
+                class="md:hidden">朝から夜まで、ライフスタイルや旅程に合わせて最高のロケーションを存分にご活用ください。<br>
+            </p>
+          </div>
+          <img src="img/12.webp" alt="朝の絶景ロケーション" class="broken-img mt-8 md:mt-0">
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Menu / Recommend -->
+    <section id="menu" class="section-full relative overflow-hidden bg-black">
+      <!-- Background Video -->
+      <video id="bg-video" autoplay muted loop playsinline preload="auto"
+        class="absolute top-0 left-0 w-full h-full object-cover opacity-60">
+        <source src="img/bg1.mp4" type="video/mp4">
+      </video>
+      <!-- Dark Overlay -->
+      <div class="absolute top-0 left-0 w-full h-full bg-black/30"></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto fade-in py-20 md:py-32">
+        <h2 class="section-text-title text-white">
+          <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+            style="text-transform: none;">一番人気</span>
+          <span>Recommended Set</span>
+        </h2>
+        <div
+          class="bg-white/95 px-[10px] py-6 md:p-12 max-w-5xl mx-auto flex flex-col lg:flex-row items-stretch gap-8 shadow-xl">
+          <div class="w-full lg:w-5/12">
+            <img src="img/1-2.jpg" alt="アグー豚のしゃぶしゃぶセット" class="w-full h-full object-cover min-h-[300px]">
+          </div>
+          <div class="w-full lg:w-7/12 text-[#222]">
+            <h3 class="text-xl md:text-2xl font-bold mb-1 text-[#006699]">【一番人気】<br
+                class="md:hidden">アグー豚のしゃぶしゃぶと旬菜おばんざいセット</h3>
+            <div class="text-right text-xl md:text-2xl text-[#006699] font-bold mb-4">
+              3,980円<span class="text-sm font-normal text-gray-400 ml-1">（税込 4,378円）</span>
+              <p class="text-xs font-normal text-gray-500 mt-1">※お料理のみの価格です</p>
+            </div>
+
+            <p class="mb-6 text-sm leading-relaxed border-t border-gray-100 pt-4">
+              初めてご来店いただくお客様に、まずは召し上がっていただきたい当店のスタンダードコースです。<br>
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm mb-6">
+              <div class="flex items-start gap-2">
+                <span class="w-4 h-4 bg-[#F2A900] rounded-full flex-shrink-0 mt-1"></span>
+                <p><strong>日替わりおばんざい：</strong> 全国の旬野菜を使用。毎日手作りの優しい味わい（全8種から3品）</p>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="w-4 h-4 bg-[#F2A900] rounded-full flex-shrink-0 mt-1"></span>
+                <p><strong>極上あぐー豚：</strong> 独自のルートで仕入れた脂の甘みが際立つ沖縄産あぐー豚</p>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="w-4 h-4 bg-[#F2A900] rounded-full flex-shrink-0 mt-1"></span>
+                <p><strong>厳選旬野菜：</strong> お肉の旨みを引き立てる新鮮な野菜の盛り合わせ</p>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="w-4 h-4 bg-[#F2A900] rounded-full flex-shrink-0 mt-1"></span>
+                <p><strong>二種のこだわり出汁：</strong> 「カツオ」と「あご」から引いた当店自慢の黄金出汁</p>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="w-4 h-4 bg-[#F2A900] rounded-full flex-shrink-0 mt-1"></span>
+                <p><strong>選べるシメ：</strong> 沖縄そば または 雑炊</p>
+              </div>
+            </div>
+
+            <div class="text-center md:text-left">
+              <a href="https://r.gnavi.co.jp/6yb937710000/" target="_blank"
+                class="inline-block bg-[#006699] text-white px-10 py-3 text-sm font-bold tracking-widest hover:opacity-80 transition">このコースを予約する</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu / Other Items -->
+    <section class="section-full fade-in" style="background-color: #fffaf0; color: #222;">
+      <div class="max-w-6xl mx-auto px-[10px] md:px-0">
+        <h2 class="section-text-title text-[#006699]">
+          <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+            style="text-transform: none;">その他のメニュー</span>
+          <span>Other Menus</span>
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
+
+          <!-- Item 1: Luxury Set -->
+          <div
+            class="flex flex-col bg-white shadow-sm overflow-hidden border border-gray-100 group transition duration-300 hover:shadow-xl">
+            <div class="overflow-hidden aspect-[16/9]">
+              <img src="img/4-1.webp" alt="アグー豚と和牛サーロインの豪華セット"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <h3 class="text-lg md:text-xl font-bold mb-3 text-[#006699]">アグー豚と和牛サーロインの豪華セット</h3>
+              <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+                極上のあぐー豚に加え、とろけるような口当たりの和牛サーロインを贅沢に食べ比べできる、肉好きの方に特におすすめの贅沢プランです。
+              </p>
+              <div class="mt-auto flex justify-between items-baseline">
+                <span class="text-xs text-gray-400 font-medium tracking-wider uppercase">Premium Course</span>
+                <span class="text-xl md:text-2xl font-bold text-[#1a1a1a]">5,980円<span
+                    class="text-xs font-normal text-gray-400 ml-1">（税抜）</span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Special Shabu Shabu -->
+          <div
+            class="flex flex-col bg-white shadow-sm overflow-hidden border border-gray-100 group transition duration-300 hover:shadow-xl">
+            <div class="overflow-hidden aspect-[16/9]">
+              <img src="img/3-1.webp" alt="特選和牛の豪華しゃぶしゃぶセット"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <h3 class="text-lg md:text-xl font-bold mb-3 text-[#006699]">特選和牛の豪華しゃぶしゃぶセット</h3>
+              <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+                厳選された最高品質の和牛をメインに。自慢の黄金出汁がお肉の旨みを最大限に引き出し、季節のおばんざいと共に嗜む至高のひとときを提供します。
+              </p>
+              <div class="mt-auto flex justify-between items-baseline">
+                <span class="text-xs text-gray-400 font-medium tracking-wider uppercase">Special Selection</span>
+                <span class="text-xl md:text-2xl font-bold text-[#1a1a1a]">7,980円<span
+                    class="text-xs font-normal text-gray-400 ml-1">（税抜）</span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: A La Carte -->
+          <div
+            class="flex flex-col bg-white shadow-sm overflow-hidden border border-gray-100 group transition duration-300 hover:shadow-xl">
+            <div class="overflow-hidden aspect-[16/9]">
+              <img src="img/4-3.jpg" alt="こだわりの単品・一品料理"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <h3 class="text-lg md:text-xl font-bold mb-3 text-[#006699]">一品料理とおばんざい</h3>
+              <div class="space-y-4 mb-6">
+                <div>
+                  <h4 class="font-bold text-sm text-[#333] mb-1">削りたて生カツオの卵かけごはん</h4>
+                  <p class="text-xs text-gray-500">お客様の目の前で削る、香りと旨みが際立つ唯一無二のTKG。</p>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#333] mb-1">日替わりおばんざい単品</h4>
+                  <p class="text-xs text-gray-500">全国から取り寄せた旬菜を、お酒の肴としてお好きなだけ。</p>
+                </div>
+              </div>
+              <div class="mt-auto flex justify-between items-baseline">
+                <span class="text-xs text-gray-400 font-medium tracking-wider uppercase">A La Carte</span>
+                <span class="text-sm font-bold text-gray-800">各メニューの価格は店内にて</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Morning -->
+          <div
+            class="flex flex-col bg-white shadow-sm overflow-hidden border border-gray-100 group transition duration-300 hover:shadow-xl">
+            <div class="overflow-hidden aspect-[16/9]">
+              <img src="img/4-4.jpg" alt="特別な朝のひととき"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <h3 class="text-lg md:text-xl font-bold mb-3 text-[#006699]">特別な朝のひととき <span
+                  class="text-xs font-normal text-gray-400 ml-2">(木〜日限定)</span></h3>
+              <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+                海を一望しながら味わう、心と体に優しい炊きたての朝ごはん。名護の美しい朝を、最高のロケーションと共にゆったりとお過ごしください。
+              </p>
+              <div class="mt-auto flex justify-between items-baseline">
+                <span class="text-xs text-gray-400 font-medium tracking-wider uppercase">Morning Set</span>
+                <span class="text-xl md:text-2xl font-bold text-[#1a1a1a]">1,870円〜<span
+                    class="text-xs font-normal text-gray-400 ml-1">（税込）</span></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-20">
+          <a href="https://r.gnavi.co.jp/plan/6yb937710000/plan-reserve/plan/plan_list/#wrapper" target="_blank"
+            class="inline-block border border-[#1A1A1A] text-[#1A1A1A] px-12 py-3 text-sm font-bold tracking-widest hover:bg-[#1A1A1A] hover:text-white transition duration-300 shadow-sm">
+            すべてのメニューを見る
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Gallery (無限オートスクロール) -->
+    <!-- ダーク背景でギャラリーを目立たせる -->
+    <section id="gallery" class="section-full fade-in" style="background-color: #1a1a1a; color: #fff;">
+      <h2 class="section-text-title text-white">
+        <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+          style="text-transform: none;">ギャラリー</span>
+        <span>Gallery</span>
+      </h2>
+      <div class="marquee-container">
+        <div class="marquee-content">
+          <div class="marquee-item"><img src="img/9.webp" alt="Gallery1"></div>
+          <div class="marquee-item"><img src="img/10.webp" alt="Gallery2"></div>
+          <div class="marquee-item"><img src="img/11.webp" alt="Gallery3"></div>
+          <div class="marquee-item"><img src="img/12.webp" alt="Gallery4"></div>
+          <div class="marquee-item"><img src="img/13.webp" alt="Gallery5"></div>
+          <div class="marquee-item"><img src="img/14.webp" alt="Gallery6"></div>
+          <div class="marquee-item"><img src="img/15.webp" alt="Gallery7"></div>
+          <div class="marquee-item"><img src="img/16.webp" alt="Gallery8"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voice (お客様の声) -->
+    <section id="voice" class="section-full fade-in" style="background-color: #f0f7f9; color: #1a1a1a;">
+      <h2 class="section-text-title text-[#006699]">
+        <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+          style="text-transform: none;">お客様の声</span>
+        <span>Voice</span>
+      </h2>
+      <div class="max-w-7xl mx-auto">
+        <div class="swiper voice-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="voice-card h-full flex flex-col justify-between shadow-md">
+                <div>
+                  <div class="flex items-center gap-3 mb-4">
+                    <img src="img/17.webp" class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <div class="font-bold text-sm">Mi 様</div>
+                      <div class="voice-stars text-xs">★★★★★</div>
+                    </div>
+                  </div>
+                  <p class="text-sm leading-relaxed">
+                    宿泊ホテルの近くだったので行きました。<br>お肉はもちろん、おばんざい、シメのそば、全てが美味しかったです。<br>もずくをお鍋の中に入れて食べたのは初めてで、これもまた美味しかったです。<br>沖縄へ来た時は、また伺おうと思います。<br>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="voice-card h-full flex flex-col justify-between shadow-md">
+                <div>
+                  <div class="flex items-center gap-3 mb-4">
+                    <img src="img/18.webp" class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <div class="font-bold text-sm">たこわさ 様</div>
+                      <div class="voice-stars text-xs">★★★★★</div>
+                    </div>
+                  </div>
+                  <p class="text-sm leading-relaxed">
+                    初めて行かせてもらいました！<br>
+                    毎年ファイターズの春季キャンプを見に来てますが
+                    アグー豚を食べたことありませんでした。<br>
+
+                    ものすごくおいしかったです！
+                    やんばる鶏も！<br>
+
+                    お店は女性2人で笑顔が素敵でしたー
+                    多少提供時間が遅れたりもしましたが
+                    料理が美味しいのでチャラです！！<br>
+
+                    〆の沖縄そばもおいしかったです！！<br></p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="voice-card h-full flex flex-col justify-between shadow-md">
+                <div>
+                  <div class="flex items-center gap-3 mb-4">
+                    <img src="img/19.webp" class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <div class="font-bold text-sm">水岡岳人 様</div>
+                      <div class="voice-stars text-xs">★★★★★</div>
+                    </div>
+                  </div>
+                  <p class="text-sm leading-relaxed">
+                    旅行の際に利用しました綺麗なオーシャンビューの景色が楽しめる、最高のロケーションの居酒屋です。<br>
+                    最初に出てくる「おばんざい」という突き出しがとても美味しくて、胃袋を掴まれました！お値段もリーズナブルで、しゃぶしゃぶも美味しかったです！<br>
+                    そして何より、女性の店員さんの接客がとても丁寧で心地よく、最初から最後まで大満足の時間を過ごすことができました。<br>景色、味、コスパ、接客のすべてが揃った、また絶対にリピートしたいおすすめのお店です！<br>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="https://www.google.com/search?q=%E6%B2%96%E7%B8%84%E3%81%82%E3%81%90%E3%83%BC%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E3%81%A8%E3%81%8A%E3%81%B0%E3%82%93%E3%81%96%E3%81%84%E7%A5%9E%E5%A8%81"
+            target="_blank"
+            class="inline-block border border-[#006699] text-[#006699] px-10 py-3 font-bold tracking-wider text-sm hover:bg-[#006699] hover:text-white transition duration-300">もっと見る</a>
+        </div>
+      </div>
+    </section>
+    <!-- Message -->
+    <section id="about" class="section-full fade-in" style="background-color: #f7f9fa; color: #222;">
+      <h2 class="section-text-title text-[#006699]">
+        <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+          style="text-transform: none;">想い</span>
+        <span>Message</span>
+      </h2>
+      <div class="max-w-6xl mx-auto px-[10px] md:px-0 text-center md:text-left">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <!-- オーナー画像 -->
+          <div class="w-full md:w-1/2 relative">
+            <div class="absolute -top-4 -left-4 w-24 h-24 bg-[#F2A900]/10 -z-10"></div>
+            <img src="img/owner.jpg" alt="店主メッセージ" class="w-full object-cover shadow-2xl"
+              style="height:500px; object-position: center 20%;">
+            <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-[#006699]/10 -z-10"></div>
+          </div>
+          <!-- テキスト内容 -->
+          <div class="w-full md:w-1/2">
+            <h3
+              class="text-2xl md:text-3xl font-medium mb-8 leading-relaxed text-[#006699] message-quote pl-4 text-left">
+              「この景色と出汁が、<br>旅のいちばんの思い出になりますように」
+            </h3>
+            <div class="space-y-6 text-sm md:text-base leading-loose text-justify text-gray-700">
+              <p>
+                私自身、この場所から見える名護の美しい海と夕陽に惚れ込み、この景色に負けない「本物の味」をお届けしたいという想いで神威（カムイ）をオープンしました。<br>
+              </p>
+              <p>
+                主役のあぐー豚はもちろん、それを受け止める「二種の出汁」には並々ならぬこだわりを込めています。<br>また、全国の旬を詰め込んだおばんざいは、まるでお家に帰ってきたような安心感を感じていただけるよう、毎日手間暇を惜しまず手作りしています。<br>
+              </p>
+
+              <div class="pt-4 border-t border-gray-200 text-left">
+                <span class="text-xs tracking-widest text-gray-400 block mb-1">神威 店主</span>
+                <span class="text-xl font-fancy tracking-wider">KAMUI Owner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Access -->
+    <section id="access" class="section-full parallax-bg pb-[150px]" style="background-image: url('img/18.webp');">
+      <div class="parallax-content w-full fade-in">
+        <h2 class="section-text-title text-white" style="text-shadow: 0 2px 6px rgba(0,0,0,0.7);">
+          <span class="text-xs md:text-sm tracking-widest font-normal mb-1 opacity-80"
+            style="text-transform: none;">ご予約・アクセス</span>
+          <span>Contact & Access</span>
+        </h2>
+        <div class="max-w-6xl mx-auto px-[10px] lg:px-0">
+          <div class="flex flex-col md:flex-row gap-12 bg-white/95 backdrop-blur-md px-[10px] py-6 md:p-12 shadow-2xl">
+            <div class="w-full md:w-1/2">
+              <div class="mb-8">
+                <h3 class="font-bold text-xl mb-1">沖縄あぐーしゃぶしゃぶと<br class="md:hidden">おばんざいのお店</h3>
+                <h4 class="font-bold text-3xl tracking-widest text-[#1A1A1A]">神威 カムイ</h4>
+              </div>
+              <table class="w-full text-sm mb-8 border-collapse">
+                <tbody>
+                  <tr class="border-b border-gray-100">
+                    <th class="py-3 text-left font-bold w-24 align-top">住所</th>
+                    <td class="py-3">〒905-0021 <br>沖縄県名護市<br class="md:hidden">東江５丁目８−１６ 2階</td>
+                  </tr>
+                  <tr class="border-b border-gray-100">
+                    <th class="py-3 text-left font-bold w-24 align-top">電話番号</th>
+                    <td class="py-3 font-bold text-base">
+                      <a href="tel:050-5385-5203"
+                        class="hover:text-[#F2A900] hover:underline transition">050-5385-5203</a>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-100">
+                    <th class="py-3 text-left font-bold w-24 align-top">営業時間</th>
+                    <td class="py-3 leading-relaxed">
+                      朝食　木、金、土、日　7時〜11時<br>
+                      夕食月曜〜土曜日　17時〜22時
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-100">
+                    <th class="py-3 text-left font-bold w-24 align-top">定休日</th>
+                    <td class="py-3 leading-relaxed">朝食：月曜日～水曜日、夕食：日曜日</td>
+                  </tr>
+                  <tr class="border-b border-gray-100">
+                    <th class="py-3 text-left font-bold w-24 align-top">駐車場</th>
+                    <td class="py-3">有：共有4台</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="flex flex-col md:flex-row gap-4 items-center justify-center md:justify-start">
+                <a href="https://kamui-okinawa.happytry.org/jumpo.html" target="_blank"
+                  class="w-full md:w-auto bg-[#006699] text-white text-center px-8 py-3 text-sm font-bold tracking-wider hover:opacity-80 transition">Web予約</a>
+                <a href="https://kamui-okinawa.happytry.org/jumpo2.html" target="_blank"
+                  class="w-full md:w-auto border border-[#1A1A1A] text-[#1A1A1A] flex items-center justify-center px-8 py-3 text-sm font-bold tracking-wider hover:bg-[#1A1A1A] hover:text-white transition group">
+                  <svg class="w-5 h-5 mr-2 fill-current" viewBox="0 0 24 24">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069v-2.162zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 h-[300px] md:h-auto">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3568.1011829067684!2d127.98368210000001!3d26.581128200000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e455618cce5851%3A0x28367c1de3035b25!2z5rKW57iE44GC44GQ44O844GX44KD44G244GX44KD44G244Go44GK44Gw44KT44GW44GE44Gu44GK5bqXIOelnuWogSDjgqvjg6DjgqQ!5e0!3m2!1sja!2sjp!4v1775701773948!5m2!1sja!2sjp"
+                width="100%" height="100%" style="border:0; display: block;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#1A1A1A] text-white py-12 md:py-16 pb-24 md:pb-16 text-center">
+    <div class="max-w-6xl mx-auto px-[10px] flex flex-col items-center">
+      <!-- ロゴ -->
+      <a href="#" class="mb-8 block">
+        <img src="img/logo.jpg" alt="神威 カムイ" class="h-10 w-auto">
+      </a>
+      <ul class="flex flex-wrap justify-center gap-6 text-sm mb-12">
+        <li><a href="#about" class="hover:text-[#F2A900] transition">About</a></li>
+        <li><a href="#service" class="hover:text-[#F2A900] transition">Service</a></li>
+        <li><a href="#menu" class="hover:text-[#F2A900] transition">Menu</a></li>
+        <li><a href="#gallery" class="hover:text-[#F2A900] transition">Gallery</a></li>
+        <li><a href="#access" class="hover:text-[#F2A900] transition">Access</a></li>
+      </ul>
+      <p class="text-xs text-gray-500">&copy; エスアールエヌ株式会社 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SP Sticky CTA -->
+  <div class="fixed-cta">
+    <a href="tel:050-5385-5203"
+      class="flex-1 bg-[#F2A900] text-white text-center py-4 font-bold text-sm tracking-wider">電話する</a>
+    <a href="https://kamui-okinawa.happytry.org/jumpo.html" target="_blank"
+      class="flex-1 bg-[#006699] text-white text-center py-4 font-bold text-sm tracking-wider">Web予約</a>
+  </div>
+
+  <!-- TOPへ戻るボタン -->
+  <div class="totop-btn">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+    </svg>
+  </div>
+
+  <!-- ギャラリーモーダル -->
+  <div class="gallery-modal">
+    <div class="gallery-modal-content">
+      <button class="modal-close">×</button>
+      <button class="modal-prev">&#10094;</button>
+      <img src="" alt="拡大画像" class="select-none pointer-events-none">
+      <button class="modal-next">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="Js/main.js"></script>
+</body>
+
+</html>

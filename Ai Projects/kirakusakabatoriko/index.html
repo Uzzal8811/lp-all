@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>喜楽酒場 鳥コ～TORIKO～ - アットホームな炭火焼き鳥酒場</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TDLXB6D7WG');
+  </script>
+  <meta name="description" content="那覇市牧志にある気軽に立ち寄れる炭火焼き鳥酒場。焼き鳥、沖縄料理、海鮮料理など豊富なメニュー。女子会、デート、宴会にも。">
+
+  <!-- FAVICON & OGP -->
+  <link rel="icon" href="https://kirakusakabatoriko.happytry.org/img/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="https://kirakusakabatoriko.happytry.org/img/favicon.jpg">
+  <meta property="og:site_name" content="喜楽酒場 鳥コ～TORIKO～">
+  <meta property="og:title" content="喜楽酒場 鳥コ～TORIKO～ - アットホームな炭火焼き鳥酒場">
+  <meta property="og:description" content="那覇市牧志にある気軽に立ち寄れる炭火焼き鳥酒場。焼き鳥、沖縄料理、海鮮料理など豊富なメニュー。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kirakusakabatoriko.happytry.org/img/eyecatch.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://kirakusakabatoriko.happytry.org/img/eyecatch.png">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#ff7b00',
+            black: '#111111',
+            bg: '#fafafa',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body class="relative bg-bg">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 md:px-10">
+    <!-- Logo -->
+    <div class="z-50">
+      <a href="#"
+        class="group flex flex-col items-center bg-black text-white px-4 py-2 rounded-sm transform transition-transform hover:scale-105 border border-white/10">
+        <span class="text-[10px] font-bold tracking-[0.3em] uppercase leading-none mb-1 opacity-70">喜楽酒場</span>
+        <span class="text-xl md:text-2xl font-black tracking-wider leading-none">鳥コ～TORIKO～</span>
+      </a>
+    </div>
+
+    <!-- PC Nav (Centered) -->
+    <nav class="hidden md:flex absolute left-1/2 -translate-x-1/2 space-x-8 items-center h-full">
+      <a href="#about" class="text-black hover:text-primary transition-colors">About</a>
+      <a href="#service" class="text-black hover:text-primary transition-colors">Service</a>
+      <a href="#menu" class="text-black hover:text-primary transition-colors">Menu</a>
+      <a href="#gallery" class="text-black hover:text-primary transition-colors">Gallery</a>
+      <a href="#voice" class="text-black hover:text-primary transition-colors">Voice</a>
+      <a href="#message" class="text-black hover:text-primary transition-colors">Message</a>
+      <a href="#access" class="text-black hover:text-primary transition-colors">Access</a>
+    </nav>
+
+    <!-- PC CTA Button (Right) -->
+    <div class="hidden md:block">
+      <a href="jump01.html" target="_blank"
+        class="bg-[#ff0000] text-white px-6 py-2 rounded-full font-bold hover:opacity-80 transition-opacity flex items-center">
+        <i class="fas fa-calendar-check mr-2"></i> Hotpepper
+      </a>
+    </div>
+
+    <!-- SP Hamburger Button -->
+    <button id="btn-menu" class="md:hidden flex flex-col space-y-1.5 w-8 h-8 justify-center items-center z-50">
+      <span class="block w-6 h-0.5 bg-black"></span>
+      <span class="block w-6 h-0.5 bg-black"></span>
+      <span class="block w-6 h-0.5 bg-black"></span>
+    </button>
+  </header>
+
+  <!-- Fullscreen Menu Overlay -->
+  <div id="menu-overlay" class="menu-overlay">
+    <button id="btn-close-menu" class="absolute top-6 right-6 text-4xl text-black">&times;</button>
+    <nav class="w-full flex flex-col space-y-6 text-center text-xl font-bold px-6">
+      <a href="#about" class="hover:text-primary transition-colors">About</a>
+      <a href="#service" class="hover:text-primary transition-colors">Service</a>
+      <a href="#menu" class="hover:text-primary transition-colors">Menu</a>
+      <a href="#gallery" class="hover:text-primary transition-colors">Gallery</a>
+      <a href="#voice" class="hover:text-primary transition-colors">Voice</a>
+      <a href="#message" class="hover:text-primary transition-colors">Message</a>
+      <a href="#access" class="hover:text-primary transition-colors">Access</a>
+
+      <!-- CTA Buttons in Menu -->
+      <div class="flex flex-col space-y-4 pt-10">
+        <a href="jump01.html" target="_blank"
+          class="w-full bg-[#ff0000] text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fas fa-calendar-check mr-3"></i> Hotpepper
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white py-5 rounded-full text-xl font-bold flex justify-center items-center shadow-xl">
+          <i class="fab fa-instagram mr-3"></i> Instagram
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- First View -->
+  <section id="fv" class="relative w-full mt-[80px] h-[calc(100vh-80px)] overflow-hidden bg-black">
+    <div class="flex flex-col lg:flex-row h-full w-full">
+      <!-- Left/Top Image -->
+      <div
+        class="w-full lg:w-[30%] h-[20vh] lg:h-full relative overflow-hidden border-b lg:border-b-0 lg:border-r border-white/5"
+        data-aos="fade-down" data-aos-duration="1500">
+        <img src="img/1.jpg" alt="FV Top/Left" class="w-full h-full object-cover opacity-90 brightness-90">
+      </div>
+
+      <!-- Center Content (Stylized Logo) -->
+      <div
+        class="flex-1 py-12 lg:py-0 bg-black relative flex flex-col justify-center items-center overflow-hidden px-4">
+        <div class="relative z-10 flex flex-col items-center" data-aos="zoom-in" data-aos-duration="1200">
+
+          <!-- Stylized Text Layout -->
+          <div class="relative flex items-center gap-4 md:gap-8 mb-8">
+            <!-- Vertical Red Tag (Sub) -->
+            <div
+              class="bg-primary text-white px-1 py-4 text-[10px] md:text-xs font-bold leading-none tracking-[0.5em] flex items-center justify-center"
+              style="writing-mode: vertical-rl;">
+              喜楽酒場
+            </div>
+
+            <!-- Main Title (Large White) -->
+            <h2 class="text-white font-black text-7xl md:text-9xl lg:text-[10rem] leading-none tracking-tighter">
+              鳥コ
+            </h2>
+
+            <!-- Vertical English/Red Tag -->
+            <div
+              class="text-primary text-lg md:text-2xl font-black flex items-center justify-center border-l-2 border-primary/30 pl-4"
+              style="writing-mode: vertical-rl;">
+              ～TORIKO～
+            </div>
+          </div>
+
+          <!-- Message Text -->
+          <div class="text-center space-y-4 max-w-lg mt-8">
+            <p class="text-white text-lg md:text-2xl font-bold tracking-[0.2em] leading-tight">
+              気軽に楽しむ、<br class="md:hidden">炭火焼き鳥と沖縄の味
+            </p>
+            <div class="w-16 h-1 bg-primary mx-auto"></div>
+            <p class="text-white/70 text-xs md:text-sm font-medium tracking-widest leading-loose">
+              焼き鳥も、沖縄料理も、お酒も。<br>
+              みんなでワイワイ楽しめる、アットホームな酒場です。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right/Bottom Image -->
+      <div
+        class="w-full lg:w-[30%] h-[20vh] lg:h-full relative overflow-hidden border-t lg:border-t-0 lg:border-l border-white/5"
+        data-aos="fade-up" data-aos-duration="1500">
+        <img src="img/5-2.jpg" alt="FV Bottom/Right" class="w-full h-full object-cover opacity-90 brightness-90">
+      </div>
+    </div>
+
+    <!-- Animated Wave (Subtle Bottom Wave) -->
+    <div class="wave-container opacity-30">
+      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7)" />
+          <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
+          <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
+          <use xlink:href="#gentle-wave" x="48" y="7" fill="#fff" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- OPEN Campaign -->
+  <section
+    class="w-full relative overflow-hidden bg-gradient-to-b from-black via-zinc-900 to-black py-10 md:py-14 border-y border-yellow-500/30">
+    <!-- Background Effect -->
+    <div
+      class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-yellow-500/10 via-transparent to-transparent pointer-events-none">
+    </div>
+
+    <div class="container mx-auto text-center px-4 relative z-10" data-aos="zoom-in">
+      <div class="text-white font-bold text-2xl md:text-4xl leading-loose tracking-widest drop-shadow-lg">
+        <span
+          class="inline-block bg-gradient-to-r from-orange-600 to-red-600 text-white text-sm md:text-base px-8 py-2 rounded-full mb-6 tracking-[0.3em] shadow-lg border border-red-400/30">OPEN記念</span><br>
+        <span class="inline-flex flex-col md:flex-row items-center justify-center md:gap-8">
+          <span
+            class="mb-4 md:mb-0 pb-2 md:pb-0 border-b-2 md:border-b-0 md:border-r-2 border-yellow-500/50 md:pr-8">無制限飲み放題</span>
+          <span
+            class="text-transparent bg-clip-text bg-gradient-to-b from-yellow-200 via-yellow-400 to-yellow-600 font-black text-6xl md:text-8xl filter drop-shadow-[0_0_15px_rgba(250,204,21,0.4)]">2,980<span
+              class="text-2xl md:text-4xl text-yellow-500 ml-2">円</span></span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 1 -->
+  <section class="bg-orange-100 text-black py-12">
+    <div class="container mx-auto text-center" data-aos="fade-up">
+      <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider"><a href="tel:050-5448-9600"
+          class="hover:text-primary transition-colors">050-5448-9600</a></h3>
+      <p class="mb-8">
+        【営業時間】17:00〜25:00<br>
+        【定休日】日
+      </p>
+      <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+        <a href="jump01.html" target="_blank"
+          class="w-full md:w-72 bg-[#ff0000] text-white px-10 py-4 font-bold tracking-wide hover:opacity-80 transition flex justify-center items-center">
+          <i class="fas fa-calendar-check mr-2 text-xl"></i> Hotpepper
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full md:w-72 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-10 py-4 font-bold tracking-wide hover:opacity-80 transition flex justify-center items-center">
+          <i class="fab fa-instagram mr-2 text-xl"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TV (Third View) -->
+  <section class="section bg-white text-black bg-wagara-light">
+    <div class="container mx-auto">
+
+      <div class="grid-40-60 items-center text-center md:text-left">
+        <div class="mb-10 md:mb-0 broken-grid-left flex justify-center" data-aos="fade-up">
+          <img src="img/12.jpg" alt="こんなお悩みありませんか" class="w-full max-w-md md:max-w-none h-auto">
+        </div>
+        <div class="md:pl-10 broken-grid-right" data-aos="fade-up" data-aos-delay="200">
+          <div class="inline-block text-left max-w-lg">
+            <div class="flex items-center mb-4 justify-center md:justify-start">
+            </div>
+            <h3 class="text-2xl md:text-4xl font-bold mb-10 leading-tight">
+              <span class="bg-primary text-white px-6 py-2 inline-block shadow-sm">こんな方におすすめです</span>
+            </h3>
+
+            <ul class="space-y-6">
+              <li
+                class="hover-slide group flex items-center p-4 bg-orange-50/50 border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">気軽に入れる居酒屋を探している</span>
+              </li>
+              <li
+                class="hover-slide group flex items-center p-4 bg-orange-50/50 border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">焼き鳥とお酒をゆっくり楽しみたい</span>
+              </li>
+              <li
+                class="hover-slide group flex items-center p-4 bg-orange-50/50 border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">沖縄料理や海鮮も一緒に味わいたい</span>
+              </li>
+              <li
+                class="hover-slide group flex items-center p-4 bg-orange-50/50 border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">友人や家族、会社の仲間と飲みたい</span>
+              </li>
+              <li
+                class="hover-slide group flex items-center p-4 bg-orange-50/50 border-l-4 border-primary shadow-sm hover:shadow-md transition-all duration-300">
+                <div
+                  class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center mr-4 shrink-0 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-check text-xs"></i>
+                </div>
+                <span class="font-medium text-gray-800">女子会やデートで<br class="md:hidden">使えるお店を探している</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section bg-zinc-900 text-white bg-wagara-dark">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">ABOUT US</span>
+        <span class="jp text-white">私たちについて</span>
+      </h2>
+      <div class="grid-60-40 items-center">
+        <div class="order-2 md:order-1 broken-grid-left mb-10 md:mb-0" data-aos="fade-up" data-aos-delay="200">
+          <p class="mb-6">
+            那覇市牧志・沖映通りにある、気軽に立ち寄れる炭火焼き鳥酒場です。<br>
+            美栄橋駅から徒歩4分ほどの場所にあり、お店の目の前にはコインパーキングもございます。<br>
+          </p>
+          <p class="mb-6">
+            炭火で焼き上げる焼き鳥をはじめ、沖縄料理や海鮮料理、モツ鍋など、
+            豊富なメニューをご用意しています。<br>
+          </p>
+          <p>
+            ご家族、ご友人とのお食事はもちろん、デートや女子会、団体でのご利用まで。<br>
+            どんなシーンでも楽しく過ごせるお店です。<br>
+          </p>
+        </div>
+        <div class="order-1 md:order-2 broken-grid-right" data-aos="fade-up">
+          <img src="img/5.jpg" alt="About Image" class="w-full h-auto">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service" class="section bg-orange-50 text-black bg-wagara-light">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">SERVICE</span>
+        <span class="jp">サービス内容</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <!-- Item 1 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+          data-aos="fade-up">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/1.jpg" alt="炭火焼き鳥"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-white font-bold py-1 px-3 rounded-full text-sm shadow">01
+            </div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl md:text-2xl font-bold mb-4 text-primary">炭火で焼き上げる本格焼き鳥</h3>
+            <p class="text-gray-700 leading-relaxed">香ばしくジューシーに焼き上げた焼き鳥は、お酒との相性も抜群です。</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/4.jpg" alt="豊富なメニュー"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-white font-bold py-1 px-3 rounded-full text-sm shadow">02
+            </div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl md:text-2xl font-bold mb-4 text-primary">メニュー豊富で飽きない楽しさ</h3>
+            <p class="text-gray-700 leading-relaxed">焼き鳥だけでなく、沖縄料理や海鮮、モツ鍋まで幅広くご用意。<br>何度来ても楽しめるラインナップです。</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/10-1.jpg" alt="飲み放題コース"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-white font-bold py-1 px-3 rounded-full text-sm shadow">03
+            </div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl md:text-2xl font-bold mb-4 text-primary">飲み放題・コースも充実</h3>
+            <p class="text-gray-700 leading-relaxed">飲み放題プランやコース料理もご用意しています。<br>飲み会や宴会にもぴったりです。</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+          data-aos="fade-up" data-aos-delay="300">
+          <div class="h-64 overflow-hidden relative">
+            <img src="img/9.jpg" alt="アットホームな空間"
+              class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-primary text-white font-bold py-1 px-3 rounded-full text-sm shadow">04
+            </div>
+          </div>
+          <div class="p-6 md:p-8">
+            <h3 class="text-xl md:text-2xl font-bold mb-4 text-primary">居心地のいいアットホームな空間</h3>
+            <p class="text-gray-700 leading-relaxed">
+              明るく元気なスタッフがお迎えする、気軽に立ち寄れる酒場です。<br>全席で加熱式タバコの喫煙が可能で、紙タバコ用の喫煙ブースもご用意しております。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 2 -->
+  <section class="bg-orange-100 text-black py-12">
+    <div class="container mx-auto text-center" data-aos="fade-up">
+      <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider"><a href="tel:050-5448-9600"
+          class="hover:text-primary transition-colors">050-5448-9600</a></h3>
+      <p class="mb-8">
+        【営業時間】17:00〜25:00<br>
+        【定休日】日
+      </p>
+      <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+        <a href="jump01.html" target="_blank"
+          class="w-full md:w-72 bg-[#ff0000] text-white px-10 py-4 font-bold tracking-wide hover:opacity-80 transition flex justify-center items-center">
+          <i class="fas fa-calendar-check mr-2 text-xl"></i> Hotpepper
+        </a>
+        <a href="jump02.html" target="_blank"
+          class="w-full md:w-72 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-10 py-4 font-bold tracking-wide hover:opacity-80 transition flex justify-center items-center">
+          <i class="fab fa-instagram mr-2 text-xl"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Recommend (Parallax) -->
+  <section id="menu" class="parallax-section section text-white">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="container mx-auto relative z-10">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">RECOMMEND</span>
+        <span class="jp text-white">おすすめメニュー</span>
+      </h2>
+
+      <div class="grid-40-60 items-center bg-black/40 p-6 md:p-10 mt-10 backdrop-blur-sm">
+        <div class="mb-8 md:mb-0" data-aos="fade-up">
+          <img src="img/4-1.jpg" alt="おすすめメニュー" class="w-full h-auto">
+        </div>
+        <div class="md:pl-10 flex flex-col justify-center" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-xl md:text-2xl font-bold mb-2">お料理7品 飲み<br class="md:hidden">放題付き焼き鳥コース</h3>
+          <p class="text-primary font-bold mb-4">2時間飲み放題付き</p>
+          <p class="text-right text-2xl font-bold mb-6">4,000円（税込）</p>
+
+          <p class="mb-4">
+            当店自慢の鶏料理をたっぷり楽しめる、ボリューム満点の全7品コースです。<br>
+            鮮度にこだわった赤鶏のタタキをはじめ、手羽先の旨辛揚げや香ばしい串盛りなど、人気メニューをまとめて楽しめます。<br>
+          </p>
+          <p class="mb-6">
+            〆には鳥コチャーハンをご用意。<br>
+            2時間飲み放題付きなので、会社宴会やご友人との飲み会にもおすすめです。<br>
+          </p>
+
+          <div class="bg-black/50 p-4 border-l-4 border-primary">
+            <p class="font-bold mb-2">コース内容</p>
+            <ul class="columns-2">
+              <li>・シーザーサラダ</li>
+              <li>・赤鶏のタタキ</li>
+              <li>・ポテトフライ</li>
+              <li>・手羽先の旨辛揚げ</li>
+              <li>・ニラもやし炒め</li>
+              <li>・鳥コチャーハン</li>
+              <li>・串盛り</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Price -->
+  <section class="section bg-zinc-800 text-white bg-wagara-dark">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">PRICE</span>
+        <span class="jp text-white">料金のご案内</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <!-- Card 1: Main Plan -->
+        <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-2xl border border-zinc-700/50 group"
+          data-aos="fade-up">
+          <div class="h-72 overflow-hidden relative">
+            <img src="img/5-1.jpg" alt="単品飲み放題プラン"
+              class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-6">
+              <span
+                class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full tracking-widest uppercase">Plan</span>
+            </div>
+          </div>
+          <div class="p-8 text-center md:text-left">
+            <h3 class="text-2xl md:text-3xl font-bold mb-2 text-white">単品飲み放題プラン</h3>
+            <p class="text-primary font-bold mb-6">ビール込み・時間無制限</p>
+            <div class="inline-flex items-baseline gap-1 bg-zinc-800 px-6 py-3 rounded-xl border border-zinc-700">
+              <span class="text-4xl font-bold">2,980</span>
+              <span class="text-sm text-gray-400">円（税込）</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Details & Extension -->
+        <div class="bg-zinc-900 rounded-2xl overflow-hidden shadow-2xl border border-zinc-700/50 group"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="h-72 overflow-hidden relative">
+            <!-- Swiper -->
+            <div class="swiper details-swiper h-full w-full">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/d1.jpg" alt="料理 d1" class="w-full h-full object-cover"></div>
+                <div class="swiper-slide"><img src="img/d2.jpg" alt="料理 d2" class="w-full h-full object-cover"></div>
+                <div class="swiper-slide"><img src="img/d3.jpg" alt="料理 d3" class="w-full h-full object-cover"></div>
+                <div class="swiper-slide"><img src="img/d4.jpg" alt="料理 d4" class="w-full h-full object-cover"></div>
+                <div class="swiper-slide"><img src="img/d5.jpg" alt="料理 d5" class="w-full h-full object-cover"></div>
+                <div class="swiper-slide"><img src="img/d6.jpg" alt="料理 d6" class="w-full h-full object-cover"></div>
+                <div class="swiper-slide"><img src="img/d7.jpg" alt="料理 d7" class="w-full h-full object-cover"></div>
+              </div>
+              <!-- Pagination -->
+              <div class="swiper-pagination"></div>
+            </div>
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent pointer-events-none z-10">
+            </div>
+            <div class="absolute bottom-4 left-6 z-10">
+              <span
+                class="bg-zinc-700 text-white text-xs font-bold px-3 py-1 rounded-full tracking-widest uppercase">Details</span>
+            </div>
+          </div>
+          <div class="p-8">
+
+            <div class="space-y-6">
+              <div class="border-l-4 border-primary pl-4 bg-zinc-800/50 p-4 rounded-r-xl">
+                <ul class="text-sm text-gray-200 space-y-2">
+                  <li>・野菜巻き串</li>
+                  <li>・お任せ焼き鳥5本盛り</li>
+                  <li>・県産マグロ刺し</li>
+                  <li>・手羽先の旨唐揚げ</li>
+                  <li>・ゴマカンパチ</li>
+                  <li>・赤鶏のタタキ</li>
+                  <li>・生冷やしピーマンとピリ辛肉味噌</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section bg-white text-black">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">GALLERY</span>
+        <span class="jp">ギャラリー</span>
+      </h2>
+    </div>
+
+    <div class="marquee-container mt-10">
+      <div class="marquee-content">
+        <!-- Set 1 -->
+        <div class="marquee-item"><img src="img/1.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/2.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/3.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/4.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/5.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/6.jpg" alt="Gallery"></div>
+        <!-- Set 2 for infinite scroll -->
+        <div class="marquee-item"><img src="img/1.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/2.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/3.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/4.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/5.jpg" alt="Gallery"></div>
+        <div class="marquee-item"><img src="img/6.jpg" alt="Gallery"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="section bg-orange-100 text-black bg-wagara-light">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">VOICE</span>
+        <span class="jp">お客様の声</span>
+      </h2>
+
+
+      <div class="swiper voice-swiper pb-12" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <!-- Voice 1 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">SIYANG ZHANG 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p>
+                料理は最高に美味しく、間違いなく沖縄で食べた中で一番美味しかったです。店員さんもとてもフレンドリーで陽気でした。鶏のハツ、砂肝、チャーハンはぜひ試してみてください！
+              </p>
+            </div>
+          </div>
+          <!-- Voice 2 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">Resort Shallows 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p>
+                焼き鳥は驚くほど柔らかくて美味しかったです！ サラダと前菜も丁寧に作られていて、とても満足できました。
+              </p>
+            </div>
+          </div>
+          <!-- Voice 3 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">chochoMatsu 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p>
+                今日で2回目の鳥コ！ 久茂地2丁目にある串彦の系列店。どうりで美味しいわけだ！ やきとり以外のメニューが充実しているのでリピ確定！！
+              </p>
+            </div>
+          </div>
+          <!-- Voice 4 -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 h-full shadow-sm text-black">
+              <div class="flex items-center mb-4">
+                <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center mr-4">
+                  <i class="fas fa-user text-gray-400 text-xl"></i>
+                </div>
+                <div>
+                  <p class="font-bold">グッチさん 様</p>
+                  <div class="text-yellow-400 text-sm">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                      class="fas fa-star"></i><i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <p>
+                何を食べても、美味しかったです！特に焼き鳥のタレが絶品でした。店内の雰囲気も落ち着いていて、ゆっくり食事を楽しむことができました。また利用したい店にします。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-6" data-aos="fade-up">
+        <a href="jump03.html" target="_blank"
+          class="inline-block border-2 border-black text-black px-8 py-3 font-bold hover:bg-black hover:text-white transition">
+          Googleの口コミを見る
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message -->
+  <section id="message" class="section bg-zinc-950 text-white relative overflow-hidden bg-wagara-dark">
+    <!-- Decorative background element -->
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-zinc-900/50 hidden lg:block"></div>
+
+    <div class="container mx-auto relative z-10">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">MESSAGE</span>
+        <span class="jp text-white">メッセージ</span>
+      </h2>
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+        <!-- Image with decorative elements -->
+        <div class="w-full lg:w-5/12 order-1 lg:order-2" data-aos="fade-left">
+          <div class="relative max-w-md mx-auto lg:max-w-none">
+            <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary z-0"></div>
+            <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary z-0"></div>
+            <img src="img/favicon.jpg" alt="スタッフ"
+              class="w-full h-auto relative z-10 shadow-2xl transition-all duration-700">
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="w-full lg:w-7/12 order-2 lg:order-1 text-center lg:text-left" data-aos="fade-right">
+          <div class="space-y-8 text-gray-300">
+            <p class="text-xl md:text-2xl leading-loose font-bold text-white">
+              お一人様でも、グループでも。<br>
+              どなたでも気軽に楽しんでいただける<br class="hidden md:block">お店を目指しています。
+            </p>
+            <p class="text-lg md:text-xl leading-loose font-medium">
+              焼き鳥とお酒を囲みながら、<br>
+              楽しい時間をゆっくり<br class="md:hidden">お過ごしください。
+            </p>
+            <div class="pt-8 border-t border-zinc-800">
+              <p class="text-xl md:text-2xl font-bold text-primary">
+                スタッフ一同、<br class="md:hidden">元気にお待ちしております。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Access -->
+  <section id="access" class="section bg-white text-black bg-wagara-light pb-32 md:pb-48">
+    <div class="container mx-auto">
+      <h2 class="section-title" data-aos="fade-up">
+        <span class="en">ACCESS</span>
+        <span class="jp">アクセス</span>
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-10 items-stretch">
+        <div class="bg-gray-50 p-8 flex flex-col justify-center" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-6 border-b border-gray-300 pb-4">喜楽酒場 鳥コ～TORIKO～</h3>
+          <dl class="space-y-4 mb-8">
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">住所</dt>
+              <dd>〒900-0013<br>沖縄県那覇市牧志２丁目１７−４６<br class="md:hidden"> ハチノスビル 4F</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">電話番号</dt>
+              <dd class="text-xl font-bold text-primary"><a href="tel:050-5448-9600">050-5448-9600</a></dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">営業時間</dt>
+              <dd>17:00〜25:00</dd>
+            </div>
+            <div class="flex flex-col md:flex-row">
+              <dt class="font-bold w-32 shrink-0">定休日</dt>
+              <dd>日曜日</dd>
+            </div>
+          </dl>
+
+          <!-- SNS Links -->
+          <div class="flex flex-col space-y-4 mt-auto text-center md:text-left">
+            <a href="jump01.html" target="_blank"
+              class="w-full bg-[#ff0000] text-white px-6 py-3 font-bold text-center hover:opacity-80 transition flex justify-center items-center">
+              <i class="fas fa-calendar-check mr-2 text-xl"></i> Hotpepper
+            </a>
+            <a href="jump02.html" target="_blank"
+              class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-6 py-3 font-bold text-center hover:opacity-80 transition flex justify-center items-center">
+              <i class="fab fa-instagram mr-2 text-xl"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="h-64 md:h-auto min-h-[300px]" data-aos="fade-up" data-aos-delay="200">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.167824888849!2d127.6852504!3d26.2217739!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e569001ec7258d%3A0xf41a0a0f38f68771!2z5Zac5qW96YWS5aC0IOmzpeOCs-OAnlRPUklLT-OAnw!5e0!3m2!1sja!2sjp!4v1715000000000!5m2!1sja!2sjp"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative bg-black text-white py-12 pb-24 md:pb-12 text-center">
+    <!-- Animated Wave (Footer) -->
+    <div class="wave-container footer-wave">
+      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave-footer" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="parallax">
+          <use xlink:href="#gentle-wave-footer" x="48" y="0" fill="rgba(17,17,17,0.7)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="3" fill="rgba(17,17,17,0.5)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="5" fill="rgba(17,17,17,0.3)" />
+          <use xlink:href="#gentle-wave-footer" x="48" y="7" fill="#111111" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="container mx-auto">
+      <div class="text-2xl font-bold tracking-widest mb-8">喜楽酒場 鳥コ～TORIKO～</div>
+      <nav class="flex flex-wrap justify-center gap-6 mb-8">
+        <a href="#fv" class="hover:text-primary transition">Top</a>
+        <a href="#about" class="hover:text-primary transition">About</a>
+        <a href="#service" class="hover:text-primary transition">Service</a>
+        <a href="#menu" class="hover:text-primary transition">Menu</a>
+        <a href="#gallery" class="hover:text-primary transition">Gallery</a>
+        <a href="#voice" class="hover:text-primary transition">Voice</a>
+        <a href="#message" class="hover:text-primary transition">Message</a>
+        <a href="#access" class="hover:text-primary transition">Access</a>
+      </nav>
+      <p class="text-xs text-gray-500">&copy; 2026 Kiraku Sakaba Toriko. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating CTA (SP only) -->
+  <div id="floating-cta" class="fixed-bottom-cta bg-white p-3 flex gap-2">
+    <a href="tel:050-5448-9600"
+      class="flex-1 bg-black text-white py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fas fa-phone mb-1"></i> 電話する
+    </a>
+    <a href="jump01.html" target="_blank"
+      class="flex-1 bg-[#ff0000] text-white py-3 rounded text-center font-bold flex flex-col justify-center items-center">
+      <i class="fas fa-calendar-alt mb-1"></i> 予約する
+    </a>
+  </div>
+
+  <!-- Scroll Top Button -->
+  <button id="scroll-top" class="scroll-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Custom Gallery Modal -->
+  <div id="gallery-modal" class="gallery-modal">
+    <div class="gallery-modal-content">
+      <button id="modal-close" class="modal-close">&times;</button>
+      <button id="modal-prev" class="modal-nav modal-prev"><i class="fas fa-chevron-left"></i></button>
+      <img id="gallery-modal-img" src="" alt="Enlarged view">
+      <button id="modal-next" class="modal-nav modal-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="Js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,463 @@
+:root {
+    --base-font-size: 14px;
+    --heading-font-size: 24px;
+    --section-title-size: 52px;
+    --accent-color: rgb(194 8 126);
+    --karasumi-color: #333333;
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Zen Old Mincho', serif;
+    font-size: var(--base-font-size);
+    color: var(--text-color);
+    background-color: #dcdcdc;
+    /* 指定のグレーに変更 */
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+h1,
+h2,
+h3,
+.font-serif {
+    font-family: 'Zen Old Mincho', serif;
+    font-weight: 400;
+}
+
+.font-roboto {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: var(--section-title-size);
+    line-height: 1.1;
+}
+
+/* 英語フォントを適用したいクラスを追加 */
+.nav-link,
+.fv__nav-left a,
+.insta-btn-square-black,
+.insta-btn-square-white,
+.reserve-btn-phone,
+.scroll-down {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.heading-text {
+    font-size: var(--heading-font-size);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.container-custom {
+    max-width: 1152px;
+    /* 6xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+@media (min-width: 768px) {
+    .container-custom {
+        padding-left: 3rem;
+        /* px-12 */
+        padding-right: 3rem;
+    }
+}
+
+.img-container {
+    overflow: hidden;
+    background-color: #cccccc;
+    position: relative;
+}
+
+.img-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Nav Animation */
+#mobile-menu {
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -4px;
+    left: 0;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Gallery Slider */
+.slider-wrapper {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slider-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.thumb-active {
+    outline: 1px solid var(--accent-color);
+    outline-offset: 4px;
+}
+
+/* Instagram Square Buttons */
+.insta-btn-square-black,
+.insta-btn-square-white {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.insta-btn-square-black {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+}
+
+.insta-btn-square-black:hover {
+    background-color: transparent;
+    color: #000;
+}
+
+.insta-btn-square-white {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #fff;
+}
+
+.insta-btn-square-white:hover {
+    background-color: transparent;
+    color: #fff;
+}
+
+/* Line Button Custom Style */
+.line-btn-wrapper {
+    margin: 40px 0 24px;
+    max-width: 260px;
+    text-align: left;
+}
+
+.line-btn-wrapper.\!mx-auto {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.line-btn {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    padding-bottom: 12px;
+    text-decoration: none;
+    color: var(--text-color);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.line-btn::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: calc(100% - 20px);
+    height: 1px;
+    background-color: var(--text-color);
+    transition: width 0.3s;
+}
+
+.line-btn .arrow-icon {
+    position: absolute;
+    right: 0;
+    bottom: -9px;
+    width: 19px;
+    height: 19px;
+    border: 1px solid var(--text-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.line-btn .arrow-icon::before {
+    content: '';
+    width: 5px;
+    height: 5px;
+    border-top: 1px solid var(--text-color);
+    border-right: 1px solid var(--text-color);
+    transform: rotate(45deg);
+    margin-left: -2px;
+}
+
+.line-btn:hover {
+    opacity: 0.7;
+}
+
+.line-btn:hover .arrow-icon {
+    transform: translateX(5px);
+}
+
+/* Purple Monochrome Filter for Gallery */
+.purple-mono img {
+    filter: none;
+    transition: filter 0.3s ease;
+}
+
+.purple-mono .thumb-active img {
+    filter: grayscale(100%) sepia(100%) hue-rotate(225deg) saturate(0.5) brightness(0.9) contrast(1.1);
+}
+
+/* New FV Styles */
+.fv {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 700px;
+    background-color: #faf9f8;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.fv__image-box {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 100%;
+    z-index: 1;
+}
+
+.fv__image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fv__content {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 1152px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* 左揃えを徹底 */
+}
+
+.fv__small-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    color: #555;
+    line-height: 2;
+    letter-spacing: 0.05em;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.fv__title {
+    font-family: 'Cormorant Garamond', serif;
+    color: #111;
+    font-size: clamp(50px, 8vw, 120px);
+    line-height: 1.1;
+    letter-spacing: 0.1em;
+    font-weight: 400;
+    text-align: left;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 40px;
+    right: 5%;
+    z-index: 50;
+    color: #333;
+    /* 背景色に合わせて見やすく */
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    writing-mode: vertical-rl;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.scroll-down::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 80px;
+    background-color: #333;
+    /* 背景色に合わせて見やすく */
+}
+
+@media (max-width: 767px) {
+    .fv {
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 0;
+        height: 100svh;
+        min-height: 600px;
+        position: relative;
+        display: block;
+    }
+
+    .fv__image-box {
+        position: absolute;
+        top: 120px;
+        right: 0;
+        width: 80%;
+        height: 55vh;
+        opacity: 1;
+    }
+
+    .fv__content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 120px 5% 60px;
+        align-items: center;
+        text-align: center;
+        z-index: 10;
+    }
+
+    .fv__small-text {
+        margin-left: 0;
+        text-align: left;
+        width: 100%;
+        font-size: 11px;
+        line-height: 1.8;
+        margin-bottom: 0;
+    }
+
+    .fv__title {
+        text-align: center;
+        font-size: 17vw;
+        line-height: 1;
+        width: 100%;
+    }
+
+    .scroll-down {
+        display: none;
+    }
+}
+
+/* Top Button */
+#top-button {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    z-index: 50;
+}
+
+@media (max-width: 767px) {
+    #top-button {
+        bottom: 30px;
+    }
+}
+
+/* Custom Reserve Button Styles */
+.reserve-btn-phone {
+    border: 1px solid #333;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.reserve-btn-phone:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Scroll Animations (Default Snap) */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.reveal-delay-1 {
+    transition-delay: 0.1s;
+}
+
+.reveal-delay-2 {
+    transition-delay: 0.2s;
+}
+
+.reveal-delay-3 {
+    transition-delay: 0.3s;
+}
+
+/* FV Specific Slow Animations */
+.fv .reveal {
+    transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fv .reveal-delay-2 {
+    transition-delay: 0.8s;
+}
+
+.fv .reveal-delay-3 {
+    transition-delay: 1.6s;
+}
+
+/* Smartphone View Padding Overrides */
+@media (max-width: 767px) {
+    .p-8, .p-6, .p-5 {
+        padding: 40px 10px !important;
+    }
+}
+

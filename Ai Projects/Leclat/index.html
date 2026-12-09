@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leclat(レクラ) | 滋賀県大津市・瀬田駅のヘッドスパ・リラクゼーションサロン</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+    <meta name="description"
+        content="滋賀県大津市・瀬田駅から徒歩5分。完全プライベートのヘッドスパサロンLeclat(レクラ)。白とグレーを基調とした高級感ある空間で、有資格スタッフによる極上のリラクゼーションと頭皮ケアを提供。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://leclat-eternal.happytry.org/img/favicon.jpg">
+    <link rel="apple-touch-icon" href="https://leclat-eternal.happytry.org/img/favicon.jpg">
+
+    <!-- OGP -->
+    <meta property="og:site_name" content="Leclat(レクラ)">
+    <meta property="og:title" content="Leclat(レクラ) | 滋賀県大津市・瀬田駅のヘッドスパ・リラクゼーションサロン">
+    <meta property="og:description" content="滋賀県大津市・瀬田駅から徒歩5分。完全プライベートのヘッドスパサロンLeclat(レクラ)。">
+    <meta property="og:image" content="https://leclat-eternal.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="jump04.html">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Leclat(レクラ) | ヘッドスパサロン">
+    <meta name="twitter:description" content="滋賀県大津市・瀬田駅のリラクゼーションサロン。">
+    <meta name="twitter:image" content="https://leclat-eternal.happytry.org/img/eyecatch.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@200..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-white': '#ffffff',
+                        'brand-gray': '#f2f2f2',
+                        'brand-dark': '#333333',
+                        'brand-medium': '#666666',
+                        'brand-light': '#fafafa',
+                    },
+                    fontFamily: {
+                        'sans': ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                }
+
+            }
+        }
+    </script>
+
+    <!-- Swiper.js CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="text-brand-dark font-sans leading-[1.8] tracking-[0.05em] overflow-x-hidden">
+
+    <!-- Header -->
+    <header id="header"
+        class="fixed top-0 left-0 w-full z-50 py-4 px-6 md:px-12 flex justify-between items-center transition-all duration-300">
+        <div class="logo">
+            <h1 class="text-2xl font-bold tracking-widest">Leclat</h1>
+        </div>
+        <nav class="hidden md:block">
+            <ul class="flex space-x-8 text-sm font-medium">
+                <li><a href="#about" class="hover:opacity-60 transition">ABOUT</a></li>
+                <li><a href="#service" class="hover:opacity-60 transition">SERVICE</a></li>
+                <li><a href="#menu" class="hover:opacity-60 transition">MENU</a></li>
+                <li><a href="#gallery" class="hover:opacity-60 transition">GALLERY</a></li>
+                <li><a href="#access" class="hover:opacity-60 transition">ACCESS</a></li>
+            </ul>
+        </nav>
+        <div class="flex items-center space-x-2 md:space-x-3">
+            <a href="jump01.html" target="_blank"
+                class="w-32 md:w-40 bg-brand-dark text-white py-3 md:py-4 text-[10px] md:text-xs font-bold hover:bg-gray-700 transition hidden md:flex items-center justify-center tracking-widest">Web予約</a>
+            <a href="jump02.html" target="_blank"
+                class="w-32 md:w-40 border border-brand-dark text-brand-dark py-3 md:py-4 text-[10px] md:text-xs font-bold hover:bg-brand-dark hover:text-white transition hidden md:flex items-center justify-center tracking-widest uppercase">Instagram</a>
+            <button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 focus:outline-none z-[60]">
+
+
+                <span class="w-6 h-0.5 bg-brand-dark transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-brand-dark transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-brand-dark transition-all duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SP Menu Overlay -->
+    <div id="sp-menu"
+        class="fixed inset-0 bg-white z-[55] flex flex-col justify-center items-center opacity-0 pointer-events-none transition-all duration-500">
+        <button id="close-btn" class="absolute top-8 right-8 text-2xl">×</button>
+        <ul class="text-center space-y-8 text-xl font-medium">
+            <li><a href="#about" class="sp-link">ABOUT</a></li>
+            <li><a href="#service" class="sp-link">SERVICE</a></li>
+            <li><a href="#menu" class="sp-link">MENU</a></li>
+            <li><a href="#gallery" class="sp-link">GALLERY</a></li>
+            <li><a href="#access" class="sp-link">ACCESS</a></li>
+            <li class="pt-8 flex flex-col items-center space-y-4">
+                <a href="jump01.html" target="_blank"
+                    class="bg-brand-dark text-white px-10 py-4 text-lg font-bold w-64 text-center">Web予約</a>
+                <a href="jump02.html" target="_blank"
+                    class="border border-brand-dark text-brand-dark px-10 py-4 text-lg font-bold w-64 text-center">Instagram</a>
+            </li>
+        </ul>
+    </div>
+
+
+    <!-- First View (Redesigned) -->
+    <section id="fv">
+        <div class="fv-text-wrapper">
+            <!-- Text Layer 1 (for Image 1) -->
+            <div class="fv-text-layer" style="animation-delay: 0s;">
+                <div class="fv-top-box">
+                    <p class="fv-top-text">静けさの中で、整うという贅沢</p>
+                </div>
+                <div class="fv-brand-box">
+                    <p class="fv-brand-sub">大人の心が休まるプライベート空間のヘッドスパ</p>
+                    <h2 class="fv-brand-name">Leclat ✦</h2>
+                    <p class="fv-brand-type">PRIVATE SALON</p>
+                </div>
+            </div>
+            <!-- Text Layer 2 (for Image 2) -->
+            <div class="fv-text-layer" style="animation-delay: 8s;">
+                <div class="fv-top-box">
+                    <p class="fv-top-text">静けさの中で、整うという贅沢</p>
+                </div>
+                <div class="fv-brand-box">
+                    <p class="fv-brand-sub">大人の心が休まるプライベート空間のヘッドスパ</p>
+                    <h2 class="fv-brand-name">Leclat ✦</h2>
+                    <p class="fv-brand-type">PRIVATE SALON</p>
+                </div>
+            </div>
+            <!-- Text Layer 3 (for Image 3) -->
+            <div class="fv-text-layer" style="animation-delay: 16s;">
+                <div class="fv-top-box">
+                    <p class="fv-top-text">静けさの中で、整うという贅沢</p>
+                </div>
+                <div class="fv-brand-box">
+                    <p class="fv-brand-sub">大人の心が休まるプライベート空間のヘッドスパ</p>
+                    <h2 class="fv-brand-name">Leclat ✦</h2>
+                    <p class="fv-brand-type">PRIVATE SALON</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="fv-slider-container">
+            <div class="fv-diagonal-slider">
+                <img src="img/fv1.jpg" alt="FV 1" class="fv-diagonal-img" style="animation-delay: 0s;">
+                <img src="img/fv2.jpg" alt="FV 2" class="fv-diagonal-img" style="animation-delay: 8s;">
+                <img src="img/fv3.jpg" alt="FV 3" class="fv-diagonal-img" style="animation-delay: 16s;">
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="bg-brand-gray py-[30px] px-6">
+
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-12">
+                <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider"><a href="tel:050-5448-7608"
+                        class="hover:opacity-70 transition">050-5448-7608</a></h3>
+                <p class="text-base md:text-lg text-gray-600 leading-relaxed">
+                    【営業時間】11:00〜19:00<br>
+                    【定休日】月
+                </p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6">
+                <a href="jump01.html" target="_blank"
+                    class="w-full md:w-80 bg-brand-dark text-white py-6 text-sm font-bold tracking-[0.2em] hover:opacity-80 transition flex items-center justify-center">Web予約</a>
+                <a href="jump02.html" target="_blank"
+                    class="w-full md:w-80 bg-white border border-brand-dark text-brand-dark py-6 text-sm font-bold tracking-[0.2em] hover:bg-brand-dark hover:text-white transition flex items-center justify-center uppercase">Instagram</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TV (Introduction) -->
+    <section id="tv" class="bg-section-1 px-6 md:px-12 fade-in">
+
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-20">
+            <div class="w-full md:w-1/2">
+                <img src="img/20.jpg" alt="Intro" class="section-img img-style-1">
+            </div>
+            <div class="w-full md:w-1/2">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 bg-brand-gray inline-block px-4 py-2">こんなお悩みありませんか？</h2>
+                <ul class="space-y-4 mb-8 text-sm md:text-base">
+                    <li class="flex items-start"><span class="mr-2">・</span>スマートフォンやデスクワークで頭が重い<br></li>
+                    <li class="flex items-start"><span class="mr-2">・</span>目や肩、首の疲れが抜けない<br></li>
+                    <li class="flex items-start"><span class="mr-2">・</span>慢性的なストレスを感じている<br></li>
+                    <li class="flex items-start"><span class="mr-2">・</span>髪のボリュームやハリが気になってきた<br></li>
+                    <li class="flex items-start"><span class="mr-2">・</span>頭皮ケアを通して若々しさを保ちたい<br></li>
+                </ul>
+                <p class="font-medium">ひとつでも当てはまる方へ。<br>日々の疲れと向き合い、心身を整える時間を。<br></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="relative bg-section-2 px-6 md:px-12 fade-in overflow-hidden">
+        <div class="absolute inset-0 z-0 parallax-bg"
+            style="background-image: url('img/6.jpg'); opacity: 0.3; background-size: cover; background-position: center;">
+        </div>
+
+        <div class="relative z-10">
+            <div class="section-heading-wrapper">
+                <span class="section-heading-star">✦</span>
+                <h2 class="section-heading-text">About</h2>
+                <span class="section-heading-sub">当サロンについて</span>
+            </div>
+
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-stretch shadow-2xl overflow-hidden">
+                <div class="w-full md:w-[40%] bg-white/60 backdrop-blur-lg p-10 md:p-16 flex flex-col justify-center">
+                    <h2 class="text-xl md:text-2xl font-bold mb-8 border-l-4 border-brand-dark pl-6">
+                        静けさに包まれ、<br>自分と向き合うための場所</h2>
+                    <div class="space-y-4 text-sm md:text-base leading-relaxed">
+                        <p>滋賀県大津市・瀬田駅から徒歩5分にある、完全プライベートのヘッドスパサロン。</p>
+                        <p>白とグレーを基調とした空間に、やわらかな間接照明が広がる落ち着いた店内。</p>
+                        <p>外の喧騒を離れ、深いリラクゼーションへと導く時間をご提供いたします。</p>
+                        <p>極上のヘッドスパはもちろん、周囲を気にせず頭皮ケアに取り組みたい方にも寄り添い、発毛・育毛ケアまで幅広く対応。</p>
+                        <p>心と身体、柔軟に対応いたします。<br>一人ひとりに合わせた施術で、整うひとときをお届けします。</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-[60%]">
+                    <img src="img/about.jpg" alt="About" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Service Section -->
+    <section id="service" class="relative bg-section-1 px-6 md:px-12 fade-in overflow-hidden">
+        <div class="absolute inset-0 z-0 parallax-bg"
+            style="background-image: url('img/bg2.jpg'); opacity: 0.4; background-size: cover; background-position: center;">
+        </div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="section-heading-wrapper">
+                <span class="section-heading-star">✦</span>
+                <h2 class="section-heading-text">Service</h2>
+                <span class="section-heading-sub">サービス内容</span>
+            </div>
+            <!-- Service 1 -->
+            <div class="flex flex-col md:flex-row items-stretch">
+                <div class="w-full md:w-1/2 md:order-2">
+                    <img src="img/service1.jpg" alt="Service 1" class="w-full object-cover">
+                </div>
+                <div
+                    class="w-full md:w-1/2 md:order-1 bg-white/40 backdrop-blur-md p-10 md:p-16 flex flex-col justify-center">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6">一日一名限定、<br class="md:hidden">完全プライベート空間</h3>
+                    <p class="text-sm md:text-base leading-relaxed">
+                        他のお客様と顔を合わせることのない、あなただけの時間。<br>ご相談内容や施術情報の管理にも十分配慮しているため、髪や頭皮のお悩みも安心してご相談いただけます。<br>静かな空間で、心からリラックスしてお過ごしください。<br>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="flex flex-col md:flex-row items-stretch">
+                <div class="w-full md:w-1/2">
+                    <img src="img/service2.jpg" alt="Service 2" class="w-full object-cover">
+                </div>
+                <div class="w-full md:w-1/2 bg-white/40 backdrop-blur-md p-10 md:p-16 flex flex-col justify-center">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6">癒しから改善まで、<br class="md:hidden">目的に合わせた施術</h3>
+                    <p class="text-sm md:text-base leading-relaxed">
+                        リラクゼーションを重視したメニューから、結果を追求する頭皮ケアまで幅広く対応。<br>その日の状態や目的に合わせた最適な施術をご提案いたします。<br></p>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="flex flex-col md:flex-row items-stretch">
+                <div class="w-full md:w-1/2 md:order-2">
+                    <img src="img/service3.jpg" alt="Service 3" class="w-full object-cover">
+                </div>
+                <div
+                    class="w-full md:w-1/2 md:order-1 bg-white/40 backdrop-blur-md p-10 md:p-16 flex flex-col justify-center">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6">有資格スタッフによる安心の施術</h3>
+                    <p class="text-sm md:text-base leading-relaxed">
+                        美容業17年の経験と知識をもとに、一人ひとりのお悩みに丁寧に向き合います。<br>技術だけでなく、安心して任せられる時間をご提供します。<br></p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- CTA2 Section -->
+    <section class="bg-brand-gray py-[30px] px-6">
+
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-12">
+                <h3 class="text-3xl md:text-5xl font-bold mb-4 tracking-wider"><a href="tel:050-5448-7608"
+                        class="hover:opacity-70 transition">050-5448-7608</a></h3>
+                <p class="text-base md:text-lg text-gray-600 leading-relaxed">
+                    【営業時間】11:00〜19:00<br>
+                    【定休日】月
+                </p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6">
+                <a href="jump01.html" target="_blank"
+                    class="w-full md:w-80 bg-brand-dark text-white py-6 text-sm font-bold tracking-[0.2em] hover:opacity-80 transition flex items-center justify-center">Web予約</a>
+                <a href="jump02.html" target="_blank"
+                    class="w-full md:w-80 bg-white border border-brand-dark text-brand-dark py-6 text-sm font-bold tracking-[0.2em] hover:bg-brand-dark hover:text-white transition flex items-center justify-center uppercase">Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (Parallax) -->
+    <section id="menu" class="relative bg-section-3 py-24 md:py-40 px-6 md:px-12 overflow-hidden fade-in">
+        <div class="absolute inset-0 z-0 parallax-bg"
+            style="background-image: url('img/recommend_bg.jpg'); opacity: 1; background-size: cover; background-position: center;">
+        </div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="section-heading-wrapper">
+                <span class="section-heading-star">✦</span>
+                <h2 class="section-heading-text">Recommend <br class="md:hidden">Menu</h2>
+                <span class="section-heading-sub">おすすめメニュー</span>
+            </div>
+            <div
+                class="bg-white/90 p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 md:gap-20 max-w-6xl mx-auto shadow-xl">
+                <div class="w-full md:w-1/2">
+                    <img src="img/recommend.jpg" alt="Recommend" class="section-img">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h4 class="text-sm tracking-widest text-gray-500 mb-4">初めてのお客様限定</h4>
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4">【深い癒しヘッドスパ】</h3>
+                    <div class="text-right mb-8">
+                        <span class="text-lg line-through text-gray-400 mr-4">通常 ¥8,900</span>
+                        <span class="text-3xl font-bold text-brand-dark">¥5,900</span>
+                    </div>
+                    <div class="border-t border-brand-accent pt-8">
+                        <p class="font-bold mb-4 text-sm uppercase">Course Detail</p>
+                        <p class="text-sm md:text-base leading-relaxed">頭・肩・首・デコルテ・背中・手のマッサージ<br>ドライヘッドスパ（90分）<br></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Price Section -->
+    <section id="price" class="bg-section-4 px-6 md:px-12 fade-in">
+        <div class="section-heading-wrapper">
+            <span class="section-heading-star">✦</span>
+            <h2 class="section-heading-text">Price</h2>
+            <span class="section-heading-sub">料金のご案内</span>
+        </div>
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-20">
+            <div class="w-full md:w-1/2">
+                <img src="img/price.jpg" alt="Price" class="section-img img-style-1">
+            </div>
+            <div class="w-full md:w-1/2 text-center md:text-left">
+                <p class="mb-8 leading-relaxed">継続して通いたい方のために、<br>お得なリピーター特典や通いやすいプランも<br
+                        class="md:hidden">ご用意しております。<br></p>
+                <p class="mb-12 leading-relaxed">分かりやすい料金設定で、<br class="md:hidden">安心してご利用いただけます。<br></p>
+                <a href="jump03.html" target="_blank"
+                    class="inline-block border border-brand-dark px-12 py-4 text-sm font-bold tracking-widest hover:bg-brand-dark hover:text-white transition uppercase">View
+                    All Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery (Marquee) -->
+    <section id="gallery" class="bg-section-2 py-20 overflow-hidden fade-in">
+        <div class="section-heading-wrapper">
+            <span class="section-heading-star">✦</span>
+            <h2 class="section-heading-text">Gallery</h2>
+            <span class="section-heading-sub">ギャラリー</span>
+        </div>
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(0)"><img src="img/gallery1.jpg"
+                        alt="G1"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(1)"><img src="img/gallery2.jpg"
+                        alt="G2"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(2)"><img src="img/gallery3.jpg"
+                        alt="G3"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(3)"><img src="img/gallery4.jpg"
+                        alt="G4"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(4)"><img src="img/gallery5.jpg"
+                        alt="G5"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(5)"><img src="img/gallery6.jpg"
+                        alt="G6"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(6)"><img src="img/gallery7.jpg"
+                        alt="G7"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(7)"><img src="img/gallery8.jpg"
+                        alt="G8"></div>
+
+                <!-- Duplicate for seamless loop -->
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(0)"><img src="img/gallery1.jpg"
+                        alt="G1"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(1)"><img src="img/gallery2.jpg"
+                        alt="G2"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(2)"><img src="img/gallery3.jpg"
+                        alt="G3"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(3)"><img src="img/gallery4.jpg"
+                        alt="G4"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(4)"><img src="img/gallery5.jpg"
+                        alt="G5"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(5)"><img src="img/gallery6.jpg"
+                        alt="G6"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(6)"><img src="img/gallery7.jpg"
+                        alt="G7"></div>
+                <div class="marquee-item cursor-pointer" onclick="openGalleryModal(7)"><img src="img/gallery8.jpg"
+                        alt="G8"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal">
+        <div class="modal-content-wrapper">
+            <span class="modal-close" onclick="closeGalleryModal()">&times;</span>s
+            <span class="modal-nav modal-prev" onclick="prevModalImg()">&#10094;</span>
+            <img id="modal-img" src="" alt="Gallery Full">
+            <span class="modal-nav modal-next" onclick="nextModalImg()">&#10095;</span>
+        </div>
+    </div>
+
+    <!-- Message Section -->
+    <section id="message" class="bg-section-5 px-6 md:px-12 fade-in">
+        <div class="section-heading-wrapper">
+            <span class="section-heading-star">✦</span>
+            <h2 class="section-heading-text">Message</h2>
+            <span class="section-heading-sub">メッセージ</span>
+        </div>
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12 md:gap-20">
+            <div class="w-full md:w-1/2 md:order-2">
+                <img src="img/message.jpg" alt="Therapist" class="section-img img-style-3">
+            </div>
+            <div class="w-full md:w-1/2 md:order-1">
+                <div class="mb-8">
+                    <p class="text-xl md:text-2xl font-bold mb-1">永田 久美子</p>
+                    <p class="text-sm text-gray-500 tracking-widest uppercase">Kumiko Nagata / Therapist</p>
+                </div>
+                <div class="space-y-6 text-sm md:text-base leading-relaxed">
+                    <p>美容業に携わり17年。<br>これまでに培ってきた知識と技術を活かし、一人ひとりに寄り添った施術を行っています。<br></p>
+                    <p>お客様と過ごす時間を大切にし、心からリラックスできるひとときをご提供することを大切にしています。<br></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access Section -->
+    <section id="access" class="bg-section-2 px-6 md:px-12 fade-in">
+        <div class="section-heading-wrapper">
+            <span class="section-heading-star">✦</span>
+            <h2 class="section-heading-text">Access</h2>
+            <span class="section-heading-sub">アクセス</span>
+        </div>
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 md:gap-20">
+            <div class="w-full md:w-1/2">
+                <div class="space-y-8">
+                    <div>
+                        <dl class="space-y-4 text-sm md:text-base">
+                            <div class="flex">
+                                <dt class="w-24 flex-shrink-0 font-bold">店舗名</dt>
+                                <dd>L‘eclat (レクラ)</dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 flex-shrink-0 font-bold">住所</dt>
+                                <dd>〒520-2144 <br>滋賀県大津市大萱１丁目１９−１９ <br>シルバーハイツ瀬田 504</dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 flex-shrink-0 font-bold">電話番号</dt>
+                                <dd><a href="tel:050-5448-7608">050-5448-7608</a></dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 flex-shrink-0 font-bold">営業時間</dt>
+                                <dd>11:00〜19:00</dd>
+                            </div>
+                            <div class="flex">
+                                <dt class="w-24 flex-shrink-0 font-bold">定休日</dt>
+                                <dd>月曜日</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="pt-8 flex flex-col sm:flex-row gap-4">
+                        <a href="jump01.html" target="_blank"
+                            class="flex-1 bg-brand-dark text-white px-8 py-3 text-sm font-bold text-center tracking-widest hover:bg-gray-700 transition flex items-center justify-center">Web予約</a>
+                        <a href="jump02.html" target="_blank"
+                            class="flex-1 border border-brand-dark px-8 py-3 text-sm font-bold text-center tracking-widest hover:bg-brand-dark hover:text-white transition flex items-center justify-center">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"
+                                alt="Insta" class="w-4 h-4 mr-2"> INSTAGRAM
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 h-[300px] md:h-[450px]">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.811936320527!2d135.92528940818175!3d34.98637511066069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60017375d80038f1%3A0x11aaba4143fe903c!2zTOKAmGVjbGF0!5e0!3m2!1sja!2sjp!4v1778577624909!5m2!1sja!2sjp"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white py-12 md:py-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center md:items-start gap-12">
+            <div class="text-center md:text-left">
+                <h2 class="text-2xl font-bold tracking-widest mb-4">Leclat</h2>
+                <p class="text-xs text-gray-400">Relaxation & Head Spa Salon</p>
+            </div>
+            <nav>
+                <ul
+                    class="flex flex-wrap justify-center md:justify-end gap-6 md:gap-12 text-sm font-medium tracking-widest">
+                    <li><a href="#about" class="hover:text-gray-400 transition">ABOUT</a></li>
+                    <li><a href="#service" class="hover:text-gray-400 transition">SERVICE</a></li>
+                    <li><a href="#menu" class="hover:text-gray-400 transition">MENU</a></li>
+                    <li><a href="#gallery" class="hover:text-gray-400 transition">GALLERY</a></li>
+                    <li><a href="#access" class="hover:text-gray-400 transition">ACCESS</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div
+            class="max-w-6xl mx-auto mt-12 md:mt-20 pt-8 border-t border-white/10 text-center text-[10px] text-gray-500 tracking-[0.2em]">
+            &copy;
+            <script>document.write(new Date().getFullYear())</script> Leclat All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" id="btt"
+        class="fixed bottom-24 right-6 md:bottom-8 md:right-8 w-12 h-12 bg-white border border-brand-dark flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 z-40 hover:bg-brand-dark group">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-dark group-hover:text-white transition-colors"
+            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 15l7-7 7 7" />
+        </svg>
+    </a>
+
+
+    <!-- SP Floating CTA -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-50 flex border-t border-brand-gray bg-white">
+        <a href="tel:050-5448-7608"
+            class="flex-1 py-4 text-center text-xs font-bold flex flex-col items-center justify-center border-r border-brand-gray">
+            <span class="block mb-1">CALL</span>
+            <span>050-5448-7608</span>
+        </a>
+        <a href="jump01.html" target="_blank"
+            class="flex-1 py-4 text-center text-xs font-bold bg-brand-dark text-white flex flex-col items-center justify-center">
+            <span class="block mb-1">Web予約</span>
+        </a>
+    </div>
+
+    <!-- JS -->
+    <script src="Js/script.js"></script>
+</body>
+
+</html>

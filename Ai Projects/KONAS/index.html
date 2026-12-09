@@ -1,0 +1,1030 @@
+﻿<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社KONAS | 経験者・即戦力募集！内装工事の求人</title>
+    <meta name="description" content="株式会社KONASでは、内装工事を中心とした建築・設備工事の経験者を募集しています。即戦力として活躍できる環境で、共に成長しませんか？">
+
+    <!-- Favicon & Apple Touch Icon (Demo) -->
+    <link rel="icon" href="https://konas.happytry.org/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://konas.happytry.org/img/favicon.png">
+
+    <!-- OGP & Twitter Card (Demo) -->
+    <meta property="og:site_name" content="株式会社KONAS">
+    <meta property="og:title" content="株式会社KONAS | 経験者・即戦力募集！内装工事の求人">
+    <meta property="og:description" content="株式会社KONASでは、内装工事を中心とした建築・設備工事の経験者を募集しています。即戦力として活躍できる環境で、共に成長しませんか？">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://konas.happytry.org/">
+    <meta property="og:image" content="https://konas.happytry.org/img/eyecatch.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://konas.happytry.org/img/eyecatch.png">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        konas: {
+                            turquoise: '#4dd0e1', // ターコイズブルー
+                            paleGreen: '#e0f2f1', // ペールグリーン
+                            rose: '#f48fb1',      // ローズピンク
+                            dark: '#37474f',      // テキスト用ダークグレー
+                            light: '#fcfdfd'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        serif: ['"Noto Serif JP"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <link rel="stylesheet" href="CSS/style.css" />
+</head>
+
+<body class="font-sans text-konas-dark antialiased bg-moving-gradient">
+
+    <!-- Header (透過白背景の保護帯) -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex justify-between items-center">
+            <!-- ロゴ/企業名 -->
+            <a href="#" class="flex items-center hover:opacity-80 transition-opacity">
+                <img src="./img/logo.png" alt="株式会社KONAS" class="h-[70px] w-auto object-contain" />
+            </a>
+
+            <!-- PC Nav -->
+            <nav class="hidden lg:flex items-center space-x-6">
+                <a href="#about" class="text-sm font-bold text-gray-700 hover:text-konas-turquoise transition">会社概要</a>
+                <a href="#target"
+                    class="text-sm font-bold text-gray-700 hover:text-konas-turquoise transition">求める人物像</a>
+                <a href="#service"
+                    class="text-sm font-bold text-gray-700 hover:text-konas-turquoise transition">働くメリット</a>
+                <a href="#work" class="text-sm font-bold text-gray-700 hover:text-konas-turquoise transition">仕事内容</a>
+                <a href="#gallery"
+                    class="text-sm font-bold text-gray-700 hover:text-konas-turquoise transition">ギャラリー</a>
+                <a href="#recruit"
+                    class="text-sm font-bold text-gray-700 hover:text-konas-turquoise transition">募集要項</a>
+
+                <a href="./jump01.html" target="_blank"
+                    class="flex items-center gap-1 bg-konas-turquoise text-white text-sm font-bold px-6 py-2 rounded-full shadow hover:bg-cyan-500 transition ml-4">
+                    WEB応募・お問合せ
+                </a>
+            </nav>
+
+            <!-- SP Hamburger -->
+            <button id="menu-btn" class="lg:hidden hamburger focus:outline-none z-50">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+    </header>
+
+    <!-- SP Menu -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-konas-paleGreen z-40 hidden flex-col items-center justify-center space-y-6 pt-16">
+        <a href="#about" class="text-xl font-bold text-konas-dark mobile-link">会社概要</a>
+        <a href="#target" class="text-xl font-bold text-konas-dark mobile-link">求める人物像</a>
+        <a href="#service" class="text-xl font-bold text-konas-dark mobile-link">働くメリット</a>
+        <a href="#work" class="text-xl font-bold text-konas-dark mobile-link">仕事内容</a>
+        <a href="#gallery" class="text-xl font-bold text-konas-dark mobile-link">ギャラリー</a>
+        <a href="#recruit" class="text-xl font-bold text-konas-dark mobile-link">募集要項</a>
+        <div class="mt-8 text-center space-y-4 w-full px-8">
+            <a href="tel:05054487398"
+                class="block w-full border-2 border-konas-turquoise text-konas-turquoise font-bold py-3 rounded-full bg-white shadow-sm">
+                050-5448-7398
+            </a>
+            <a href="./jump01.html" target="_blank"
+                class="block w-full bg-konas-turquoise text-white font-bold py-3 rounded-full shadow-sm">
+                WEBから応募する
+            </a>
+        </div>
+    </div>
+
+    <!-- FV (First View) -->
+    <!-- 左40%:右60%のレイアウト、テキスト背面に画像なし -->
+    <section
+        class="pt-24 pb-8 md:pt-28 md:pb-10 px-[30px] min-h-[80vh] flex items-center relative overflow-hidden bg-gradient-to-br from-gray-900 via-konas-dark to-gray-900">
+        <!-- リッチな背景装飾 -->
+        <div class="absolute inset-0 z-0 pointer-events-none opacity-[0.05]"
+            style="background-image: radial-gradient(#ffffff 1.5px, transparent 1.5px); background-size: 32px 32px;">
+        </div>
+        <div
+            class="absolute top-[-10%] left-[-10%] w-[50vw] max-w-[600px] h-[50vw] max-h-[600px] bg-konas-turquoise/40 rounded-full mix-blend-screen filter blur-[120px] opacity-60 animate-pulse pointer-events-none">
+        </div>
+        <div class="absolute bottom-[-10%] right-[-5%] w-[40vw] max-w-[500px] h-[40vw] max-h-[500px] bg-cyan-600/30 rounded-full mix-blend-screen filter blur-[120px] opacity-50 animate-pulse pointer-events-none"
+            style="animation-duration: 4s;"></div>
+        <div class="absolute top-[30%] left-[40%] w-[30vw] max-w-[400px] h-[30vw] max-h-[400px] bg-blue-900/50 rounded-full mix-blend-screen filter blur-[100px] opacity-40 animate-pulse pointer-events-none"
+            style="animation-duration: 6s;"></div>
+
+        <div class="w-full mx-auto relative z-10">
+            <div class="flex flex-col-reverse lg:flex-row items-center relative mt-10 lg:mt-0">
+
+                <!-- 左テキスト (絶対配置で画像の上に浮き出るレイアウト) -->
+                <div
+                    class="w-full lg:w-[35%] xl:w-[30%] flex flex-col justify-center animate__animated animate__fadeInLeft lg:absolute lg:top-0 lg:left-0 lg:z-30 mb-8 lg:mb-0 lg:pt-4">
+                    <h2
+                        class="text-4xl md:text-5xl lg:text-[2.6rem] lg:leading-[1.2] font-black text-white leading-tight mb-6 filter drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)]">
+                        経験者、即戦力募集！<br>
+                        さらなる成長を<br>
+                        <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-konas-turquoise via-cyan-300 to-blue-400 text-5xl md:text-6xl lg:text-[4.5rem]">KONAS</span>で。
+                    </h2>
+
+                    <div class="flex flex-col gap-4 mt-4">
+                        <a href="#recruit"
+                            class="text-center bg-gradient-to-r from-konas-turquoise to-cyan-600 text-white font-bold text-lg px-8 py-4 rounded-full shadow-lg hover:scale-105 transition-transform duration-300">
+                            募集要項を見る
+                        </a>
+                        <a href="./jump01.html" target="_blank"
+                            class="text-center bg-white border-2 border-konas-turquoise text-konas-turquoise font-bold text-lg px-8 py-4 rounded-full hover:bg-konas-paleGreen transition duration-300">
+                            WEBから応募・問合せ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 右画像 (幅を広げて右寄せ) -->
+                <div
+                    class="w-full lg:w-[95%] lg:ml-auto min-h-[500px] lg:min-h-[700px] animate__animated animate__fadeInRight flex items-center pl-0 lg:pl-16">
+                    <div class="grid grid-cols-2 gap-6 w-full">
+                        <!-- 左列 (画像2枚を縦に) -->
+                        <div class="flex flex-col gap-6 mt-12 lg:mt-24">
+                            <div
+                                class="fv-slot overflow-hidden rounded-2xl shadow-lg h-48 md:h-64 lg:h-80 relative group bg-gray-100">
+                                <img src="./img/FV2.webp" alt="内装工事イメージ1"
+                                    class="fv-current absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                                <img src="" alt=""
+                                    class="fv-next absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-all duration-1000 opacity-0" />
+                            </div>
+                            <div
+                                class="fv-slot overflow-hidden rounded-2xl shadow-lg h-48 md:h-64 lg:h-80 relative group bg-gray-100">
+                                <img src="./img/FV3.webp" alt="内装工事イメージ2"
+                                    class="fv-current absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                                <img src="" alt=""
+                                    class="fv-next absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-all duration-1000 opacity-0" />
+                            </div>
+                        </div>
+                        <!-- 右列 (大きな画像を1枚) -->
+                        <div class="flex flex-col gap-6 mb-12 lg:mb-24">
+                            <div
+                                class="fv-slot overflow-hidden rounded-2xl shadow-2xl h-[400px] md:h-[536px] lg:h-[664px] relative group bg-gray-100">
+                                <img src="./img/FV1.webp" alt="建設現場・内装工事のイメージ"
+                                    class="fv-current absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                                <img src="" alt=""
+                                    class="fv-next absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-all duration-1000 opacity-0" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--  CTA 1-->
+    <section class="py-24 px-4 relative z-10 my-16 bg-fixed bg-center bg-cover"
+        style="background-image: url('./img/FV1.webp');">
+        <!-- ダークオーバーレイ -->
+        <div class="absolute inset-0 bg-konas-dark/70 mix-blend-multiply"></div>
+        <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent via-konas-turquoise/20 to-transparent opacity-50">
+        </div>
+
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="text-center wow animate__fadeInUp">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 leading-relaxed drop-shadow-lg">
+                    経験を活かして、<br class="md:hidden">新しい現場に<br class="md:hidden">挑戦しませんか？
+                </h2>
+                <p class="text-white/90 mb-12 font-medium max-w-2xl mx-auto text-lg drop-shadow-md">
+                    ご質問やご相談もお気軽にご連絡ください。<br class="hidden md:block">皆さまからのご応募を心よりお待ちしております。<br>
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                    <a href="tel:05054487398"
+                        class="flex flex-col items-center justify-center w-full sm:w-auto min-w-[280px] bg-white text-konas-turquoise font-bold px-8 py-4 rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
+                        <span class="text-xs text-gray-500 mb-1">お電話でのご応募・お問い合わせ</span>
+                        <span class="text-2xl flex items-center gap-2">
+                            050-5448-7398</span>
+                    </a>
+                    <a href="./jump01.html" target="_blank"
+                        class="flex flex-col items-center justify-center w-full sm:w-auto min-w-[280px] bg-konas-turquoise text-white font-bold px-8 py-4 rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
+                        <span class="text-xs text-white/80 mb-1">24時間受付中</span>
+                        <span class="text-2xl">WEBから応募・問合せ</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TARGET (求める人物像) -->
+    <section id="target" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div
+                class="bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl border-t-8 border-konas-rose p-8 md:p-12 wow animate__fadeInUp">
+                <div class="text-center mb-10">
+                    <span class="text-konas-turquoise font-bold tracking-widest mb-2 block">TARGET</span>
+                    <h3 class="text-3xl md:text-4xl font-bold text-konas-dark title-accent">求める人物像</h3>
+                </div>
+
+                <p class="text-center text-lg text-gray-700 mb-12 font-medium">以下のような想いや経験をお持ちの方を、<br
+                        class="md:hidden">KONASはお待ちしています！</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4 lg:gap-6">
+                    <!-- 1 -->
+                    <div
+                        class="relative rounded-2xl overflow-hidden h-64 lg:h-72 lg:col-span-3 group shadow-lg cursor-pointer">
+                        <img src="./img/image1.webp" alt="実務経験"
+                            class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-konas-dark/90 via-konas-dark/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 p-6 flex items-start gap-3 w-full transform group-hover:-translate-y-2 transition-transform duration-500">
+                            <span
+                                class="text-konas-turquoise text-2xl font-bold mt-1 leading-none drop-shadow-lg">✓</span>
+                            <span class="font-bold text-white text-lg md:text-xl drop-shadow-lg">内装・設備工事の<br
+                                    class="md:hidden">実務経験をお持ちの方</span>
+                        </div>
+                    </div>
+                    <!-- 2 -->
+                    <div
+                        class="relative rounded-2xl overflow-hidden h-64 lg:h-72 lg:col-span-3 group shadow-lg cursor-pointer">
+                        <img src="./img/image2.webp" alt="丁寧な仕事"
+                            class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-konas-dark/90 via-konas-dark/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 p-6 flex items-start gap-3 w-full transform group-hover:-translate-y-2 transition-transform duration-500">
+                            <span
+                                class="text-konas-turquoise text-2xl font-bold mt-1 leading-none drop-shadow-lg">✓</span>
+                            <span class="font-bold text-white text-lg md:text-xl drop-shadow-lg">責任感を持ち、<br
+                                    class="md:hidden">丁寧な仕事ができる方</span>
+                        </div>
+                    </div>
+                    <!-- 3 -->
+                    <div
+                        class="relative rounded-2xl overflow-hidden h-64 lg:h-72 lg:col-span-2 group shadow-lg cursor-pointer">
+                        <img src="./img/image3.webp" alt="連携"
+                            class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-konas-dark/90 via-konas-dark/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 p-6 flex items-start gap-3 w-full transform group-hover:-translate-y-2 transition-transform duration-500">
+                            <span
+                                class="text-konas-turquoise text-2xl font-bold mt-1 leading-none drop-shadow-lg">✓</span>
+                            <span class="font-bold text-white text-lg md:text-xl drop-shadow-lg">周囲と連携しながら仕事を<br
+                                    class="md:hidden">進められる方</span>
+                        </div>
+                    </div>
+                    <!-- 4 -->
+                    <div
+                        class="relative rounded-2xl overflow-hidden h-64 lg:h-72 lg:col-span-2 group shadow-lg cursor-pointer">
+                        <img src="./img/image4.webp" alt="技術向上"
+                            class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-konas-dark/90 via-konas-dark/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 p-6 flex items-start gap-3 w-full transform group-hover:-translate-y-2 transition-transform duration-500">
+                            <span
+                                class="text-konas-turquoise text-2xl font-bold mt-1 leading-none drop-shadow-lg">✓</span>
+                            <span class="font-bold text-white text-lg md:text-xl drop-shadow-lg">技術向上への意欲がある方</span>
+                        </div>
+                    </div>
+                    <!-- 5 -->
+                    <div
+                        class="relative rounded-2xl overflow-hidden h-64 lg:h-72 lg:col-span-2 group shadow-lg cursor-pointer md:col-span-2 lg:col-span-2">
+                        <img src="./img/image5.webp" alt="成長意欲"
+                            class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-konas-dark/90 via-konas-dark/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 p-6 flex items-start gap-3 w-full transform group-hover:-translate-y-2 transition-transform duration-500">
+                            <span
+                                class="text-konas-turquoise text-2xl font-bold mt-1 leading-none drop-shadow-lg">✓</span>
+                            <span class="font-bold text-white text-lg md:text-xl drop-shadow-lg">現場経験を活かしてさらに<br
+                                    class="md:hidden">成長したい方</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="relative py-20 md:py-32 px-4 overflow-hidden bg-gray-50">
+        <!-- 背景画像 (右側60%) -->
+        <div class="absolute top-0 right-0 w-full lg:w-[60%] h-full z-0 hidden lg:block">
+            <img src="./img/gallery2.webp" alt="背景" class="w-full h-full object-cover" />
+            <!-- 左側へのフェードアウトグラデーション -->
+            <div class="absolute inset-0 bg-gradient-to-r from-gray-50 via-transparent to-transparent w-32"></div>
+        </div>
+
+        <!-- モバイル用背景画像 -->
+        <div class="absolute top-0 left-0 w-full h-[300px] z-0 lg:hidden">
+            <img src="./img/gallery2.webp" alt="背景" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-gray-50"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="flex wow animate__fadeInUp mt-40 lg:mt-0">
+
+                <!-- テキスト部分 (左側に配置し、背景画像に被せる) -->
+                <div
+                    class="w-full lg:w-[60%] bg-white/95 backdrop-blur-md p-8 md:p-12 lg:p-16 rounded-3xl shadow-2xl border border-gray-100">
+                    <div class="mb-8 text-center md:text-left">
+                        <span class="text-konas-turquoise font-bold tracking-widest mb-2 block">ABOUT US</span>
+                        <h2 class="text-3xl md:text-4xl font-bold text-konas-dark title-accent leading-tight">
+                            地域に寄り添い、<br class="md:hidden"><br class="hidden md:block">どんな仕事もこなす
+                        </h2>
+                    </div>
+
+                    <div class="space-y-6 text-left">
+                        <p
+                            class="text-gray-700 leading-relaxed text-lg font-medium border-l-4 border-konas-turquoise pl-4">
+                            盛岡市を拠点に、内装工事を中心に建築・土木・電気・管工事まで幅広く手掛けています。<br>
+                        </p>
+                        <p class="text-gray-700 leading-loose">
+                            社名の「KONAS」には、<strong
+                                class="text-konas-rose font-bold text-lg">“責任を持ってどんな仕事もこなす”</strong>という強い想いを込めています。<br>
+                        </p>
+                        <p class="text-gray-700 leading-loose">
+                            地域に寄り添いながら、多様な現場で技術を磨ける環境です。<br>経験者はもちろん、やる気のある未経験の方も歓迎しております。<br>私たちと一緒に、地域を支える仕事をしませんか？
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE (4つのポイント) -->
+    <section id="service" class="py-24 px-4 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 wow animate__fadeInUp">
+                <span class="text-konas-rose font-bold tracking-widest mb-2 block">MERIT</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-konas-dark title-accent">KONASで<br
+                        class="md:hidden">働く4つのポイント</h2>
+            </div>
+
+            <div class="space-y-20">
+                <!-- Point 1 (左40%:右60%) -->
+                <div class="flex flex-col-reverse md:flex-row items-stretch gap-8 lg:gap-12 wow animate__fadeInUp">
+                    <div class="w-full md:w-[40%] flex flex-col justify-center">
+                        <span class="text-konas-turquoise text-5xl font-bold opacity-30 block mb-2">01</span>
+                        <h3 class="text-2xl font-bold text-konas-dark mb-4">即戦力として<br class="md:hidden">経験を活かせる環境</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            これまで培ってきた内装・設備工事の経験や技術を活かし、幅広い現場で即戦力として活躍できます。<br>経験者だからこそ任される裁量ある仕事も多く、確実にスキルアップできる環境です。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[60%] h-[300px] md:h-[400px]">
+                        <img src="./img/image1.webp" alt="即戦力として活躍" class="img-style" />
+                    </div>
+                </div>
+
+                <!-- Point 2 (左60%:右40%) -->
+                <div
+                    class="flex flex-col-reverse md:flex-row-reverse items-stretch gap-8 lg:gap-12 wow animate__fadeInUp">
+                    <div class="w-full md:w-[40%] flex flex-col justify-center">
+                        <span class="text-konas-turquoise text-5xl font-bold opacity-30 block mb-2">02</span>
+                        <h3 class="text-2xl font-bold text-konas-dark mb-4">幅広い施工案件でさらなる成長</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            住宅・店舗・オフィス・公共施設など、多種多様な施工案件に携わることが可能です。<br>現場ごとに異なる経験を積むことで、職人としての対応力・技術力をさらに高められます。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[60%] h-[300px] md:h-[400px]">
+                        <img src="./img/image2.webp" alt="多様な施工案件" class="img-style" />
+                    </div>
+                </div>
+
+                <!-- Point 3 (左40%:右60%) -->
+                <div class="flex flex-col-reverse md:flex-row items-stretch gap-8 lg:gap-12 wow animate__fadeInUp">
+                    <div class="w-full md:w-[40%] flex flex-col justify-center">
+                        <span class="text-konas-turquoise text-5xl font-bold opacity-30 block mb-2">03</span>
+                        <h3 class="text-2xl font-bold text-konas-dark mb-4">働きやすいチーム体制</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            スタッフ同士の連携やコミュニケーションを大切にしており、経験者の方も働きやすい環境づくりを心がけています。<br>現場での意見やアイデアも尊重し、安心して力を発揮できます。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[60%] h-[300px] md:h-[400px]">
+                        <img src="./img/image3.webp" alt="働きやすいチーム" class="img-style" />
+                    </div>
+                </div>
+
+                <!-- Point 4 (左60%:右40%) -->
+                <div
+                    class="flex flex-col-reverse md:flex-row-reverse items-stretch gap-8 lg:gap-12 wow animate__fadeInUp">
+                    <div class="w-full md:w-[40%] flex flex-col justify-center">
+                        <span class="text-konas-turquoise text-5xl font-bold opacity-30 block mb-2">04</span>
+                        <h3 class="text-2xl font-bold text-konas-dark mb-4">幅広い技術を活かし挑戦できる</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            内装工事だけでなく、電気・配管など多彩な分野に携われるため、今ある技術をさらに広げることができます。<br>新しい分野へ挑戦したい方にも最適な環境です。<br>
+                        </p>
+                    </div>
+                    <div class="w-full md:w-[60%] h-[300px] md:h-[400px]">
+                        <img src="./img/image4.webp" alt="技術を広げる" class="img-style" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Middle CTA (Sticky / Parallax Background) -->
+    <section class="py-24 px-4 relative z-10 my-16 bg-fixed bg-center bg-cover"
+        style="background-image: url('./img/FV1.webp');">
+        <!-- ダークオーバーレイ -->
+        <div class="absolute inset-0 bg-konas-dark/70 mix-blend-multiply"></div>
+        <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent via-konas-turquoise/20 to-transparent opacity-50">
+        </div>
+
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="text-center wow animate__fadeInUp">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 leading-relaxed drop-shadow-lg">
+                    経験を活かして、<br class="md:hidden">新しい現場に<br class="md:hidden">挑戦しませんか？
+                </h2>
+                <p class="text-white/90 mb-12 font-medium max-w-2xl mx-auto text-lg drop-shadow-md">
+                    ご質問やご相談もお気軽にご連絡ください。<br class="hidden md:block">皆さまからのご応募を心よりお待ちしております。<br>
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                    <a href="tel:05054487398"
+                        class="flex flex-col items-center justify-center w-full sm:w-auto min-w-[280px] bg-white text-konas-turquoise font-bold px-8 py-4 rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
+                        <span class="text-xs text-gray-500 mb-1">お電話でのご応募・お問い合わせ</span>
+                        <span class="text-2xl flex items-center gap-2">
+                            050-5448-7398</span>
+                    </a>
+                    <a href="./jump01.html" target="_blank"
+                        class="flex flex-col items-center justify-center w-full sm:w-auto min-w-[280px] bg-konas-turquoise text-white font-bold px-8 py-4 rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
+                        <span class="text-xs text-white/80 mb-1">24時間受付中</span>
+                        <span class="text-2xl">WEBから応募・問合せ</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK (仕事内容詳細) -->
+    <section id="work" class="py-24 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-16">
+                <span class="text-konas-turquoise font-bold tracking-widest mb-2 block">WORK</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-konas-dark title-accent">主な仕事内容</h2>
+                <p class="text-lg font-bold text-gray-600 mt-6">県内を中心に内装仕上工事を担当していただきます</p>
+            </div>
+
+            <div class="space-y-16 lg:space-y-24">
+                <!-- Category 1 -->
+                <div
+                    class="flex flex-col lg:flex-row items-stretch gap-0 bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 group">
+                    <div class="w-full lg:w-[45%] relative h-[300px] lg:h-auto overflow-hidden bg-gray-50">
+                        <img id="work-display-1-current" src="./img/wall.png" alt="官庁工事・民間一式工事"
+                            class="absolute inset-0 w-full h-full object-cover transition-all duration-500 opacity-100" />
+                        <img id="work-display-1-next" src="" alt=""
+                            class="absolute inset-0 w-full h-full object-cover transition-all duration-500 opacity-0" />
+                        <div class="absolute inset-0 bg-konas-dark/10 mix-blend-multiply pointer-events-none"></div>
+                        <h4
+                            class="absolute bottom-6 left-6 text-2xl font-bold text-white drop-shadow-md z-10 lg:hidden pointer-events-none">
+                            官庁工事・民間一式工事</h4>
+                    </div>
+                    <div class="w-full lg:w-[55%] p-8 md:p-12 relative">
+                        <div class="absolute top-0 left-0 w-2 h-full bg-konas-turquoise hidden lg:block"></div>
+                        <h4
+                            class="hidden lg:block text-2xl md:text-3xl font-bold text-konas-dark mb-10 pl-6 border-b-2 border-gray-100 pb-4">
+                            官庁工事・民間一式工事
+                        </h4>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 md:gap-6">
+                            <div class="work-item-1 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/wall.png">
+                                <img src="./img/wall.png"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="壁の施工">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">壁の施工</span>
+                            </div>
+                            <div class="work-item-1 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/ceiling.webp">
+                                <img src="./img/ceiling.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="天井の施工">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">天井の施工</span>
+                            </div>
+                            <div class="work-item-1 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/Water%20fixtures.webp">
+                                <img src="./img/Water%20fixtures.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="水回り設備工事">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">水回り<br>設備工事</span>
+                            </div>
+                            <div class="work-item-1 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/Storage.webp">
+                                <img src="./img/Storage.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="収納スペースの造作">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">収納<br>スペース造作</span>
+                            </div>
+                            <div class="work-item-1 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/floor.webp">
+                                <img src="./img/floor.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="床の施工">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">床の施工</span>
+                            </div>
+                            <div class="work-item-1 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/ac.png">
+                                <img src="./img/ac.png"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="エアコン設置">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">エアコン<br>設置</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div
+                    class="flex flex-col lg:flex-row-reverse items-stretch gap-0 bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 group">
+                    <div class="w-full lg:w-[45%] relative h-[300px] lg:h-auto overflow-hidden bg-gray-50">
+                        <img id="work-display-2-current" src="./img/gallery4.webp" alt="学校・病院などの公共施設"
+                            class="absolute inset-0 w-full h-full object-cover transition-all duration-500 opacity-100" />
+                        <img id="work-display-2-next" src="" alt=""
+                            class="absolute inset-0 w-full h-full object-cover transition-all duration-500 opacity-0" />
+                        <div class="absolute inset-0 bg-konas-dark/10 mix-blend-multiply pointer-events-none"></div>
+                        <h4
+                            class="absolute bottom-6 left-6 text-2xl font-bold text-white drop-shadow-md z-10 lg:hidden pointer-events-none">
+                            学校・病院などの公共施設</h4>
+                    </div>
+                    <div class="w-full lg:w-[55%] p-8 md:p-12 relative">
+                        <div class="absolute top-0 right-0 w-2 h-full bg-konas-rose hidden lg:block"></div>
+                        <h4
+                            class="hidden lg:block text-2xl md:text-3xl font-bold text-konas-dark mb-10 pr-6 border-b-2 border-gray-100 pb-4">
+                            学校・病院などの公共施設
+                        </h4>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 md:gap-6">
+                            <div class="work-item-2 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/Interior.webp">
+                                <img src="./img/Interior.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="内装工事全般">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">内装工事全般</span>
+                            </div>
+                            <div class="work-item-2 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/outdoor%20unit.webp">
+                                <img src="./img/outdoor%20unit.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="室外機設置">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">室外機設置</span>
+                            </div>
+                            <div class="work-item-2 relative cursor-pointer flex flex-col items-center justify-center text-center rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-28 lg:h-32 group"
+                                data-img="./img/doora.webp">
+                                <img src="./img/doora.webp"
+                                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 pointer-events-none"
+                                    alt="仕切りやドアの設置">
+                                <div
+                                    class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition duration-300 pointer-events-none">
+                                </div>
+                                <span
+                                    class="relative z-10 text-sm md:text-base font-bold text-white drop-shadow-md pointer-events-none">仕切り・<br>ドア設置</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY (施工ギャラリー) -->
+    <section id="gallery" class="py-24 px-4 bg-white/40 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto wow animate__fadeInUp">
+            <div class="text-center mb-12">
+                <span class="text-konas-turquoise font-bold tracking-widest mb-2 block">GALLERY</span>
+                <h2 class="text-3xl font-bold text-konas-dark title-accent">施工ギャラリー</h2>
+            </div>
+
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                <!-- 1 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-72 cursor-pointer">
+                    <img src="./img/gallery1.webp" alt="施工風景1"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-72 cursor-pointer">
+                    <img src="./img/gallery2.webp" alt="施工風景2"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-72 md:col-span-2 lg:col-span-1 cursor-pointer">
+                    <img src="./img/gallery3.webp" alt="施工風景3"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-80 md:col-span-2 lg:col-span-2 cursor-pointer">
+                    <img src="./img/gallery4.webp" alt="施工風景4"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-80 cursor-pointer">
+                    <img src="./img/gallery5.webp" alt="施工風景5"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-72 cursor-pointer">
+                    <img src="./img/gallery6.webp" alt="施工風景6"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <!-- 7 -->
+                <div
+                    class="gallery-item overflow-hidden rounded-2xl shadow-sm group relative h-64 lg:h-72 md:col-span-2 lg:col-span-2 cursor-pointer">
+                    <img src="./img/gallery7.webp" alt="施工風景7"
+                        class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        loading="lazy">
+                    <div
+                        class="absolute inset-0 bg-konas-dark/40 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center backdrop-blur-[2px]">
+                        <svg class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500 transform scale-50 group-hover:scale-100"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECRUIT (募集要項) -->
+    <section id="recruit" class="py-24 px-4 relative bg-fixed bg-center bg-cover"
+        style="background-image: url('./img/FV2.webp');">
+        <!-- ダークオーバーレイ -->
+        <div class="absolute inset-0 bg-konas-dark/70"></div>
+
+        <div class="max-w-4xl mx-auto wow animate__fadeInUp relative z-10">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 tracking-wider drop-shadow-md">RECRUIT</h2>
+                <p class="text-lg text-konas-paleGreen font-bold mb-2 drop-shadow-md">経験者、即戦力求む！やる気重視の人材募集</p>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 md:p-10 shadow-lg border-t-4 border-konas-turquoise">
+                <table class="w-full text-left border-collapse">
+                    <tbody>
+                        <tr class="border-b border-gray-100">
+                            <th
+                                class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark w-1/3 md:w-1/4">
+                                職種</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-800 font-bold">内装工</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark">雇用形態</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700">正社員 <span
+                                    class="text-sm text-gray-500">(6ヶ月の見習期間あり)</span></td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark align-top">仕事内容
+                            </th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700 leading-relaxed">
+                                ・軽天材の加工<br>
+                                ・間仕切りの立て込み<br>
+                                ・ボード材の加工<br>
+                                ・ボード貼り<br>
+                                ・仕上げもの全般の施工
+                            </td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark">勤務時間</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700">8：00 ～ 17：00</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark">待遇</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700">
+                                176,400円～252,000円 (月額実績)<br>
+                                <span class="text-sm text-gray-500">※その他手当等付記事項：当社規定による</span>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark">通勤</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700">マイカー通勤可 <br class="md:hidden">(無料駐車場あり)</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark">加入保険等</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700">雇用・労災・健康・厚生</td>
+                        </tr>
+                        <tr>
+                            <th class="py-4 px-4 md:px-6 bg-konas-paleGreen/30 font-bold text-konas-dark">勤務地</th>
+                            <td class="py-4 px-4 md:px-6 text-gray-700">岩手県近郊</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="mt-10 text-center flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="./jump01.html" target="_blank"
+                        class="inline-block bg-konas-turquoise text-white font-bold text-lg px-10 py-4 rounded-full shadow-lg hover:bg-cyan-500 transition">
+                        応募・お問い合わせはこちら
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="relative py-20 md:py-32 px-4 overflow-hidden bg-gray-50">
+        <!-- 背景画像 (左側60%) -->
+        <div class="absolute top-0 left-0 w-full lg:w-[60%] h-full z-0 hidden lg:block">
+            <img src="./img/FV3.webp" alt="メッセージ背景" class="w-full h-full object-cover" />
+            <!-- 右側へのフェードアウトグラデーション -->
+            <div class="absolute inset-y-0 right-0 bg-gradient-to-l from-gray-50 via-transparent to-transparent w-32">
+            </div>
+        </div>
+
+        <!-- モバイル用背景画像 -->
+        <div class="absolute top-0 left-0 w-full h-[300px] z-0 lg:hidden">
+            <img src="./img/FV3.webp" alt="メッセージ背景" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-gray-50"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="flex justify-end wow animate__fadeInUp mt-40 lg:mt-0">
+
+                <!-- テキスト部分 (右側に配置し、背景画像に被せる) -->
+                <div
+                    class="w-full lg:w-[60%] bg-konas-dark/95 backdrop-blur-md p-8 md:p-12 lg:p-16 rounded-3xl shadow-2xl border border-gray-800 text-white">
+                    <div class="mb-10 text-center md:text-left">
+                        <span class="text-konas-turquoise font-bold tracking-widest mb-2 block">MESSAGE</span>
+                        <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight">
+                            「学びに終わりはない」<br class="hidden md:block">共に成長できる仲間を。
+                        </h2>
+                    </div>
+
+                    <div class="space-y-6 text-left">
+                        <p
+                            class="text-gray-300 leading-relaxed text-lg font-medium border-l-4 border-konas-turquoise pl-4">
+                            「学びに終わりはない」という想いのもと、KONASでは経験と技術を活かし、共に成長できる仲間を募集しています。<br>
+                        </p>
+                        <p class="text-gray-300 leading-loose">
+                            これまで培ってきたスキルを発揮しながら、さらに高い技術や幅広い経験を積める環境を整えています。<br>一人ひとりの力を尊重し、即戦力として活躍できる現場をご用意しています。<br>
+                        </p>
+                        <p class="text-white font-bold leading-loose text-lg">
+                            地域に必要とされる仕事を通して、<br class="md:hidden">共に未来を支えていきましょう。<br>
+                        </p>
+                        <div class="mt-8 pt-6 border-t border-gray-700 text-right">
+                            <p class="font-bold text-konas-turquoise text-xl">株式会社KONAS 代表</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <section id="contact" class="py-24 px-4 bg-white border-t border-gray-200">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-konas-dark mb-12 title-accent">COMPANY PROFILE</h2>
+
+            <div class="bg-konas-light rounded-2xl shadow-md border border-gray-200 overflow-hidden">
+                <div class="flex flex-col lg:flex-row">
+
+                    <!-- Info -->
+                    <div class="w-full lg:w-1/2 p-8 md:p-12 border-b lg:border-b-0 lg:border-r border-gray-200">
+                        <h3 class="text-2xl font-bold text-konas-dark mb-8">
+                            株式会社KONAS
+                        </h3>
+
+                        <table class="w-full text-left text-sm md:text-base">
+                            <tbody>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-konas-dark w-24 align-top font-bold">住所</th>
+                                    <td class="py-4 text-gray-800">
+                                        〒020-0834<br>
+                                        岩手県盛岡市永井23-7-44
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-konas-dark align-top font-bold">電話番号</th>
+                                    <td class="py-4">
+                                        <a href="tel:05054487398"
+                                            class="text-konas-turquoise font-bold text-lg hover:underline block">050-5448-7398</a>
+
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-konas-dark align-top font-bold">メール</th>
+                                    <td class="py-4 text-gray-800 break-all">
+                                        <a href="mailto:nn1.sasaki@rise-morioka.jp"
+                                            class="hover:text-konas-turquoise transition">nn1.sasaki@rise-morioka.jp</a>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-4 text-konas-dark align-top font-bold">営業時間</th>
+                                    <td class="py-4 text-gray-800">8:30 ～ 17:00</td>
+                                </tr>
+                                <tr>
+                                    <th class="py-4 text-konas-dark align-top font-bold">定休日</th>
+                                    <td class="py-4 text-gray-800">日曜日・祝日</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Links -->
+                    <div
+                        class="w-full lg:w-1/2 bg-white p-8 md:p-12 flex flex-col justify-center items-center text-center">
+                        <h4 class="text-konas-dark font-bold text-xl mb-6">WEBからのご応募・お問い合わせ</h4>
+                        <p class="text-gray-600 mb-8 text-sm">
+                            ご質問や面接のご希望など、<br class="md:hidden">お気軽にお問い合わせください。<br>
+                        </p>
+
+                        <div class="space-y-4 w-full max-w-xs">
+                            <a href="./jump01.html" target="_blank"
+                                class="block w-full bg-konas-turquoise text-white font-bold text-lg px-6 py-4 rounded-full shadow hover:bg-cyan-500 transition">
+                                お問い合わせフォームへ
+                            </a>
+                            <a href="./jump02.html" target="_blank"
+                                class="block w-full border-2 border-gray-300 text-gray-700 font-bold text-base px-6 py-3 rounded-full hover:bg-gray-50 transition">
+                                会社情報を見る
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Maps -->
+    <section class="w-full h-[400px] md:h-[500px]">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3071.840780473396!2d141.1507088!3d39.653297699999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f859cd6e8f696ef%3A0xbc30e77e552d0dd9!2z44ixS09OQVM!5e0!3m2!1sja!2sjp!4v1781059405701!5m2!1sja!2sjp"
+            class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-center py-8 border-t border-gray-200 flex flex-col items-center pb-28 lg:pb-8">
+        <img src="./img/logo.png" alt="株式会社KONAS"
+            class="h-[4.5rem] w-auto object-contain mb-4 opacity-90 hover:opacity-100 transition-opacity" />
+        <p class="text-gray-500 text-sm">&copy; 株式会社KONAS All Rights Reserved.</p>
+    </footer>
+
+    <!-- Fixed Floating CTA (SP Only) -->
+    <div class="lg:hidden fixed bottom-0 w-full z-50 flex shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
+        <a href="tel:05054487398"
+            class="w-1/2 bg-white text-konas-turquoise text-center font-bold py-4 text-sm border-r border-gray-200 border-t flex flex-col items-center justify-center">
+            <span class="text-xs font-normal text-gray-500">お電話はこちら</span>
+            <span>050-5448-7398</span>
+        </a>
+        <a href="./jump01.html" target="_blank"
+            class="w-1/2 bg-konas-turquoise text-white text-center font-bold py-4 text-sm flex flex-col items-center justify-center">
+            <span class="text-xs font-normal">24時間受付中</span>
+            <span>WEB応募・問合せ</span>
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed bottom-24 lg:bottom-8 right-6 bg-konas-dark text-white p-3 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 z-40 hover:bg-konas-turquoise focus:outline-none transform hover:-translate-y-1">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal"
+        class="fixed inset-0 z-[100] bg-black/90 hidden flex-col items-center justify-center opacity-0 transition-opacity duration-300 backdrop-blur-sm">
+        <button id="modal-close"
+            class="absolute top-6 right-6 text-white hover:text-konas-turquoise transition-colors z-[101] p-2 focus:outline-none">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        <div class="relative w-full max-w-5xl max-h-[85vh] p-4 flex items-center justify-center">
+            <img id="modal-img" src="" alt="Gallery Image"
+                class="max-w-full max-h-[85vh] object-contain rounded-lg shadow-2xl scale-95 transition-transform duration-300">
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+
+</html>

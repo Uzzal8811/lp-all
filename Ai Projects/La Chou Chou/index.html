@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ラ・シュシュ</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <meta name="description"
+        content="京都市左京区一乗寺にある美容室「ラ・シュシュ」の公式サイト。叡山電鉄「一乗寺駅」徒歩約3分。お客様一人ひとりの髪質やライフスタイルに寄り添い、毎日のお手入れがしやすいスタイルをご提案いたします。">
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="img/favicon.jpg">
+
+    <!-- OGP Settings -->
+    <meta property="og:title" content="ラ・シュシュ | 京都市左京区一乗寺の美容室">
+    <meta property="og:description" content="京都市左京区一乗寺の美容室ラ・シュシュ。丁寧な施術と居心地の良いプライベート空間で、一人ひとりの魅力を引き出します。">
+    <meta property="og:url" content="https://chou-chou.happytry.org/">
+    <meta property="og:image" content="https://chou-chou.happytry.org/img/eyecatch.png">
+    <meta property="og:type" content="website">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDLXB6D7WG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TDLXB6D7WG');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Zen+Kaku+Gothic+New:wght@400;500&family=Zen+Old+Mincho:wght@400;700&family=Noto+Serif+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+
+<body class="pt-0">
+
+    <!-- Navigation Header -->
+    <nav
+        class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md z-[100] border-b border-gray-50 transition-transform duration-500 -translate-y-full">
+        <div class="w-full max-w-[1800px] mx-auto px-6 lg:px-12 h-16 md:h-24 flex items-center justify-between">
+            <!-- Left: Logo -->
+            <div class="flex-1 flex justify-start">
+                <a href="#" class="flex items-center">
+                    <img src="img/logo.png" alt="ラ・シュシュ" class="h-8 md:h-12 w-auto object-contain">
+                </a>
+            </div>
+
+            <!-- Center: Nav Links -->
+            <div class="hidden lg:flex flex-none justify-center">
+                <ul class="flex items-center gap-8 xl:gap-12 text-gray-600">
+                    <li><a href="#about"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:text-black">About</a></li>
+                    <li><a href="#service"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:text-black">Service</a></li>
+                    <li><a href="#menu"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:text-black">Menu</a></li>
+                    <li><a href="#voice"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:text-black">Voice</a></li>
+                    <li><a href="#access"
+                            class="nav-link uppercase text-[14px] tracking-[0.2em] hover:text-black">Access</a></li>
+                </ul>
+            </div>
+
+            <!-- Right: Buttons -->
+            <div class="hidden md:flex flex-1 justify-end items-center gap-2 lg:gap-4">
+                <a href="jump02.html" target="_blank"
+                    class="text-white px-4 lg:px-8 py-3 text-[12px] lg:text-[14px] tracking-[0.3em] hover:opacity-80 transition-all duration-300 whitespace-nowrap"
+                    style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);">INSTAGRAM</a>
+                <a href="jump01.html" target="_blank"
+                    class="text-white px-4 lg:px-8 py-3 text-[12px] lg:text-[14px] tracking-[0.3em] hover:opacity-80 transition-all duration-300 whitespace-nowrap"
+                    style="background-color: var(--accent-color);">RESERVE</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden flex flex-col space-y-1.5 p-2 focus:outline-none ml-auto">
+                <span class="w-6 h-px bg-black"></span>
+                <span class="w-6 h-px bg-black"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Fullscreen Slideshow -->
+    <section class="hero-split" id="fv">
+        <!-- BG Slides -->
+        <div class="hero-slides">
+            <div class="hero-slide active">
+                <div class="hero-image" style="background-image: url('img/fv1.jpg');"></div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-image" style="background-image: url('img/fv2.jpeg');"></div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-image" style="background-image: url('img/fv3.png');"></div>
+            </div>
+            <!-- Slide dots -->
+            <div class="fv-dots" id="fv-dots">
+                <span class="fv-dot active" onclick="goFvSlide(0)"></span>
+                <span class="fv-dot" onclick="goFvSlide(1)"></span>
+                <span class="fv-dot" onclick="goFvSlide(2)"></span>
+            </div>
+        </div>
+
+        <!-- Dark gradient overlay -->
+        <div class="fv-gradient-overlay"></div>
+
+        <!-- Center Content -->
+        <div class="hero-container">
+            <div class="fv-content">
+                <!-- Text Logo -->
+                <div class="fv-text-logo">
+                    <h2 class="fv-text-logo-main">La Chou Chou</h2>
+                </div>
+                <!-- Decorative line -->
+                <div class="fv-deco-line"></div>
+                <!-- Main tagline -->
+                <h1 class="fv-main-title">あなたらしい美しさを、<br>もっと身近に。</h1>
+                <!-- Sub text -->
+                <p class="fv-sub-text">京都市左京区一乗寺 ｜ 一乗寺駅 徒歩3分</p>
+                <!-- Decorative line -->
+                <div class="fv-deco-line"></div>
+                <!-- CTA buttons -->
+                <div class="fv-cta-row">
+                    <a href="jump01.html" target="_blank" class="fv-cta-btn fv-cta-main">ご予約はこちら</a>
+                    <a href="#about" class="fv-cta-btn fv-cta-sub">サロンを見る</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 1 (Above SERVICE) -->
+    <section>
+        <div class="w-full bg-gray-400 py-16 px-6 text-center text-white shadow-lg reveal reveal-delay-1">
+            <h2 class="font-roboto text-4xl mb-8 tracking-widest uppercase">Reserve</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <a href="tel:050-5448-7141" class="reserve-btn-phone py-4 text-[14px] tracking-[0.3em] font-bold">TEL:
+                    050-5448-7141</a>
+                <a href="jump01.html" target="_blank"
+                    class="py-4 text-[14px] tracking-[0.3em] font-bold hover:opacity-90 transition"
+                    style="background-color: var(--accent-color);">HOTPEPPER</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TROUBLES -->
+    <section id="troubles"
+        class="grid grid-cols-1 lg:grid-cols-5 min-h-[600px] w-full bg-[#fafafa] overflow-hidden relative">
+        <!-- Left: Full-Bleed Image (40% width on lg) -->
+        <div class="relative w-full h-[350px] lg:h-auto lg:col-span-2 overflow-hidden reveal reveal-delay-2">
+            <img src="img/reason-img.png" alt="La Chou Chou Hair Concerns"
+                class="absolute inset-0 w-full h-full object-cover">
+            <!-- Overlay for premium depth -->
+            <div class="absolute inset-0 bg-black/5"></div>
+        </div>
+
+        <!-- Right: Overlapping/Floating Content Container (60% width on lg) -->
+        <div class="flex items-center w-full py-12 lg:py-20 bg-[#fafafa] lg:bg-transparent z-10 relative lg:col-span-3">
+            <div
+                class="w-full max-w-3xl lg:max-w-4xl mx-auto lg:mx-0 px-4 sm:px-12 lg:pl-16 lg:pr-12 lg:-ml-24 space-y-10">
+                <div class="space-y-3">
+                    <h2 class="font-roboto text-[52px] tracking-widest leading-none uppercase text-[#586a78]">Troubles
+                    </h2>
+                    <p class="text-[16px] md:text-[20px] text-gray-900 font-serif font-bold tracking-wider">
+                        このようなお悩みやご希望はありませんか？</p>
+                </div>
+
+                <div class="grid grid-cols-1 xl:grid-cols-2 gap-4">
+                    <!-- Card 1 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">自分に似合う髪型がわからない
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">髪のクセや広がりに悩んでいる
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">定期的に通える美容室を探している
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">落ち着いた雰囲気の美容室がいい
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">髪のダメージを抑えて施術したい
+                        </p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">気軽に相談できる美容師がいい
+                        </p>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">駅近で通いやすい美容室がいい
+                        </p>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div
+                        class="trouble-card p-3.5 sm:p-5 rounded-2xl border border-gray-100/80 shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-2.5 sm:gap-4">
+                        <span
+                            class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#586a78]/10 text-[#586a78] flex items-center justify-center flex-shrink-0 text-[10px] sm:text-xs font-bold mt-0.5">✓</span>
+                        <p class="text-gray-700 text-[13px] sm:text-[14px] leading-relaxed font-medium">長く通える美容室を見つけたい
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-padding container-custom grid md:grid-cols-2 gap-8 items-center reveal">
+        <div class="w-full reveal reveal-delay-1">
+            <img src="img/about-img.png" alt="About La Chou Chou" class="w-full h-auto">
+        </div>
+        <div class="space-y-8 reveal reveal-delay-2">
+            <h2 class="font-roboto text-[52px] leading-tight text-[#586a78]">About</h2>
+            <h3 class="heading-text leading-relaxed">一人ひとりの魅力を引き出す<br class="md:hidden">地域密着サロン</h3>
+            <p class="text-gray-500 leading-loose text-[14px]">
+                ラ・シュシュは、京都市左京区一乗寺にある美容室です。<br>
+                叡山電鉄「一乗寺駅」から徒歩約3分の便利な立地にあり、お買い物やお出かけのついでにも気軽にご来店いただけます。<br><br>
+                お客様一人ひとりの髪質やライフスタイルに寄り添いながら、毎日のお手入れがしやすいスタイルをご提案。<br>
+                地域の皆様に長く愛される美容室を目指し、丁寧な施術と居心地の良い空間づくりを大切にしております。
+            </p>
+            <div class="button-15">
+                <a href="jump01.html" target="_blank">RESERVATION</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Marquee Slider -->
+    <div class="marquee-container bg-white py-2 border-y border-gray-50">
+        <div class="marquee-content">
+            <!-- Set 1 (10 items) -->
+            <span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA
+                CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU
+                CHOU</span><span>LA CHOU CHOU</span>
+            <!-- Set 2 (10 items) -->
+            <span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA
+                CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU
+                CHOU</span><span>LA CHOU CHOU</span>
+        </div>
+    </div>
+
+
+    <!-- STYLE VIEW SLIDER (SV) -->
+    <section id="sv-slider" class="relative w-full overflow-hidden bg-[#fafafa]">
+        <div id="sv-slider-wrapper" class="flex w-full transition-transform duration-700"
+            style="transition-timing-function: cubic-bezier(0.16,1,0.3,1);">
+            <!-- Slide 1 -->
+            <div class="flex-shrink-0 w-full">
+                <img src="img/sv.png" onerror="this.onerror=null;this.src='img/menu-color.png';" alt="Style View 1"
+                    class="w-full h-auto block">
+            </div>
+            <!-- Slide 2 -->
+            <div class="flex-shrink-0 w-full">
+                <img src="img/sv (1).png" alt="Style View 2" class="w-full h-auto block">
+            </div>
+            <!-- Slide 3 -->
+            <div class="flex-shrink-0 w-full">
+                <img src="img/sv (2).png" alt="Style View 3" class="w-full h-auto block">
+            </div>
+            <!-- Slide 4 -->
+            <div class="flex-shrink-0 w-full">
+                <img src="img/sv (3).png" alt="Style View 4" class="w-full h-auto block">
+            </div>
+        </div>
+
+        <!-- Indicator Dots -->
+        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-3 z-20">
+            <span class="sv-dot w-2.5 h-2.5 rounded-full bg-white/50 cursor-pointer transition-all duration-300"
+                onclick="goSvSlide(0)"></span>
+            <span class="sv-dot w-2.5 h-2.5 rounded-full bg-white/50 cursor-pointer transition-all duration-300"
+                onclick="goSvSlide(1)"></span>
+            <span class="sv-dot w-2.5 h-2.5 rounded-full bg-white/50 cursor-pointer transition-all duration-300"
+                onclick="goSvSlide(2)"></span>
+            <span class="sv-dot w-2.5 h-2.5 rounded-full bg-white/50 cursor-pointer transition-all duration-300"
+                onclick="goSvSlide(3)"></span>
+        </div>
+    </section>
+
+    <!-- SERVICE -->
+    <section id="service" class="section-padding border-t border-gray-100 bg-[#fafafa] overflow-hidden">
+        <div class="container-custom">
+            <h2 class="font-roboto text-[52px] text-center mb-24 tracking-[0.2em] uppercase text-[#586a78] reveal">
+                Service</h2>
+
+            <div class="space-y-20">
+                <!-- Service 01 -->
+                <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr_2fr] gap-8 md:gap-16 items-center reveal">
+                    <div class="text-left">
+                        <span class="text-[14px] text-gray-400 block mb-2 tracking-[0.3em]">01</span>
+                        <h3 class="font-roboto text-4xl mb-4">Experience & Skill</h3>
+                    </div>
+                    <div class="aspect-[2/3] img-container shadow-xl">
+                        <img src="img/1.jpg" alt="美容師歴20年以上の経験と技術">
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-bold text-[18px]">美容師歴20年以上の経験と技術</h4>
+                        <p class="text-gray-500 text-[14px] leading-loose">
+                            美容師歴20年以上の豊富な経験を活かし、お客様一人ひとりの髪質や骨格、ライフスタイルに合わせたスタイルをご提案いたします。<br>
+                            長年培ってきた技術と知識で、お悩みに寄り添いながら理想のヘアスタイルづくりをサポートいたします。</p>
+                    </div>
+                </div>
+
+                <!-- Slant Line 1 -->
+                <div class="slant-line reveal"></div>
+
+                <!-- Service 02 -->
+                <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr_2fr] gap-8 md:gap-16 items-center reveal">
+                    <div class="text-left">
+                        <span class="text-[14px] text-gray-400 block mb-2 tracking-[0.3em]">02</span>
+                        <h3 class="font-roboto text-4xl mb-4">Private Space</h3>
+                    </div>
+                    <div class="aspect-[2/3] img-container shadow-xl">
+                        <img src="img/2.jpg" alt="マンツーマン施術のプライベート空間">
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-bold text-[18px]">マンツーマン施術のプライベート空間</h4>
+                        <p class="text-gray-500 text-[14px] leading-loose">
+                            最初から最後まで一人のスタイリストが担当するマンツーマン施術を行っております。<br>
+                            周囲を気にせずゆったりと過ごせるプライベート空間の中で、お客様だけの時間を大切にしながら丁寧に施術いたします。</p>
+                    </div>
+                </div>
+
+                <!-- Slant Line 2 (Reversed) -->
+                <div class="slant-line-rev reveal"></div>
+
+                <!-- Service 03 -->
+                <div class="grid grid-cols-1 md:grid-cols-[1fr_2fr_2fr] gap-8 md:gap-16 items-center reveal">
+                    <div class="text-left">
+                        <span class="text-[14px] text-gray-400 block mb-2 tracking-[0.3em]">03</span>
+                        <h3 class="font-roboto text-4xl mb-4">Detailed Counseling</h3>
+                    </div>
+                    <div class="aspect-[2/3] img-container shadow-xl">
+                        <img src="img/2-1.jpg" alt="丁寧なカウンセリング">
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-bold text-[18px]">丁寧なカウンセリング</h4>
+                        <p class="text-gray-500 text-[14px] leading-loose">
+                            施術前のカウンセリングを大切にし、お客様のご希望やお悩みをしっかりとお伺いいたします。<br>
+                            髪質やクセ、普段のお手入れ方法なども考慮しながら、毎日扱いやすく、理想に近づけるスタイルをご提案いたします。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 1 (Above SERVICE) -->
+    <section class="pb-12 reveal">
+        <div class="w-full bg-gray-400 py-16 px-6 text-center text-white shadow-lg reveal reveal-delay-1">
+            <h2 class="font-roboto text-4xl mb-8 tracking-widest uppercase">Reserve</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <a href="tel:050-5448-7141" class="reserve-btn-phone py-4 text-[14px] tracking-[0.3em] font-bold">TEL:
+                    050-5448-7141</a>
+                <a href="jump01.html" target="_blank"
+                    class="py-4 text-[14px] tracking-[0.3em] font-bold hover:opacity-90 transition"
+                    style="background-color: var(--accent-color);">HOTPEPPER</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section-padding bg-white reveal">
+        <div class="container-custom">
+            <!-- Center Aligned Heading -->
+            <div class="text-center mb-16 reveal reveal-delay-1">
+                <h2 class="font-roboto text-[52px] tracking-widest leading-none mb-4 uppercase text-[#586a78]">Menu
+                </h2>
+                <p class="text-[14px] text-gray-400 uppercase tracking-[0.3em]">Price List</p>
+            </div>
+
+            <!-- Interactive Slider Gallery -->
+            <div class="pb-16 overflow-hidden max-w-2xl mx-auto">
+                <div class="grid grid-cols-4 gap-2 md:gap-3 w-full relative purple-mono">
+
+                    <!-- Main image slider (col-span-3, row-span-3) -->
+                    <div class="col-span-3 row-span-3 relative shadow-lg overflow-hidden rounded-md group bg-black">
+                        <button onclick="prevImage()"
+                            class="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 bg-white/80 text-black rounded-full z-10 flex items-center justify-center hover:bg-white transition-colors shadow-lg opacity-0 md:opacity-100 group-hover:opacity-100"><span>←</span></button>
+                        <div class="absolute inset-0 img-container">
+                            <div id="slider-wrapper" class="slider-wrapper">
+                                <img src="img/menu-cut.png" alt="カット">
+                                <img src="img/menu-perm.png" alt="パーマ">
+                                <img src="img/menu-color.png" alt="カラー">
+                                <img src="img/menu-repair.png" alt="トリートメント・縮毛矯正">
+                                <img src="img/menu-other.png" alt="その他メニュー">
+                                <img src="img/style1.jpg" alt="ヘアセット">
+                                <img src="img/style2.png" alt="着付け">
+                            </div>
+                        </div>
+                        <button onclick="nextImage()"
+                            class="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 bg-white/80 text-black rounded-full z-10 flex items-center justify-center hover:bg-white transition-colors shadow-lg opacity-0 md:opacity-100 group-hover:opacity-100"><span>→</span></button>
+                    </div>
+
+                    <!-- Right Thumbnails (1, 2, 3) -->
+                    <div class="col-start-4 aspect-[3/4] img-container cursor-pointer thumb-active rounded-md"
+                        onclick="changePreview(0, this)">
+                        <img src="img/menu-cut.png" alt="カット">
+                    </div>
+                    <div class="col-start-4 aspect-[3/4] img-container cursor-pointer rounded-md"
+                        onclick="changePreview(1, this)">
+                        <img src="img/menu-perm.png" alt="パーマ">
+                    </div>
+                    <div class="col-start-4 aspect-[3/4] img-container cursor-pointer rounded-md"
+                        onclick="changePreview(2, this)">
+                        <img src="img/menu-color.png" alt="カラー">
+                    </div>
+
+                    <!-- Bottom Thumbnails (4, 5, 6, 7) -->
+                    <div class="col-start-4 row-start-4 aspect-[3/4] img-container cursor-pointer rounded-md"
+                        onclick="changePreview(3, this)">
+                        <img src="img/menu-repair.png" alt="トリートメント・縮毛矯正">
+                    </div>
+                    <div class="col-start-3 row-start-4 aspect-[3/4] img-container cursor-pointer rounded-md"
+                        onclick="changePreview(4, this)">
+                        <img src="img/menu-other.png" alt="その他メニュー">
+                    </div>
+                    <div class="col-start-2 row-start-4 aspect-[3/4] img-container cursor-pointer rounded-md"
+                        onclick="changePreview(5, this)">
+                        <img src="img/style1.jpg" alt="ヘアセット">
+                    </div>
+                    <div class="col-start-1 row-start-4 aspect-[3/4] img-container cursor-pointer rounded-md"
+                        onclick="changePreview(6, this)">
+                        <img src="img/style2.png" alt="着付け">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price List Table -->
+            <div class="mb-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-[14px] border-t border-gray-100 pt-8">
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">カット</span>
+                        <span class="font-medium tracking-tighter text-lg">¥4,950</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">パーマ</span>
+                        <span class="font-medium tracking-tighter text-lg">¥12,100～</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">カラー</span>
+                        <span class="font-medium tracking-tighter text-lg">¥9,350～</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">トリートメント</span>
+                        <span class="font-medium tracking-tighter text-lg">¥3,300～</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">縮毛矯正</span>
+                        <span class="font-medium tracking-tighter text-lg">¥18,700～</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">デジタルパーマ</span>
+                        <span class="font-medium tracking-tighter text-lg">¥15,400～</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">ヘアセット</span>
+                        <span class="font-medium tracking-tighter text-lg">¥4,400～</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-gray-50 py-4">
+                        <span class="text-gray-800 font-bold">着付け</span>
+                        <span class="font-medium tracking-tighter text-lg">¥9,900～</span>
+                    </div>
+                </div>
+
+                <div class="mt-10 text-center">
+                    <div class="button-15">
+                        <a href="jump01.html" target="_blank">その他メニュー・クーポン</a>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Marquee Slider -->
+    <div class="marquee-container bg-white py-2 border-y border-gray-50">
+        <div class="marquee-content">
+            <!-- Set 1 (10 items) -->
+            <span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU
+                CHOU</span><span>LA
+                CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA
+                CHOU
+                CHOU</span><span>LA CHOU CHOU</span>
+            <!-- Set 2 (10 items) -->
+            <span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU
+                CHOU</span><span>LA
+                CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA CHOU CHOU</span><span>LA
+                CHOU
+                CHOU</span><span>LA CHOU CHOU</span>
+        </div>
+    </div>
+
+    <!-- CTA 2 (Below MENU) -->
+    <section class="pb-12 reveal">
+        <div class="w-full bg-gray-400 py-16 px-6 text-center text-white shadow-lg reveal reveal-delay-1">
+            <h2 class="font-roboto text-4xl mb-8 tracking-widest uppercase">Reserve</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <a href="tel:050-5448-7141" class="reserve-btn-phone py-4 text-[14px] tracking-[0.3em] font-bold">TEL:
+                    050-5448-7141</a>
+                <a href="jump01.html" target="_blank"
+                    class="py-4 text-[14px] tracking-[0.3em] font-bold hover:opacity-90 transition"
+                    style="background-color: var(--accent-color);">HOTPEPPER</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- VOICE Section -->
+    <section id="voice" class="section-padding bg-[#fafafa] reveal overflow-hidden">
+        <div class="container-custom">
+            <div class="text-center mb-16 reveal reveal-delay-1">
+                <h2 class="font-roboto text-[52px] tracking-widest leading-none mb-4 uppercase text-[#586a78]">Voice
+                </h2>
+                <p class="text-[14px] text-gray-400 uppercase tracking-[0.3em]">お客様の声</p>
+            </div>
+
+            <div id="voice-slider"
+                class="flex gap-6 overflow-x-auto snap-x snap-mandatory [&::-webkit-scrollbar]:hidden reveal reveal-delay-2 pb-8"
+                style="scrollbar-width: none; -ms-overflow-style: none;">
+                <!-- Review 1 -->
+                <div
+                    class="flex-shrink-0 w-[85%] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] snap-center md:snap-start bg-white p-8 rounded-lg shadow-sm border border-gray-100 text-left">
+                    <div class="flex items-center gap-4 mb-4 border-b border-gray-50 pb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <div class="font-bold text-gray-800 text-[15px]">りんご　様<br><span
+                                class="text-[12px] text-gray-500 font-normal">（女性/10代後半/学生）</span></div>
+                    </div>
+                    <div class="text-yellow-400 text-lg mb-3 tracking-widest">★★★★★</div>
+                    <p class="text-gray-600 text-[14px] leading-relaxed mb-4 min-h-[60px]">
+                        カット中楽しくお話出来て、とても嬉しかったです。<br>またお願いしたいです。<br>ありがとうございました！
+                    </p>
+                </div>
+                <!-- Review 2 -->
+                <div
+                    class="flex-shrink-0 w-[85%] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] snap-center md:snap-start bg-white p-8 rounded-lg shadow-sm border border-gray-100 text-left">
+                    <div class="flex items-center gap-4 mb-4 border-b border-gray-50 pb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <div class="font-bold text-gray-800 text-[15px]">ななちゃん　様　<br><span
+                                class="text-[12px] text-gray-500 font-normal">（男性/10代後半/学生）</span> </div>
+                    </div>
+                    <div class="text-yellow-400 text-lg mb-3 tracking-widest">★★★★★</div>
+                    <p class="text-gray-600 text-[14px] leading-relaxed mb-4 min-h-[60px]">
+                        とても丁寧に接客して下さり気さくに話してくださって楽しかったです。<br>希望のカラーにして頂きとても満足です。
+                    </p>
+                </div>
+                <!-- Review 3 -->
+                <div
+                    class="flex-shrink-0 w-[85%] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] snap-center md:snap-start bg-white p-8 rounded-lg shadow-sm border border-gray-100 text-left">
+                    <div class="flex items-center gap-4 mb-4 border-b border-gray-50 pb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <div class="font-bold text-gray-800 text-[15px]">ゆん 様　<br><span
+                                class="text-[12px] text-gray-500 font-normal">（女性/20代前半/<br>パート・アルバイト）</span></div>
+                    </div>
+                    <div class="text-yellow-400 text-lg mb-3 tracking-widest">★★★★★</div>
+                    <p class="text-gray-600 text-[14px] leading-relaxed mb-4 min-h-[60px]">
+                        美容院は敷居が高いような気がして避けてきましたが、こちらの美容院は安心して過ごせたので、良い思い出になりました。<br>気さくに色々とお話しをしてくれたので、緊張せずに色々とヘアケアに関する質問などもできました。<br>トリートメントやアイロンのおかげで髪も艶々になって嬉しかったです！<br>また行きたいです！<br>ありがとうございました！！！
+                    </p>
+                </div>
+
+                <!-- DUPLICATE SET FOR REPEAT (1-3) -->
+
+                <!-- Review 1 -->
+                <div class="flex-shrink-0 w-[85%] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] snap-center md:snap-start bg-white p-8 rounded-lg shadow-sm border border-gray-100 text-left"
+                    aria-hidden="true">
+                    <div class="flex items-center gap-4 mb-4 border-b border-gray-50 pb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <div class="font-bold text-gray-800 text-[15px]">りんご　様<br><span
+                                class="text-[12px] text-gray-500 font-normal">（女性/10代後半/学生）</span></div>
+                    </div>
+                    <div class="text-yellow-400 text-lg mb-3 tracking-widest">★★★★★</div>
+                    <p class="text-gray-600 text-[14px] leading-relaxed mb-4 min-h-[60px]">
+                        カット中楽しくお話出来て、とても嬉しかったです。<br>またお願いしたいです。<br>ありがとうございました！
+                    </p>
+                </div>
+                <!-- Review 2 -->
+                <div class="flex-shrink-0 w-[85%] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] snap-center md:snap-start bg-white p-8 rounded-lg shadow-sm border border-gray-100 text-left"
+                    aria-hidden="true">
+                    <div class="flex items-center gap-4 mb-4 border-b border-gray-50 pb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <div class="font-bold text-gray-800 text-[15px]">ななちゃん　様　<br><span
+                                class="text-[12px] text-gray-500 font-normal">（男性/10代後半/学生）</span> </div>
+                    </div>
+                    <div class="text-yellow-400 text-lg mb-3 tracking-widest">★★★★★</div>
+                    <p class="text-gray-600 text-[14px] leading-relaxed mb-4 min-h-[60px]">
+                        とても丁寧に接客して下さり気さくに話してくださって楽しかったです。<br>希望のカラーにして頂きとても満足です。
+                    </p>
+                </div>
+                <!-- Review 3 -->
+                <div class="flex-shrink-0 w-[85%] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] snap-center md:snap-start bg-white p-8 rounded-lg shadow-sm border border-gray-100 text-left"
+                    aria-hidden="true">
+                    <div class="flex items-center gap-4 mb-4 border-b border-gray-50 pb-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                            </svg>
+                        </div>
+                        <div class="font-bold text-gray-800 text-[15px]">ゆん 様　<br><span
+                                class="text-[12px] text-gray-500 font-normal">（女性/20代前半/パート・アルバイト）</span></div>
+                    </div>
+                    <div class="text-yellow-400 text-lg mb-3 tracking-widest">★★★★★</div>
+                    <p class="text-gray-600 text-[14px] leading-relaxed mb-4 min-h-[60px]">
+                        美容院は敷居が高いような気がして避けてきましたが、こちらの美容院は安心して過ごせたので、良い思い出になりました。<br>気さくに色々とお話しをしてくれたので、緊張せずに色々とヘアケアに関する質問などもできました。<br>トリートメントやアイロンのおかげで髪も艶々になって嬉しかったです！<br>また行きたいです！<br>ありがとうございました！！！
+                    </p>
+                </div>
+            </div>
+
+            <!-- Global Review Button -->
+            <div class="mt-8 text-center reveal reveal-delay-2">
+                <div class="button-15 mx-auto">
+                    <a href="jump03.html" target="_blank">クチコミをもっと見る</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESSAGE Section (お客さんへ) -->
+    <section id="message" class="section-padding container-custom reveal">
+        <div class="flex flex-col md:flex-row gap-12 md:gap-16 items-start">
+
+            <!-- Image: natural width, centered on mobile -->
+            <div class="w-full md:w-auto flex justify-center md:justify-start flex-shrink-0 reveal reveal-delay-1">
+                <div class="msg-img-wrap">
+                    <div class="msg-img-ring">
+                        <div class="msg-img-inner">
+                            <img src="img/staff.jpg" alt="ラ・シュシュ オーナー" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Message content -->
+            <div class="space-y-8 reveal reveal-delay-2 flex-1">
+                <div class="space-y-3">
+                    <h2 class="font-roboto text-[52px] leading-tight text-[#586a78]">Message</h2>
+                    <p class="text-[14px] text-gray-400 uppercase tracking-[0.3em]">お客様へ</p>
+                </div>
+
+                <h3 class="heading-text leading-relaxed">お客様の笑顔のために</h3>
+
+                <div class="text-gray-500 leading-loose text-[14px] space-y-6">
+                    <p>ラ・シュシュでは、お客様一人ひとりとの出会いを大切にしております。</p>
+                    <p>髪型が変わることで気分が明るくなったり、自信につながったりすることがあります。<br>
+                        私たちはただ髪を整えるだけでなく、お客様が毎日をより楽しく過ごせるお手伝いをしたいと考えています。</p>
+                    <p>これからも地域の皆様に愛される美容室として、丁寧な技術と心を込めた接客で皆様をお迎えいたします。<br>
+                        お気軽にご来店ください。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECRUIT Section -->
+    <section id="recruit" class="section-padding relative overflow-hidden bg-cover bg-center bg-no-repeat reveal"
+        style="background-image: url('img/contact-bg.png');">
+        <!-- Overlay for readability with shadow effect -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70 backdrop-blur-sm z-0">
+        </div>
+
+        <div class="container-custom text-center space-y-10 relative z-10 text-white reveal reveal-delay-2">
+            <h2 class="font-roboto text-[52px] tracking-widest leading-none mb-4 uppercase drop-shadow-lg">NEWS</h2>
+            <div class="space-y-6">
+                <p class="text-[16px] md:text-[20px] font-normal tracking-widest drop-shadow-md leading-relaxed">
+                    最新情報や最新のスタイリングは<br class="md:hidden">公式Instagramにて発信中</p>
+                <p class="text-[14px] text-gray-200 leading-relaxed font-light drop-shadow-md">
+                    トレンドのヘアスタイルや<br class="md:hidden">サロンの最新情報を<br class="md:hidden">日々更新しております。<br>ぜひチェックしてください。
+                </p>
+            </div>
+            <div class="flex justify-center pt-4">
+                <a href="jump02.html" target="_blank" class="insta-btn-square-gradient">View
+                    Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCESS Section (Dark Background) -->
+    <section id="access" class="bg-[var(--text-color)] text-white reveal">
+        <div class="flex flex-col-reverse md:flex-row w-full">
+            <div class="w-full md:w-1/2 h-[400px] md:h-auto min-h-[500px] relative overflow-hidden">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3266.5349646204613!2d135.7857864!3d35.043362!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001084a2be66c61%3A0x6fab895a96952858!2z44Op44O744K344Ol44K344Ol!5e0!3m2!1sja!2sjp!4v1781232444865!5m2!1sja!2sjp"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="w-full md:w-1/2 section-padding flex flex-col justify-center space-y-10 px-8 md:px-16 lg:px-24">
+                <div>
+                    <h2 class="font-roboto text-[52px] mb-4 uppercase text-white">Access</h2>
+                    <p class="text-[14px] font-medium tracking-widest mb-2">【店舗名】ラ・シュシュ<br><br>〒606-8184
+                        <br>京都府京都市左京区一乗寺払殿町４１
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8">
+                    <div class="space-y-2">
+                        <p class="text-[14px] text-gray-400 uppercase tracking-widest">Opening Hours</p>
+                        <p class="text-[14px]">10:00～18:00<br>【定休日】毎週月曜日　第1、3火曜日</p>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-[14px] text-gray-400 uppercase tracking-widest">Contact</p>
+                        <a href="tel:050-5448-7141"
+                            class="text-[24px] font-roboto leading-none text-white hover:text-gray-300 transition-colors block">050-5448-7141</a>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-4 mt-8">
+                    <a href="jump02.html" target="_blank"
+                        class="text-white px-4 lg:px-8 py-3 text-[12px] lg:text-[14px] tracking-[0.3em] hover:opacity-80 transition-all duration-300 whitespace-nowrap text-center font-bold"
+                        style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);">INSTAGRAM</a>
+                    <a href="jump01.html" target="_blank"
+                        class="py-4 px-8 text-[14px] tracking-[0.3em] font-bold hover:opacity-90 transition text-center text-white"
+                        style="background-color: var(--accent-color);">HOTPEPPER</a>
+                    <a href="jump07.html" target="_blank"
+                        class="py-4 px-8 text-[14px] tracking-[0.3em] font-bold hover:bg-white hover:text-black transition text-center text-white border border-white"
+                        style="background-color: transparent;">HP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-100 text-center px-4 flex flex-col items-center">
+        <img src="img/logo.png" alt="ラ・シュシュ" class="h-10 w-auto object-contain mb-8">
+        <p class="text-[14px] text-gray-400 uppercase tracking-[0.5em]">&copy; 2026 La Chou Chou All Rights
+            Reserved.
+        </p>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="top-button"
+        class="w-10 h-10 rounded-full flex items-center justify-center bg-gray-500 text-white shadow-lg transition hover:bg-black group">
+        <span class="text-lg">↑</span>
+    </button>
+
+
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-[110] flex flex-col items-center justify-center space-y-8 translate-x-full md:hidden">
+        <button id="close-btn"
+            class="absolute top-8 right-8 text-xl font-medium border border-gray-200 px-4 py-2 rounded-full">&times;
+            閉じる</button>
+
+        <div class="mb-4">
+            <img src="img/logo.png" alt="ラ・シュシュ" class="h-10 w-auto object-contain">
+        </div>
+
+        <nav class="flex flex-col items-center space-y-6">
+            <a href="#about"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">About</a>
+            <a href="#service"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Service</a>
+            <a href="#menu"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Menu</a>
+            <a href="#voice"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Voice</a>
+            <a href="#access"
+                class="font-roboto text-2xl tracking-widest mobile-link border-b border-transparent hover:border-black transition">Access</a>
+        </nav>
+
+        <div class="flex flex-col gap-4 w-full px-12 pt-8">
+            <a href="tel:050-5448-7141"
+                class="w-full text-center py-4 border border-black text-[14px] tracking-[0.3em] font-bold uppercase">Tel</a>
+            <a href="jump01.html" target="_blank"
+                class="w-full text-center text-white py-4 text-[14px] tracking-[0.3em] font-bold"
+                style="background-color: var(--accent-color);">HOTPEPPER</a>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
